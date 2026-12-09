@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">413.</title>
+                <title key="body" n="4131" type="main">Fájó, fázó ének</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.413-ny</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.413-ny.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 7,
+                            10. sz. (1914. máj. 16.): 677.</bibl> (Együtt <title><hi rend="italic">A
+                                csengetyűsfiú</hi></title> című verssel, elsőként.) – További
+                        megjelenések: <bibl>R1 56–57</bibl>; <bibl>R2 58–59</bibl>; <bibl>V
+                            198–199</bibl>; <bibl>ÖV 181</bibl>; <bibl>VV 39–40</bibl>.</p>
+                    <p xml:id="crit.1.p.3"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.4">Alapszövegünk a VV. A szöveg végleges formáját már a
+                        V-ben elnyerte. A 7. és a 13. sor <hi rend="italic">bellül</hi> alakja
+                        tovább erősítette a vers jambikus jellegét; a helyesírás ekkor a mai
+                        normához igazodott, ami a ritmikai hatás kiegyensúlyozásában is szerepet
+                        játszhatott. Emendálást az egységes központozás miatt a 23. sorban
+                        hajtottunk végre, a 29. sor analógiájára.</p>
+                    <p xml:id="crit.1.p.5">Javításunk:</p>
+                    <p xml:id="crit.1.p.6">23. Az <hi rend="italic">Adj</hi> után – a 29. sor
+                        alapján – kitettük a hiányzó vesszőt.</p>
+                    <p xml:id="crit.1.p.7"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.8">A versnek nincs ismert kézirata, első alkalommal a
+                                <title><hi rend="italic">Nyugat</hi></title> 1914. május 16-i
+                        számában jelenik meg. <persName>Szilasi Vilmos</persName> saját <title><hi
+                                rend="italic">Recitativ</hi></title>-példányának bejegyzése „1914.
+                        húsvét, Budapest” megjelöléssel adja meg a <title><hi rend="italic">Fájó,
+                                fázó ének</hi></title> keletkezését. (<bibl><hi rend="smallcaps"
+                                >Kelevéz</hi> 1994, 756.</bibl>)<bibl><idno type="ITIdata"
+                                >Q329528</idno></bibl>
+                        <persName>Szabó Lőrinc</persName>nek elmondott részletes ihlettörténeti
+                        vallomásában Babits több egymást követő íráshelyzethez köti a vers
+                        keletkezését: „Első egy pár strófa, »Szőnyeg-puhába betegen«: – a szobában
+                        otthon, este készült. Aztán a többi, míg az orvostól jöttem haza, az alatt.
+                        Akkor még nem volt gondunk az ágyúra, én <persName>Gábor Áron</persName>ra
+                        gondoltam, s <persName>Gaál Mózes</persName> iskolájában tanítván, a székely
+                        hősi emléke nem volt távol, de nem tudom pontosan: miért jutott eszembe
+                        éppen akkor. Végét pedig a következő nap délután iskolánkból kijövet írtam.
+                        Szép napos idő volt és a Népligetben sétáltam, onnan származik az emlék,
+                        hogy a ház előtt üldögélnek az öregek. Nem ültek ugyan előttünk [?], de
+                        olyan békés, nyugalmas életnek látszott minden.” (<bibl><hi rend="smallcaps"
+                                >Gál</hi> 1975, 448.</bibl>)<bibl><idno type="ITIdata"
+                                >Q329493</idno></bibl> A vallomás szerint tehát ekkor még nem a
+                        világháborús tapasztalatok, hanem a történeti, illetve kulturális
+                        emlékezetből előhívódó asszociációk irányítják a képalkotást. A harangokból
+                        ágyút öntő <persName>Gábor Áron</persName> tüzértiszt, valamint a székely
+                        hősi hagyomány a Háromszék megyéből származó <persName>Gaal
+                        Mózes</persName>, a Tisztviselőtelepi Magyar Királyi Állami Gimnázium
+                        igazgatójának közegében a tanító Babits számára élő referencia. A záró rész
+                        hangulatát pedig a békés, napos idő, illetve a nyugodt városi élet látványa
+                        határozza meg, mely a ház előtti öregek képében artikulálódik, bár Babits
+                        azt hangsúlyozza, hogy ez az emlékkép hangulati, s nem pedig valós élményen
+                        alapul.</p>
+                    <p xml:id="crit.1.p.9"><persName>Róna Judit</persName> kronológiájában mutat rá,
+                        hogy <persName>id. Babits Mihályné</persName> 1914. április 20-án kelt
+                        képeslapjában hazatérése után fiáért való aggodalmának ad hangot, és
+                        hogyléte felől érdeklődik, ez pedig összefüggésbe hozható Babits
+                            <persName>Szilasi Vilmos</persName>nak tett megjegyzésével, mely szerint
+                        a vers keletkezése idején orvostól tért haza. (<bibl><hi rend="smallcaps"
+                                >Róna</hi> 2013, 674</bibl><bibl><idno type="ITIdata"
+                            >Q420343</idno></bibl>; a levelet lásd <bibl><hi rend="smallcaps"
+                                >Babits</hi> 2007, 198.</bibl><bibl><idno type="ITIdata"
+                                >Q487348</idno></bibl>) Bár nincs rá egyértelmű bizonyíték, hogy
+                        ugyanarról az egészségi epizódról van szó, a források párhuzama valószínűvé
+                        teszi a húsvét körüli keletkezést. Babits egészségi állapota ebben az
+                        időszakban ingadozó súlyos szervi betegség nem mutatható ki, ugyanakkor a
+                        tartós, illetve egyoldalú megterhelés kimerültséget, valamint
+                        ideggyengeségre utaló tüneteket okoz. A gyakori rosszullétek miatt a költő
+                        elhalasztja vagy lemondja több kötelezettségét is, levelezésében is egyre
+                        sűrűbben jelennek meg a betegségre utaló megjegyzések, s végül 1914 nyarán
+                        szanatóriumi üdülés mellett dönt. (<bibl><hi rend="smallcaps">Babits</hi>
+                            2007, 258.</bibl><bibl><idno type="ITIdata">Q487348</idno></bibl>)</p>
+                    <p xml:id="crit.1.p.10"><persName>Rába György</persName> szerint a vers
+                        filmszerű és pulzáló képalkotása akusztikus jelenségekből kiindulva hoz
+                        létre vizuális és történeti asszociációkat (harang–ágyú, <persName>Gábor
+                            Áron</persName>), a versbeszéd pedig egyetlen lelkiállapot folyamatos
+                        átalakulásait érzékelteti. Értelmezésében e poétikai eljárás háttereként
+                        felismerhető <persName>Bergson</persName> intuícióelméletének hatása, ekképp
+                        a <hi rend="italic"><title>Fájó, fázó ének</title></hi> „olyan
+                        irányváltoztató dikciójú vers, melynek egyetlen szilárd, mondhatni
+                        mágnespontja az intuitív én, mely a valóság több, térben és időben távoli és
+                        közeli rokonságú képzetét maga köré sűrítve, a különálló életjelenségek
+                        lappangó, reális összefüggéseit mintegy szóra bírja.” (<bibl><hi
+                                rend="smallcaps">Rába</hi> 1981, 435.</bibl>)<bibl><idno
+                                type="ITIdata">Q329563</idno></bibl> A vers általános érvényű imává
+                        változtatja a magánjellegű panaszt, és ebben az értelemben összefüggésbe
+                        hozható az ugyanebben az évben keletkezett <hi rend="italic"
+                                ><title>Miatyánk</title></hi>kal, melyben az isteni rendhez
+                        fordulásban a mindennapi élet védelme szintén központi elem. Mindkét versben
+                        fontos szerephez jut továbbá a könyörgés retorikája, igaz, a <title><hi
+                                rend="italic">Miatyánk</hi></title> már a háborús események
+                        közegében formál kollektív imát.</p>
+                    <p xml:id="crit.1.p.11">Babits a <title><hi rend="italic">Recitativ</hi></title>
+                        kötetben <hi rend="italic"><title>Az égő puszta</title></hi> ciklusba
+                        illeszti a verset.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness xml:id="I">Nyugat (Ny)</witness>
+                    <witness xml:id="II">Recitativ 1916 (R1)</witness>
+                    <witness xml:id="III">Recitativ 1920 (R2)</witness>
+                    <witness xml:id="IV">Versek (V)</witness>
+                    <witness xml:id="V">Összes versek (ÖV)</witness>
+                    <witness xml:id="VI">Válogatott versek (VV)</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1914-04-12" to="1914-04-13">1914. húsvét, április 12–13. körül</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title">Fájó, fázó ének </head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Ó gondok, gondok, holnapok!</l>
+                    <l xml:id="l.2">egy gondtalan mát hol kapok?</l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.3">Szőnyeg-puhába betegen</l>
+                    <l xml:id="l.4">búni hiába szigetem:</l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.5">szivem verését halk ölén</l>
+                    <l xml:id="l.6">csak annál jobban hallom én.</l>
+                </lg>
+                <lg xml:id="lg.4">
+                    <l xml:id="l.7">S nem hágy e <app xml:id="app.1">
+                            <lem wit="#KK #IV #V #VI" xml:id="lem.1">belül</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.1">bellül</rdg>
+                        </app> ágyuzó</l>
+                    <l xml:id="l.8">nyugodni tikkadt ágyuszó.</l>
+                </lg>
+                <lg xml:id="lg.5">
+                    <l xml:id="l.9">Rég mélyről únott hangja bánt</l>
+                    <l xml:id="l.10">előbb sülyedt harang gyanánt:</l>
+                </lg>
+                <lg xml:id="lg.6">
+                    <l xml:id="l.11">de zord kohóba sülyedett</l>
+                    <l xml:id="l.12">és a harangból ágyu lett.</l>
+                </lg>
+                <lg xml:id="lg.7">
+                    <l xml:id="l.13">S tép, tép e <app xml:id="app.2">
+                            <lem wit="#KK #IV #V #VI" xml:id="lem.2">belül</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.2">bellül</rdg>
+                        </app> ágyuzó</l>
+                    <l xml:id="l.14">lelkembe tikkadt ágyuszó.</l>
+                </lg>
+                <lg xml:id="lg.8">
+                    <l xml:id="l.15">Kifelé csupa sánc, perem:</l>
+                    <l xml:id="l.16">befelé lelkem meztelen.</l>
+                </lg>
+                <lg xml:id="lg.9">
+                    <l xml:id="l.17">Fájón <app xml:id="app.3">
+                            <lem wit="#KK #IV #V #VI" xml:id="lem.3">mezítlen,</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.3">mezitlen,</rdg>
+                        </app> mint beteg</l>
+                    <l xml:id="l.18">zománca-vesztett fogideg.</l>
+                </lg>
+                <lg xml:id="lg.10">
+                    <l xml:id="l.19"><app xml:id="app.4">
+                            <lem wit="#KK #IV #V #VI" xml:id="lem.4">Úristen,</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.4">Uristen,</rdg>
+                        </app> ami itt hibás,</l>
+                    <l xml:id="l.20">ki lesz eltömni Messiás?<note type="critic" xml:id="note.1"
+                            >Messiás: vallási értelemben felkent, kiválasztott megváltó; a
+                            keresztény hagyományban Jézus Krisztus megnevezése.</note></l>
+                </lg>
+                <lg xml:id="lg.11">
+                    <l xml:id="l.21">Jámbor halászt, hiszem, lehet:</l>
+                    <l xml:id="l.22">hanem ki vált meg <hi rend="italic">engemet?</hi></l>
+                </lg>
+                <lg xml:id="lg.12">
+                    <l xml:id="l.23"><app xml:id="app.5">
+                            <lem wit="#KK" xml:id="lem.5">Adj, Uram,</lem>
+                            <rdg wit="#I #II #III #IV #V #VI" xml:id="rdg.5">Adj Uram,</rdg>
+                        </app> kinek mit szeret:</l>
+                    <l xml:id="l.24">az éhezőnek kenyeret,</l>
+                </lg>
+                <lg xml:id="lg.13">
+                    <l xml:id="l.25">a szomjazónak <app xml:id="app.6">
+                            <lem wit="#KK #II #III #IV #V #VI" xml:id="lem.6">hűs</lem>
+                            <rdg wit="#I" xml:id="rdg.6">hüs<note type="critic" xml:id="note.2"
+                                    >sh</note></rdg>
+                        </app> italt,</l>
+                    <l xml:id="l.26">a fiatalnak fiatalt,</l>
+                </lg>
+                <lg xml:id="lg.14">
+                    <l xml:id="l.27">adj az öregnek szép időt:</l>
+                    <l xml:id="l.28">hadd üldögéljen ház előtt,</l>
+                </lg>
+                <lg xml:id="lg.15">
+                    <l xml:id="l.29">adj, Uram, néki friss erőt –</l>
+                    <l xml:id="l.30">de nékem adj már pihenőt!</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

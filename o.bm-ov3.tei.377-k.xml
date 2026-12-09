@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+        <teiHeader>
+                <fileDesc>
+                        <titleStmt>
+                                <title type="num">377.</title>
+                                <title key="body" n="3772" type="main">Vigasztalás</title>
+                                <author>
+                                        <persName>
+                                                <surname>Babits</surname>
+                                                <forename>Mihály</forename><idno type="ITIdata"
+                                                  >Q156</idno>
+                                        </persName>
+                                </author>
+                        </titleStmt>
+                        <editionStmt>
+                                <edition><objectName xml:lang="hu">Digitális kritikai
+                                                kiadás</objectName><objectName xml:lang="en">Digital
+                                                critical edition</objectName></edition>
+                                <respStmt>
+                                        <resp xml:lang="hu">Főszerkesztő: </resp>
+                                        <resp xml:lang="en">Editor-in-chief: </resp>
+                                        <persName>
+                                                <surname>Palkó</surname>
+                                                <forename>Gábor</forename>
+                                                <idno type="ITIdata">Q245084</idno><idno
+                                                  type="ORCID">0000-0002-4394-8577</idno>
+                                        </persName>
+                                </respStmt>
+                                <respStmt>
+                                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                                        <resp xml:lang="en">Editor: </resp>
+                                        <persName>
+                                                <surname>Major</surname>
+                                                <forename>Ágnes</forename><idno type="ITIdata"
+                                                  >Q470033</idno>
+                                                <idno type="ORCID">0000-0003-0586-0969</idno>
+                                        </persName>
+                                </respStmt>
+                                <respStmt>
+                                        <resp xml:lang="hu">TEI-specifikáció: </resp>
+                                        <resp xml:lang="en">TEI-specification: </resp>
+                                        <persName>
+                                                <surname>Fellegi</surname>
+                                                <forename>Zsófia</forename><idno type="ITIdata"
+                                                  >Q349971</idno><idno type="ORCID"
+                                                  >0000-0001-9199-1759</idno></persName>
+                                </respStmt>
+                        </editionStmt>
+                        <publicationStmt>
+                                <publisher><orgName>DigiPhil <ref type="url"
+                                                  >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                                                  Kutatóintézet<idno type="ITIdata">Q2256</idno><ref
+                                                  type="url"
+                                        >https://iti.abtk.hu</ref></orgName></publisher>
+                                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                                <date when="2026">2026</date>
+                                <availability>
+                                        <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs
+                                                4.0 International<ref type="url"
+                                                  >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                                </availability>
+                                <idno type="PID">o.bm-ov3.tei.377-k</idno>
+                                <ref
+                                        target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.377-k.xml"
+                                        type="url">A vers TEI XML átirata a DigiPhil GitHub
+                                        repozitóriumában</ref>
+                        </publicationStmt>
+                        <notesStmt>
+                                <note type="critIntro" xml:id="crit.1">
+                                        <p xml:id="crit.1.p.1"><title>Kézirat</title></p>
+                                        <p xml:id="crit.1.p.2"><hi rend="bold">k1</hi>
+                                                <bibl>OSZK Fond III/2356.</bibl>
+                                                <title><hi rend="italic">(Angyalos
+                                                  könyv)</hi></title> 199. f. rektó, ceruzaírású
+                                                fogalmazvány aláírás nélkül; <hi rend="bold">k2</hi>
+                                                <bibl>OSZK Fond III/1728/10.</bibl> 1 f., rektó,
+                                                tintaírású másolat, <persName>Komjáthy
+                                                  Aladár</persName> kézírásával, a 3. sor <hi
+                                                  rend="italic">kicsi</hi> szavát Babits ceruzával
+                                                írta be a szó számára kihagyott helyre.</p>
+                                        <p xml:id="crit.1.p.3"><title>Szövegkritika,
+                                                  szövegváltozatok</title></p>
+                                        <p xml:id="crit.1.p.4">A <hi rend="bold">k1</hi> szövegét
+                                                betűhíven közöljük. A <persName>Komjáthy
+                                                  Aladár</persName> kezétől származó másolat, a <hi
+                                                  rend="bold">k2</hi> – noha Babits látta és egy
+                                                helyen ki is egészítette – olyan, pontatlanságból
+                                                származó szövegromlást mutat, hogy szövegkritikai
+                                                szempontból nem vettük figyelembe, és eltéréseit sem
+                                                jelöljük. </p>
+                                        <p xml:id="crit.1.p.5">A kéziraton több kisebb javítás
+                                                figyelhető meg, Babits az 1. sorban a „koldusnak”
+                                                főnevet kihúzza, és föléírja a „szegénynek”
+                                                főnevesült melléknevet, a 2. sorban a „bajjal” a
+                                                korábbi, feltehetően „vonta” ige helyére kerül. A 3.
+                                                sorban a „lomha” jelzőt a „kicsi” szóra cseréli, a
+                                                4. sorban a „tiporja” ige <hi rend="italic">j</hi>
+                                                betűjét, a 7. sorban pedig az „égre” <hi
+                                                  rend="italic">é</hi> betűjét javítja.</p>
+                                        <p xml:id="crit.1.p.6"><title>Keletkezéstörténet</title></p>
+                                        <p xml:id="crit.1.p.7">A kéziratkatalógus 1911–1912 közé
+                                                datálja a verset. Mivel a <title><hi rend="italic"
+                                                  >Vigasztalás</hi></title> az <title><hi
+                                                  rend="italic">Angyalos könyv</hi></title> harmadik
+                                                füzetének 199. fólióján szerepel, az 1911 végi–1912.
+                                                tavaszi, rákospalotai keletkezés tűnik valószínűnek.
+                                                  (<bibl><hi rend="smallcaps">Babits</hi> 2003,
+                                                  246.</bibl>)<bibl><idno type="ITIdata"
+                                                  >Q347485</idno></bibl> A kézirat jellege (az
+                                                áthúzások, betoldások, laza központozás) jelzi, hogy
+                                                Babits itt elsősorban saját alkotói folyamatát
+                                                dokumentálja, szemben a publikálásra szánt
+                                                kéziratokkal.</p>
+                                        <p xml:id="crit.1.p.8">A <title><hi rend="italic"
+                                                  >Vigasztalás</hi></title> címe feszültségben áll a
+                                                vers beszédhelyzetével, mivel a szöveg a másik
+                                                megnyugtatása helyett a versbeszélő zavarának
+                                                feltárására irányul. E címadás miatt párhuzamba
+                                                állítható a <title><hi rend="italic">Nyári
+                                                  idill</hi></title> és a <title><hi rend="italic"
+                                                  >Ligeti részlet</hi></title> című költeményekkel,
+                                                melyekben szintén a nyugalom látszata, illetve a
+                                                belső feszültség közötti ellentét lesz hangsúlyos.
+                                                Babits nem tekintette véglegesnek a verset,
+                                                fogalmazványként maradt fenn, tisztázata nem ismert,
+                                                a költő életében nem jelent meg.</p>
+                                </note>
+                        </notesStmt>
+                        <sourceDesc>
+                                <listWit>
+                                        <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                                        <witness rend="lead-pencil" style="draft" xml:id="I">k1 OSZK
+                                                Fond III/2356. 199. f.</witness>
+                                </listWit>
+                                <msDesc>
+                                        <msIdentifier>
+                                                <repository>ITIdata</repository>
+                                        </msIdentifier>
+                                </msDesc>
+                                <bibl>
+                                        <title level="m">Babits Mihály összes versei
+                                                1911–1915</title>
+                                        <idno type="ISBN">978-963-672-046-9</idno>
+                                        <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                                        <publisher>
+                                                <orgName>reciti</orgName>
+                                                <ref type="url">https://www.reciti.hu/</ref>
+                                        </publisher>
+                                        <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                                                <resp xml:lang="en">Editor: </resp>
+                                                <persName>
+                                                  <surname>Major</surname>
+                                                  <forename>Ágnes</forename><idno type="ITIdata"
+                                                  >Q470033</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Szerkesztő: </resp>
+                                                <resp xml:lang="en">Editor: </resp>
+                                                <persName>
+                                                  <surname>Szénási</surname>
+                                                  <forename>Zoltán</forename>
+                                                  <idno type="ITIdata">Q330772</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Lektor: </resp>
+                                                <resp xml:lang="en">Lector: </resp>
+                                                <persName>
+                                                  <surname>Buda</surname>
+                                                  <forename>Attila</forename><idno type="ITIdata"
+                                                  >Q241995</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Tördelés: </resp>
+                                                <resp xml:lang="en">Typesetting: </resp>
+                                                <persName>
+                                                  <surname>Hegedüs</surname>
+                                                  <forename>Béla</forename>
+                                                  <idno type="ITIdata">Q469952</idno>
+                                                </persName>
+                                                <persName>
+                                                  <surname>Hernády</surname>
+                                                  <forename>Judit</forename>
+                                                  <idno type="ITIdata">Q349962</idno>
+                                                </persName>
+                                                <persName>
+                                                  <surname>Szilágyi N.</surname>
+                                                  <forename>Zsuzsa</forename>
+                                                  <idno type="ITIdata">Q293250</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <date when="2026">2026</date>
+                                        <ref target="https://github.com/digiphil-hu/bm-ov3"
+                                                type="url">A digitális kritikai kiadás TEI XML
+                                                átirata a GitHub repozitóriumban</ref>
+                                        <idno type="DOI"
+                                                >https://doi.org/10.5281/zenodo.25019202</idno>
+                                </bibl>
+                        </sourceDesc>
+                </fileDesc>
+                <encodingDesc>
+                        <variantEncoding location="internal" method="parallel-segmentation"/>
+                </encodingDesc>
+                <profileDesc>
+                        <langUsage>
+                                <language ident="hu"/>
+                        </langUsage>
+                        <textClass>
+                                <keywords corresp="poem" scheme="GETTY_AAT">
+                                        <term>Vers<idno type="GETTY_AAT"
+                                                >GETTY_AAT:300026451</idno></term>
+                                </keywords>
+                        </textClass>
+                        <creation>
+                                <date from="1911-12" to="1912-05">1911 vége–1912 tavasza</date>
+                                <placeName> </placeName>
+                        </creation>
+                </profileDesc>
+        </teiHeader>
+        <text>
+                <body>
+                        <div xml:id="d.1">
+                                <pb/>
+                                <head type="title"><app xml:id="app.1">
+                                                <lem wit="#KK" xml:id="lem.1">Vigasztalás</lem>
+                                                <rdg wit="#I" xml:id="rdg.1"><hi rend="underline"
+                                                  >Vigasztalás</hi></rdg>
+                                        </app></head>
+                                <lg xml:id="lg.1">
+                                        <l xml:id="l.1">Előttem egy <app xml:id="app.2">
+                                                  <lem wit="#KK" xml:id="lem.2">szegénynek</lem>
+                                                  <rdg wit="#I" xml:id="rdg.2"><del>koldusnak</del>
+                                                  <add place="above" type="insert"
+                                                  >szegénynek</add></rdg>
+                                                </app> ronda képe</l>
+                                        <l xml:id="l.2">Ki <app xml:id="app.3">
+                                                  <lem wit="#KK" xml:id="lem.3">bajjal</lem>
+                                                  <rdg wit="#I" xml:id="rdg.3"
+                                                  ><del><unclear>vonta</unclear></del><add
+                                                  type="corr">bajjal</add></rdg>
+                                                </app> testét mankón lógva tolja</l>
+                                        <l xml:id="l.3">Semmi! az élet minden <app xml:id="app.4">
+                                                  <lem wit="#KK" xml:id="lem.4">kicsi</lem>
+                                                  <rdg wit="#I" xml:id="rdg.4"><del>lomha</del><add
+                                                  type="corr">kicsi</add></rdg>
+                                                </app> lépte</l>
+                                        <l xml:id="l.4">az ilyen férget ezrivel <app xml:id="app.5">
+                                                  <lem wit="#KK" xml:id="lem.5">tiporja</lem>
+                                                  <rdg wit="#I" xml:id="rdg.5">tipor<del><gap
+                                                  unit="unknown"/></del><add type="corr"
+                                                  >j</add>a</rdg>
+                                                </app></l>
+                                        <l xml:id="l.5">Lelkemet mindig szégyen és bu tépte</l>
+                                        <l xml:id="l.6">ha porra néztem. Mért néztem a porra?</l>
+                                        <l xml:id="l.7">Ha fel az <app xml:id="app.6">
+                                                  <lem wit="#KK" xml:id="lem.6">égre,</lem>
+                                                  <rdg wit="#I" xml:id="rdg.6"><del><gap
+                                                  unit="unknown"/></del><add type="corr"
+                                                  >é</add>gre,</rdg>
+                                                </app> ha a napra néznék</l>
+                                        <l xml:id="l.8">a fény csalná ki könnyem, nem a részvét!</l>
+                                </lg>
+                        </div>
+                </body>
+        </text>
+</TEI>

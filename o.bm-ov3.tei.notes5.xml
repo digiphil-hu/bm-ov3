@@ -1,0 +1,429 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title key="supplement" n="5" type="main">Forráskezelés és datálás</title>
+                <author>
+                    <surname>Major</surname>
+                    <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.notes5</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.notes5.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title">Forráskezelés és datálás</head>
+                <p xml:id="p.1">Babits első két kötete, az 1909-es <title><hi rend="italic">Levelek
+                            Iris koszorújából</hi></title> és az 1911-es <title><hi rend="italic"
+                            >Herceg, hátha megjön a tél is!</hi></title> megjelenése után, már a
+                            <title><hi rend="italic">Nyugat</hi></title> szerzőjeként, a napi
+                    irodalmi élet bírált és elismert résztvevőjeként olyan közléskényszerrel
+                    szembesült, mely átalakította alkotói és szövegkezelési gyakorlatát. A folyóirat
+                    rendszeres jelenlétet igényelt, ugyanis Babitsnak a líra mellett kritikával,
+                    esszével, illetve alkalmi reflexiókkal is részt kellett vennie az irodalmi
+                    diskurzusban. Ez a nyilvánosság egyrészt lehetőséget jelentett számára (az
+                    azonnali megszólalás, a gyors reakció és az irodalmi pozíció erősítésének
+                    lehetőségét), másrészt kényszert is, mely korlátozta a szövegek kidolgozására és
+                    véglegesítésére fordítható időt. A kritikai jellegű írások esetében ez igencsak
+                    élesen jelentkezett, hiszen e szövegek többnyire alkalomszerűen, határidőre
+                    készültek, s nemegyszer csak minimális javítási fázison estek át. A versek
+                    esetében ugyanakkor nem a gondosság hiányáról, hanem az alkotói folyamat időbeli
+                    összesűrűsödéséről van szó. A versek első megfogalmazásának ideje, illetve első
+                    nyomtatott közlése többször került egymáshoz igen közel, s ez a körülmény a
+                    kéziratos hagyatékra is hatást gyakorolt. Babits egyre gyakrabban közölt
+                    korábban keletkezett szövegeket, melyeket aktuális jelenléte, poétikai
+                    állásfoglalása vagy valamely külső alkalom (dedikáció, vitaszituáció) miatt
+                    időszerűnek érezte megjelentetni, ugyanakkor számos verskezdemény, töredék vagy
+                    variáns folytatás, kidolgozás, illetve véglegesítés nélkül maradt, melyek a
+                    kéziratos hagyaték részeként maradtak fenn halála után.</p>
+                <p xml:id="p.2">1911 után tehát Babits szerepe érezhetően megváltozott az irodalmi
+                    életben, hiszen kötetes költőként, illetve a nyilvánosság folyamatosan
+                    megszólaló alakjaként működött. A kéziratok fennmaradásához és rendezett
+                    megőrzéséhez később <persName>Török Sophie</persName> tevékenysége is jelentősen
+                    hozzájárult, ugyanis tudatos hagyatékgondozói munkája, mely az életpálya minden
+                    mozzanatának dokumentálását szem előtt tartotta, magában foglalta a kéziratok
+                    megőrzését, elkülönítését, illetve részbeni rendszerezését is, ennek
+                    következtében a Babits-hagyaték megőrizte a véglegesnek tekinthető szövegek
+                    lenyomatait, egyben az alkotói folyamat köztes állapotait, elvetett vagy
+                    félbemaradt változatait is. Ezek a változások jelentősen módosították a költő
+                    kéziratos hagyatékának összetételét, ugyanis a tisztázatok aránya csökkent, a
+                    töredékek, befejezetlen kéziratok, verskezdemények és szövegvariánsok száma
+                    pedig megnőtt. E szövegek közül több csak egyetlen alkalommal, esetleg
+                    egyáltalán nem jelent meg nyomtatásban, mások pedig eltérő szövegállapotokban,
+                    különböző fórumokon váltak ismertté, s mellettük párhuzamosan megnőtt a
+                    nyomtatott megjelenések száma is, a versek ugyanis napilapokban, folyóiratokban,
+                    antológiákban és később persze önálló kötetekben is napvilágot láttak. Mindez a
+                    szövegforrások sokféleségét és egymásra rétegződését eredményezi, ugyanakkor a
+                    műgond (a már korábban is megfigyelhető helyesírási és írásmódbeli
+                    következetlenségekkel együtt) továbbra is a kéziratok és a nyomtatott közlések
+                    közös jellemzője maradt.</p>
+                <p xml:id="p.3">A kéziratok jellege voltaképpen az <persName>Arany János</persName>
+                    <title><hi rend="italic">Kapcsos könyv</hi></title>ének mintájára megnyitott
+                    tintaírású füzet, az <title><hi rend="italic">Angyalos könyv</hi></title>
+                    lezárását követően, azaz 1910 után változik meg radikálisan. Pontosabban már a
+                    harmadik füzetben megszűnik az előző kettőt jellemző szerkesztettség és
+                    szövegszerű véglegesítés, erről – korábbi kutatásai alapján – a versek kritikai
+                    kiadásának második kötetéhez írt bevezető tanulmányában <persName>Kelevéz
+                        Ágnes</persName> számol be részletesen. (<bibl>Babits 2022, 33–45.</bibl>)
+                    Babits <placeName>Fogaras</placeName>ról a főváros közelébe kerülése után ugyan
+                    továbbra is fennmaradtak nagyobb, összetartozó kézirategyüttesek, ezek mellett
+                    azonban egyre nagyobb számban állnak rendelkezésre egyedi kéziratok is. Olyan
+                    szövegek, melyek végleges alakjukban megjelentek és kötetbe kerültek, valamint
+                    olyanok is, melyek haláláig közöletlen, véglegesítés nélküli verskezdeményként
+                    maradtak fenn. E kéziratok jelentős része datálatlan, s ez komoly nehézségek elé
+                    állítja a kritikai kiadások sajtó alá rendezőit. A keltezés hiánya sok esetben
+                    nemcsak az időrendbe sorolást teszi problematikussá, hanem magát a műfaji
+                    besorolást is, bizonyos esetekben ugyanis az sem dönthető el egyértelműen, hogy
+                    egy-egy töredék verses vagy prózai mű irányába fejlődött volna tovább. A
+                    kéziratos anyagot a korábban már említett nyomtatott megjelenések egészítik ki:
+                    napilapok, folyóiratok, válogatások (antológiák) és önálló kötetek szövegei,
+                    melyek együtt alkotják azt az összetett forrásbázist, melyre az 1911 és 1915
+                    közötti Babits-versek kritikai kiadása épül.</p>
+                <p xml:id="p.4">Az egyik legösszetettebb filológiai probléma a kritikai kiadás
+                    készítésekor a szövegek keletkezési idejének a meghatározása. A datálás kérdése
+                    az értelmezést, valamint a költői pálya belső tagolását is meghatározó
+                    módszertani döntések sorát vonja maga után, s a nehézség abból fakad, hogy
+                    Babits költői gyakorlata ekkor párhuzamos szövegállapotokkal, elhúzódó vagy
+                    megszakadó alkotási folyamatokkal, illetve utólagos közlésekkel számol. A
+                    kéziratok nagy része explicit keltezés nélkül maradt fenn, mely a költői
+                    munkamódszer változásának következménye. Babits az 1910-es évek elején egyre
+                    ritkábban adta meg a keletkezés idejét, s a versek keletkezésének idejére
+                    impliciten, a szövegek poétikai és tematikus sajátosságaiból következtethetünk,
+                    a kritikai kiadás ezért a kéziratok belső jelzéseinek figyelembevétele mellett
+                    külső, illetve közvetett adatok bevonására kényszerül. (Ennek
+                    problematikusságáról lásd később.) A datálás egyik módszertani dilemmája abból
+                    fakad, hogy a versek keletkezésének ideje, valamint első nyomtatott megjelenésük
+                    időpontja sok esetben elválik egymástól. Ahogyan már szó esett róla, Babits,
+                    leginkább 1911 után, aktuális irodalmi vagy személyes indíttatásból időnként
+                    évekkel korábban írt verseket közölt, ám frissen keletkezett szövegei olykor
+                    hosszabb ideig kéziratban maradtak, ez a gyakorlat pedig valójában
+                    ellehetetleníti a publikálás dátumát a keletkezési idővel azonosító,
+                    automatizáló, illetve egyszerűsítő megoldást.</p>
+                <p xml:id="p.5">A kéziratok rétegzettsége, az eltérő íróeszközök, a javítási
+                    sajátosságok, illetve a különféle papírtípusok vizsgálata nagy segítséget nyújt
+                    a datáláskor, ráadásul az alkotói folyamatok szakaszolását is lehetővé teheti.
+                    Módszertanunk abból indul ki, hogy a vers egy időben elhúzódó gondolkodási és
+                    írási folyamat terméke és eredménye, s ennek a nyomtatott szöveg csak az egyik,
+                    és néha nem is a végső állomása. Ebből következően a datálás sok esetben konkrét
+                    nap vagy hónap helyett hosszabb időintervallumra vonatkozik, és a legkorábbi
+                    előszöveget, valamint a legkésőbbi szerzői beavatkozást is figyelembe veszi. A
+                    keletkezések megállapítása során figyelembe kell venni a különféle külső
+                    dokumentumokat, ugyanis a levelek, visszaemlékezések, illetve a sajtóban
+                    fellelhető információk hozzájárulhatnak egy-egy vers keletkezési körülményeinek
+                    feltárásához, ugyanakkor ezek használatakor nagy óvatossággal kell eljárnunk,
+                    hiszen gyakran előfordul, hogy a visszaemlékezések egyben utólagos
+                    értelmezésekként adják meg az egyes eseményeket.</p>
+                <p xml:id="p.6">A datálás módszertanában szintén kiegészítő jelleggel vonhatók be a
+                    kutatásba az egyes poétikai vagy tematikus jegyek, mivel egyes versek metaforái,
+                    illetve poétikai megoldásai összefüggésbe hozhatók Babits költészetének bizonyos
+                    időszakaival, ám e szempontok csakis más, megbízható forrásokkal vonhatók be az
+                    értelmezésbe, ugyanis az életművön belüli visszautalások, illetve ismétlődések
+                    akár félre is vezethetnek. A fentebbiekben vázolt nehézségek miatt hipotetikus,
+                    de dokumentált állításként gondoljuk el a keletkezések idejének megállapítását a
+                    sajtó alá rendezés során, illetve minden esetben jelezzük a döntéseket
+                    megalapozó érveket, továbbá tartózkodunk a látszólagos pontosságtól, ha nem
+                    állnak rendelkezésre megfelelő források. A datálás ennek köszönhetően valójában
+                    megnyithatja az értelmezést, ugyanis az olvasó ezáltal az alakuló költői
+                    gondolkodás állomásaiként olvashatja a verseket.</p>
+                <p xml:id="p.7">Szövegkiadásunk forráskezelési és datálási gyakorlata mindezek
+                    alapján a kéziratos hagyaték heterogenitásával, a nyomtatott közlések
+                    sokféleségével, illetve az alkotói munkamódszer átalakulásával is számot vető
+                    módszertani keretet igényel. A kiadás alapjául szolgáló kéziratos forrásanyag
+                    legnagyobb része közgyűjteményekben maradt fenn, Babits autográf verseihez,
+                    fogalmazványaihoz, töredékeihez és tisztázataihoz elsősorban az Országos
+                    Széchényi Könyvtár, a Petőfi Irodalmi Múzeum, az MTA Könyvtár és Információs
+                    Központ kézirattáraiban, kisebbrészt pedig a szekszárdi Wosinsky Mór Múzeumban
+                    őrzött dokumentumok szolgálnak forrásul. Ezek az anyagok nem egységesen és nem
+                    ugyanabban az időben alakultak ki, ez pedig a hagyaték belső tagoltságát,
+                    illetve kézirategyüttesek rendezési elveit is tükrözi, ezért minden esetben
+                    figyelembe vesszük és feltüntetjük a dokumentumok őrzési helyét, valamint fond-
+                    és jelzetszintű besorolását is. A datálás kérdésében külön figyelmet érdemelnek
+                    a <persName>Szilasi Vilmos</persName> számára készült, Babits által elmondott
+                    keletkezéstörténeti feljegyzések. Az OSZK Kézirattárában őrzött, három kötetből
+                    egybefűzött, jegyzetekkel ellátott díszkötésű könyvet
+                        <persName>Szilasi</persName> 1958-ban ajándékozta a Széchényi Könyvtárnak,
+                    mely a <title><hi rend="italic">Levelek Iris koszorújából</hi></title>, a
+                            <title><hi rend="italic">Herceg, hátha megjön a tél is!</hi></title> és
+                    a <title><hi rend="italic">Recitativ</hi></title> köteteit tartalmazza. (OSZK
+                    Fond III/2357.) A köteteknek az a különlegessége, hogy Babits a nyomtatott
+                    szövegekhez ceruzával beírta, illetve Szilasinak lediktálta az egyes versek
+                    keletkezési idejét és körülményeit, helyenként kiegészítette vagy javította
+                    Szilasi korábbi feljegyzéseit. Szilasi későbbi visszaemlékezése szerint az
+                    adatok lejegyzése baráti beszélgetések során történt, de a pontos alkalmakra már
+                    csak bizonytalanul emlékezett, jóllehet 1912–1913-tól kezdve közvetlen közelről
+                    ismerte Babits írásainak keletkezését. A kötetek értelmezéséhez a genetikus
+                    kritika módszereihez érdemes fordulnunk, ugyanis <persName>Szilasi</persName> és
+                    Babits kézírása is megtalálható bennük, és ezek a különböző időpontokban
+                    keletkezett vegyes kézírású szövegek számos félreértéshez, valamint hibás
+                    datáláshoz vezettek az idők során. A <title><hi rend="italic"
+                        >Recitativ</hi></title>hoz kapcsolódó bejegyzésekből az rajzolódik ki, hogy
+                    először <persName>Szilasi</persName> írta be a dátumokat, és ezeket Babits
+                    később kijavította és kiegészítette, ezzel szemben a másik két kötetben
+                    valószínűleg egyetlen alkalom során Babits jegyezte be a keltezéseket. Az
+                    íráskép továbbá azt is jelzi, hogy a jegyzetek, melyek a keletkezési
+                    körülményeket is feltárják, csak ezután születtek meg. Egy másik fontos forrás
+                    szintén nagy segítséget nyújt az egyes versek keletkezési körülményeinek
+                    megismeréséhez, ugyanis 1920 őszén Babits hosszú, kötetlen beszélgetések során
+                    avatta be Szabó Lőrincet költeményei megírásának hátterébe. <persName>Szabó
+                        Lőrinc</persName> gyorsírással rögzítette ezeket a visszaemlékezéseket, s
+                    ennek köszönhetően megőrizte az élőbeszéd következetlenségeit, közvetlenségét,
+                    illetve a szubjektivitását is. A Szabó Lőrincnek tett visszaemlékezések
+                    tárgyukban és módszerükben is hasonlóak a <persName>Szilasi</persName>nak
+                    elmondott adatokkal, ugyanakkor sokkal inkább párbeszédszerűek, illetve jóval
+                    terjedelmesebbek. Bár a szóban forgó visszaemlékezések fontos adalékokat
+                    szolgáltatnak a versek keletkezési idejének vagy a motivikus háttér
+                    megismeréséhez, a visszatekintő perspektíva miatt nem tekinthetünk rájuk
+                    elsődleges vagy kizárólagos keletkezéstörténeti dokumentumokként. Ezekre az
+                    adatokra megerősítő vagy kiegészítő jelleggel támaszkodunk a sajtó alá rendezés
+                    során, s csak más forrásokkal egybevetve vonjuk be őket a datálási döntésekbe,
+                    melyek közül kiemelkedő szerepet játszanak a kronológiák, kéziratkatalógusok,
+                    levelezéskötetek, valamint a Babits-kutatás alapvető monografikus munkái.
+                            (<bibl><hi rend="smallcaps">Rába</hi> 1969</bibl>; <bibl><hi
+                            rend="smallcaps">Kardos</hi> 1972</bibl>; <bibl><hi rend="smallcaps"
+                            >Rába</hi> 1981</bibl>; <bibl><hi rend="smallcaps"
+                            >Cséve–Kelevéz–Melczer–Nemeskéri–Papp</hi> (szerk.) 1993</bibl>;
+                            <bibl><hi rend="smallcaps">Kelevéz</hi> 1998</bibl>; <bibl><hi
+                            rend="smallcaps">Babits</hi> 2003</bibl>; <bibl><hi rend="smallcaps"
+                            >Babits</hi> 2005</bibl>; <bibl><hi rend="smallcaps">Babits</hi>
+                        2007</bibl>; <bibl><hi rend="smallcaps">Babits</hi> 2008</bibl>; <bibl><hi
+                            rend="smallcaps">Stauder–Varga</hi> (szerk.) 1998</bibl>; <bibl><hi
+                            rend="smallcaps">Róna</hi> 2013</bibl>; <bibl><hi rend="smallcaps"
+                            >Róna</hi> 2014</bibl>; <bibl><hi rend="smallcaps">Babits</hi>
+                        2022</bibl>. A <persName>Szilasi</persName>-kötetekről és a <persName>Szabó
+                        Lőrinc</persName>nek elmondott ihlettörténeti vallomásokról részletesen lásd
+                            <bibl><hi rend="smallcaps">Babits</hi> 2022, 48–53.</bibl>)</p>
+                <p xml:id="p.8">További nehézséget okoz a keletkezés idejének meghatározása
+                    szempontjából, hogy az 1911 és 1915 közötti időszakban számos olyan vers
+                    született, melynek nem maradt fenn kézirata. Ezek közé a költemények közé
+                    tartozik például a <title><hi rend="italic">Vakok a hídon</hi></title>, a
+                            <title><hi rend="italic">Detektívregény</hi></title>, az <title><hi
+                            rend="italic">Atlantisz</hi></title>, a <title><hi rend="italic"
+                            >Spleen</hi></title>, az <title><hi rend="italic">Anyám nagybátyja, régi
+                            pap…</hi></title> vagy a <title><hi rend="italic">Ligeti
+                        részlet</hi></title>. Ebből értelemszerűen következik, hogy e versek
+                    datálásakor nem támaszkodhatunk a kéziratok jellemzőire, vagyis az íráshordozó,
+                    az íráskép, az íróeszközök, illetve a javítások sajátosságaira. Ezekben az
+                    esetekben legtöbbször kizárólag a belső poétikai jegyek, az életrajzi adatok, az
+                    első megjelenés dátuma, a különféle visszaemlékezések, valamint a levelezések
+                    alapján feltárható részletek nyújthatnak segítséget a keletkezési idő
+                    felvázolásához. A <title><hi rend="italic">Vakok a hídon</hi></title> vagy az
+                            <title><hi rend="italic">Atlantisz</hi></title> kéziratának hiánya azért
+                    is fájó tény, mert ezek a költemények képversként is értelmezhetőek, ebből a
+                    szempontból pedig felettébb izgalmas és tanulságos lenne tudni, hogy Babits
+                    miképpen fog hozzá e versek formai megoldásainak rögzítéséhez.</p>
+                <p xml:id="p.9">A forráskezelés és a datálás módszertani nehézségeit élesen
+                    világítja meg az a négyzetrácsos jegyzetfüzetből kivágott, azonos méretű (146×98
+                    mm) lapokra írott kéziratcsoport, mely az Országos Széchényi Könyvtárban az OSZK
+                    Fond III/1683. jelzet alatt található. A költő fogalmazványokat, töredékeket,
+                    illetve verskezdeményeket jegyzett le ezeken a lapokon, az íráskép vizsgálata
+                    pedig arra mutat rá, hogy többféle íróeszközt használt a lejegyzés során,
+                    illetve később is javította ezeket a sokszor befejezetlen, gyorsan és kapkodva
+                    lejegyzett szövegeket. A javítások rétegzettsége és az a tény, hogy az anyag nem
+                    egységesen, hanem műfaji, illetve műnemi szempontból verses és prózai szövegekre
+                    szétválasztva maradt fenn a hagyatékban és a könyvtári rendezésekkor, a datálás
+                    szempontjából figyelmeztetést is magában rejt. Találunk ugyan olyan tételeket,
+                    melyek biztosan a világháború ideje alatt keletkeztek (tematikus utalások
+                    alapján következtethetünk erre), ugyanakkor más tételek esetében mindez nem
+                    mondható el, és a keletkezési csak tágabb, akár évekre vonatkozó
+                    időintervallumban adható meg. A szóban forgó kéziratcsoport vizsgálata arra is
+                    rámutat, hogy az azonos hordozó, valamint az azonos fond-jelzet alapján nem
+                    állapíthatjuk meg minden esetben az azonos keletkezési időt is, s csak a
+                    különféle genetikus nyomokra, illetve egyéb adatokra hagyatkozhatunk a datálás
+                    megállapításakor.</p>
+                <p xml:id="p.10">A szövegkiadás időhatárán belül, 1911-ben keletkezett Babits verses
+                    mesedrámája, <title><hi rend="italic">A második ének</hi></title>. Bár a versek
+                    kritikai kiadásának második kötetében szerepel egy nem egybehangzóan, de
+                    bizonyos értelmezések szerint drámai jellegű mű, a <title><hi rend="italic"
+                            >Laodameia</hi></title>, mely elvileg indokolhatná, hogy jelen kötetben
+                            <title><hi rend="italic">A második ének</hi></title> is helyet kapjon, a
+                    két alkotás műfaji és kiadástörténeti státusza lényegesen eltér. A <title><hi
+                            rend="italic">Laodameia</hi></title>, jóllehet műfaji besorolása a
+                    kezdetektől vitatott, már első kötetbeli megjelenésekor (<title><hi
+                            rend="italic">Herceg, hátha megjön a tél is!</hi></title>) a versek
+                    között kapott helyet, 1921-ben önálló kiadásban is napvilágot látott a Táltos
+                    Kiadónál, és Babits később is a költeményei közé sorolta, gyűjteményes
+                    köteteiben versként közölte. (<bibl>Babits 2022, 855.</bibl>) A <title><hi
+                            rend="italic">Laodameia</hi></title> műfaji kettőssége, a drámai
+                    (színpadi mű) és lírai (drámai költemény) olvashatóság egyidejűsége indokolja,
+                    hogy mind a versek, mind a drámák kritikai kiadása közli a szöveget. A
+                            <title><hi rend="italic">Laodameia</hi></title> esetében tehát valódi,
+                    recepciótörténetileg is megalapozott műfaji bizonytalanság áll fenn. (Erről lásd
+                        <bibl>Babits 2022, 855–857.</bibl>) Ezzel szemben <title><hi rend="italic">A
+                            második ének</hi></title> Babits életében nem jelent meg teljes
+                    terjedelmében, csupán harmadik felvonása, <title><hi rend="italic">A
+                        vihar</hi></title> látott napvilágot a <title><hi rend="italic"
+                        >Nyugat</hi></title> hasábjain (illetve az 1928-as <title><hi rend="italic"
+                            >Versek</hi></title>ben, 1911-es datálással, a <title><hi rend="italic"
+                            >Laodameia</hi></title> után), a teljes művet pedig <persName>Török
+                        Sophie</persName> adta ki 1942-ben, a költő halála után. (<bibl>Babits
+                        1942.</bibl>) Babits maga tehát nem vette fel összes versei közé, és
+                    életében nem publikálta lezárt, egységes formában. Később ugyanakkor a drámák
+                    2003-ban megjelent kritikai kiadásában helyet kapott (<bibl>Babits
+                    2003a.</bibl>), s ez egyértelműen a drámai életmű keretébe sorolja a művet.
+                    Mindezek alapján a Babits-versek kritikai kiadásának harmadik kötete nem közli
+                            <title><hi rend="italic">A második ének</hi></title> című mesedráma
+                    szövegét, véleményünk szerint a mű publikációtörténete és Babits saját
+                    kötetelrendezési gyakorlata nem támasztja alá a versek közötti
+                    szerepeltetését.</p>
+                <p xml:id="p.11">A kritikai kiadás készítésekor a legösszetettebb textológiai
+                    feladat az összegyűjtött kéziratok feldolgozása, munkánk során azonban azt is
+                    megtapasztaltuk, hogy a nyomtatott anyag is szolgálhat számunkra
+                    meglepetésekkel. Ilyen volt annak felismerése, hogy a <title><hi rend="italic"
+                            >Nyugtalanság völgye</hi></title> kötet 1920-ban a Táltos által kiadott
+                    példányai – feltehetően a nyomtatás során fellépő technikai okok miatt
+                    bekövetkező betűkieséseknek köszönhetően – eltérnek egymástól; erről
+                        <persName>Szénási Zoltán</persName> számol be tanulmányában. (<bibl><hi
+                            rend="smallcaps">Szénási</hi> 2023.</bibl>) A 3. és 4. kötet lezárása
+                    előtt szembesültünk azzal, hogy az Athenaeumnál 1937-ben megjelent ÖV kezünkbe
+                    kerülő példányai között is szövegeltérések fedezhetők fel. A váratlan
+                    textológiai jelenség pontos leírása és a szövegeltérések okainak felderítése
+                    további kutatásokat igényel. Jelenleg úgy látjuk, hogy forgalomban vannak olyan
+                    példányok (mint például az OSZK által működtetett Magyar Elektronikus Könyvtár
+                    oldalán elérhető), melyekben egyértelmű szövegromlás figyelhető meg, s ezek a
+                    példányok feltehetően egy utánnyomott kiadáshoz tartoznak. A <hi rend="italic"
+                        >lectio difficilior</hi> tipikus esete található például a 4. kötet anyagába
+                    tartozó <title><hi rend="italic">Kakasviadal</hi></title> 22. sorában. Minden
+                    korábbi kiadásban az „érdemetlen” szóalak szerepel, míg találtunk olyan
+                    ÖV-példányt, amelyben ezen a szöveghelyen a köznapi „érdemtelen” szóalak fordul
+                    elő. Az <title><hi rend="italic">Énekek éneke</hi></title> második sorában pedig
+                    egy nyomdahiba került a sor végére: „kösönty.” a többi szövegváltozatban
+                    szereplő „kösöntyű.” helyett. A 3. kötet anyagát illetően megfigyelhető, hogy az
+                    utánnyomás sok esetben javítja az ÖV sajtóhibáit, mint például a <title><hi
+                            rend="italic">Reggeli ének</hi></title> utolsó sorában: az ÖV és a VV
+                    szövegváltozataiban lemarad a verszáró pont („kóvályg benne, mint hajnali
+                    madár”), az utánnyomott változatban viszont szerepel. Ugyanakkor ez azt is
+                    egyértelművé teszi, hogy bizonyos hibák, melyek az általunk használt
+                    ÖV-példányban jelen vannak, továbböröklődnek a VV-be, tehát a VV szedése
+                    valószínűleg az általunk használt ÖV alapján történt. A VV alapjául így az az ÖV
+                    szolgálhatott, melyet Babits biztosan jóváhagyott; az sem zárható ki, hogy nem
+                    ellenőrizte az utánnyomott változatot. Mivel az utánnyomott változat szerzői
+                    ellenőrzése kérdéses, a szövegkritika során nem vettük figyelembe ezeket az
+                    ÖV-példányokat (a <title><hi rend="italic">Reggeli ének</hi></title> esetében
+                    pedig a pontot használó V-t választottuk alapszövegül). Mindezek miatt fontos
+                    kiemelni, hogy munkánkhoz az MTA KIK állományában lévő ÖV példányát
+                    használtuk.</p>
+                <p xml:id="p.12">Végezetül egy technikai jellegű megjegyzés szükséges a számozás
+                    rendjére vonatkozóan. A kritikai kiadás második, az 1906 és 1910 között
+                    keletkezett verseket közlő kötetének nyomtatott változata a 335. sorszámú
+                    verssel zárul, a jelen kötet számozása pedig a 337. tétellel indul. Az eltérés
+                    oka, hogy a második kötet szöveganyagának utólagos felülvizsgálata során
+                    megállapítást nyert, hogy a korábban <persName>Musset</persName>-fordításként
+                    számon tartott <title><hi rend="italic">Petita repetita</hi></title> valójában
+                    Babits saját, önálló szerzői verse. Ennek következtében a második kötet
+                    informatizált változatának szövegállománya egy új tétellel bővült, s a jelen
+                    kötet már a kiegészült számozás rendjét követi.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

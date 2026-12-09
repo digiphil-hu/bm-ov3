@@ -1,0 +1,537 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">382.</title>
+                <title key="body" n="3821" type="main">Játszottam a kezével</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.382-ny</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.382-ny.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat, megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Kézirat: <hi rend="bold">k</hi>
+                        <bibl>OSZK Fond III/1683/12.</bibl> 1 f. (1 fóliós papír rektóján és a verzó
+                        alsó felén), ceruzaírású fogalmazványtöredék aláírás nélkül; a verzón még a
+                                <title><hi rend="italic">[Ki tudja merre lejtett...]</hi></title>
+                        szövege.</p>
+                    <p xml:id="crit.1.p.3">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 8,
+                            16. sz. (1915. aug. 16.): 884–885.</bibl> (A <hi rend="italic"
+                                ><title>Vile potabis</title>,</hi> az <hi rend="italic"><title>Édes
+                                az otthon</title>,</hi> a <title><hi rend="italic"
+                            >Gretna-Green</hi></title> [itt még <hi rend="italic">Gretna
+                        Green</hi>], a <hi rend="italic"><title>Július</title>,</hi> az <title><hi
+                                rend="italic">Augusztus</hi></title> és a <title><hi rend="italic"
+                                >Nincsen kísértet</hi></title> című versekkel, negyedikként közli.)
+                        – További megjelenések: <bibl>R1 38–39</bibl>; <bibl>R2 40–41</bibl>;
+                            <bibl>V 187–189</bibl>; <bibl>ÖV 168–169.</bibl></p>
+                    <p xml:id="crit.1.p.4"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.5">A vers fennmaradt kézirata fogalmazványtöredék, mely a
+                        rektón az 1–6. és a 25–30., valamint külön, kihúzva, a 41–42. sor variánsát,
+                        a verzón a 7–12. sort tartalmazza. A strófák előtt az 1., 5., 2. strófaszám
+                        áll. Babits – szokásához híven – a tisztázat készítésekor a fogalmazványt
+                        függőlegesen áthúzta. Az alapszöveg központozása, a sorvégi írásjelek
+                        elhagyása akusztikai célzatosságot sejtet, ezért nem emendáltuk.</p>
+                    <p xml:id="crit.1.p.6">Alapszövegünk az ÖV. A vers végleges szövege már a V-ben
+                        kialakult, melyhez képest az ÖV-ben annyi a változás, hogy a korábban
+                        hatsoronkénti bekezdéssel tagolt vers sorközök beiktatásával versszakokra
+                        különült el.</p>
+                    <p xml:id="crit.1.p.7"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.8"><persName>Szilasi Vilmos</persName>
+                        <title><hi rend="italic">Recitativ</hi></title>-példányának bejegyzése
+                        szerint a <title><hi rend="italic">Játszottam a kezével</hi></title>
+                        keletkezése: „915. hajón Bpest–<placeName>Bécs</placeName>”. (<bibl><hi
+                                rend="smallcaps">Kelevéz</hi> 1994, 756.</bibl>)<bibl><idno
+                                type="ITIdata">Q329528</idno></bibl> A „915” <persName>Szilasi
+                            Vilmos</persName> bejegyzése, mely a kötet többi darabjához hasonlóan a
+                        megjelenés évét jelöli, azzal azonban, hogy Babits ehhez hozzáírja a
+                        helyszínt, nagy valószínűséggel megerősíti és elfogadja az évszám
+                        érvényességét. (<bibl><hi rend="smallcaps">Róna</hi> 2014,
+                                58.</bibl>)<bibl><idno type="ITIdata">Q329570</idno></bibl></p>
+                    <p xml:id="crit.1.p.9"><persName>Róna Judit</persName> kronológiája pontosan
+                        rekonstruálja a feltehetőleg a vers keletkezési hátterében álló hajóutat.
+                        Babits öccse, <persName>István</persName> önkéntesi sorozása után a 44.
+                        gyalogezreddel <placeName>Reichenberg</placeName>be
+                            (<placeName>Észak-Csehország</placeName>, mai nevén
+                            <placeName>Liberec</placeName>) kerül, s innen, 1915. június 22-én írt
+                        levelében részletesen bemutatja a várost, és igyekszik rávenni édesanyját és
+                        testvéreit, hogy látogassák meg. A meghívást végül elfogadják: <persName>id.
+                            Babitsné</persName> és <persName>Angyal</persName> július 21–22. körül
+                            <placeName>Szekszárd</placeName>ról <placeName>Budapest</placeName>re
+                        utaznak, ahol Babits is csatlakozik hozzájuk. A család feltételezhetően
+                        dunai hajóval indul <placeName>Bécs</placeName> felé, majd
+                            <placeName>Prágá</placeName>n keresztül július 24-én érkeznek
+                            <placeName>Reichenberg</placeName>be, ahol három napot és négy éjszakát
+                        töltenek. Július 27-én indulnak vissza, <placeName>Bécs</placeName>ben
+                        július 28–30. között a König von Ungarn Szállóban szállnak meg, majd július
+                        30-án hajóval térnek vissza <placeName>Budapest</placeName>re. A vers
+                            <persName>Szilasi</persName>-példányban szereplő „915. hajón
+                            Bpest–<placeName>Bécs</placeName>” megjegyzése, valamint az utazás
+                        rekonstruálható útvonala alapján valószínű, hogy a <title><hi rend="italic"
+                                >Játszottam a kezével</hi></title> befejezésére a családdal közös
+                        dunai hajóúton kerül sor. (<bibl><hi rend="smallcaps">Róna</hi> 2014, 50,
+                            57.</bibl>)<bibl><idno type="ITIdata">Q329570</idno></bibl></p>
+                    <p xml:id="crit.1.p.10">A <persName>Szabó Lőrinc</persName>nek elmondott,
+                        gyorsírásban fennmaradt vallomás alapján (bár cím szerint nem nevezi meg)
+                        Babits a <title><hi rend="italic">Július</hi></title> keletkezéséhez
+                        kapcsolja a <title><hi rend="italic">Játszottam a kezével</hi></title> című
+                        költeményt, amikor arra utal, hogy egy bizonyos kézről több verset is írt:
+                        „ugyanaz a helyzet, csak később íródott. Ugyanazon hónapban még egy csomó
+                        verset írtam ugyanazon kézről…” (<bibl><hi rend="smallcaps">Gál</hi> 1975,
+                            449.</bibl>)<bibl><idno type="ITIdata">Q329493</idno></bibl> „Először
+                        megvoltam a következő sorokkal, majd az egész strófával: »Hát a körme… s
+                        hogy gyenge erejét.« Az ujja két sor, gondolata megvolt az első
+                        megfogantatásban »Minden e világon… ütközik.« Háborús vonatkozás: háború
+                        volt és így írtam be készakarva, háború elleni célzattal. Nem gondoltam,
+                        hogy botrány lesz, csak hogy dühöngeni fognak, a hazafiak. Csak egy hónap
+                        múlva tört ki a baj. Ennek két versvariánsa is van = Lobogó vért. Ezért
+                        kétféleképpen idézem mindig.” (<bibl><hi rend="smallcaps">Gál</hi> 1975,
+                            450.</bibl>)<bibl><idno type="ITIdata">Q329493</idno></bibl> Mivel a
+                        vers kéziratos tisztázata nem maradt fenn, és csupán a kezdetleges
+                        fogalmazványtöredéket tartalmazó kézirat, a <hi rend="bold">k</hi> ismert,
+                        nem áll rendelkezésünkre adat arról, hogy a Babits által említett, a 47.
+                        sorhoz kapcsolódó két változat („csobogó vért”, illetve „lobogó vért”) a
+                        kéziratos anyagban is szerepelt-e, a nyomtatásban megjelent szövegváltozatok
+                        mindegyikében „csobogó vért” szerepel.</p>
+                    <p xml:id="crit.1.p.11">Babits valószínűleg a <persName>Kiss Böske</persName>
+                        iránt érzett vonzalom idején, 1911 nyarán kezdi írni a verset,
+                            <persName>Éder Zoltán</persName> szerint valódi ihlető alakja azonban
+                        feltehetően <persName>Révész Ilus</persName> mozdulatművész (1894–1981),
+                        akivel 1913-ban ismerkedik meg. (<bibl><hi rend="smallcaps">Éder</hi> 1966,
+                            165–174.</bibl>) <persName>Ilus</persName> az Iparművészeti Főiskolán
+                        tanul, és fokozatosan a mozgásművészet, az orkesztika felé fordul,
+                        tanulmányai során kapcsolatba kerül <persName>Dienes Valériá</persName>val,
+                        majd <placeName>Párizs</placeName>ban <persName>Isadora Duncan</persName>
+                        mellett mélyíti el mozgásművészeti tudását. Babits a Dienes családon
+                        keresztül ismeri meg a lányt, a költő gyakori vendég Dienesék
+                        tisztviselőtelepi lakásában, ahol <persName>Ilus</persName> művészi
+                        személyisége, visszafogott, mégis intenzív jelenléte erős hatást gyakorol
+                        rá. A kapcsolat Babits részéről hamar érzelmi szintre lép, mely azonban
+                        viszonzatlan lesz a nő részéről, <persName>Ilus</persName> ugyanis hűséges
+                        marad <persName>Dienes Barná</persName>hoz, távollévő vőlegényéhez. A
+                        visszautasítás ugyanakkor nem szakítja meg a kettejük közötti
+                        kapcsolattartást, sőt az érzelmi feszültség tartóssá válik, mely Babits
+                        számára költőileg termékeny helyzetté alakul. (<bibl><hi rend="smallcaps"
+                                >Péter</hi> 1999, 63.</bibl>)</p>
+                    <p xml:id="crit.1.p.12"><persName>Révész Ilus</persName> alakját egykori
+                        egyetemi lakótársa, <persName>Frideczky Józsefné Mattyasovszky
+                            Erzsébet</persName> (1893–1968) egy 1965-ben, <persName>Éder
+                            Zoltán</persName>nak küldött visszaemlékezésében idézi fel: „Mielőtt
+                        Babits Mihállyal szemtől szembe találkoztam volna, egyéniségét és
+                        költészetét egy magas műveltségű művészlélek ismertette meg velem, az
+                        egyedüli nő, akit Babits Mihály önszántából szeretett, csodált, és feleségül
+                        akart venni. Csöndes tanúja lettem legnagyobb és soha be nem teljesedett
+                        szerelmének, még mielőtt először beszéltem volna vele. […] [Ilusnak]
+                        [i]gézően finom, nemes vonalú, hallatlanul kifejező erejű kezei voltak. Egy
+                        kézmozdulatával többet mondott, mint bármely más előadóművész […]. A szép
+                        kéz nagy ritkaság, és a grafikusok azt is tudják, hogy a legnehezebb kezet
+                        rajzolni. […] Babits, az istenáldotta esztétikus rögtön felfedezte az
+                        elefántcsont- vagy még inkább alabástromszerű, alig láthatóan kék eres,
+                        keskeny, hosszúkás kezeknek hajlékony, beszédes szépségét, és vesztére
+                        megírta a <title><hi rend="italic">Játszottam a kezével</hi></title> című
+                        örökszép verset.” (<bibl><hi rend="smallcaps">Mattyasovszky</hi> 1999,
+                            6–8.</bibl>) <persName>Mattyasovszky Erzsébet</persName> szerint később
+                        „egész hamis legenda keletkezett e vers körül”, mivel igyekeztek azt
+                            <persName>Kiss Böské</persName>hez kötni, ám elmondása szerint a vers
+                        ihletője <persName>Révész Ilus</persName> volt.</p>
+                    <p xml:id="crit.1.p.13"><persName>Rába György</persName> ezzel szemben amellett
+                        érvel, hogy a vers elsődleges múzsájaként több szempont alapján is inkább
+                            <persName>Kiss Böske</persName> valószínűsíthető. Egyrészt a <title><hi
+                                rend="italic">Művészet és valóság</hi></title> című emlékező esszé
+                        hangneme és frazeológiája által megidézett nőalak a versben leírt
+                        egyszerűbb, kispolgári karakterhez illeszkedik, fontos körülmény továbbá,
+                        hogy Babits az <title><hi rend="italic">Intermezzo (Szekszárd)</hi></title>
+                        című, szekszárdi élményeiből összeállított ciklusba sorolja a költeményt a
+                                <title><hi rend="italic">Recitativ</hi></title>ban. A vers helye a
+                        cikluson belül is beszédes – érvel <persName>Rába</persName> –, hiszen
+                        közvetlenül a <persName>Kiss Böské</persName>hez kapcsolódó <title><hi
+                                rend="italic">Július</hi></title> és <title><hi rend="italic"
+                                >Augusztus</hi></title> előtt áll, és első közlésében, a <title><hi
+                                rend="italic">Nyugat</hi></title> 1915. augusztus 16-i számában is
+                        ezek társaságában jelent meg. A szöveg több mozzanata továbbá egyértelműen
+                        múltbeli emléket idéz fel: a nyitány („Még most is látom a kezét”) és a
+                        későbbi kijelentés („nem vágy, nem álom, hanem emlék”) a költő számára már
+                        lezárt, múltbeli élményre utal, ez pedig nehezen egyeztethető össze azzal,
+                        hogy <persName>Révész Ilus</persName> ekkor Babits jelenének része. A vers
+                        képi világa ráadásul más Babits-szövegekkel is kapcsolatot mutat, például a
+                        „beduin” hasonlat <title><hi rend="italic">A költő életének
+                            pusztájáról</hi></title> motívumkörével rokon, mely az eredeti élmény és
+                        a költői képzetek időbeli közelségét is valószínűsíti. A visszaemlékezések
+                        szerint továbbá <persName>Révész Ilus</persName> rendkívül tartózkodó
+                        természetű volt, ezért valószínűleg nem engedte volna meg azokat az érzéki
+                        gesztusokat, melyek a versben megjelennek. (<bibl><hi rend="smallcaps"
+                                >Rába</hi> 1981, 476.</bibl>)<bibl><idno type="ITIdata"
+                                >Q329563</idno></bibl> A <title><hi rend="italic">Játszottam a
+                                kezével</hi></title>
+                        <title><hi rend="italic">Recitativ</hi></title>-beli helye kapcsán
+                        hozzátehetjük, hogy Babits e szerkesztői döntése mögött tudatos, a politikai
+                        olvasatot kiiktató szándék is meghúzódhat. (Lásd ehhez <hi rend="italic"
+                                ><title>A Recitativ kötet recepciója</title></hi> című
+                        kísérőtanulmányt.)</p>
+                    <p xml:id="crit.1.p.14">A verset elsőként 1915. augusztus 16-án közli a
+                                <title><hi rend="italic">Nyugat</hi></title>, s záró három sora
+                        („Nagyobb örömmel ontanám / kis ujjáért a csobogó vért, / mint száz
+                        királyért, lobogóért.”) miatt hamarosan heves sajtóvita bontakozik ki, igaz,
+                        nem egy hónap múlva, ahogyan Babits visszaemlékszik, hanem csak októberben.
+                        (A botrányról részletesen lásd <bibl><hi rend="smallcaps">Éder</hi> 1966,
+                            175–255</bibl>
+                        <bibl><idno type="ITIdata">Q488066</idno></bibl>; <bibl><hi rend="smallcaps"
+                                >Téglás</hi> (szerk.) 1996</bibl>
+                        <bibl><idno type="ITIdata">Q486317</idno></bibl>; <bibl><hi rend="smallcaps"
+                                >Szénási</hi> 2018, 153–167.</bibl><bibl><idno type="ITIdata"
+                                >Q500049</idno></bibl>) A támadások elindítója <persName>Rákosi
+                            Jenő</persName>, aki korábban elismerően fogadta Babits
+                            <persName>Dante</persName>-fordítását, ám ekkor
+                            <persName>Dunántúli</persName> álnéven élesen bírálja a költőt, s
+                        írásaival egy mintegy fél évig húzódó sajtóvita kezdődik meg.
+                            <persName>Rákosi</persName> a korszak egyik jelentős publicistája és
+                        lapszervezője, 1867-től a <title><hi rend="italic">Pesti Napló</hi></title>
+                        munkatársa, 1881-től a <title><hi rend="italic">Budapesti
+                            Hírlap</hi></title> szerkesztője, kiadója, majd tulajdonosa. Már
+                        korábban is támadja a modern költészetet, ugyanis <title><hi rend="italic">A
+                                Holnap</hi></title> antológia megjelenésekor bírálja
+                            <persName>Ady</persName>t és Babitsot is. Az <persName>Ady</persName>
+                        elleni kampány 1915 szeptemberében újabb lendületet vesz, mivel
+                            <persName>Rákosi</persName> két diákkal levelet írat
+                            <persName>Ady</persName>hoz, akik az <persName>Ady</persName>-epigon
+                            <persName>Gyóni Géza</persName> költészetéről kérnek véleményt, mire
+                            <persName>Ady</persName> válaszában kijelenti, hogy
+                            <persName>Gyóni</persName> nem kiemelkedően tehetséges, és a háborús
+                        helyzet sem teszi nagy költővé. A levél 1915. október 14-én megjelenik a
+                                <title><hi rend="italic">Budapesti Hírlap</hi></title>ban, majd
+                            <persName>Rákosi</persName> (<persName>Dunántúli</persName> álnéven)
+                        kommentárt fűz hozzá. Írásában a háború költőjeként méltatja
+                            <persName>Gyóni</persName>t, <persName>Ady</persName>t pedig a
+                        kiábrándultság hangját megszólaltató világlátással azonosítja, a vita
+                        azonban hamarosan Babitsra is kiterjed, ugyanis 1915. október 20-án jelenik
+                        meg az a cikk, mely a <title><hi rend="italic">Játszottam a
+                            kezével</hi></title> záró soraira hivatkozva hazafiatlansággal vádolja a
+                        költőt: a publicista szerint a vers azt sugallja, hogy a költő kedvese
+                        kisujjáért kész volna feláldozni a királyt és a nemzeti lobogót. A támadás
+                        Babits tanári hivatását is érinti, hiszen <persName>Dunántúli</persName>
+                        felteszi a kérdést, miként nevelhet hazaszeretetre diákokat egy olyan tanár,
+                        aki a háború idején ilyen kijelentést tesz: „A ki ezt írta, magyar állami
+                        gimnáziumban, az állam jóvoltából hazafiságra oktatja a gondjaira bizott
+                        gyermekeket. Milyen lehet egy olyan ember hazafias érzülete, aki ebben a
+                        rettenetes, hekatombák alatt nyögő időben ilyen cinikus kijelentésre
+                        hajlandó[?]” (<bibl><hi rend="smallcaps">Dunántúli</hi> [<hi
+                                rend="smallcaps">Rákosi</hi>]1915, 4.</bibl>)</p>
+                    <p xml:id="crit.1.p.15">Az irodalmi közvélemény jelentős része Babits mellé áll,
+                        a <title><hi rend="italic">Nyugat</hi></title> köre az írói szabadság
+                        védelmében lép fel, és tiltakozik az ellen, hogy az irodalmi műveket
+                        politikai vagy ideológiai szempontok alapján bírálják. A vitában több ismert
+                        író és publicista is megszólal, <persName>Ady Lajos</persName> mérsékletre
+                        int (<bibl><hi rend="smallcap">Ady</hi> 1915, 11.</bibl>), a <title><hi
+                                rend="italic">Világ</hi></title> munkatársa,
+                            <persName>Abonyi</persName> ironikus megjegyzése szerint pedig pedig
+                            <persName>Rákosi</persName> el sem tudja képzelni, hogy valaki ilyen
+                        nagylelkű ajánlatot tegyen egy nőnek, míg <persName>Ignotus</persName>
+                        elsősorban esztétikai szempontból védi Babitsot. (<bibl><hi rend="smallcap"
+                                >Ignotus</hi> 1915, 1–2.</bibl>) A polémia azonban nem csillapodik,
+                        sőt egyes megszólalások egyre radikálisabb hangot ütnek meg.
+                            <persName>Burján Károly</persName> a <title><hi rend="italic">Magyar
+                                Kultúra</hi></title> hasábjain már antiszemita és
+                        összeesküvés-elméleti keretben értelmezi a <title><hi rend="italic"
+                                >Nyugat</hi></title> köréhez tartozó írók működését, s egy
+                        idegrohamoktól vezérelt, romboló szellemi csoport tagjaként ábrázolja
+                        Babitsot. (<bibl>bk. 1915, 446.</bibl>) A vita intézményes következményekkel
+                        is jár, a Petőfi Társaság nem választja tagjai közé, tanári állását pedig
+                        elveszíti, előbb adminisztratív beosztásba helyezik, majd betegszabadságra
+                        küldik. A sajtóban ezzel párhuzamosan eltérő értelmezések jelennek meg,
+                        egyes lapok éles hangon támadják <persName>Babits</persName>ot, s az otthon
+                        maradó költőt szembeállítják a fronton harcoló katonákkal. <bibl>(M. Gy.
+                            1915, 2.)</bibl> A támadások mélyen megrázzák, s
+                            <persName>Ignotus</persName> arra biztatja, hogy reagáljon a
+                        történtekre. A költő végül a <title><hi rend="italic">Nyugat</hi></title>
+                        1915. november 16-i számában közölt versekkel válaszol: a <title><hi
+                                rend="italic">Versek, előszavakkal</hi></title> címen megjelent
+                        ciklus (az <hi rend="italic"><title>Ady Endrének</title>,</hi>
+                        <hi rend="italic"><title>A „Fiamhoz”</title>,</hi> a <hi rend="italic"
+                                ><title>Prológus</title>,</hi> a <hi rend="italic"
+                                ><title>Miatyánk</title></hi> és a később <title><hi rend="italic"
+                                >Pro Domo</hi></title> címen ismertté vált <title><hi rend="italic"
+                                >Vers, támadásokra</hi></title>) egyaránt a támadásokra adott költői
+                        feleletként értelmezhető. Ugyanezen vita kontextusában jelenik meg 1915.
+                        december 1-jén a <title><hi rend="italic">Nyugat</hi></title>ban a
+                                <title><hi rend="italic">Névtelen sorok</hi></title> című, három
+                        csillaggal jelölt írás, melyet sokan <persName>Ady Endré</persName>nek
+                        tulajdonítanak. A rövid publicisztika <persName>Charles
+                            Baudelaire</persName>
+                        <title><hi rend="italic">Albatrosz</hi></title> című versének képére utal,
+                        ugyanis a költővel való játék a közönség kedvelt szórakozása, ahogyan a
+                        matrózok is az egyébként hatalmas, de a fedélzeten ügyetlen és
+                        kiszolgáltatott albatroszt „kínozzák és rongálják.” A szöveg szerzősége
+                        mindmáig vitatott, egyesek <persName>Szép Ernő</persName>t, mások magát
+                        Babitsot tekintik szerzőnek. (<bibl><hi rend="smallcaps">Babits</hi> 2008,
+                            243–244</bibl>
+                        <bibl><idno type="ITIdata">Q487349</idno></bibl>; <bibl><hi rend="smallcap"
+                                >Róna</hi> 2014, 80–83.</bibl>
+                        <bibl><idno type="ITIdata">Q329570</idno></bibl>) A sajtóhadjárat tehát
+                        rövid idő alatt a korszak irodalmi életének egyik legjelentősebb és
+                        legszélesebb körben tárgyalt konfliktusává alakul.</p>
+                    <p xml:id="crit.1.p.16">A <title><hi rend="italic">Játszottam a
+                            kezével</hi></title> elsősorban a körülötte kibontakozó, nagy
+                        visszhangot kiváltó sajtóbotrány miatt tekinthető irodalomtörténeti
+                        jelentőségűnek, ugyanakkor sokat idézett befejezése – ahogyan
+                            <persName>Rába</persName> rávilágít – kapcsolatba hozható
+                            <persName>Ábrányi Emil</persName>
+                        <title><hi rend="italic">A harmadik gránátos</hi></title> (1902) című
+                        költeményével („Ezer császárért nem adom / A gyermekem kis ujját!...”),
+                        melynek második, önálló ellenverse a család és a jóság eszményét állítja
+                        szembe az egyeduralmi hatalommal, s e párhuzam Babitsnál a háborús légkör és
+                        a kiéleződő közéleti viszonyok között felettébb időszerűvé válik. (<bibl><hi
+                                rend="smallcaps">Rába</hi> 1981, 479.</bibl>)<bibl><idno
+                                type="ITIdata">Q329563</idno></bibl></p>
+                    <p xml:id="crit.1.p.17">1916 áprilisában, a <hi rend="italic"
+                                ><title>Recitativ</title></hi> megjelenésével a vita új erőre kap,
+                        hiszen Babits ismét közreadja a költeményt. Az újbóli megjelenés tehát több
+                        olyan kritikai megszólalást is kivált, melyek visszautalnak a <title><hi
+                                rend="italic">Játszottam a kezével</hi></title> körül korábban
+                        kibontakozott botrányra, s ennek fényében értékelik a kötetet. (Llásd erről
+                                <title><hi rend="italic">A Recitativ kötet recepciója</hi></title>
+                        című kísérőtanulmányt.)</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness xml:id="I">Nyugat (Ny)</witness>
+                    <witness xml:id="II">Recitativ 1916 (R1)</witness>
+                    <witness xml:id="III">Recitativ 1920 (R2)</witness>
+                    <witness xml:id="IV">Versek (V)</witness>
+                    <witness xml:id="V">Összes versek (ÖV)</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1911" to="1915-08-15">1911 és 1915. augusztus 16. között</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title">Játszottam a kezével</head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Még most is látom a kezét</l>
+                    <l xml:id="l.2">hogy ágazott az ujja szét,</l>
+                    <l xml:id="l.3">oly szeliden, mint ágtól ág</l>
+                    <l xml:id="l.4">vagy halkan elvál öt barát,</l>
+                    <l xml:id="l.5">kik váltan is <app xml:id="app.1">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.1">segítgetik</lem>
+                            <rdg wit="#I" xml:id="rdg.1">segitgetik</rdg>
+                        </app></l>
+                    <l xml:id="l.6">egymást egy messze életig.</l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l rend="level_1" xml:id="l.7">Még egyre látom csöpp kezét:</l>
+                    <l rend="level_1" xml:id="l.8"><app xml:id="app.2">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.2">úgy</lem>
+                            <rdg wit="#I" xml:id="rdg.2">ugy</rdg>
+                        </app> dolgozott mint csöppke gép</l>
+                    <l rend="level_1" xml:id="l.9">a <app xml:id="app.3">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.3">hímzőtűvel</lem>
+                            <rdg wit="#I" xml:id="rdg.3">himzőtűvel</rdg>
+                        </app> vánkosán:</l>
+                    <l rend="level_1" xml:id="l.10">tündérfogócska – igazán –</l>
+                    <l rend="level_1" xml:id="l.11">s hogy gyenge ujját meg ne <app xml:id="app.4">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.4">szúrja,</lem>
+                            <rdg wit="#I" xml:id="rdg.4">szurja,</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.12">arany <app xml:id="app.5">
+                            <lem wit="#KK #III #IV #V" xml:id="lem.5">gyüszűt</lem>
+                            <rdg wit="#I" xml:id="rdg.5">gyüszüt</rdg>
+                            <rdg wit="#II" xml:id="rdg.6">gyűszűt</rdg>
+                        </app> viselt az ujja.</l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.13">Ó álmodom már csöpp kezét</l>
+                    <l xml:id="l.14">kerek a halma, völgye szép:</l>
+                    <l xml:id="l.15">a völgye selyem, halma bársony:</l>
+                    <l xml:id="l.16">ó gyönyörű táj! ó csodás hon!</l>
+                    <l xml:id="l.17">Ott jártak szomjas ajkaim:</l>
+                    <l xml:id="l.18">arany homokon beduin!<note type="critic" xml:id="note.1"
+                            >beduin: a Közel-Keleten és Észak-Afrikában élő, hagyományosan nomád
+                            életmódot folytató arab népcsoport megnevezése.</note></l>
+                </lg>
+                <lg xml:id="lg.4">
+                    <l rend="level_1" xml:id="l.19">Nem vágy, nem álom, hanem emlék:</l>
+                    <l rend="level_1" xml:id="l.20">jaj milyen rég volt az a <hi rend="italic"
+                            >nemrég!</hi></l>
+                    <l rend="level_1" xml:id="l.21">Tiz gyenge ága nyult felém</l>
+                    <l rend="level_1" xml:id="l.22">és én izenkint tördelém:</l>
+                    <l rend="level_1" xml:id="l.23">ó arany ágnak arany íze,</l>
+                    <l rend="level_1" xml:id="l.24">arany fa arany ízü méze!</l>
+                </lg>
+                <lg xml:id="lg.5">
+                    <l xml:id="l.25">Hát a köröm, a kis köröm!</l>
+                    <l xml:id="l.26">Mennyi szépség, mily öröm:</l>
+                    <l xml:id="l.27">üveges kép selyemkeretbe,</l>
+                    <l xml:id="l.28">melyre a hajnal van lefestve</l>
+                    <l xml:id="l.29">vagy piros ablak méla esten</l>
+                    <l xml:id="l.30">vagy rózsaarc egy gyenge testen.</l>
+                </lg>
+                <lg xml:id="lg.6">
+                    <l rend="level_1" xml:id="l.31">Mert tündértest a pici kéz</l>
+                    <l rend="level_1" xml:id="l.32">mely rózsás-meztelen igéz</l>
+                    <l rend="level_1" xml:id="l.33">s a hely hol összeömlik ága</l>
+                    <l rend="level_1" xml:id="l.34">mint csöpp csipő <app xml:id="app.6">
+                            <lem wit="#KK #IV #V" xml:id="lem.6">hajlása, drága</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.7">hajlása drága</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.35">vagy ujja láb és íze térd</l>
+                    <l rend="level_1" xml:id="l.36">s akkor hogy arca hol? ne kérdd</l>
+                </lg>
+                <lg xml:id="lg.7">
+                    <l xml:id="l.37">mert tündértest a kicsi kéz</l>
+                    <l xml:id="l.38">mely arca nélkül is egész.</l>
+                    <l xml:id="l.39">Még egyre álmodom vele:</l>
+                    <l xml:id="l.40">ó hogy oly messze közele</l>
+                    <l xml:id="l.41">s hogy minden e világon itt</l>
+                    <l xml:id="l.42">furcsa szirtekbe ütközik!</l>
+                </lg>
+                <lg xml:id="lg.8">
+                    <l rend="level_1" xml:id="l.43">Csak egyszer lenne még enyém</l>
+                    <l rend="level_1" xml:id="l.44">s kedvemre csókkal önteném</l>
+                    <l rend="level_1" xml:id="l.45"><app xml:id="app.7">
+                            <lem wit="#KK #I #IV #V" xml:id="lem.7">szivesen</lem>
+                            <rdg wit="#II #III" xml:id="rdg.8">szivessen</rdg>
+                        </app> halnék azután</l>
+                    <l rend="level_1" xml:id="l.46">nagyobb örömmel ontanám</l>
+                    <l rend="level_1" xml:id="l.47">kis ujjáért a csobogó vért,</l>
+                    <l rend="level_1" xml:id="l.48">mint száz királyért, lobogóért!</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">449.</title>
+                <title key="body" n="4492" type="main">[Szállni!...]</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.449-k</idno>
+                <ref target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.449-k.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat</title></p>
+                    <p xml:id="crit.1.p.2"><hi rend="bold">k</hi>
+                        <bibl><abbr>OSZK Fond III/1969/48.</abbr></bibl> A fólió verzóján
+                        kettészakadt lapon ceruzaírású fogalmazvány aláírás nélkül. A rektón a <hi
+                            rend="italic"><title>[Dicsérje más a győztest...]</title></hi> kezdetű
+                        fogalmazvány, az <hi rend="italic"><title>[Aztán megitatta boros
+                                csobolyóból...]</title></hi> és a <hi rend="italic"><title>[Mint
+                                mikor a szél…]</title></hi> kezdetű töredékek olvashatók. A verzón
+                        még a „Lomb- s virágtalan (Arany) L. Losonczi Főnix Berecz K. versét”
+                        szövegű feljegyzés, valamint bal oldalon keresztben: „Tisztviselő Telep”. A
+                        fólió mindkét oldalán <persName>Babits</persName> rajzai láthatók. </p>
+                    <p xml:id="crit.1.p.3"><title>Szövegkritika</title></p>
+                    <p xml:id="crit.1.p.4">A kéziraton egy kisebb javítás figyelhető meg.</p>
+                    <p xml:id="crit.1.p.5"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.6">A kettészakadt fólió rektóján a <hi rend="italic"
+                                ><title>[Dicsérje más a győztest...]</title></hi>, az <hi
+                            rend="italic"><title>[Aztán megitatta boros csobolyóból...]</title></hi>
+                        és a <hi rend="italic"><title>[Mint mikor a szél…]</title></hi> kezdetű
+                        fogalmazványok olvashatók. A verzón még a „Lomb- s virágtalan (Arany) L.
+                        Losonczi Főnix Berecz K. versét” szövegű feljegyzés, valamint bal oldalon
+                        keresztben: „Tisztviselő Telep”, és a fólió mindkét oldalán Babits rajzai
+                        láthatók. A vers keletkezésének ideje a <hi rend="italic"><title>[Dicsérje
+                                más a győztest...]</title></hi> alapján 1916 elejére datálható. A
+                        Babits által lejegyzett rögtönzés a repülés motívumán keresztül a <hi
+                            rend="italic"><title> [Gyenge szárnyu énekem…]</title></hi> kezdetű
+                        fogalmazvánnyal rokonítható. Ott a madárként vagy angyalként láttatott
+                        „ének” a háború által deformálódott világban sérül. A <hi rend="italic"
+                                ><title>[Szállni!...]</title></hi> kezdetű versben viszont a
+                        versbeszélő egy pontosabban meg nem nevezett csoporttal áll szemben, akikkel
+                        a közösséget nem vállalja. Szintén a repülés motívumán keresztül kapcsolódik
+                        a <hi rend="italic"><title>[Hova lett a tavasz...]</title></hi> kezdetű
+                        vershez, melynek 9. sora („Fáradság volna ez? Talán a hajló kor”) utal a
+                        költő életkorára, ami alapján ezt a verset leghamarabb az 1910-es évek
+                        közepének környékére datálhatjuk. Ezt a feltételezést erősíti, hogy a <hi
+                            rend="italic"><title>[Hova lett a tavasz...]</title></hi> utolsó, 11–12.
+                        sorában megjelenik a fiatalokra történő utalás („Fiatalnak nem kell ma uj
+                        könyv, sem óbor: / könyv neki az élet és bor neki a tett”). A vers záró
+                        szava alapján feltételezhetjük azt is, hogy itt már a kassáki avantgárdra
+                        történik utalás. A fent–lent, szállni–földön járni, valamint az én–ti
+                        ellentétpárok miatt a <hi rend="italic"><title>[Szállni!...]</title></hi>
+                        kezdetű fogalmazvány leginkább a <hi rend="italic"><title>[Gyalog maholnap
+                                száll a múzsám…]</title></hi> kezdetű vershez kapcsolható, a versben
+                        megjelenített ellentét ez alapján a fiatalabb költőnemzedékre, Babitsnak a
+                            <persName>Kassák</persName> avantgárd körével való szembenállására
+                        vonatkoztatható. Ezek alapján megállapítható, hogy háborúellenes érzelmei
+                        mellett Babits 1915–1916 táján rejtett költői válságot élt át, amit a
+                        fiatalabb generáció, az ő művészetfelfogása alapján befogadhatatlan
+                        avantgárd jelentkezése okozott. Ez lehet az érzelmi háttere <hi
+                            rend="italic">A Tett</hi> című lapról írott kritikájának is, melyben
+                        többek között megállapítja, hogy saját generációja egyik oldalról sem
+                        számíthat megértésre, mivel ők a hivatalosság szemében „éretlen
+                        forradalmárok”, míg a fiatalabbak számára „mereven elzárkózó,
+                        megcsontosodott arrivék”. <bibl>(<hi rend="smallcaps">Babits</hi> 1916,
+                            329.)</bibl> A vers keletkezésének életrajzi hátterében ugyanakkor egy
+                        másik szembenállás is meghúzódhat. 1915 októberében indított <persName>Ady
+                            Endre</persName> és Babits ellen hónapokig elnyúló sajtókampányt
+                            <persName>Rákosi Jenő</persName> a <hi rend="italic"><title>Budapesti
+                                Hírlap</title></hi>ban, melynek következményként Babits tanári
+                        állását is elveszítette. Valószínűbb tehát, hogy a <hi rend="italic"
+                                ><title>[Szállni!...]</title></hi> kezdetű fogalmazvány mögött az
+                        ennek következtében kialakult lelki válság állhat, melyet több kéziratban
+                        maradt fogalmazványában is próbált feldolgozni, például a <hi rend="italic"
+                                ><title>Reggeli szél</title></hi> és az <hi rend="italic"
+                                ><title>Alkalmi vers</title></hi> töredékeiben.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness rend="lead-pencil" style="draft" xml:id="I">k OSZK Fond
+                        III/1969/48.</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1915-11" to="1915-12">1915 vége</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <pb/>
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK" xml:id="lem.1">[Szállni!...]</lem>
+                        <rdg wit="#I" xml:id="rdg.1"/>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Szállni!</l>
+                    <l xml:id="l.2">még oly erős a szárnyam</l>
+                    <l xml:id="l.3">mért kell</l>
+                    <l xml:id="l.4">mindig itt lenn járnom?</l>
+                    <l xml:id="l.5">Tűrjetek szállnom!</l>
+                    <l xml:id="l.6">Hozzátok semmi közöm</l>
+                    <l xml:id="l.7">nem <app xml:id="app.2">
+                            <lem wit="#KK" xml:id="lem.2">kérek</lem>
+                            <rdg wit="#I" xml:id="rdg.2">kére<del>m</del><add type="corr"
+                                >k</add></rdg>
+                        </app> semmit tőletek</l>
+                    <l xml:id="l.8">ha kaptam köszönöm</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

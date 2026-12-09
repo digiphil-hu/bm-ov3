@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">349.</title>
+                <title key="body" n="3491" type="main">Spleen</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.349-ny</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.349-ny.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 4,
+                            17. sz. (1911. szept. 1.): 366.</bibl> (A <hi rend="italic"><title>Levél
+                                Tomiból</title>,</hi> a <hi rend="italic"><title>Szent
+                                Mihály</title>,</hi> a <hi rend="italic"><title>Bolyai</title></hi>
+                        és a <hi rend="italic"><title>Cigánydal</title></hi> című versekkel együtt,
+                        ötödikként közli.) – További megjelenések: <bibl>R1 12–13</bibl>; <bibl>R2
+                            14–15</bibl>; <bibl>V 171–172</bibl>; <bibl>ÖV 151.</bibl></p>
+                    <p xml:id="crit.1.p.3"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.4">Alapszövegünk az ÖV. A végleges szöveg az R1-ben alakult
+                        ki. A <hi rend="italic"><title>Nyugat</title></hi>ban minden <hi
+                            rend="italic">ú</hi> rövid.</p>
+                    <p xml:id="crit.1.p.5"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.6">A versnek nem maradt fenn kézirata, elsőként a <title><hi
+                                rend="italic">Nyugat</hi></title> 1911. szeptember 1-jei számában
+                        jelenik meg. Keletkezésének ideje <persName>Szilasi Vilmos</persName> saját
+                                <title><hi rend="italic">Recitaitv</hi></title>-példányának
+                        bejegyzése szerint 1911 tavasza. (<bibl><hi rend="smallcaps">Kelevéz</hi>
+                            1994, 755.</bibl>)<bibl><idno type="ITIdata">Q329528</idno></bibl> A
+                        visszaemlékezés, illetve az első megjelenés dátuma alapján 1911 tavasza és
+                        1911. szeptember 1. közé tesszük a keletkezést.</p>
+                    <p xml:id="crit.1.p.7">Babits későbbi, <persName>Szabó Lőrinc</persName>nek
+                        elmondott ihlettörténeti vallomása a keletkezés körülményeit is
+                        megvilágítja: „A versnek mindig utólag adok címet, nem tudtam jobbat.
+                            <persName>Baudelaire</persName>-hez nincs semmi köze. A
+                            <placeName>Fogaras</placeName>ról <placeName>Galac</placeName> felé
+                        vezető úton írtam. Van egy domb, ahová fel szoktam mászni. »Tetőket« =
+                        hegytetőket. <persName>Baudelaire</persName>-hez lehetne köze a felhőknél.”
+                                (<bibl><hi rend="smallcaps">Gál</hi> 1975, 453.</bibl>)<bibl><idno
+                                type="ITIdata">Q329493</idno></bibl> Babits itt tisztázza, hogy a
+                        versben szereplő „tetők” kifejezés nem épületrészre, hanem hegytetőkre
+                        vonatkozik, ezzel egyértelműen a természeti környezethez kapcsolja a verset,
+                        továbbá elutasítja, hogy a cím közvetlen utalás volna
+                            <persName>Baudelaire</persName> versére, de mivel hozzáteszi, hogy a
+                        „felhő”-motívum miatt legfeljebb érintőleges párhuzam képzelhető el, ez
+                        inkább képi, mintsem szemléleti rokonságra utal. Babits azért hangsúlyozza,
+                        hogy a <title><hi rend="italic">Spleen</hi></title> címadás nem kapcsolódik
+                            <persName>Baudelaire</persName> költészetéhez, mert a francia költő
+                        azonos című versét korábban maga is lefordítja, s ez azok közé a fordítások
+                        közé tartozik, melyeket még egyetemi évei alatt, a
+                            <persName>Négyesy</persName>-szemináriumokra készít. E kéziratokat
+                        utólag ragasztja be az <title><hi rend="italic">Angyalos könyv</hi></title>
+                        harmadik füzetének utolsó oldalaira (<bibl>OSZK Fond III/2356, 232.</bibl>
+                        fólió verzó; <bibl><hi rend="smallcaps">Babits</hi> 2022,
+                                261</bibl>)<bibl><idno type="ITIdata">Q480283</idno></bibl>.
+                            <persName>Baudelaire</persName> Babits fiatalkori költészetének egyik
+                        fontos inspirációja, melyet levelei és vallomásai is tanúsítanak, hiszen már
+                        1905-ben a <title><hi rend="italic">Tableaux Parisiens</hi></title>
+                        mintájára tervez budapesti versciklust (<bibl><hi rend="smallcaps"
+                                >Kelevéz</hi> 1998, 162.</bibl>)<bibl><idno type="ITIdata"
+                                >Q329529</idno></bibl>, és több művében reflektál a francia költő
+                        poétikájára. A <title><hi rend="italic">Spleen</hi></title> címválasztása a
+                                <title><hi rend="italic">Fleurs du Mal</hi></title> első, <title><hi
+                                rend="italic">Spleen et Idéal</hi></title> ciklusára utalhat, még
+                        akkor is, ha Babits maga hangsúlyozza, hogy a tematikus kapcsolódás
+                        véletlenszerű, s a cím inkább hangulati jelzés.
+                            <persName>Baudelaire</persName> termékenyítő hatása az <title><hi
+                                rend="italic">Angyalos könyv</hi></title> mottóiban, a <title><hi
+                                rend="italic">Szagokról, illatokról</hi></title> című esszében,
+                        valamint számos műfordításban is kimutatható, melyek közül több kéziratos
+                        formában maradt fenn. A fiatal Babits és <persName>Kosztolányi</persName>
+                        rendkívüli lelkesedéssel beszélnek <persName>Baudelaire</persName>-ről
+                        levelezésükben, klasszikus rangú és kivételes költőként tisztelik, és
+                        gyakran olvassák, tanulmányozzák, illetve fordítják verseit. (Lásd erről
+                                <bibl><hi rend="smallcaps">Babits</hi> 2022, 72.</bibl>)<bibl><idno
+                                type="ITIdata">Q480283</idno></bibl></p>
+                    <p xml:id="crit.1.p.8"><persName>Rába György</persName> szerint a <title><hi
+                                rend="italic">Spleen</hi></title> a dantei forma, illetve a bergsoni
+                        időszemlélet egyidejű hatása alatt keletkezik, ugyanakkor a vers érzelmi
+                        hátterében Babits fogarasi magánya áll. <persName>Dante</persName> követését
+                        jelzi a tercinaszerkezet jelzi, mivel a láncolt strófaforma folytonos
+                        egymásba kapcsolódása felidézi az <title><hi rend="italic">Isteni
+                                színjáték</hi></title> poétikai mintázatát, mely Babits számára
+                        ebben az időszakban meghatározó élmény, a vers csúcspontján pedig a jelen
+                        múlttá alakulása („éltem csak akkor lesz élet / amikor már messze mögöttem.
+                        // Amikor régen semmivé lett / életté válik a halálban / de a jelenben
+                        nincsen lélek”) tükrözi <persName>Bergson</persName> időfilozófiájának
+                        hatását. (<bibl><hi rend="smallcaps">Rába</hi> 1981, 369.</bibl>)<bibl><idno
+                                type="ITIdata">Q329563</idno></bibl></p>
+                    <p xml:id="crit.1.p.9"><persName>J. Soltész Katalin</persName> a <title><hi
+                                rend="italic">Spleen</hi></title> kapcsán arra hívja fel a
+                        figyelmet, hogy Babits gyakran elhagyja a verssorok végén várható vesszőket,
+                        ez pedig a szöveg hangulatához igazodó, összefolyó és monoton ritmushatást
+                        eredményez. (<bibl><hi rend="smallcaps">J. Soltész</hi> 1965,
+                                323.</bibl>)<bibl><idno type="ITIdata">Q329514</idno></bibl></p>
+                    <p xml:id="crit.1.p.10">A költő a <title><hi rend="italic"
+                            >Recitativ</hi></title> kötetben a <title><hi rend="italic"
+                            >Fogaras</hi></title> című, első ciklusba illeszti a verset.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness xml:id="I">Nyugat (Ny)</witness>
+                    <witness xml:id="II">Recitativ 1916 (R1)</witness>
+                    <witness xml:id="III">Recitativ 1920 (R2)</witness>
+                    <witness xml:id="IV">Versek (V)</witness>
+                    <witness xml:id="V">Összes versei (ÖV)</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1911-03" to="1911-09-01">1911 tavasza és 1911. szeptember 1.
+                    között</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title">Spleen</head>
+                <note type="critic" xml:id="note.1">Spleen: a romantika és a modernség irodalmában a
+                    céltalanság, kiábrándultság és életuntság érzését jelölő lelkiállapot, melyben
+                    az egyén a jelenben nem talál örömöt vagy értelmet, és mindent hiábavalónak
+                    érez..</note>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Lakásom tétlenség szigetje</l>
+                    <l xml:id="l.2">szeszély sétáló palotám</l>
+                    <l xml:id="l.3">munkám az ördög kerevetje.<note type="critic" xml:id="note.2"
+                            >kerevet: heverő.</note></l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.4">Ami valóság volna tán</l>
+                    <l xml:id="l.5"><app xml:id="app.1">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.1">úgy</lem>
+                            <rdg wit="#I" xml:id="rdg.1">ugy</rdg>
+                        </app> tekintem mint a felhőket</l>
+                    <l xml:id="l.6">és járok a semmik után.</l>
+                </lg>
+                <p xml:id="p.1">*</p>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.7">Ó jaj! <app xml:id="app.2">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.2">megúntam</lem>
+                            <rdg wit="#I" xml:id="rdg.2">meguntam</rdg>
+                        </app> a mezőket</l>
+                    <l xml:id="l.8">s a várost már előbb <app xml:id="app.3">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.3">megúntam</lem>
+                            <rdg wit="#I" xml:id="rdg.3">meguntam</rdg>
+                        </app></l>
+                    <l xml:id="l.9"><app xml:id="app.4">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.4">megúntam</lem>
+                            <rdg wit="#I" xml:id="rdg.4">meguntam</rdg>
+                        </app> völgyet és tetőket.</l>
+                </lg>
+                <lg xml:id="lg.4">
+                    <l xml:id="l.10">Próbáltam élni léha <app xml:id="app.5">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.5">gúnyban,</lem>
+                            <rdg wit="#I" xml:id="rdg.5">gunyban,</rdg>
+                        </app></l>
+                    <l xml:id="l.11">próbáltam élni szeretetben</l>
+                    <l xml:id="l.12">és próbáltam élni magamban.</l>
+                </lg>
+                <lg xml:id="lg.5">
+                    <l xml:id="l.13">Egy sem volt élet s észrevettem</l>
+                    <l xml:id="l.14">hogy éltem csak akkor lesz élet</l>
+                    <l xml:id="l.15">amikor már messze <app xml:id="app.6">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.6">mögöttem.</lem>
+                            <rdg wit="#I" xml:id="rdg.6">megettem.</rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.6">
+                    <l xml:id="l.16">Amikor régen semmivé lett</l>
+                    <l xml:id="l.17">életté válik a halálban</l>
+                    <l xml:id="l.18">de a jelenben nincsen lélek.</l>
+                </lg>
+                <lg xml:id="lg.7">
+                    <l xml:id="l.19">Bolond gazda szolgája, lábam</l>
+                    <l xml:id="l.20">ténfergve tétován topog</l>
+                    <l xml:id="l.21">és érzi hogy minden hiában.</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

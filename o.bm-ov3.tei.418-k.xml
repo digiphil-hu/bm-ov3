@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+        <teiHeader>
+                <fileDesc>
+                        <titleStmt>
+                                <title type="num">418.</title>
+                                <title key="body" n="4182" type="main">[Most tűz-aknává izzad az
+                                        enyhe víz…]</title>
+                                <author>
+                                        <persName>
+                                                <surname>Babits</surname>
+                                                <forename>Mihály</forename><idno type="ITIdata"
+                                                  >Q156</idno>
+                                        </persName>
+                                </author>
+                        </titleStmt>
+                        <editionStmt>
+                                <edition><objectName xml:lang="hu">Digitális kritikai
+                                                kiadás</objectName><objectName xml:lang="en">Digital
+                                                critical edition</objectName></edition>
+                                <respStmt>
+                                        <resp xml:lang="hu">Főszerkesztő: </resp>
+                                        <resp xml:lang="en">Editor-in-chief: </resp>
+                                        <persName>
+                                                <surname>Palkó</surname>
+                                                <forename>Gábor</forename>
+                                                <idno type="ITIdata">Q245084</idno><idno
+                                                  type="ORCID">0000-0002-4394-8577</idno>
+                                        </persName>
+                                </respStmt>
+                                <respStmt>
+                                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                                        <resp xml:lang="en">Editor: </resp>
+                                        <persName>
+                                                <surname>Major</surname>
+                                                <forename>Ágnes</forename><idno type="ITIdata"
+                                                  >Q470033</idno>
+                                                <idno type="ORCID">0000-0003-0586-0969</idno>
+                                        </persName>
+                                </respStmt>
+                                <respStmt>
+                                        <resp xml:lang="hu">TEI-specifikáció: </resp>
+                                        <resp xml:lang="en">TEI-specification: </resp>
+                                        <persName>
+                                                <surname>Fellegi</surname>
+                                                <forename>Zsófia</forename><idno type="ITIdata"
+                                                  >Q349971</idno><idno type="ORCID"
+                                                  >0000-0001-9199-1759</idno></persName>
+                                </respStmt>
+                        </editionStmt>
+                        <publicationStmt>
+                                <publisher><orgName>DigiPhil <ref type="url"
+                                                  >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                                                  Kutatóintézet<idno type="ITIdata">Q2256</idno><ref
+                                                  type="url"
+                                        >https://iti.abtk.hu</ref></orgName></publisher>
+                                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                                <date when="2026">2026</date>
+                                <availability>
+                                        <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs
+                                                4.0 International<ref type="url"
+                                                  >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                                </availability>
+                                <idno type="PID">o.bm-ov3.tei.418-k</idno>
+                                <ref
+                                        target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.418-k.xml"
+                                        type="url">A vers TEI XML átirata a DigiPhil GitHub
+                                        repozitóriumában</ref>
+                        </publicationStmt>
+                        <notesStmt>
+                                <note type="critIntro" xml:id="crit.1">
+                                        <p xml:id="crit.1.p.1"><title>Kézirat,
+                                                megjelenés</title></p>
+                                        <p xml:id="crit.1.p.2">Kézirat: <hi rend="bold">k</hi>
+                                                <bibl>MTA Ms 4699/30.</bibl> 1 f., verzó,
+                                                ceruzaírású fogalmazványtöredék aláírás nélkül, a
+                                                rektón olvasható a <title><hi rend="italic">[Ki
+                                                  hallana gyönge verseket...]</hi></title> kezdetű
+                                                verstöredék változata.</p>
+                                        <p xml:id="crit.1.p.3">Első megjelenés: <bibl><hi
+                                                  rend="italic">Nyugat</hi> 7, 16–17. sz. (1914.
+                                                  aug. 16.–szept. 1.): 260.</bibl> (A vers első
+                                                három sora a <title><hi rend="italic">Gyermekek és
+                                                  háború</hi></title> című írás zárásaként.) –
+                                                Önálló megjelenés posztumusz: <title><hi
+                                                  rend="italic">Jelenkor</hi></title> 16, 11. sz.
+                                                (1973): 1004–1006. (<persName>Gál István</persName>
+                                                közlése, olvasati hibákkal.)</p>
+                                        <p xml:id="crit.1.p.4"><title>Szövegkritika,
+                                                  szövegváltozatok</title></p>
+                                        <p xml:id="crit.1.p.5">A <hi rend="bold">k</hi>-n néhány
+                                                betű- és szójavítás látható. Babits a 3. sorban a
+                                                  <hi rend="italic">hidak</hi> helyett először
+                                                feltehetően <hi rend="italic">hajók</hi>at kezdett
+                                                el írni, majd a végleges megoldásra javította azt,
+                                                az 5. sorban pedig az <hi rend="italic">idők</hi>
+                                                előtt eredetileg a <hi rend="italic">nagy</hi> jelző
+                                                állt, majd ezt javította <hi rend="italic"
+                                                >had</hi>ra.</p>
+                                        <p xml:id="crit.1.p.6">A <hi rend="bold">k</hi> szövegét
+                                                egyetlen helyen módosítottuk: a 8. sorban a <hi
+                                                  rend="italic">jövő</hi> utolsó betűje fölött is
+                                                vízszintes vonal van hosszú ékezet helyett, amivel a
+                                                szövegben Babits a rövid <hi rend="italic"
+                                                >ö</hi>-ket jelölte – ezt csupán a gyors
+                                                lejegyzésnek tulajdonítottuk, nem pedig
+                                                tollhibának.</p>
+                                        <p xml:id="crit.1.p.7"><title>Keletkezéstörténet</title></p>
+                                        <p xml:id="crit.1.p.8">A <title><hi rend="italic">[Most
+                                                  tűz-aknává izzad az enyhe víz…]</hi></title>
+                                                kezdetű töredék 1914. augusztus 16. előtt
+                                                keletkezett, közvetlen kapcsolatban Babits háború
+                                                kitörésére adott első reflexióival. A szöveg első
+                                                három sora a <title><hi rend="italic">Gyermekek és a
+                                                  háború </hi></title>című írás (<bibl><hi
+                                                  rend="smallcaps">Babits</hi> 1914</bibl>)
+                                                zárásaként jelenik meg a <title><hi rend="italic"
+                                                  >Nyugat</hi></title> 1914. augusztus
+                                                16.–szeptember 1-jei összevont számában. (A
+                                                  <title><hi rend="italic">Gyermekek és
+                                                  háború</hi></title> című esszéről lásd a
+                                                  <title><hi rend="italic">Fiatal
+                                                  katona</hi></title> keletkezéstörténeti
+                                                jegyzetét.)</p>
+                                        <p xml:id="crit.1.p.9">A keletkezés idején a háború Babits
+                                                számára világméretű átalakulásként értelmezhető
+                                                esemény, mely egyidejűleg bontja fel a természet, az
+                                                infrastruktúra, valamint az emberi viselkedés
+                                                megszokott rendjét. A vers képei kozmikus és anyagi
+                                                léptékben ragadják meg ezt az állapotot, ugyanis az
+                                                elemek felcserélődése, a tengerek militarizálódása,
+                                                a hidak megrendülése, illetve a „felszedett jövő
+                                                sínei” a történelmi folytonosság megakadását
+                                                érzékeltetik. A <title><hi rend="italic">[Most
+                                                  tűz-aknává izzad az enyhe víz…]</hi></title> és a
+                                                  <title><hi rend="italic">Gyermekek és
+                                                  háború</hi></title> között több szinten is szoros
+                                                szövegkapcsolat mutatható ki. A vers soraiban
+                                                megjelenő „vörös és sárga plakátok”, valamint az
+                                                „ablakok”, melyek előtt a tömeg az „idegen halálba”
+                                                tekint, az esszében térnek vissza prózai formában,
+                                                amikor Babits a „sárga és vörös plakátok” látványát
+                                                és azokon át kitekintő, „lelkes döbbenetű” tömeget
+                                                írja le. Hasonló kapcsolat figyelhető meg a
+                                                történelmi folytonosság megszakadását jelölő képnél
+                                                is, a versben megjelenő „felszedték a jövő síneit; s
+                                                ezer és ezer út nyíl” az esszében sűrítettebb
+                                                formában ismétlődik meg („Felszedték a jövő
+                                                síneit”). Mindezek alapján elképzelhető, hogy a
+                                                lírai szöveget előbb írja meg Babits, a <title><hi
+                                                  rend="italic">Gyermekek és háború</hi></title>
+                                                pedig ennek a már kialakult versanyagnak a prózai
+                                                kibontása, értelmező továbbírása. Ezt erősíti a vers
+                                                4. sorának önreflexív megszólalása is („Éretlen
+                                                kiszakadsz hát, versem? Csitt sima ének!”), mely
+                                                arra utalhat, hogy Babits érzékeli a lírai
+                                                megszólalás elégtelenségét ebben a helyzetben, és a
+                                                versírás megkezdése után inkább a prózai
+                                                megfogalmazás mellett dönt, ahol kifejtettebb,
+                                                kontrolláltabb formát kaphat a gondolatmenet. Rába
+                                                György viszont azt valószínűsíti, hogy a prózai
+                                                szöveg korábban keletkezett, mivel a <title><hi
+                                                  rend="italic">Gyermekek és háború</hi></title>ban
+                                                Babits ritmikusan tagolt mondatokat, visszatérő
+                                                képeket, illetve versszerű formulákat hoz létre, a
+                                                cikket lezáró három verssorban pedig voltaképpen egy
+                                                kezdetleges vers foszlánya válik láthatóvá, mely
+                                                azonban nem fejlődik érett költeménnyé. Ebből
+                                                következően tehát a kéziratban fennmaradt
+                                                versfogalmazványok Rába szerint a prózai
+                                                megszólalást követő lírai kísérletek dokumentumai.
+                                                  (<bibl><hi rend="smallcaps">Rába</hi> 1981,
+                                                  446.</bibl>)</p>
+                                        <p xml:id="crit.1.p.10">A keletkezési sorrend
+                                                rekonstruálását a szintén ekkor keletkezett
+                                                  <title><hi rend="italic">[Ki hallana gyönge
+                                                  verseket…]</hi></title> kezdetű, a fólió rektóján
+                                                olvasható fogalmazvány is árnyalja, mely a
+                                                  <title><hi rend="italic">[Most tűz-aknává izzad az
+                                                  enyhe víz…]</hi></title> variánsa. Itt a
+                                                „felszedték a jövő síneit”, az „ezer meg ezer út”,
+                                                valamint a „vörös és sárga plakátok” motívumai
+                                                ismétlődő és lendületes szerkezetben jelennek meg, s
+                                                a variánsok együttese alapján Babits ugyanazt a
+                                                képi, illetve gondolati anyagot több irányban is
+                                                továbbírja, ám a végleges lírai forma nem alakul ki.
+                                                Ebben az összefüggésben a <title><hi rend="italic"
+                                                  >Gyermekek és háború</hi></title> című esszé, a
+                                                  <title><hi rend="italic">[Most tűz-aknává izzad az
+                                                  enyhe víz…]</hi></title>, illetve a <title><hi
+                                                  rend="italic">[Ki hallana gyönge
+                                                  verseket…]</hi></title> egyetlen nyitott
+                                                szövegcsoportként értelmezhető. Ha a prózai szöveg
+                                                keletkezett volna előbb, akkor azt kellene
+                                                feltételeznünk, hogy Babits a <title><hi
+                                                  rend="italic">Gyermekek és háború</hi></title>
+                                                lezárása után tér vissza ugyanahhoz a
+                                                motívumanyaghoz, és azt több egymástól eltérő
+                                                versfogalmazványban dolgozza tovább.</p>
+                                        <p xml:id="crit.1.p.11">A két verstöredék keletkezési
+                                                sorrendjének megállapítása sem problémamentes. A
+                                                  <title><hi rend="italic">[Ki hallana gyönge
+                                                  verseket…] </hi></title>kéziratán a „plakát nyíl a
+                                                házakon” javításával Babits utólag pontosítja a
+                                                képet, a <title><hi rend="italic">[Most tűz-aknává
+                                                  izzad az enyhe víz…]</hi></title> szövegében ezzel
+                                                szemben a „nyílnak a házakon a vörös és sárga
+                                                plakátok” javítás nélkül látható, mely első
+                                                ránézésre azt sugallhatná, hogy ez a későbbi
+                                                változat, ez azonban nem kronológiai sorrendet,
+                                                hanem szövegközi átvételt jelez. Elképzelhető, hogy
+                                                a nyílás képe a korábbi verskezdeményben már
+                                                megszületik, majd a <title><hi rend="italic">[Ki
+                                                  hallana gyönge verseket…]</hi></title> kezdetű
+                                                fogalmazványban Babits újrakontextualizálja azt,
+                                                tehát feltételezhető, hogy a <title><hi
+                                                  rend="italic">[Most tűz-aknává izzad az enyhe
+                                                  víz…]</hi></title> keletkezett korábban, ezután
+                                                pedig a <title><hi rend="italic">[Ki hallana gyönge
+                                                  verseket…]</hi></title>. Az viszont
+                                                eldönthetetlen, hogy a képek, illetve a formulák már
+                                                a prózai megfogalmazást megelőzően vagy az után
+                                                alakultak-e ki. A fennmaradt töredékek, valamint a
+                                                  <title><hi rend="italic">Gyermekek és
+                                                  háború</hi></title> mindezek alapján egy összetett
+                                                és genetikus alkotásfolyamat darabjai, melyek
+                                                keletkezési sorrendje legfeljebb hipotetikusan
+                                                állítható fel, de pontosan nem rekonstruálható.</p>
+                                </note>
+                        </notesStmt>
+                        <sourceDesc>
+                                <listWit>
+                                        <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                                        <witness rend="lead-pencil" style="draft" xml:id="I">k MTA
+                                                Ms 4699/30.</witness>
+                                </listWit>
+                                <msDesc>
+                                        <msIdentifier>
+                                                <repository>ITIdata</repository>
+                                        </msIdentifier>
+                                </msDesc>
+                                <bibl>
+                                        <title level="m">Babits Mihály összes versei
+                                                1911–1915</title>
+                                        <idno type="ISBN">978-963-672-046-9</idno>
+                                        <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                                        <publisher>
+                                                <orgName>reciti</orgName>
+                                                <ref type="url">https://www.reciti.hu/</ref>
+                                        </publisher>
+                                        <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                                                <resp xml:lang="en">Editor: </resp>
+                                                <persName>
+                                                  <surname>Major</surname>
+                                                  <forename>Ágnes</forename><idno type="ITIdata"
+                                                  >Q470033</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Szerkesztő: </resp>
+                                                <resp xml:lang="en">Editor: </resp>
+                                                <persName>
+                                                  <surname>Szénási</surname>
+                                                  <forename>Zoltán</forename>
+                                                  <idno type="ITIdata">Q330772</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Lektor: </resp>
+                                                <resp xml:lang="en">Lector: </resp>
+                                                <persName>
+                                                  <surname>Buda</surname>
+                                                  <forename>Attila</forename><idno type="ITIdata"
+                                                  >Q241995</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Tördelés: </resp>
+                                                <resp xml:lang="en">Typesetting: </resp>
+                                                <persName>
+                                                  <surname>Hegedüs</surname>
+                                                  <forename>Béla</forename>
+                                                  <idno type="ITIdata">Q469952</idno>
+                                                </persName>
+                                                <persName>
+                                                  <surname>Hernády</surname>
+                                                  <forename>Judit</forename>
+                                                  <idno type="ITIdata">Q349962</idno>
+                                                </persName>
+                                                <persName>
+                                                  <surname>Szilágyi N.</surname>
+                                                  <forename>Zsuzsa</forename>
+                                                  <idno type="ITIdata">Q293250</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <date when="2026">2026</date>
+                                        <ref target="https://github.com/digiphil-hu/bm-ov3"
+                                                type="url">A digitális kritikai kiadás TEI XML
+                                                átirata a GitHub repozitóriumban</ref>
+                                        <idno type="DOI"
+                                                >https://doi.org/10.5281/zenodo.25019202</idno>
+                                </bibl>
+                        </sourceDesc>
+                </fileDesc>
+                <encodingDesc>
+                        <variantEncoding location="internal" method="parallel-segmentation"/>
+                </encodingDesc>
+                <profileDesc>
+                        <langUsage>
+                                <language ident="hu"/>
+                        </langUsage>
+                        <textClass>
+                                <keywords corresp="poem" scheme="GETTY_AAT">
+                                        <term>Vers<idno type="GETTY_AAT"
+                                                >GETTY_AAT:300026451</idno></term>
+                                </keywords>
+                        </textClass>
+                        <creation>
+                                <date from="1914-07-28" to="1914-08-16">1914. július 28. és 1914.
+                                        augusztus 16. között</date>
+                                <placeName> </placeName>
+                        </creation>
+                </profileDesc>
+        </teiHeader>
+        <text>
+                <body>
+                        <div xml:id="d.1">
+                                <pb/>
+                                <head type="title"><app xml:id="app.1">
+                                                <lem wit="#KK" xml:id="lem.1">[Most tűz-aknává izzad
+                                                  az enyhe víz…]</lem>
+                                                <rdg wit="#I" xml:id="rdg.1"/>
+                                        </app></head>
+                                <lg xml:id="lg.1">
+                                        <l xml:id="l.1">Most tűz-aknává izzad az enyhe víz</l>
+                                        <l xml:id="l.2"><app xml:id="app.2">
+                                                  <lem wit="#KK" xml:id="lem.2">sűllyedt</lem>
+                                                  <rdg wit="#I" xml:id="rdg.2">sűl<add type="corr"
+                                                  ><gap unit="unknown"/>l</add>yedt</rdg>
+                                                </app> vasakkal tellnek a tengerek</l>
+                                        <l rend="level_1" xml:id="l.3">A nagy <app xml:id="app.3">
+                                                  <lem wit="#KK" xml:id="lem.3">hidak</lem>
+                                                  <rdg wit="#I" xml:id="rdg.3"
+                                                  ><del><unclear>hajó</unclear></del><add
+                                                  type="corr">hidak</add></rdg>
+                                                </app> kőtérde roggyan</l>
+                                </lg>
+                                <lg xml:id="lg.2">
+                                        <l xml:id="l.4">Éretlen <app xml:id="app.4">
+                                                  <lem wit="#KK" xml:id="lem.4">kiszakadsz</lem>
+                                                  <rdg wit="#I" xml:id="rdg.4">kiszaka<del><gap
+                                                  unit="unknown"/></del><add type="corr"
+                                                  >dsz</add></rdg>
+                                                </app>
+                                                <add place="above" type="insert">hát</add>, versem?
+                                                Csitt sima ének!</l>
+                                        <l rend="level_1" xml:id="l.5">A <app xml:id="app.5">
+                                                  <lem wit="#KK" xml:id="lem.5">had</lem>
+                                                  <rdg wit="#I" xml:id="rdg.5"><del>nagy</del><add
+                                                  type="corr">had</add></rdg>
+                                                </app> idők <app xml:id="app.6">
+                                                  <lem wit="#KK" xml:id="lem.6">kereke</lem>
+                                                  <rdg wit="#I" xml:id="rdg.6"><del><gap
+                                                  unit="unknown"/></del><add type="corr"
+                                                  >k</add>ereke</rdg>
+                                                </app> völgyes eposzt dübörög</l>
+                                        <l xml:id="l.6">Felszedték a <app xml:id="app.7">
+                                                  <lem wit="#KK" xml:id="lem.7">jövő</lem>
+                                                  <rdg wit="#I" xml:id="rdg.7">jövö</rdg>
+                                                </app> síneit s vad ütemtelen őrjöng</l>
+                                        <l rend="level_1" xml:id="l.7">nagy teherautóként úttalan
+                                                útakon át</l>
+                                        <l xml:id="l.8">felszedték a jövő síneit; s ezer és ezer út
+                                                nyíl</l>
+                                        <l rend="level_1" xml:id="l.9">egyetlenje helyett, annyi meg
+                                                annyi halál</l>
+                                        <l xml:id="l.10">Nyílnak a házakon a vörös és a sárga
+                                                plakátok</l>
+                                        <l rend="level_1" xml:id="l.11">lelkes döbbenetű nép a
+                                                plakátok előtt</l>
+                                        <l xml:id="l.12">mint csupa ablak előtt (ah míly közel
+                                                egyszer a messze!)</l>
+                                        <l rend="level_1" xml:id="l.13">melyeken az idegen sárga
+                                                halálba tekint</l>
+                                        <l xml:id="l.14">Jaj most párnafalak közt elkéjelt puha
+                                                testek</l>
+                                        <l rend="level_1" xml:id="l.15">ölni gyenge szívek</l>
+                                </lg>
+                        </div>
+                </body>
+        </text>
+</TEI>

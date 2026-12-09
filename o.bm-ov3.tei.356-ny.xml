@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">356.</title>
+                <title key="body" n="3561" type="main">Örökségem</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.356-ny</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.356-ny.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 5,
+                            13. sz. (1912. júl. 1.): 50–51.</bibl> – Kötetben először posztumusz:
+                                <bibl><hi rend="smallcaps">Babits</hi> 1945, 542–543.</bibl></p>
+                    <p xml:id="crit.1.p.3"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.4">Alapszövegünk a <title><hi rend="italic"
+                            >Nyugat</hi></title>-közlés. Mivel a vers Babits életében nem jelent meg
+                        újra, központozása pedig bizonytalan, néhol egyenesen értelemzavaró a
+                        sorvégi írásjelek elmaradása, csak a legszükségesebb esetekben módosítottunk
+                        a <title><hi rend="italic">Nyugat</hi></title>-közlés szövegén.</p>
+                    <p xml:id="crit.1.p.5">Javításaink:</p>
+                    <p xml:id="crit.1.p.6">A 2., 5., 15., 26., 46. és 60. sor végére vesszőt
+                        tettünk.</p>
+                    <p xml:id="crit.1.p.7"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.8">A vers kézirata nem ismert, s mivel Babits kötetekbe nem
+                        veszi fel a költeményt, ezért nem áll rendelkezésre adat a <persName>Szilasi
+                            Vilmos</persName>nak vagy <persName>Szabó Lőrinc</persName>nek tett
+                        visszaemlékezések között a vers keletkezéséről vagy ihlettörténeti
+                        hátteréről. Először és Babits életében csak egyetlen alkalommal a <title><hi
+                                rend="italic">Nyugat</hi></title> 1912. július 1-jei lapszámában
+                        jelenik meg. A kronológia a keletkezés dátumaként 1911 nyarát adja meg.
+                                (<bibl><hi rend="smallcaps">Róna</hi> 2013, 349.</bibl>)<bibl><idno
+                                type="ITIdata">Q420343</idno></bibl></p>
+                    <p xml:id="crit.1.p.9">Az <title><hi rend="italic">Örökségem</hi></title> a
+                        gyermekkori térbe való visszatérést tematizálja, ahol a nagyszülői ház
+                        tárgyi világa hangokkal, emlékekkel, illetve történetekkel telik meg. A
+                        részletező felsorolás önvizsgálattá alakul át a versben, az ősök tárgyai
+                        ugyanis nosztalgikus relikviák, ám egyben olyan örökség hordozói is, mely
+                        vágyakat és terheket is jelent, a versbeszélő ugyanis felismeri, hogy anyagi
+                        javak helyett „lelki pénzt”, azaz olyan szenvedélyeket és büszkeséget
+                        örökölt, melyek megterhelik és kiszolgáltatottá teszik. A záró átok ennek
+                        fényében indulatkitörés és tragikus önértelmezés, mivel az én saját sorsát
+                        az ősök továbbélő, kikerülhetetlen örökségeként látja és láttatja, és amely
+                        ellen csak a kimondás gesztusával tud fellázadni.</p>
+                    <p xml:id="crit.1.p.10">Bár nem maradt fenn közvetlen adat vagy dokumentum a
+                        vers keletkezésével kapcsolatban, az 1911 nyarára tett szekszárdi keletkezés
+                        tekinthető a legvalószínűbbnek. A szöveg belső időjelölései a tanári
+                        szünidőre utalnak, és a nagyszülői házban zajló elmélyült szemlélődés a
+                        nyári hónapokhoz köthető időbőséget feltételez, ez pedig 1912 nyarán (azaz
+                        közvetlenül a nyomtatott megjelenés előtt) már kevésbé volt jellemző
+                        Babitsra a publikációs, illetve intézményi elfoglaltságainak sűrűsödése
+                        miatt. Tudjuk továbbá, hogy Babits anyai nagyanyja, <persName>özv. Kelemen
+                            Józsefné Rácz Innocentia Viktória</persName> 1912. január 12-én hunyt
+                        el, a vers jelen idejű megfogalmazása („ahol a nagyanyám lakik, szegény,
+                        magában”) pedig élő személyként, aktuális élethelyzetében mutatja (Babits
+                        apai nagyanyja, <persName>Blazsovits Erzsébet</persName> 1894-ben halt meg).
+                        Ez az időhasználat nehezen egyeztethető össze az 1912 utáni keletkezéssel,
+                        viszont összhangban van az 1911. nyári élménnyel, amikor a nagyanya még
+                        életben volt. Az 1911 nyári keletkezés valószínűségét az
+                        érzelmi-pszichológiai kontextus is alátámaszthatja. A versszöveg
+                        örökségkritikus, illetve önvádló hangja (főként az „átkos lelki pénz” és a
+                        „vak és vakmerő” szerelem motívumai) arra az érzelmi állapotra utalhat, mely
+                        Babits <persName>Kiss Böske</persName> iránti, alapvetően plátói és
+                        viszonzatlan szerelmének időszakára jellemző. A szövegben az örökölt lelki
+                        alkat összekapcsolódik a beteljesületlen vággyal, s ez azt érzékeltetheti,
+                        hogy a szerelmi kudarc valójában a családi-genealógiai determináció
+                        bizonyítéka. (A <persName>Kiss Böske</persName>-szerelemről lásd részletesen
+                        a <title><hi rend="italic">Bözsikének</hi></title> keletkezéstörténeti
+                        jegyzetét.)</p>
+                    <p xml:id="crit.1.p.11"><persName>Jelenits István</persName> szerint a versben
+                        említett „régi imakönyv” a Babits szekszárdi szülőházában őrzött négy
+                        imakönyv közül a 113-as leltári számú, <title><hi rend="italic">Imák és
+                                elmélkedések</hi></title> című kötet lehet. (<bibl><hi
+                                rend="smallcaps">Jelenits</hi> 2009, 117.</bibl>)</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness xml:id="I">Nyugat (Ny)</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1911-06" to="1911-08">1911. nyár</date>
+                <placeName>Szekszárd</placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title"> Örökségem</head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Ilyenkor szűnidőn járok a vén szobákban,</l>
+                    <l xml:id="l.2">ahol a nagyanyám lakik, szegény, <app xml:id="app.1">
+                            <lem wit="#KK" xml:id="lem.1">magában,</lem>
+                            <rdg wit="#I" xml:id="rdg.1">magában</rdg>
+                        </app></l>
+                    <l xml:id="l.3">kályha táblái közt kopogva hull a gipsz</l>
+                    <l xml:id="l.4">s az ócska bútoron kopik a régi ripsz<note type="critic"
+                            xml:id="note.1">ripsz: erős, bordázott felületű szövetfajta.</note></l>
+                    <l xml:id="l.5">és minden régi fák dobognak és <app xml:id="app.2">
+                            <lem wit="#KK" xml:id="lem.2">ropognak,</lem>
+                            <rdg wit="#I" xml:id="rdg.2">ropognak</rdg>
+                        </app></l>
+                    <l xml:id="l.6">szekrényajtó sohajt, a rossz padlók zokognak,</l>
+                    <l xml:id="l.7">pattog a nagy sifón,<note type="critic" xml:id="note.2">sifón:
+                            ruhásszekrény, a szó más jelentésben könnyű, fehérített szövetet is
+                            jelöl, itt azonban az előbbi értelemben szerepel.</note> sikít a kis
+                        fiók,</l>
+                    <l xml:id="l.8">sírnak az ablakon a titkos szélvonók,</l>
+                    <l xml:id="l.9">mindennek hangja van – milyen csodára vársz még?</l>
+                    <l xml:id="l.10">Harangjátékba kezd, ha lépsz, a vén pohárszék,</l>
+                    <l xml:id="l.11">hol néhány csöpp szobor, üvegből a király,</l>
+                    <l xml:id="l.12">s Erzsébet, drága hölgy, királynők gyöngye, áll,</l>
+                    <l xml:id="l.13">egy száradó bukét<note type="critic" xml:id="note.3">bukét:
+                            virágcsokor, a francia <hi rend="italic">bouquet</hi> magyaros, régies
+                            alakja.</note> emlékül régi táncra,</l>
+                    <l xml:id="l.14">rulett és francia kártyák a pásziánszra<note type="critic"
+                            xml:id="note.4">pásziánsz: pasziánsz, egyszemélyes francia
+                            kártyajáték.</note></l>
+                    <l xml:id="l.15">(a présen négy kis ász, gyöngyökből <app xml:id="app.3">
+                            <lem wit="#KK" xml:id="lem.3">kirakott),</lem>
+                            <rdg wit="#I" xml:id="rdg.3">kirakott)</rdg>
+                        </app></l>
+                    <l xml:id="l.16">falánc mit nagyapám tömlöcben faragott,</l>
+                    <l xml:id="l.17">s egy gyűdi Mária,<note type="critic" xml:id="note.5">gyűdi
+                            Mária: a Baranya vármegyei Máriagyűd kegyhelyéhez kötődő vallásos tárgy
+                            vagy ábrázolás.</note> fából kivágva, finom</l>
+                    <l xml:id="l.18">üvegbura alatt; s a cifra baldahinon<note type="critic"
+                            xml:id="note.6">baldahin: baldachin, ágy fölötti, oszlopokra erősített,
+                            ernyőszerű díszmennyezet.</note></l>
+                    <l xml:id="l.19">van egy borsszemnyi rés; s ha fény elé vonod,</l>
+                    <l xml:id="l.20">láthatd e résen át a gyűdi templomot.</l>
+                    <l xml:id="l.21">És a sok ős pohár! apáim szája szítta</l>
+                    <l xml:id="l.22">belőlük nedvedet, hatalmas aqua vita!<note type="critic"
+                            xml:id="note.7">aqua vita (lat.): <hi rend="italic">aqua vitae,</hi> szó
+                            szerint ’az élet vize’, itt alkoholos italra, égetett szeszre
+                            utal.</note></l>
+                    <l xml:id="l.23">vadászatról jövén ha meleg és erős</l>
+                    <l xml:id="l.24">szivüknek jól esett a meleg és erős.</l>
+                    <l xml:id="l.25">A könyvespolcon is ujat sohase kaptál</l>
+                    <l xml:id="l.26">katatva mint gyerek; idei csak a <app xml:id="app.4">
+                            <lem wit="#KK" xml:id="lem.4">naptár,</lem>
+                            <rdg wit="#I" xml:id="rdg.4">naptár</rdg>
+                        </app></l>
+                    <l xml:id="l.27">annak is régi vers zöld hátán zongorál,</l>
+                    <l xml:id="l.28">vers fölött régi kép, erős Komárom, áll.</l>
+                    <l xml:id="l.29">Van Honvédalbum ott, grammaire<note type="critic"
+                            xml:id="note.8">grammaire (fr.): nyelvtankönyv, a polgári műveltség és
+                            az iskolai nyelvtanulás kelléke.</note> és úti napló,</l>
+                    <l xml:id="l.30">regény is: Paul de Cock<note type="critic" xml:id="note.9">Paul
+                            de Cock: Paul de Kock könnyed hangvételű, népszerű regényeiről ismert
+                            19. századi francia író, művei a korabeli polgári olvasmánykultúra
+                            gyakori darabjai voltak.</note> s az Arkanzászi rabló.<note
+                            type="critic" xml:id="note.10">Az Arkanzászi rabló: feltehetően
+                                <persName>Gustave Aimard</persName> 19. századi francia kalandíró
+                            valamely, az amerikai vadnyugaton játszódó regényére utal. Ilyen című mű
+                                <persName>Aimard</persName> bibliográfiájában nem szerepel, azonban
+                            a <hi rend="italic">Les Trappeurs de l’Arkansas</hi> [Az arkansasi
+                            prémvadászok] és a <hi rend="italic">Les Bandits de l’Arizona</hi> [Az
+                            arizonai banditák] című regényei címadásukban közel állnak a
+                                <persName>Babits</persName> által említett alakhoz.
+                                <persName>Aimard</persName> vadnyugati tárgyú, egzotikus
+                            környezetben játszódó kalandregényei a 19–20. század fordulóján a magyar
+                            olvasóközönség körében ponyvairodalmi olvasmányként is
+                            elterjedtek.</note></l>
+                    <l xml:id="l.31">Egy régi imakönyv – leválik a kereszt –</l>
+                    <l xml:id="l.32">a belső oldalán áll: <hi rend="italic">Petrus natus
+                        est</hi></l>
+                    <l xml:id="l.33"><hi rend="italic">anno millesimo…</hi><note type="critic"
+                            xml:id="note.11">Petrus natus est anno millesimo… (lat.): latin nyelvű
+                            bejegyzéskezdet, mely szerint Péter valamely ezerrel kezdődő évben
+                            született.</note> A latin bibliákra</l>
+                    <l xml:id="l.34">a padlás pora vár; patkányok foga rágja;</l>
+                    <l xml:id="l.35">de megbecsülve áll a <hi rend="italic">Poesie</hi>-kötet,<note
+                            type="critic" xml:id="note.12"><hi rend="italic">Poesie</hi> (fr.):
+                            verseskötet.</note></l>
+                    <l xml:id="l.36">amelybe még anyám másolt be verseket.</l>
+                    <l xml:id="l.37">A tömpe<note type="critic" xml:id="note.13">tömpe: tompa, nem
+                            éles vagy kiugró formájú.</note> asztalon album ezüst virággal,</l>
+                    <l xml:id="l.38">fekete alapon, ó fotografiákkal:</l>
+                    <l xml:id="l.39">apák és nagyapák – az őseim! minő</l>
+                    <l xml:id="l.40">sok régi délceg úr, finom szép régi nő.</l>
+                    <l xml:id="l.41">Egy Jókai-regény hősei! sok gavallér,</l>
+                    <l xml:id="l.42">nálam külömb legény! sok régi módi gallér,</l>
+                    <l xml:id="l.43">sok régi pantalón:<note type="critic" xml:id="note.14">pantalón
+                            (sp.): spanyol alakú szó, olasz eredettel; hosszú szárú nadrág.</note>
+                        akkor szép új divat: –</l>
+                    <l xml:id="l.44">e sok vadász, ivó, kártyás urak miatt</l>
+                    <l xml:id="l.45">vagyok most koldus én; ezektől örököltem</l>
+                    <l xml:id="l.46">nem pénzt, de szívemet, amelyet <app xml:id="app.5">
+                            <lem wit="#KK" xml:id="lem.5">meggyülöltem,</lem>
+                            <rdg wit="#I" xml:id="rdg.5">meggyülöltem</rdg>
+                        </app></l>
+                    <l xml:id="l.47">nem pénzt, de vágyakat és átkos lelki pénzt,</l>
+                    <l xml:id="l.48">aranynál súlyosabb s gyülöltebb aranyészt,</l>
+                    <l xml:id="l.49">amelyért emberek büntetnek, büntet Isten:</l>
+                    <l xml:id="l.50">e büszkeséget is, amelybe belevesztem;</l>
+                    <l xml:id="l.51">s e csillogó szemű, szomorú, régi nők</l>
+                    <l xml:id="l.52">szerelmet hagytak rám, vakot és vakmerőt,</l>
+                    <l xml:id="l.53">szerelmet, nem fogyót, mindenre, minden ellen</l>
+                    <l xml:id="l.54">s hogy majd álmok közé tépődjön rossz szerelmem,</l>
+                    <l xml:id="l.55">e hölgyek és urak, e régi emberek</l>
+                    <l xml:id="l.56">sok lelki nyavalyát hagytak rám pénz helyett.</l>
+                    <l xml:id="l.57">Ezért most, őseim! megátkoz unokátok:</l>
+                    <l xml:id="l.58">ottlenn a sírban is örökre verjen átok</l>
+                    <l xml:id="l.59">s ha csontjaitokat megette már a föld:</l>
+                    <l xml:id="l.60">legyen belőletek minden ami <app xml:id="app.6">
+                            <lem wit="#KK" xml:id="lem.6">gyülölt,</lem>
+                            <rdg wit="#I" xml:id="rdg.6">gyülölt</rdg>
+                        </app></l>
+                    <l xml:id="l.61">legyen belőletek mérges gyümölcsök rossza,</l>
+                    <l xml:id="l.62">legyen belőletek váltóknak<note type="critic" xml:id="note.15"
+                            >váltó: pénzügyi okirat, fizetési ígérvény vagy kötelezvény, mely
+                            meghatározott összeg kifizetésére kötelez, itt pejoratív értelemben, a
+                            pénzvilág, a kereskedelmi-üzleti élet jelképeként szerepel.</note>
+                        papirossa</l>
+                    <l xml:id="l.63">minőre nevetek irtátok annyiszor,</l>
+                    <l xml:id="l.64">legyen belőletek tüdők halála, por</l>
+                    <l xml:id="l.65">és marja lelketek pokolban is az átok</l>
+                    <l xml:id="l.66">s a szégyen, hogy ilyen – mint én – az unokátok!</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

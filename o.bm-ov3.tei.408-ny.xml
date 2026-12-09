@@ -1,0 +1,359 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">408.</title>
+                <title key="body" n="4081" type="main">Vakok a hídon</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.408-ny</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.408-ny.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 6,
+                            5. sz. (1913. márc. 1.): 343.</bibl> (Az <title><hi rend="italic"
+                                >Atlantisz</hi></title> című verssel együtt, elsőként közli.) –
+                        További megjelenések: <bibl>R1 75–76</bibl>; <bibl>R2 77–78</bibl>; <bibl>V
+                            210–211</bibl>; <bibl>ÖV 191.</bibl></p>
+                    <p xml:id="crit.1.p.3"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.4">Alapszövegünk az ÖV. A V és az ÖV betűkészletéből
+                        hiányzott az <hi rend="italic">Í,</hi> a verzállal szedett címekben a <hi
+                            rend="italic">hídon</hi> szó ezért van <hi rend="italic">I</hi>-vel
+                        szedve, azonban mindkét tartalomjegyzékben látható, hogy a cím hosszú í-vel
+                        értendő. Az 1. és az 5. sor <hi rend="italic">csönd</hi> szavának
+                        kezdőbetűjét a 30., 32. és 35. sor analógiájára – a <title><hi rend="italic"
+                                >Nyugat</hi></title>-közlés által is támogatva – <hi rend="italic"
+                            >Cs</hi>-re változtattuk.</p>
+                    <p xml:id="crit.1.p.5">Javításaink:</p>
+                    <p xml:id="crit.1.p.6">1. A <hi rend="italic">csönd</hi>et – későbbi szimbolikus
+                        jelentéstartalmának megfelelően – nagy kezdőbetűvel írtuk.</p>
+                    <p xml:id="crit.1.p.7">5. Azonos értelemben emendáltunk.</p>
+                    <p xml:id="crit.1.p.8"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.9">A <title><hi rend="italic">Vakok a hídon</hi></title>
+                        keletkezését Babits <persName>Szilasi Vilmos</persName>nak elmondott
+                        visszaemlékezésében 1912-re teszi, a megírás helyszíneként pedig
+                            <placeName>Budapest</placeName>et jelöli meg. (<bibl><hi
+                                rend="smallcaps">Kelevéz</hi> 1994, 757.</bibl>) Keletkezési
+                        körülményeiről kevés adat áll rendelkezésre: nem ismert olyan levél vagy
+                        feljegyzés, mely részletezné a keletkezést, és a versnek kézirata sem maradt
+                        fenn. Elsőként a <title><hi rend="italic">Nyugat</hi></title> 1913. március
+                        1-jei számában közlik, majd Babits a <title><hi rend="italic"
+                            >Recitativ</hi></title> kötet <title><hi rend="italic">Képek és
+                                jelenések</hi></title> című ciklusába veszi fel a költeményt A
+                        rendelkezésre álló adatok alapján tehát a <hi rend="italic"><title>Vakok a
+                                hídon</title></hi> keletkezése valószínűleg az 1912-es évre
+                        tehető.</p>
+                    <p xml:id="crit.1.p.10">A vers korai recepciójában fontos <persName>Hevesy
+                            Iván</persName> 1924-es, a költeményt monumentális sorsvízióként
+                        értelmező, illetve a hangsúlyt a forma szuggesztív hatásra helyező
+                        Nyugat-beli írása, mely szerint a szaggatott és rövid sorok monoton ritmusa,
+                        továbbá a tipográfiai elrendezés tehetetlenséget és csüggedt létélményt
+                        közvetít. <persName>Hevesy</persName> egy japán fametszet lehetséges ihlető
+                        szerepét is felveti (<bibl>Hevesy 1924, 549.</bibl>), melyet később
+                            <persName>Rába György</persName> pontosít, ugyanis <persName>Kacusika
+                            Hokuszai</persName> egyik fametszetében ismeri fel az utalást, noha
+                        konkrét vizuális párhuzamot nem azonosít közte és a vers között. (<bibl>Rába
+                            1981, 399.</bibl>) <persName>György Mátyás</persName> a <title><hi
+                                rend="italic">Recitativ</hi></title> kötetet szemléző <title><hi
+                                rend="italic">Ma</hi></title>-beli kritikája szerint a <title><hi
+                                rend="italic">Vakok a hídon</hi></title> arról tanúskodik, hogy
+                        Babits <persName>Hokuszai</persName> expresszivitásához keres formális
+                        sémát, vagyis egy radikálisan modern, illetve vizuális impulzust klasszikus
+                        rendbe igyekszik visszafogni. (<bibl>György 1917, 35.</bibl>) További
+                        lehetséges inspirációforrásként felvethetjük <persName>Hakuin
+                            Ekaku</persName> 18. századi japán festő <title><hi rend="italic">Hídon
+                                átkelő vakok</hi></title> című tusrajzát is. A vers keletkezésének
+                        időszakában Babits több művészeti folyóiratot is olvas, és elképzelhető,
+                        hogy a költemény alapjául szolgáló képpel e lapok valamelyikében találkozik,
+                        ennek bizonyítéka azonban nem áll rendelkezésünkre, ezért az összefüggés
+                        csupán csak valószínűsíthető.</p>
+                    <p xml:id="crit.1.p.11"><persName>Rába</persName> arra is felhívja a figyelmet,
+                        hogy a vers közvetve idősebb <persName>Pieter Bruegel</persName>
+                        <title><hi rend="italic">Vakok</hi></title> című, 1568-as festményére is
+                        utalhat, mely politikai és egzisztenciális allegóriává szervezi a „vak vezet
+                        világtalant” bibliai példázatát. (<bibl><hi rend="smallcaps">Rába</hi> 1981,
+                            399.</bibl>) <persName>Bartal Mária</persName> szerint ugyanakkor a
+                                <title><hi rend="italic">Vakok a hídon</hi></title> nem értelmezhető
+                        ekphrasziszként, még akkor sem, ha a vers értelmezéstörténetében
+                        visszatérően felmerül <persName>Bruegel</persName>, illetve
+                            <persName>Hokuszai</persName> lehetséges inspiráló szerepe. A költemény
+                        nem egy konkrét vizuális mű leírására vagy „lefordítására” törekszik, sokkal
+                        inkább a vakság, az egyensúlyvesztés, illetve a tapogatózó test mozgásának
+                        testtapasztalati és érzékeléselméleti problémáját bontja ki nyelvi és
+                        tipográfiai eszközökkel. (<bibl><hi rend="smallcaps">Bartal</hi>
+                            2017.</bibl>)</p>
+                    <p xml:id="crit.1.p.12"><persName>Bruegel</persName> festményének hatása Babits
+                        költeményében <persName>Charles Baudelaire</persName>
+                        <title><hi rend="italic">A vakok</hi></title> című szonettjének
+                        közvetítésével is érvényesül. Babits fiatalon lefordítja a verset, ezért
+                        valószínűsíthető, hogy annak képi, illetve szemléleti megoldásai közvetlenül
+                        is beépülnek saját költői gondolkodásába: a baudelaire-i vak tragikomikus,
+                        égre meredő figuraként jelenik meg, mely ugyanígy Babits víziójában is
+                        tetten érhető. <persName>Rába</persName> szerint a világirodalmi előzmények
+                        közé tartozik továbbá <persName>Joseph Addison</persName>
+                        <title><hi rend="italic">Story of Abdallah and of Hilpa</hi></title> című
+                        írásának Mirza-víziója is. <persName>Addison</persName> egy törött ívekből
+                        álló híd metaforájával ragadja meg az emberi életet, melyen az alakok
+                        haladnak és botladoznak, majd az örökkévalóság áradatába hullnak, ez a
+                        látomás Babits versében önálló költői képpé szerveződik, mely a „tört lécen
+                        / hintázni tanul” sorokban köszön vissza. A vers gondolati hátterében
+                        felismerhető továbbá <persName>Henri Bergson</persName> ismeretelmélete is,
+                        mivel <persName>Bergson</persName> az érzéki észlelés, elsősorban a látás és
+                        hallás kioltásához kapcsolja a semmi elgondolását. A <title><hi
+                                rend="italic">Vakok a hídon</hi></title> ezt allegorikus jelenetként
+                        mutatja be, hiszen a vakság és süketség a megismerés határhelyzetévé válik a
+                        versben. A költemény szokatlan tipográfiai megoldásai hozzátartoznak a
+                        jelentés kialakításához, ugyanis a tördelés kirajzolja a híd alakját, a
+                        szöveg függőleges és vízszintes olvashatósága pedig az emberi sors
+                        többesélyűségét és a megismerés bizonytalanságát érzékelteti. Ez a megoldás,
+                        miként <persName>Rába</persName> rámutat, megelőzi
+                            <persName>Apollinaire</persName> kalligrammáit, és kevéssel marad el
+                            <persName>Mallarmé</persName> tipográfiai kísérleteitől, de Babits a
+                        magyar hagyományból, méghozzá <persName>Fábchich József</persName>
+                        képverseiből is merít. <persName>Rába</persName> értelmezésében a <title><hi
+                                rend="italic">Vakok a hídon</hi></title> tehát autonóm költői
+                        látomás, mely ugyanakkor számos világirodalmi és képzőművészeti hagyományra
+                        is visszautal. (<bibl><hi rend="smallcaps">Rába</hi> 1981, 400–401.</bibl>)
+                            <persName>Gál István</persName> a versben <persName>Edgar Allan
+                            Poe</persName> hatását is feltételezi (<bibl><hi rend="smallcaps"
+                                >Gál</hi> 2003, 66.</bibl>), jóllehet ezt nem részletezi és nem
+                        támasztja alá konkrét párhuzamokkal.</p>
+                    <p xml:id="crit.1.p.13">A vers a <title><hi rend="italic">Nyugat</hi></title>
+                        hasábjain az <title><hi rend="italic">Atlantisz</hi></title> című verssel
+                        együtt jelenik meg, ez pedig a két szöveg tematikus összetartozását
+                        jelezheti. Mindkét mű az emberi lét kiszolgáltatottságát helyezi középpontba
+                        a megsemmisülés, illetve az üresség tapasztalatának távlatában, a <title><hi
+                                rend="italic">Vakok a hídon</hi></title> ezt az egzisztenciális
+                        allegóriává szervezett látomásban, az <title><hi rend="italic"
+                                >Atlantisz</hi></title> pedig egy mitikus pusztulástörténet
+                        elbeszélésében bontja ki. Motivikusan a <title><hi rend="italic">Vakok a
+                                hídon</hi></title> összekapcsolható továbbá <title><hi rend="italic"
+                                >A lírikus epilógja</hi></title> című verssel, mivel utóbbi „vak
+                        dió”-metaforája <persName>Schopenhauer</persName>,
+                            <persName>Bergson</persName> és a szenzualista hagyomány felől a
+                        látványtól való megfosztottságot és az ebből fakadó megismerési korlátot
+                        (énbe-zártságot) fogalmazza meg, a <title><hi rend="italic">Vakok a
+                                hídon</hi></title> látomásként és tipografikus, „látható versként”
+                        tematizálja ugyanezt a határhelyzetet. (<title><hi rend="italic">A lírikus
+                                epilógja</hi></title> elemzését lásd <bibl><hi rend="smallcaps"
+                                >Branczeiz</hi> 2025.</bibl>)</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness xml:id="I">Nyugat (Ny)</witness>
+                    <witness xml:id="II">Recitativ 1916 (R1)</witness>
+                    <witness xml:id="III">Recitativ 1920 (R2)</witness>
+                    <witness xml:id="IV">Versek (V)</witness>
+                    <witness xml:id="V">Összes versek (ÖV)</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1912" to="1913-02-28">1912; 1913. március 1. előtt</date>
+                <placeName> Budapest</placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title">Vakok a hídon</head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">A <app xml:id="app.1">
+                            <lem wit="#KK #I" xml:id="lem.1">Csöndnek</lem>
+                            <rdg wit="#II #III #IV #V" xml:id="rdg.1">csöndnek</rdg>
+                        </app></l>
+                    <l xml:id="l.2">folyóján</l>
+                    <l xml:id="l.3">pár deszka-</l>
+                    <l xml:id="l.4">darab.</l>
+                    <l xml:id="l.5">Mi zajból van e <app xml:id="app.2">
+                            <lem wit="#KK" xml:id="lem.2">Csönd?</lem>
+                            <rdg wit="#I #II #III #IV #V" xml:id="rdg.2">csönd?</rdg>
+                        </app> Zubog zúg a hab.</l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.6">Támolygva</l>
+                    <l xml:id="l.7">tolongnak</l>
+                    <l xml:id="l.8">a hídon</l>
+                    <l xml:id="l.9">vakok</l>
+                    <l xml:id="l.10">kis görnyedt, japános, <app xml:id="app.3">
+                            <lem wit="#KK #III #V" xml:id="lem.3">naív</lem>
+                            <rdg wit="#I #II #IV" xml:id="rdg.3">naiv</rdg>
+                        </app> alakok.</l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.11">A lelkük</l>
+                    <l xml:id="l.12">a testből</l>
+                    <l xml:id="l.13">ki sem lát</l>
+                    <l xml:id="l.14">soha.</l>
+                    <l xml:id="l.15">A deszkát belepte iszamlós moha.</l>
+                </lg>
+                <lg xml:id="lg.4">
+                    <l xml:id="l.16">Se korlát Padlóig</l>
+                    <l xml:id="l.17">se hídrács derékban</l>
+                    <l xml:id="l.18">legörbülve letörpülve</l>
+                    <l xml:id="l.19">mind mind</l>
+                    <l xml:id="l.20">lenn útat magának kezével tapint</l>
+                    <l xml:id="l.21">üres szemgolyójuk faruk meg feltolva</l>
+                    <l xml:id="l.22">szanaszét tekint a zord égnek int.</l>
+                </lg>
+                <lg xml:id="lg.5">
+                    <l xml:id="l.23">Mind bukdos És olykor És olykor</l>
+                    <l xml:id="l.24">botorkál kezével tört lécen</l>
+                    <l xml:id="l.25">gyámoltalanul a semmibe nyul hintázni tanul.</l>
+                </lg>
+                <lg xml:id="lg.6">
+                    <l xml:id="l.26">És néha És néha</l>
+                    <l xml:id="l.27">fülükbe szemükbe</l>
+                    <l xml:id="l.28">jön egy csap egy</l>
+                    <l xml:id="l.29">csobbanás: loccsanás:</l>
+                    <l xml:id="l.30">a Csöndbe taszítja le társát a társ.</l>
+                </lg>
+                <lg xml:id="lg.7">
+                    <l xml:id="l.31">S mi zajból</l>
+                    <l xml:id="l.32">van e Csönd?</l>
+                    <l xml:id="l.33">Zubognak a</l>
+                    <l xml:id="l.34">habok.</l>
+                    <l xml:id="l.35">A Csöndnek kis hídján tolongnak a</l>
+                    <l xml:id="l.36">vakok.</l>
+                </lg>
+                <lg xml:id="lg.8">
+                    <l xml:id="l.37">Egy bús fűz hullatja ágak záporát.</l>
+                    <l xml:id="l.38">Széles hold kacagja, mint gúnyos barát</l>
+                    <l xml:id="l.39">szegény kis támolygó vakoknak farát.</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

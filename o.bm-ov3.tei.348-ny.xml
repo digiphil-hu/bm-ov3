@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">348.</title>
+                <title key="body" n="3481" type="main">Temetői tavasz</title>
+                <title type="sub">1911.</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.348-ny</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.348-ny.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat, megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Kézirat: <hi rend="bold">k</hi>
+                        <bibl>OSZK Fond III/1695/2.</bibl> 1 f., rektó, tintaírású fogalmazvány,
+                        ceruzaírású címmel és javításokkal. </p>
+                    <p xml:id="crit.1.p.3">Első megjelenés: <bibl>SzT 59.</bibl> – További
+                        megjelenések: <bibl><hi rend="italic">Pesti Napló</hi>, 1925. márc. 22.,
+                            5</bibl>; <bibl>V 348.</bibl></p>
+                    <p xml:id="crit.1.p.4"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.5">Alapszövegünk a V. (A verset Babits nem vette fel az
+                        ÖV-be.) A kötet nyomdai tükre miatt a sorok utolsó szavai – ahogyan a
+                        SzT-ben is – új sorba kerültek; az eredeti sorhosszúságot a kézirat és a <hi
+                            rend="italic"><title>Pesti Napló</title></hi>-közlés alapján
+                        visszaállítottuk.</p>
+                    <p xml:id="crit.1.p.6"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.7">A <title><hi rend="italic">Temetői tavasz</hi></title>
+                        című vers két kéziratos variánsban maradt fenn, mindkettő 1911-re datálható.
+                        A cím nélküli, ceruzaírású fogalmazvány (<bibl>OSZK Fond
+                        III/1683/14.</bibl>) kezdetlegesebb szövegállapotot jelez (kiadásunkban
+                                <title><hi rend="italic">[Gyermek voltam, temetőn
+                            jártam…]</hi></title> címmel), a későbbi, ceruzaírású címmel ellátott
+                        tintaírású változat (<bibl>OSZK Fond III/1695/2.</bibl>) pedig a vers
+                        kidolgozottabb formája. A szövegek közötti jelentős eltérések miatt
+                        kötetünkben külön versekként közöljük őket.</p>
+                    <p xml:id="crit.1.p.8">A <title><hi rend="italic">[Gyermek voltam, temetőn
+                                jártam…]</hi></title> kéziratát a kéziratkatalógus 1915-re datálja,
+                        mivel a szöveg egy olyan négyzetrácsos füzetből származó fólión maradt fenn,
+                        melyet a katalógus egységesen ehhez az évhez kapcsol, ugyanakkor a
+                        négyzetrácsos lapok vizsgálata alapján megállapítható, hogy Babits ezt a
+                        hordozót nem egyetlen év során, hanem 1911 és 1915 között keletkezett versek
+                        és töredékek feljegyzésére használta. (Erről részletesen lásd az <title><hi
+                                rend="italic">Ady Endrének</hi></title> keletkezéstörténeti
+                        jegyzetét.) Igaz, hogy a fólió verzóján a <title><hi rend="italic">[Száz a
+                                sereg…]</hi></title> kezdetű töredék olvasható, mely nagy
+                        valószínűséggel a háború idején keletkezett, a <title><hi rend="italic"
+                                >Temetői tavasz</hi></title> kidolgozottabb, 1911-re datált
+                        variánsának ismeretében azonban valószínűtlen, hogy a <title><hi
+                                rend="italic">[Gyermek voltam, temetőn jártam…]</hi></title>
+                        1915-ben keletkezett volna. Babits ugyanis, amikor a <title><hi
+                                rend="italic">Temetői tavasz</hi></title>t kötetbe felveszi, az
+                        1911-es évszámot tünteti fel, s valószínűleg ezzel a vers végleges
+                        változatának keletkezési idejére utal. Ez alapján a korábbi,
+                        fogalmazványszerű <title><hi rend="italic">[Gyermek voltam, temetőn
+                                jártam…]</hi></title> sem lehet későbbi ennél, tehát a <title><hi
+                                rend="italic">Temetői tavasz</hi></title>t közvetlenül megelőző
+                        szövegállapotként értelmezhető.</p>
+                    <p xml:id="crit.1.p.9">A <title><hi rend="italic">[Gyermek voltam, temetőn
+                                jártam…]</hi></title> kéziratán az első négy sor kusza és nehezen
+                        olvasható, mely arra utalhat, hogy Babits sietve, esetleg kedvezőtlen látási
+                        körülmények között írta le a szöveget. A javítások (szócserék, betoldások,
+                        illetve törlések) elsősorban az érzelmi hangsúlyok és a képek pontosítására
+                        irányulnak (például az „árva koszorú”, illetve a „gyermeki gyémánt könny”
+                        metaforájának kialakítása). A szövegben már megtalálhatók azok az
+                        alapmotívumok (gyermeknézőpont, temető, tavasz, angyal-alak), melyek a
+                        későbbi változatban is fontosak, ám ezek itt még laza, egymás mellé
+                        rendelődő képek formájában vannak jelen. Ezzel szemben a Temetői tavasz,
+                        mely a későbbi nyomtatott közlés alapja lesz, kompozicionális szempontból
+                        zártabb és stilárisan kiegyensúlyozottabb, Babits ugyanis keretes
+                        szerkezetben írja a verset, az emlékezés továbbá sokkal inkább explicitté
+                        válik a szövegben („Honnan is ismerem én…”), a gyermekkori élmény pedig
+                        időben és térben is konkrétabb kontextusba kerül („méla falu”, „ó temető”).
+                        A képhasználat is gazdagodik, ugyanis az ég „oceánja”, a „szürke hajók”,
+                        illetve a „sárga pamlagokon” ülő meztelen angyalok látomásszerű jelenete a
+                        korábbi angyal-motívum poétikai szempontból kidolgozottabb változatának
+                        tekinthető, a zárlatban megjelenő önreflexív gesztus (a gyermek mint „friss
+                        temetői virág”) pedig a vers központi metaforájaként kifejezi a halál és
+                        élet paradox egységét. A szövegalakulás alapján a versgenezisben a személyes
+                        emlékkép fokozatos esztétikai általánosításon megy keresztül, mivel a
+                                <title><hi rend="italic">[Gyermek voltam, temetőn
+                            jártam…]</hi></title> közvetlen érzelmileg telített gyermeki nézőpontja
+                        a <title><hi rend="italic">Temetői tavasz</hi></title>ban már tudatosan
+                        megszerkesztett látomás lesz.</p>
+                    <p xml:id="crit.1.p.10">Verstani szempontból is különbségek fedezhetők fel,
+                        ugyanis a <title><hi rend="italic">Temetői tavasz</hi></title> két
+                        fennmaradt variánsa a formai kidolgozottság eltérő fokát mutatja. A korábbi,
+                        ceruzával írt fogalmazvány metrikailag ingadozó, alapvetően ütemhangsúlyos
+                        szöveg, melyben a sorhosszúság és a hangsúlyozás még nem rendeződik
+                        szabályos versformává (például „Gyermek voltam, temetőn jártam”, illetve a
+                        túlterhelt „Ó ragyogó gyémántu sirás síró ragyogások” sor). A rímelés
+                        esetleges (jártam – találtam, koszorú – szomorú), a visszatérő sorok („Ó
+                        gyönyörű szomorúságom, szomorú gyönyörűség”) pedig inkább érzelmi, s nem
+                        pedig formai kohéziót teremtenek. Ezzel szemben a későbbi, <title><hi
+                                rend="italic">Temetői tavasz</hi></title> című variáns időmértékes
+                        lejtésű, ugyanis a hosszú sorok klasszicizáló, daktilikus-hexameteres
+                        ritmushoz közelítenek (például „Honnan is ismerem én e bús temetői tavaszt
+                        már?”, „Szürke hajók az ég oceánján nesztelen úsztak”), a képi egységek
+                        periodikus szerkezetbe rendeződnek, a látomásos elemek szabályos ritmikai
+                        egységekben bontakoznak ki („sárga pamlagokon szép meztelen angyalok
+                        ültek”), az utolsó sor („(könnyes kis gyermek, friss temetői virág!)”) pedig
+                        ritmikai lassítással zárja le a verset. A variánsok verstani különbségei,
+                        vagyis a metrikai fegyelem, a sorvezetés kiegyensúlyozottsága, illetve a
+                        kompozicionális zártság eltérései is amellett szólnak, hogy a <title><hi
+                                rend="italic">[Gyermek voltam, temetőn jártam…]</hi></title> a vers
+                        korábbi, fogalmazványszerű állapota, a <title><hi rend="italic">Temetői
+                                tavasz</hi></title> viszont ennek az átdolgozása, melyben Babits
+                        fegyelmezett formává alakítja a kezdetben ösztönös ritmust.</p>
+                    <p xml:id="crit.1.p.11">A vers elsőként a <title><hi rend="italic">Sziget és
+                                tenger</hi></title> kötetben jelenik meg, Babits azonban nem veszi
+                        fel az <title><hi rend="italic">Összegyűjtött versek</hi></title>be.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness xml:id="I">Sziget és tenger (SzT)</witness>
+                    <witness xml:id="II">Pesti Napló (PN)</witness>
+                    <witness xml:id="III">Versek (V)</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1911-03" to="1911-05">1911. tavasz</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title">Temetői tavasz</head>
+                <head type="subtitle"><app xml:id="app.1">
+                        <lem wit="#KK #I #III" xml:id="lem.1">1911</lem>
+                        <rdg wit="#II" xml:id="rdg.1">(1911)</rdg>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Honnan is ismerem én e bús temetői tavaszt már?</l>
+                    <l rend="level_1" xml:id="l.2">Gyermek voltam… rég… Laktam a méla falun…</l>
+                    <l xml:id="l.3">Oly gyönyörű szép volt, hogy minden olyan szomorú volt:</l>
+                    <l rend="level_1" xml:id="l.4">vittem friss koszorút, jártam az ó temetőt.</l>
+                    <l xml:id="l.5"><app xml:id="app.2">
+                            <lem wit="#KK #I #III" xml:id="lem.2">Óh, gyönyörű</lem>
+                            <rdg wit="#II" xml:id="rdg.2">Óh gyönyörű</rdg>
+                        </app> szomorúságom, szomorú gyönyörűség!</l>
+                    <l rend="level_1" xml:id="l.6">gyermeki gyémántkönny! Óh, <app xml:id="app.3">
+                            <lem wit="#KK #I #III" xml:id="lem.3">temetői</lem>
+                            <rdg wit="#II" xml:id="rdg.3">temetőí<note type="critic" xml:id="note.1"
+                                    >sh</note></rdg>
+                        </app> tavasz!</l>
+                    <l xml:id="l.7">Mellettem gyászfűz és szépszemü fekete néni…</l>
+                    <l rend="level_1" xml:id="l.8">Élni <app xml:id="app.4">
+                            <lem wit="#KK #I #III" xml:id="lem.4">kivánt</lem>
+                            <rdg wit="#II" xml:id="rdg.4">kívánt</rdg>
+                        </app> a holt, halni <app xml:id="app.5">
+                            <lem wit="#KK #III" xml:id="lem.5">kivánt</lem>
+                            <rdg wit="#I #II" xml:id="rdg.5">kívánt</rdg>
+                        </app> aki élt…</l>
+                    <l xml:id="l.9">Szürke hajók az ég oceánján nesztelen úsztak:</l>
+                    <l rend="level_1" xml:id="l.10">sárga pamlagokat szórt e hajókra a nap;</l>
+                    <l xml:id="l.11">sárga pamlagokon szép meztelen angyalok ültek,</l>
+                    <l rend="level_1" xml:id="l.12">meztelen angyalokat néztem az ó temetőn.</l>
+                    <l xml:id="l.13">Már az esteli harmat a síri <app xml:id="app.6">
+                            <lem wit="#KK #II #III" xml:id="lem.6">virágokon</lem>
+                            <rdg wit="#I" xml:id="rdg.6">vírágokon<note type="critic"
+                                    xml:id="note.2">sh</note></rdg>
+                        </app> ingott</l>
+                    <l rend="level_1" xml:id="l.14">(könnyes kis gyermek, friss <app xml:id="app.7">
+                            <lem wit="#KK #II #III" xml:id="lem.7">temetői</lem>
+                            <rdg wit="#I" xml:id="rdg.7">temető<note type="critic" xml:id="note.3"
+                                    >sh</note></rdg>
+                        </app>
+                        <app xml:id="app.8">
+                            <lem wit="#KK #I #III" xml:id="lem.8">virág!)</lem>
+                            <rdg wit="#II" xml:id="rdg.8">virág!)…</rdg>
+                        </app></l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

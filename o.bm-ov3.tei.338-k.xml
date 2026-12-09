@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+        <teiHeader>
+                <fileDesc>
+                        <titleStmt>
+                                <title type="num">338.</title>
+                                <title key="body" n="3382" type="main">Egy kuruc a XX.
+                                        században</title>
+                                <author>
+                                        <persName>
+                                                <surname>Babits</surname>
+                                                <forename>Mihály</forename><idno type="ITIdata"
+                                                  >Q156</idno>
+                                        </persName>
+                                </author>
+                        </titleStmt>
+                        <editionStmt>
+                                <edition><objectName xml:lang="hu">Digitális kritikai
+                                                kiadás</objectName><objectName xml:lang="en">Digital
+                                                critical edition</objectName></edition>
+                                <respStmt>
+                                        <resp xml:lang="hu">Főszerkesztő: </resp>
+                                        <resp xml:lang="en">Editor-in-chief: </resp>
+                                        <persName>
+                                                <surname>Palkó</surname>
+                                                <forename>Gábor</forename>
+                                                <idno type="ITIdata">Q245084</idno><idno
+                                                  type="ORCID">0000-0002-4394-8577</idno>
+                                        </persName>
+                                </respStmt>
+                                <respStmt>
+                                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                                        <resp xml:lang="en">Editor: </resp>
+                                        <persName>
+                                                <surname>Major</surname>
+                                                <forename>Ágnes</forename><idno type="ITIdata"
+                                                  >Q470033</idno>
+                                                <idno type="ORCID">0000-0003-0586-0969</idno>
+                                        </persName>
+                                </respStmt>
+                                <respStmt>
+                                        <resp xml:lang="hu">TEI-specifikáció: </resp>
+                                        <resp xml:lang="en">TEI-specification: </resp>
+                                        <persName>
+                                                <surname>Fellegi</surname>
+                                                <forename>Zsófia</forename><idno type="ITIdata"
+                                                  >Q349971</idno><idno type="ORCID"
+                                                  >0000-0001-9199-1759</idno></persName>
+                                </respStmt>
+                        </editionStmt>
+                        <publicationStmt>
+                                <publisher><orgName>DigiPhil <ref type="url"
+                                                  >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                                                  Kutatóintézet<idno type="ITIdata">Q2256</idno><ref
+                                                  type="url"
+                                        >https://iti.abtk.hu</ref></orgName></publisher>
+                                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                                <date when="2026">2026</date>
+                                <availability>
+                                        <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs
+                                                4.0 International<ref type="url"
+                                                  >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                                </availability>
+                                <idno type="PID">o.bm-ov3.tei.338-k</idno>
+                                <ref
+                                        target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.338-k.xml"
+                                        type="url">A vers TEI XML átirata a DigiPhil GitHub
+                                        repozitóriumában</ref>
+                        </publicationStmt>
+                        <notesStmt>
+                                <note type="critIntro" xml:id="crit.1">
+                                        <p xml:id="crit.1.p.1"><title>Kézirat,
+                                                megjelenés</title></p>
+                                        <p xml:id="crit.1.p.2">Kézirat: <hi rend="bold">k</hi>
+                                                <bibl>OSZK Fond III/2356.</bibl>
+                                                <hi rend="italic">(<title>Angyalos
+                                                  könyv</title>)</hi> 140. f. rektó, tintaírású
+                                                fogalmazvány aláírás nélkül, az 5. sor alatt
+                                                értelmezhetetlen ceruzajelzéssel. A fólió jobb alsó
+                                                sarkán <persName>Török Sophie</persName> utólagos,
+                                                tintával írt rájegyzése az első megjelenés helyéről:
+                                                „Nyugat / 911. I. / 1059.”</p>
+                                        <p xml:id="crit.1.p.3">Első megjelenés: <bibl><hi
+                                                  rend="italic">Nyugat</hi> 4, 11. sz. (1911. jún.
+                                                  1.): 1059.</bibl> (A <hi rend="italic"
+                                                  ><title>Babona, varázs</title>,</hi> az <hi
+                                                  rend="italic"><title>Aranyfürdő, aranyeső,
+                                                  Danaé</title>,</hi> a <hi rend="italic"
+                                                  ><title>Vágyak és soha</title>,</hi> a <hi
+                                                  rend="italic"><title>Hiszekegy</title>,</hi> a <hi
+                                                  rend="italic"><title>Dal, régimódi</title></hi> és
+                                                az <hi rend="italic"><title>Egy régi szerelmes
+                                                  Velencében</title></hi> című versekkel együtt
+                                                hetedikként közli.) – Kötetben először posztumusz:
+                                                  <bibl><hi rend="smallcaps">Babits</hi> 1945,
+                                                  540.</bibl></p>
+                                        <p xml:id="crit.1.p.4"><title>Szövegkritika,
+                                                  szövegváltozatok</title></p>
+                                        <p xml:id="crit.1.p.5">A kéziraton főként kisebb szó- és
+                                                betűjavítások figyelhetők meg, az 5. sorban Babits
+                                                az „a ki” esetében a szóköz megszüntetésével
+                                                összeköti az <hi rend="italic">a</hi> és <hi
+                                                  rend="italic">k</hi> betűket, a 6. sorban a
+                                                „huncut” <hi rend="italic">t</hi> betűjét javítja, a
+                                                13. sorban a „madár” szó utolsó három betűjét törli,
+                                                a 20. sorban pedig az „istenért” nagy kezdőbetűt kap
+                                                („Istenért”).</p>
+                                        <p xml:id="crit.1.p.6">Alapszövegünk a Nyugat, amely azonban
+                                                a fogalmazvány magánhangzóit megrövidíti, ezzel
+                                                pedig a szöveget banalizálja. Az ejtési-ritmikai
+                                                sajátosságokat hordozó hosszú magánhangzókat emiatt
+                                                a kézirat szerint visszaállítottuk. A kézirat magán
+                                                viseli a Babits-kéziratok fogalmazvány-jellegének
+                                                legfőbb ismérvét: a költő számára a minél gyorsabb
+                                                rögzítés volt a fontos, a központozással nem
+                                                törődött, így nem tekinthető végleges szövegnek.
+                                                Ezért a központozást – figyelembe véve a
+                                                Nyugat-közlés ugyancsak következetlen központozását
+                                                és a korai Babits-versek írássajátosságait, valamint
+                                                a párhuzamos szerkezeteket – kiegészítettük. A
+                                                verset Babits sem érezhette érett műnek, emiatt nem
+                                                vette fel kötetbe.</p>
+                                        <p xml:id="crit.1.p.7">Javításaink:</p>
+                                        <p xml:id="crit.1.p.8">2. A kézirat alapján javítottunk.</p>
+                                        <p xml:id="crit.1.p.9">5. A sor végére kitettük a
+                                                vesszőt.</p>
+                                        <p xml:id="crit.1.p.10">10. Visszaállítottuk a kézirat <hi
+                                                  rend="italic">ú</hi>-ját.</p>
+                                        <p xml:id="crit.1.p.11">12. A sor végére kitettük a
+                                                sajtóhiba miatt hiányzó pontot.</p>
+                                        <p xml:id="crit.1.p.12">14. Visszaállítottuk a kézirat <hi
+                                                  rend="italic">í</hi>-jét.</p>
+                                        <p xml:id="crit.1.p.13">18. A sor végére kitettük a hiányzó
+                                                vesszőt.</p>
+                                        <p xml:id="crit.1.p.14">21. A sor végére kitettük a hiányzó
+                                                vesszőt.</p>
+                                        <p xml:id="crit.1.p.15"
+                                                ><title>Keletkezéstörténet</title></p>
+                                        <p xml:id="crit.1.p.16">Az <hi rend="italic"><title>Egy
+                                                  kuruc a XX. században</title></hi> datálása a
+                                                kézirat helye, illetve az első közlés adatai alapján
+                                                végezhető el. A kézirat az <title><hi rend="italic"
+                                                  >Angyalos könyv</hi></title> harmadik füzetében
+                                                  (<bibl>OSZK Fond III/2356. 71–274. f.</bibl>)
+                                                maradt fenn. Az <title><hi rend="italic">Angyalos
+                                                  könyv</hi></title> Babits fiatalkori verseit és
+                                                egyéb műfajú írásait tartalmazó könyvalakú
+                                                gyűjteménye, mely a borítón látható, <persName>Török
+                                                  Sophie</persName> által 1935-ben rajzolt,
+                                                mandolint pengető angyalról kapja a nevét. Bár az
+                                                elnevezés és a díszes borító egységes kötet
+                                                benyomását kelti, a gyűjtemény valójában három,
+                                                eltérő időben keletkezett füzetet foglal magában. Az
+                                                  <title><hi rend="italic">Egy kuruc a XX.
+                                                  században</hi></title> a harmadik füzetben
+                                                szerepel, mely – miként <persName>Kelevéz
+                                                  Ágnes</persName> kutatásai rámutatnak – az első
+                                                kettőtől eltérően nem utólag megszerkesztett,
+                                                letisztázott versgyűjtemény, hanem voltaképpen egy
+                                                kronologikusan vezetett munkafüzet, s Babits ezt a
+                                                több ívből álló, könyvnyi terjedelmű füzetet 1909
+                                                őszén, első verseskötetének értetlen kritikai
+                                                fogadtatása után nyitja meg, és ettől kezdve ide
+                                                jegyzi le verseinek döntő részét. A harmadik füzet
+                                                szerkezete első pillantásra megtévesztő lehet, mivel
+                                                az elején gondosan tisztázott, tematikailag
+                                                összefüggő versek olvashatóak, s a melléjük utólag
+                                                bejegyzett, több esetben pontatlan, <persName>Török
+                                                  Sophie</persName> által rögzített keletkezési
+                                                dátumok pedig hosszú ideig elfedték a kézirat
+                                                tényleges kronológiai rendjét, a füzet egészének
+                                                filológiai vizsgálata, az életrajzi és megjelenési
+                                                adatokkal való összevetés azonban egyértelművé
+                                                tette, hogy a harmadik füzet alapvetően naplószerűen
+                                                vezetett munkafüzet, melyben a versek túlnyomó
+                                                többsége a keletkezés sorrendjében követi egymást, s
+                                                e kronológiai rend alapján nagy jelentősége van az
+                                                egyes versek fólióbeli elhelyezkedésének. A füzetben
+                                                a korábbi, 1909 előtti keletkezésű költemények
+                                                beragasztott kéziratai után újra a megalkotással egy
+                                                időben lejegyzett versek következnek, melyek a
+                                                lineáris időrendbe illeszkednek. (<bibl><hi
+                                                  rend="smallcaps">Kelevéz</hi> 1998</bibl>;
+                                                  <bibl><hi rend="smallcaps">Babits</hi> 2022,
+                                                  42.</bibl>) Az <title><hi rend="italic"
+                                                  >Ékszerláda</hi></title> az utolsó vers, mely még
+                                                1911 előtt keletkezik és ebben a füzetben szerepel,
+                                                az <title><hi rend="italic">Egy kuruc a XX.
+                                                  században</hi></title> pedig közvetlenül ezt
+                                                követi, ezért a kézirat elhelyezkedése alapján
+                                                keletkezése 1911-re tehető. (Az <title><hi
+                                                  rend="italic">Ékszerláda</hi></title>
+                                                keletkezéstörténeti jegyzetét lásd <bibl><hi
+                                                  rend="smallcaps">Babits</hi> 2022,
+                                                925–926.</bibl>)</p>
+                                        <p xml:id="crit.1.p.17">A keletkezés időhatárait a vers első
+                                                közlésének dátuma is pontosítja. Mivel a költemény a
+                                                  <title><hi rend="italic">Nyugat</hi></title> 1911.
+                                                június 1-jei számában jelenik meg, keletkezése
+                                                legkésőbb e dátum előttre tehető. A kézirat
+                                                füzetbeli helye, illetve az <title><hi rend="italic"
+                                                  >Angyalos könyv</hi></title> harmadik füzetének
+                                                kronologikus vezetése alapján, valamint az első
+                                                megjelenés időpontját figyelembe véve tehát a vers
+                                                keletkezése 1911. január 1. és 1911. június 1. közé
+                                                esik.</p>
+                                        <p xml:id="crit.1.p.18">Az <hi rend="italic"><title>Egy
+                                                  kuruc a XX. században</title></hi> népies,
+                                                ütemhangsúlyos verselésű, szabályos négysoros
+                                                strófákból építkezik, ez pedig megidézi a dalformát
+                                                és egyben a népköltészeti hagyományt. A versszakok
+                                                rímelése <hi rend="italic">a a b a</hi> szerkezetű,
+                                                az első, a második és a negyedik sorok rímelnek, a
+                                                harmadik sorok pedig rímtelenül vagy eltérő rímmel
+                                                állnak, tehát a népies dalforma laza kezelése
+                                                figyelhető meg a versben. A maszkos jellegű
+                                                megszólalás során a versbeszélő egy kuruc szerepét
+                                                ölti magára, és ezzel a <persName>Thaly
+                                                  Kálmán</persName>-féle kurucos, historizáló hangon
+                                                szólal meg. A költemény inkább kísérleti, stilizáló
+                                                szerepvers, mely nem tartozik az életmű jelentős
+                                                alkotásai közé, amit az is jelez, hogy Babits a
+                                                  <title><hi rend="italic"
+                                                >Nyugat</hi></title>-közlést követően nem veszi fel
+                                                köteteibe.</p>
+                                </note>
+                        </notesStmt>
+                        <sourceDesc>
+                                <listWit>
+                                        <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                                        <witness rend="ink" style="draft" xml:id="I">k OSZK Fond
+                                                III/2356. 140. f.</witness>
+                                </listWit>
+                                <msDesc>
+                                        <msIdentifier>
+                                                <repository>ITIdata</repository>
+                                        </msIdentifier>
+                                </msDesc>
+                                <bibl>
+                                        <title level="m">Babits Mihály összes versei
+                                                1911–1915</title>
+                                        <idno type="ISBN">978-963-672-046-9</idno>
+                                        <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                                        <publisher>
+                                                <orgName>reciti</orgName>
+                                                <ref type="url">https://www.reciti.hu/</ref>
+                                        </publisher>
+                                        <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                                                <resp xml:lang="en">Editor: </resp>
+                                                <persName>
+                                                  <surname>Major</surname>
+                                                  <forename>Ágnes</forename><idno type="ITIdata"
+                                                  >Q470033</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Szerkesztő: </resp>
+                                                <resp xml:lang="en">Editor: </resp>
+                                                <persName>
+                                                  <surname>Szénási</surname>
+                                                  <forename>Zoltán</forename>
+                                                  <idno type="ITIdata">Q330772</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Lektor: </resp>
+                                                <resp xml:lang="en">Lector: </resp>
+                                                <persName>
+                                                  <surname>Buda</surname>
+                                                  <forename>Attila</forename><idno type="ITIdata"
+                                                  >Q241995</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Tördelés: </resp>
+                                                <resp xml:lang="en">Typesetting: </resp>
+                                                <persName>
+                                                  <surname>Hegedüs</surname>
+                                                  <forename>Béla</forename>
+                                                  <idno type="ITIdata">Q469952</idno>
+                                                </persName>
+                                                <persName>
+                                                  <surname>Hernády</surname>
+                                                  <forename>Judit</forename>
+                                                  <idno type="ITIdata">Q349962</idno>
+                                                </persName>
+                                                <persName>
+                                                  <surname>Szilágyi N.</surname>
+                                                  <forename>Zsuzsa</forename>
+                                                  <idno type="ITIdata">Q293250</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <date when="2026">2026</date>
+                                        <ref target="https://github.com/digiphil-hu/bm-ov3"
+                                                type="url">A digitális kritikai kiadás TEI XML
+                                                átirata a GitHub repozitóriumban</ref>
+                                        <idno type="DOI"
+                                                >https://doi.org/10.5281/zenodo.25019202</idno>
+                                </bibl>
+                        </sourceDesc>
+                </fileDesc>
+                <encodingDesc>
+                        <variantEncoding location="internal" method="parallel-segmentation"/>
+                </encodingDesc>
+                <profileDesc>
+                        <langUsage>
+                                <language ident="hu"/>
+                        </langUsage>
+                        <textClass>
+                                <keywords corresp="poem" scheme="GETTY_AAT">
+                                        <term>Vers<idno type="GETTY_AAT"
+                                                >GETTY_AAT:300026451</idno></term>
+                                </keywords>
+                        </textClass>
+                        <creation>
+                                <date from="1911-01-01" to="1911-06-01">1911. január 1. és 1911.
+                                        június 1. között</date>
+                                <placeName> Fogaras</placeName>
+                        </creation>
+                </profileDesc>
+        </teiHeader>
+        <text>
+                <body>
+                        <div xml:id="d.1">
+                                <head type="title"><app xml:id="app.1">
+                                                <lem wit="#KK" xml:id="lem.1">Egy kuruc a XX.
+                                                  században</lem>
+                                                <rdg wit="#I" xml:id="rdg.1"><hi
+                                                  rend="doubleunderline">Egy kuruc a XX.
+                                                  században.</hi></rdg>
+                                        </app></head>
+                                <lg xml:id="lg.1">
+                                        <l xml:id="l.1">Mint egy víg rigó</l>
+                                        <l xml:id="l.2">vígan ríkitó</l>
+                                        <l xml:id="l.3">kiáltottam egyszer:</l>
+                                        <l xml:id="l.4">Huncut a biró!</l>
+                                </lg>
+                                <lg xml:id="lg.2">
+                                        <l xml:id="l.5">Huncut <app xml:id="app.2">
+                                                  <lem wit="#KK" xml:id="lem.2">aki</lem>
+                                                  <rdg wit="#I" xml:id="rdg.2">a<metamark
+                                                  function="transposition"/>ki</rdg>
+                                                </app>
+                                                <app xml:id="app.3">
+                                                  <lem wit="#KK" xml:id="lem.3">kap,</lem>
+                                                  <rdg wit="#I" xml:id="rdg.3">kap</rdg>
+                                                </app></l>
+                                        <l xml:id="l.6"><app xml:id="app.4">
+                                                  <lem wit="#KK" xml:id="lem.4">huncut</lem>
+                                                  <rdg wit="#I" xml:id="rdg.4">huncu<del><gap
+                                                  unit="unknown"/></del><add type="corr"
+                                                  >t</add></rdg>
+                                                </app> aki <app xml:id="app.5">
+                                                  <lem wit="#KK" xml:id="lem.5">pap,</lem>
+                                                  <rdg wit="#I" xml:id="rdg.5">pap</rdg>
+                                                </app></l>
+                                        <l xml:id="l.7">huncut aki úr és</l>
+                                        <l xml:id="l.8">huncut aki <app xml:id="app.6">
+                                                  <lem wit="#KK" xml:id="lem.6">rab.</lem>
+                                                  <rdg wit="#I" xml:id="rdg.6">rab</rdg>
+                                                </app></l>
+                                </lg>
+                                <lg xml:id="lg.3">
+                                        <l xml:id="l.9">Huncut aki <app xml:id="app.7">
+                                                  <lem wit="#KK" xml:id="lem.7">buj,</lem>
+                                                  <rdg wit="#I" xml:id="rdg.7">buj</rdg>
+                                                </app></l>
+                                        <l xml:id="l.10">huncut aki nyúl,</l>
+                                        <l xml:id="l.11">huncut aki gyáva</l>
+                                        <l xml:id="l.12">s fél az uraktul.</l>
+                                </lg>
+                                <lg xml:id="lg.4">
+                                        <l xml:id="l.13">Nem vagyok <app xml:id="app.8">
+                                                  <lem wit="#KK" xml:id="lem.8">ma már</lem>
+                                                  <rdg wit="#I" xml:id="rdg.8">ma<del>dár</del>
+                                                  már</rdg>
+                                                </app></l>
+                                        <l xml:id="l.14">ríkkantós <app xml:id="app.9">
+                                                  <lem wit="#KK" xml:id="lem.9">madár,</lem>
+                                                  <rdg wit="#I" xml:id="rdg.9">madár</rdg>
+                                                </app></l>
+                                        <l xml:id="l.15">hanem mint a holló</l>
+                                        <l xml:id="l.16">azt <app xml:id="app.10">
+                                                  <lem wit="#KK" xml:id="lem.10">mondom,</lem>
+                                                  <rdg wit="#I" xml:id="rdg.10">mondom</rdg>
+                                                </app> hogy: Kár!</l>
+                                </lg>
+                                <lg xml:id="lg.5">
+                                        <l xml:id="l.17">Kár az <app xml:id="app.11">
+                                                  <lem wit="#KK" xml:id="lem.11">urakért,</lem>
+                                                  <rdg wit="#I" xml:id="rdg.11">urakért</rdg>
+                                                </app></l>
+                                        <l xml:id="l.18">kár a <app xml:id="app.12">
+                                                  <lem wit="#KK" xml:id="lem.12">papokért,</lem>
+                                                  <rdg wit="#I" xml:id="rdg.12">papokért</rdg>
+                                                </app></l>
+                                        <l xml:id="l.19">legnagyobb kár volt a</l>
+                                        <l xml:id="l.20">régi <app xml:id="app.13">
+                                                  <lem wit="#KK" xml:id="lem.13">Istenért.</lem>
+                                                  <rdg wit="#I" xml:id="rdg.13"><del>i</del><add
+                                                  type="corr">I</add>stenért</rdg>
+                                                </app></l>
+                                </lg>
+                                <lg xml:id="lg.6">
+                                        <l xml:id="l.21">Kár a <app xml:id="app.14">
+                                                  <lem wit="#KK" xml:id="lem.14">gazdagért,</lem>
+                                                  <rdg wit="#I" xml:id="rdg.14">gazdagért</rdg>
+                                                </app></l>
+                                        <l xml:id="l.22">kár a <app xml:id="app.15">
+                                                  <lem wit="#KK" xml:id="lem.15">szegényért,</lem>
+                                                  <rdg wit="#I" xml:id="rdg.15">szegényért</rdg>
+                                                </app></l>
+                                        <l xml:id="l.23">legnagyobb kár értem</l>
+                                        <l xml:id="l.24">szegény legényért.</l>
+                                </lg>
+                        </div>
+                </body>
+        </text>
+</TEI>

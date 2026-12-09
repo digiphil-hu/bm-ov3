@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">419.</title>
+                <title key="body" n="4192" type="main">[Ki hallana gyönge verseket…]</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.419-k</idno>
+                <ref target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.419-k.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat, megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Kézirat: <hi rend="bold">k</hi>
+                        <bibl>MTA Ms 4699/30.</bibl> 1 f., rektó, ceruzaírású fogalmazványtöredék
+                        aláírás nélkül, a <title><hi rend="italic">[Most tűz-aknává izzad az enyhe
+                                víz…]</hi></title> kezdetű verstöredék variánsa.</p>
+                    <p xml:id="crit.1.p.3">Első megjelenés posztumusz: <bibl><hi rend="italic">Új
+                                Írás</hi> 13, 12. sz. (1973): 18.</bibl> (<persName>Gál
+                            István</persName> közlése, olvasati hibákkal.)</p>
+                    <p xml:id="crit.1.p.4"><title>Szövegkritika</title></p>
+                    <p xml:id="crit.1.p.5">A kézirat szövegét betűhíven közöljük. A kéziraton Babits
+                        elsősorban kisebb betűjavításokat és utólagos beszúrásokat végez.</p>
+                    <p xml:id="crit.1.p.6"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.7">Lásd a <hi rend="italic"><title>[Most tűz-aknává izzad az
+                                enyhe víz…]</title></hi> kezdetű vers keletkezéstörténeti
+                        jegyzetét.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness rend="lead-pencil" style="draft" xml:id="I">k MTA Ms 4699/30.</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1914-07-28" to="1914-08-31">1914. július 28. után; 1914.
+                    augusztus</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <pb/>
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK" xml:id="lem.1">[Ki hallana gyönge verseket…]</lem>
+                        <rdg wit="#I" xml:id="rdg.1"/>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l rend="level_1" xml:id="l.1">Ki <app xml:id="app.2">
+                            <lem wit="#KK" xml:id="lem.2">hallana</lem>
+                            <rdg wit="#I" xml:id="rdg.2"><del><gap unit="unknown"/></del><add
+                                    type="corr">h</add>allana</rdg>
+                        </app> gyönge verseket</l>
+                    <l xml:id="l.2">mikor az Idő kerekei zakatolják</l>
+                    <l xml:id="l.3">nagy époszukat?</l>
+                    <l rend="level_1" xml:id="l.4">De felszedték a jövő síneit</l>
+                    <l xml:id="l.5">s a nagy szekér bizonytalan utján</l>
+                    <l xml:id="l.6">ütemtelen őrjöng</l>
+                    <l rend="level_1" xml:id="l.7">Felszedték a jövő síneit: ezer</l>
+                    <l xml:id="l.8">meg ezer ut nyíl az egy helyett, ezer</l>
+                    <l xml:id="l.9">meg ezer veszély</l>
+                    <l rend="level_1" xml:id="l.10">Ezer meg ezer vörös meg sárga pla-</l>
+                    <l xml:id="l.11">kát <app xml:id="app.3">
+                            <lem wit="#KK" xml:id="lem.3">nyíl</lem>
+                            <rdg wit="#I" xml:id="rdg.3"><add place="above" type="insert"
+                                >nyíl</add></rdg>
+                        </app> a házakon, vörös meg sárga</l>
+                    <l xml:id="l.12">ablakok,</l>
+                    <l rend="level_1" xml:id="l.13">Tömeg előttük, ezer meg ezer</l>
+                    <l xml:id="l.14">ember <app xml:id="app.4">
+                            <lem wit="#KK" xml:id="lem.4">a</lem>
+                            <rdg wit="#I" xml:id="rdg.4"><del>,</del>
+                                <add type="insert">a</add></rdg>
+                        </app> vörös meg sárga ablakokon</l>
+                    <l xml:id="l.15">át néz az idegen halál felé –</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

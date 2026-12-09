@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">367.</title>
+                <title key="body" n="3672" type="main">[A naptár az év himnusza…]</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.367-k</idno>
+                <ref target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.367-k.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat, nyomtatvány, megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Kézirat: <hi rend="bold">k</hi>
+                        <bibl>OSZK Fond 253/918/2.</bibl> 1 f. (11 fóliós papír 2. fóliójának
+                        rektóján), tintaírású fogalmazvány (a <title><hi rend="italic">Szilveszteri
+                                novella</hi></title> című novella – mely <title><hi rend="italic"
+                                >Líra, kalendárium, mese, vers, kabala</hi></title> címmel jelent
+                        meg – első betétverse). Aláírás a 11. fólió alján: Babits Mihály.</p>
+                    <p xml:id="crit.1.p.3">Nyomtatvány: <hi rend="bold">ny</hi>
+                        <bibl>OSZK Fond 253/918/1.</bibl> 1 f. (7 fóliós papír 1. fóliójának
+                        rektóján), a <hi rend="italic"><title>Nyugat</title></hi>
+                        korrektúralevonata, tintaírású javításokkal. Aláírás a 7. fólió alján
+                        ceruzával: Babits Mihály.</p>
+                    <p xml:id="crit.1.p.4">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 5,
+                            1. sz. (1912. jan. 1.): 1.</bibl> – További megjelenések: <bibl>G1
+                            307</bibl>; <bibl>G2 307</bibl>; <bibl>TVf2 155</bibl>; <bibl>ÖN
+                            125.</bibl></p>
+                    <p xml:id="crit.1.p.5"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.6">A <hi rend="bold">k</hi>-n Babits kétféleképpen formálja
+                        a nagy <hi rend="italic">A</hi> kezdőbetűt: az első sorban, a vers nyitó
+                        szavában a klasszikus nagy <hi rend="italic">A</hi> alakot használja, a 2.
+                        és 4. sorban viszont az írott kis <hi rend="italic">a</hi> betűt alkalmazza,
+                        ám jól láthatóan nagyobb méretben. Ez Babits kézírásában gyakran
+                        megfigyelhető jelenség: a mondatkezdő nagybetűket a kisbetűkhöz hasonlóan
+                        írja, csupán méretük különbözik.</p>
+                    <p xml:id="crit.1.p.7">Alapszövegünk az ÖN. A vers szövege a kézirat elkészülte
+                        után nem módosult, a <hi rend="bold">ny</hi> jellegzetessége az 1., 3. és a
+                        6. sor sajtóhibájának javítása.</p>
+                    <p xml:id="crit.1.p.8"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.9"><title><hi rend="italic">[A naptár az év
+                            himnusza…]</hi></title> kezdetű hatsoros 1911 decemberében keletkezik,
+                        ám nem önálló lírai darabként, hanem prózai szövegbe ágyazott betétversként.
+                        Tintaírású fogalmazványa a <title><hi rend="italic">Szilveszteri
+                                novella</hi></title> nyomdai kéziratában maradt fenn, mely végül
+                                <title><hi rend="italic">Líra, kalendárium, mese, vers,
+                            kabala</hi></title> címen jelenik meg, elsőként a <title><hi
+                                rend="italic">Nyugat</hi></title> 1912. január 1-jei számában. A
+                        vers a novella első betétverse.</p>
+                    <p xml:id="crit.1.p.10">A prózai keretben az elbeszélő az idő múlásának krízisét
+                        fogalmazza meg, ugyanis az óra mechanikus, „szalámit vagdaló” idejével
+                        szemben a naptár kitüntetett, ünnepi idejét részesíti előnyben: „Lassan jár
+                        az órám és vagdalja az időt, egyformán, mint boltos a szalámit, ó, mennyire
+                        jobban szeretem a naptárt, mint az órát. Mért nincsenek piros számok az
+                        órán, itt-ott, közelebb-messzebb? Mért nincsenek ünnepórák és ünneppercek,
+                        amikor naponta egy-egy percre…” (<bibl><hi rend="smallcaps">Babits</hi>
+                            2010, 129–130.</bibl>) A „piros számok”, vagyis az ünnepnapok tehát a
+                        homogén időt tagoló, jelentéssel telített pontokká válnak, és ennek a
+                        gondolatmenetnek a lírai kivonata a betétvers, mely „az év himnuszá”-nak
+                        nevezi a naptárt, és az ünnepek ritmusát állítja szembe a „rest idő” és a
+                        „fekete esztendő” monotóniájával. A vers tehát a novellában olvasottakkal,
+                        azaz az egyéni szomorúsággal és az idő múlásával függ össze, melyre a
+                        közösségi-liturgikus időrend (az ünnepek ciklikus visszatérése) kínál
+                        ellenpontot. Babits ezután nagyobb lélegzetű versben is kibontja ugyanezt a
+                        gondolatkört a novella következő betétversében, az <title><hi rend="italic"
+                                >[Új esztendő beköszön…]</hi></title> kezdetűben.</p>
+                    <p xml:id="crit.1.p.11"><title><hi rend="italic">[A naptár az év
+                            himnusza…]</hi></title> megírása egyértelműen az év végéhez, egyben az
+                        önszámvetés és időértelmezés kontextusához kapcsolódik, az első nyomtatott
+                        megjelenés időpontja alapján 1912 januárja előtt keletkezik. Egyetlen
+                        fennmaradt levél utal a szóban forgó, <title><hi rend="italic">Líra,
+                                kalendárium, mese, vers, kabala</hi></title> címen közölt novellára:
+                        Babits 1911. december 26-án írja <persName>Osvát Ernő</persName>nek
+                            <placeName>Szekszárd</placeName>ról, hogy „[u]tkozben – vonat zörgés
+                        mellett, sötétben – csináltam a mellékelt <title>Kabalá</title>t. Talán jó
+                        lesz a <title>Szilveszteri novella</title> végére.” (<bibl><hi
+                                rend="smallcaps">Babits</hi> 2003b, 70.</bibl>) Az ezt megelőző, a
+                        levelezés szerint december 24-re, vasárnapra, ám <persName>Róna
+                            Judit</persName> által december 25-re, hétfőre datált expressz levél
+                        alapján Babits azt ígéri <persName>Osvát</persName>nak, 26-án keresni fogja
+                        a Korona kávéházban. A találkozó meghiúsul, <persName>Osvát</persName>
+                        valószínűleg értesíti Babitsot erről, ezért a költő újévig
+                            <placeName>Szekszárd</placeName>on marad. (<bibl><hi rend="smallcaps"
+                                >Róna</hi> 2013, 419.</bibl>) Ebben a levélben említi meg Babits,
+                        hogy „[a] korrekturát az egyik választott <persName>Dante</persName>-résszel
+                        küldöm” (<bibl><hi rend="smallcaps">Babits</hi> 2003b, 69.</bibl>), itt
+                        feltehetőleg az ekkor még <title><hi rend="italic">Szilveszteri
+                            novella</hi></title> című írásra céloz, melynek <title><hi rend="italic"
+                                >[A naptár az év himnusza…]</hi></title> is része. A december 25-i
+                        levél szerint tehát a novella ekkor már elkészült, és ahogy a december 26-án
+                        kelt levélből kiderül, Babits csupán a <title><hi rend="italic"
+                            >Kabala</hi></title> című verset illeszti utólag a kompozíció végére.
+                        Mivel <title><hi rend="italic">[A naptár az év himnusza…]</hi></title> a
+                        novella szerves része, keletkezése szükségképpen megelőzi 1911. december
+                        25-ét, a korábbi levél kelte ezáltal kijelöli a vers <hi rend="italic"
+                            >terminus ante quem</hi>jét. Mindezek alapján a vers keletkezése 1911
+                        decemberére, pontosabban december 25-e előttre, nagy valószínűséggel a hónap
+                        középső szakaszára tehető.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness rend="ink" style="draft" xml:id="I">k OSZK Fond 253/918/2.</witness>
+                    <witness rend="print" style="fair-copy" xml:id="II">ny OSZK Fond
+                        253/918/1.</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                    <physDesc>
+                        <handDesc>
+                            <handNote medium="ink" xml:id="t">Tintával írt változtatás.</handNote>
+                        </handDesc>
+                    </physDesc>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1911-12-01" to="1911-12-24">1911. december; 1911. december 25.
+                    előtt</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <pb/>
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK" xml:id="lem.1">[A naptár az év himnusza…]</lem>
+                        <rdg wit="#I #II" xml:id="rdg.1"/>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">A naptár az év <app xml:id="app.2">
+                            <lem wit="#KK #I" xml:id="lem.2">himnusza.</lem>
+                            <rdg wit="#II" xml:id="rdg.2">himnusz<del><gap unit="unknown"
+                                    /></del><add hand="handNote#t" type="corr">a.</add></rdg>
+                        </app></l>
+                    <l xml:id="l.2">Az ünnepeknek ritmusa</l>
+                    <l xml:id="l.3">dobog a rest <app xml:id="app.3">
+                            <lem wit="#KK #I" xml:id="lem.3">időben.</lem>
+                            <rdg wit="#II" xml:id="rdg.3">id<del>o̗</del>
+                                <add hand="handNote#t" type="corr">ő</add>ben.</rdg>
+                        </app></l>
+                    <l xml:id="l.4">A naptár az év himnusza:</l>
+                    <l xml:id="l.5">vörös napoknak ritmusa</l>
+                    <l xml:id="l.6">fekete <app xml:id="app.4">
+                            <lem wit="#KK #I" xml:id="lem.4">esztendőben.</lem>
+                            <rdg wit="#II" xml:id="rdg.4">esztend<del>o̗</del>
+                                <add hand="handNote#t" type="corr">ő</add>ben.</rdg>
+                        </app></l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">340.</title>
+                <title key="body" n="3402" type="main">Vágyak és Soha</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.340-k</idno>
+                <ref target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.340-k.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat, megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Kézirat: <hi rend="bold">k</hi>
+                        <bibl>OSZK Fond III/ 2356.</bibl>
+                        <hi rend="italic">(<title>Angyalos könyv</title>)</hi> 141. f. rektó,
+                        tintaírású fogalmazvány aláírás nélkül, a cím („Vágyak és soha[!]”) és az
+                        első közlés adatai („Nyugat 911. I. 1056. Irta 911. tavasz.”)
+                            <persName>Török Sophie</persName> ceruzaírásával.</p>
+                    <p xml:id="crit.1.p.3">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 4,
+                            11. sz. (1911. jún. 1.): 1056–1057.</bibl> (A <hi rend="italic"
+                                ><title>Babona, varázs</title>,</hi> az <hi rend="italic"
+                                ><title>Aranyfürdő, aranyeső, Danaé</title>,</hi> a <hi
+                            rend="italic"><title>Hiszekegy</title>,</hi> a <hi rend="italic"
+                                ><title>Dal, régimódi</title>,</hi> az <hi rend="italic"><title>Egy
+                                régi szerelmes Velencében</title></hi> és az <title><hi
+                                rend="italic">Egy kuruc a XX. században</hi></title> című versekkel
+                        együtt, harmadikként közli.) – További megjelenések: <bibl>R1 28</bibl>;
+                            <bibl>R2 30</bibl>; <bibl><hi rend="italic">Salon</hi> 2, 12. sz. (1927.
+                            nov. 15.): 5</bibl>; <bibl><hi rend="italic">Pásztortűz</hi> 20, 1. sz.
+                            (1934. jan. 15.): 16</bibl>; <bibl>V 181</bibl>; <bibl>ÖV
+                        161.</bibl></p>
+                    <p xml:id="crit.1.p.4"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.5">A <hi rend="bold">k</hi> két helyen betűjavítást
+                        tartalmaz, illetve helyesírási ingadozásokat jelez, központozása
+                        következetlen. A 3. sorban az <hi rend="italic">amílyen</hi> szó szerepel,
+                        ez a későbbi nyomtatott változatokban <hi rend="italic">amilyen</hi>re
+                        egyszerűsödik. A 7. sorban Babits kettősponttal zárja a sort <hi
+                            rend="italic">(tiszta:),</hi> mely a kiadásokban vesszős központozással
+                        jelenik meg, a 10. sorban a <hi rend="italic">pincelángok</hi> szó egybeírva
+                        olvasható, mely a nyomtatott megjelenések közül a Ptűzben különírt formában
+                            <hi rend="italic">(pince lángok)</hi> szerepel. A 15. sorban a <hi
+                            rend="italic">vágyam</hi> szóról tollhiba miatt lemarad az ékezet <hi
+                            rend="italic">(vagyam).</hi> A 16. sorban az <hi rend="italic"
+                            >Immár</hi> szó kezdőbetűje javított, Babits <hi rend="italic"
+                        >S</hi>-ből írja át az <hi rend="italic">I</hi> betűt, a 18. sorban a <hi
+                            rend="italic">végtelen</hi> kezdőbetűje szintén javítás nyomát mutatja.
+                        A kéziraton a jobb margón függőleges ceruzaírás: „Ha vágyról szólok, minden
+                        vers”.</p>
+                    <p xml:id="crit.1.p.6">Alapszövegünk az ÖV, mely megegyezik a V-vel. Mivel a <hi
+                            rend="italic"><title>Nyugat</title>,</hi> az R1, R2, a V és az ÖV is
+                        verzállal közli a címeket, csak a tartalomjegyzékekből állapítható meg a <hi
+                            rend="italic">Soha</hi>
+                        <hi rend="italic">S</hi>-e. A <hi rend="italic"><title>Salon</title></hi>
+                        kisbetűvel szedi a szót. Szintén a <hi rend="italic"
+                            ><title>Salon</title></hi> szerkesztői önkényének tűnik, hogy a verset
+                        nem tagolja strófákra. A 3. és a 21. sor <hi rend="italic">talán</hi>-jának
+                            <hi rend="italic">tán</hi> alakja a <title><hi rend="italic"
+                                >Pásztortűz</hi></title> hasábjain elrontja a sor szótagszámát,
+                        ezért sajtóhibának tekintendő. Emendálást csupán az első sor végére kitett
+                        vesszővel végeztünk, a 19. sor alapján. A jelzett helyen minden
+                        szövegforrásban megtalálható a szükséges írásjel, kivéve a kéziratot, ahol
+                        csak a 19. sor első szavát írja le <persName>Babits</persName>, és két
+                        gondolatjellel jelzi az első versszak ismétlődését.</p>
+                    <p xml:id="crit.1.p.7">Javításunk:</p>
+                    <p xml:id="crit.1.p.8">1. A sor végére – a 19. sor alapján – vesszőt
+                        tettünk.</p>
+                    <p xml:id="crit.1.p.9"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.10">A <title><hi rend="italic">Vágyak és Soha</hi></title>
+                        <persName>Szilasi Vilmos</persName> saját <title><hi rend="italic"
+                                >Recitativ</hi></title>-példányának bejegyzése szerint 1911
+                        tavaszán, <placeName>Fogaras</placeName>on keletkezik. (<bibl><hi
+                                rend="smallcaps">Kelevéz</hi> 1994, 756.</bibl>) Babits
+                            <persName>Szabó Lőrinc</persName>nek elmondott szűkszavú vallomása a
+                        vers keletkezési körülményei kapcsán saját önértékelését is megadja:
+                            „<placeName>Fogaras</placeName>. Mindaz, amit el lehetne mondani, benne
+                        van, benne a versben. Én nem szeretem, nem rossz vers pedig.” (<bibl><hi
+                                rend="smallcaps">Gál</hi> 1975, 456.</bibl>)</p>
+                    <p xml:id="crit.1.p.11">A költemény azonos szerkezetű háromsoros strófákból áll,
+                        s a nyitó és a záró strófa egymás megismétléseként keretezi a verset. Az
+                        egyrímes versszakok harmadik sora minden esetben a „soha” szóval zárul. A
+                        vers az örök beteljesületlenség, a vágy, illetve a tisztaság kibékíthetetlen
+                        ellentétét állítja a középpontba, s a címben előlegezett tétel, vagyis a
+                        vágy végessége és a „soha” abszolútuma elvont kijelentésekben bontakozik ki,
+                        melyeken azonban a személyes kitárulkozás feszültsége tör át, főként az élet
+                        beszennyezettségét és a tisztaság elérhetetlenségét tematizáló sorokban.
+                                (<bibl><hi rend="smallcaps">Rába</hi> 1981, 375.</bibl>) A
+                                <title><hi rend="italic">Vágyak és Soha</hi></title> Babits ekkori,
+                        bergsoni indíttatású önszemléleti lírájához kapcsolódik, s miként
+                            <persName>Rába György</persName> rámutat, a „lángban rángó” test és
+                        lélek motívuma rokonságot jelez a <title><hi rend="italic">Babona,
+                                varázs</hi></title> antropomorf természetképeivel, ahol az élővilág
+                        összekapcsolása pszichés mélyrétegekkel telik meg. (<bibl><hi
+                                rend="smallcaps">Rába</hi> 1981, 375.</bibl>) A vers továbbá
+                        párhuzamba állítható Babitsnak a szintén ebben az időszakban, 1911 nyarán
+                        keletkezett <title><hi rend="italic">Örökségem</hi></title> című versével
+                        is, mely szintén a vágyat és a beteljesületlenséget állítja középpontba,
+                        igaz, a későbbi vers már a <persName>Kiss Böske</persName>-szerelem
+                        kudarcának hatására keletkezik. (A kapcsolatról lásd a <title><hi
+                                rend="italic">Bözsikének</hi></title> keletkezéstörténeti
+                        jegyzetét.) <persName>Gál István</persName> szerint a versben
+                            <persName>Oscar Wilde</persName> hatása fedezhető fel. (<bibl><hi
+                                rend="smallcaps">Gál</hi> 2003, 66.</bibl>)</p>
+                    <p xml:id="crit.1.p.12"><persName>Kelevéz Ágnes</persName> hívja fel a figyelmet
+                        rá, hogy Babits ebben a korszakában párhuzamosan éli meg a hit és a kétely,
+                        illetve a pogány és a keresztény hagyomány tapasztalatát. Erről tanúskodik a
+                        szintén ebben az időszakban keletkezett <title><hi rend="italic"
+                                >Hiszekegy</hi></title> című verse is, melyet
+                            <persName>Babits</persName> elsőként a <title><hi rend="italic">Vágyak
+                                és Sohá</hi></title>val együtt közöl a <title><hi rend="italic"
+                                >Nyugat</hi></title> 1911. június 1-jei számában. A <title><hi
+                                rend="italic">Hiszekegy</hi></title> és <title><hi rend="italic"
+                                >Vágyak és Soha</hi></title>
+                        <persName>Kelevéz</persName> szerint valójában egymással vitázó vallomások,
+                        ugyanannak a gondolkodói és poétikai világképnek az eltérő megvalósulásai,
+                        feszültségük pedig láthatóvá teszi az állandó belső harcot, mely Babits
+                        lírájában az önfeltárás vágya, illetve a rejtőzködés ösztönös reflexe között
+                        zajlik. (<bibl><hi rend="smallcaps">Kelevéz</hi> 1998, 200–201</bibl>; ehhez
+                        lásd <bibl><hi rend="smallcaps">Rónay</hi> 1970.</bibl>)</p>
+                    <p xml:id="crit.1.p.13">A keletkezés idejének megállapítását a kézirat helye is
+                        támogatja, ugyanis a <title><hi rend="italic">Vágyak és Soha</hi></title> az
+                                <title><hi rend="italic">Angyalos könyv</hi></title> harmadik,
+                        kronologikusan vezetett munkafüzetében található. (<bibl><hi
+                                rend="smallcaps">Kelevéz</hi> 1998</bibl>; <bibl><hi
+                                rend="smallcaps">Babits</hi> 2022, 44.</bibl>) A kézirat <title><hi
+                                rend="italic">Angyalos könyv</hi></title>-beli helye összhangban áll
+                        Babits <persName>Szilasi</persName>nak elmondott visszaemlékezésével, mely
+                        1911 tavaszára, fogarasi tartózkodásához köti a keletkezést. Az első
+                        megjelenés időpontja a lehetséges záró dátumot is kijelöli, ezért a
+                        keletkezés 1911 tavasza és 1911. június 1. közé tehető.</p>
+                    <p xml:id="crit.1.p.14">A költő a <title><hi rend="italic"
+                            >Recitativ</hi></title> kötet <title><hi rend="italic"
+                            >Fogaras</hi></title> című ciklusába illeszti a verset.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness rend="ink" style="draft" xml:id="I">k OSZK Fond III/2356. 141.
+                        f.</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1911-03" to="1911-05-31">1911. tavasz; 1911. június 1. előtt</date>
+                <placeName> Fogaras</placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK" xml:id="lem.1">Vágyak és Soha</lem>
+                        <rdg wit="#I" xml:id="rdg.1"/>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Gyermek kivánnék lenni, tiszta <app xml:id="app.2">
+                            <lem wit="#KK" xml:id="lem.2">gyermek,</lem>
+                            <rdg wit="#I" xml:id="rdg.2">gyermek</rdg>
+                        </app></l>
+                    <l xml:id="l.2">kit nem zavarnak semmi bús szerelmek</l>
+                    <l xml:id="l.3">s <app xml:id="app.3">
+                            <lem wit="#KK" xml:id="lem.3">amilyen</lem>
+                            <rdg wit="#I" xml:id="rdg.3">amílyen</rdg>
+                        </app> talán nem valék <app xml:id="app.4">
+                            <lem wit="#KK" xml:id="lem.4">soha.</lem>
+                            <rdg wit="#I" xml:id="rdg.4">soha</rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.4">A nő szeme, élettel égve telten</l>
+                    <l xml:id="l.5">rejtett mocsokkal undorítja lelkem:</l>
+                    <l xml:id="l.6">az élet tiszta nem lehet <app xml:id="app.5">
+                            <lem wit="#KK" xml:id="lem.5">soha.</lem>
+                            <rdg wit="#I" xml:id="rdg.5">soha</rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.7">Az élet piszkos, csak a semmi <app xml:id="app.6">
+                            <lem wit="#KK" xml:id="lem.6">tiszta,</lem>
+                            <rdg wit="#I" xml:id="rdg.6">tiszta:</rdg>
+                        </app></l>
+                    <l xml:id="l.8">az élet mélyén ég a vágyak piszka</l>
+                    <l xml:id="l.9">s a semmit nem kivánhatom <app xml:id="app.7">
+                            <lem wit="#KK" xml:id="lem.7">soha.</lem>
+                            <rdg wit="#I" xml:id="rdg.7">soha</rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.4">
+                    <l xml:id="l.10">Ó ezek az emésztő <app xml:id="app.8">
+                            <lem wit="#KK" xml:id="lem.8">pincelángok,</lem>
+                            <rdg wit="#I" xml:id="rdg.8">pincelángok</rdg>
+                        </app></l>
+                    <l xml:id="l.11">hogy mint a mécses, lángban egyre rángok</l>
+                    <l xml:id="l.12">s tán ellobbanni nem tudok soha.</l>
+                </lg>
+                <lg xml:id="lg.5">
+                    <l xml:id="l.13">Hogy vágyamat születve már utálom</l>
+                    <l xml:id="l.14">s utálva <app xml:id="app.9">
+                            <lem wit="#KK" xml:id="lem.9">vágyom; és</lem>
+                            <rdg wit="#I" xml:id="rdg.9">vágyom és</rdg>
+                        </app> ha lesz <app xml:id="app.10">
+                            <lem wit="#KK" xml:id="lem.10">halálom,</lem>
+                            <rdg wit="#I" xml:id="rdg.10">halálom</rdg>
+                        </app></l>
+                    <l xml:id="l.15"><app xml:id="app.11">
+                            <lem wit="#KK" xml:id="lem.11">vágyam</lem>
+                            <rdg wit="#I" xml:id="rdg.11">vagyam</rdg>
+                        </app> halálát nem hiszem soha.</l>
+                </lg>
+                <lg xml:id="lg.6">
+                    <l xml:id="l.16"><app xml:id="app.12">
+                            <lem wit="#KK" xml:id="lem.12">Immár</lem>
+                            <rdg wit="#I" xml:id="rdg.12"><del>S</del><add type="corr"
+                                >I</add>mmár</rdg>
+                        </app> a végtelen vágyára vágyom</l>
+                    <l xml:id="l.17">s bár végtelen sok, véges mind a vágyam</l>
+                    <l xml:id="l.18">s végesből nem lesz végtelen <app xml:id="app.13">
+                            <lem wit="#KK" xml:id="lem.13">végtelen soha.</lem>
+                            <rdg wit="#I" xml:id="rdg.13"><del><gap unit="unknown"/></del><add
+                                    type="corr">v</add>égtelen soha</rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.7">
+                    <l xml:id="l.19"><app xml:id="app.14">
+                            <lem wit="#KK" xml:id="lem.14">Gyermek kivánnék lenni, tiszta
+                                gyermek,</lem>
+                            <rdg wit="#I" xml:id="rdg.14">Gyermek – –</rdg>
+                        </app></l>
+                    <l xml:id="l.20"><app xml:id="app.15">
+                            <lem wit="#KK" xml:id="lem.15">kit nem zavarnak semmi bús
+                                szerelmek</lem>
+                            <rdg wit="#I" xml:id="rdg.15"/>
+                        </app></l>
+                    <l xml:id="l.21"><app xml:id="app.16">
+                            <lem wit="#KK" xml:id="lem.16">s amilyen talán nem valék soha.</lem>
+                            <rdg wit="#I" xml:id="rdg.16"/>
+                        </app></l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,480 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">417.</title>
+                <title key="body" n="4171" type="main">Isten kezében</title>
+                <title type="sub">Keresztény makáma</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.417-ny</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.417-ny.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 7,
+                            14. sz. (1914. júl. 16.): 63–64.</bibl> (Az <title><hi rend="italic"
+                                >Ecetdal</hi></title> [itt még <title><hi rend="italic"
+                                >Ecet-dal</hi></title>] és a <title><hi rend="italic">Haza
+                                telepre</hi></title> című versekkel együtt, harmadikként közli.) –
+                        További megjelenések: <bibl>R1 77–79</bibl>; <bibl>R2 79–81</bibl>; <bibl>V
+                            211–213</bibl>; <bibl>ÖV 192–193.</bibl></p>
+                    <p xml:id="crit.1.p.3"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.4">Alapszövegünk az ÖV. A vers központozása – valószínűleg a
+                        nyomdai és a korrigálási munkák közbeni figyelmetlenségnek köszönhetően –
+                        több helyen is változott, ezért az <hi rend="italic">ultima editio</hi>
+                        elvének megfelelően az ÖV-t választottuk alapszövegül. A problematikus
+                        pontokon az előzményeket, mindenekelőtt a már szinte teljesen kialakult
+                        szöveget őrző V-t vettük alapul az emendáció során. Hasonlóképpen jártunk el
+                        azokban az esetekben is, amikor a V és az ÖV nyomdai betűkészletének
+                        hiányossága az <hi rend="italic">Í</hi> jelölésében mutatkozott meg. Az
+                                <title><hi rend="italic">Isten kezében</hi></title> voltaképpen két,
+                        csillaggal elválasztott részre tagolódó prózavers, a főszöveg közlésekor a
+                        bekezdéseket természetesen megtartottuk, azonban nem követjük az alapszöveg
+                        (vagy más nyomtatott szövegváltozat) sorhosszúságait, mivel ez minden
+                        esetben az adott kiadvány nyomdai tükrének függvényében változott.</p>
+                    <p xml:id="crit.1.p.5">Javításaink:</p>
+                    <p xml:id="crit.1.p.6">17. Az <hi rend="italic">Így</hi>
+                        <hi rend="italic">Í</hi>-jére ékezetet tettünk.</p>
+                    <p xml:id="crit.1.p.7">20. A <hi rend="italic">kezdtelen</hi> után kitettük az
+                        előzményekben ott található vesszőt. Az <hi rend="italic">elhiszem mert</hi>
+                        közé kitettük az előzményekben szereplő vesszőt. Az <hi rend="italic"
+                            >esztelen</hi> után pótoltuk az egyik, lemaradt gondolatjelet.</p>
+                    <p xml:id="crit.1.p.8">22. Az <hi rend="italic">Így</hi>
+                        <hi rend="italic">Í</hi>-jére ékezetet tettünk, és az <hi rend="italic"
+                            >élünk</hi> után kitettük az összes korábbi nyomtatott forrásban
+                        szereplő vesszőt.</p>
+                    <p xml:id="crit.1.p.9">27. A <hi rend="italic">te</hi> utáni három pontból
+                        sajtóhiba miatt csak kettő látható; kitettük a hiányzó írásjelet.</p>
+                    <p xml:id="crit.1.p.10">54. A mondat végi pontot, az előzményeknek megfelelően,
+                        bevittük a zárójelen belülre.</p>
+                    <p xml:id="crit.1.p.11"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.12">Az <title><hi rend="italic">Isten kezében</hi></title>
+                        keletkezését <persName>Szilasi Vilmos</persName> saját <title><hi
+                                rend="italic">Recitativ</hi></title>-példányának bejegyzése 1914
+                        júniusára, <placeName>Budapest</placeName>re teszi („1914. VI. / Bpest”).
+                                (<bibl><hi rend="smallcaps">Kelevéz</hi> 1994, 757.</bibl>) A mű
+                        tematikája a háború kitörése előtti időszak feszültségét is tükrözheti.
+                        Elsőként a <hi rend="italic"><title>Nyugat</title></hi> 1914. július 16-i
+                        számában jelenik meg, kézirata nem ismert.</p>
+                    <p xml:id="crit.1.p.13">A „keresztény makáma” műfaji megjelölése a rímes próza,
+                        a retorikus, hullámzó mondatszerkesztés illetve a a középkort idéző
+                        képalkotás vállalására utal. A makáma eredetileg egy régi arab irodalmi
+                        forma, mely a magyar irodalomban rímes, ritmikusan vagy rapszodikusan
+                        megszerkesztett prózát takar; a 19. században a műfaj felettébb népszerű
+                        volt. (<bibl><hi rend="smallcaps">Csehy</hi>–<hi rend="smallcaps"
+                                >Polgár</hi> 2018, 300.</bibl>)</p>
+                    <p xml:id="crit.1.p.14">Az <title><hi rend="italic">Isten kezében</hi></title>
+                        alapvíziója (az emberiség mint az isteni kéz tenyerén mozgó parány) felidézi
+                            <persName>Dante</persName>
+                        <title><hi rend="italic">Isteni színjáték</hi></title>ának egyik jelenetét,
+                        melyben a gigász Anteus tenyerére emeli a költőt és vezetőjét, a dantei
+                        ihletettség azonban itt monumentális, kozmikus metaforává tágul, s az
+                        alapvetően teológiai gondolat érzéki, groteszk, illetve olykor ironikus
+                        színezetet kap a versben. <persName>Szilasi</persName> feljegyzése szerint a
+                                <title><hi rend="italic">Theosophikus énekek</hi></title> második,
+                                <title><hi rend="italic">Indus</hi></title> című verse (1906)
+                        „ugyanily hangulatot” hordoz, mint „a most készülő istenkéz vers”, ami a
+                        motívum és az alapélmény hosszabb érlelődésére utal: „II. Indus – 1906–07 /
+                        Szeged / {<placeName>Szeged</placeName>en a Szent György / utcában
+                        hazamenet. / Egyidejű a Templom röpül. Az első tél, a rosszabb. / Ugyanily
+                        hangulatot őriz / azóta a most készülő / isten kéz vershez.}” (<bibl><hi
+                                rend="smallcaps">Kelevéz</hi> 1994, 752.</bibl>) A „most készülő”
+                        megjegyzés minden bizonnyal a <title><hi rend="italic"
+                            >Recitativ</hi></title> kötet 1914–1916 közé datálható <title><hi
+                                rend="italic">Isten kezében</hi></title> ciklusának darabjaira
+                        vonatkozik. (<bibl><hi rend="smallcaps">Róna</hi> 2014, 688.</bibl>) A
+                        gigantikus Kéz képe az emberi lét radikális kiszolgáltatottságának
+                        allegóriájává válik, s a „féregember” és a Semmibe való esetleges lehullás
+                        rémképe a létbizonytalanság modern tapasztalatát alakítja mitikus és
+                        kozmikus méretű látomássá.</p>
+                    <p xml:id="crit.1.p.15"><persName>Rába György</persName> rámutat, hogy az
+                                <title><hi rend="italic">Isten kezében</hi></title> több irányból
+                        táplálkozó szellemi előzmények metszéspontjában jön létre. Formai, illetve
+                        műfaji megjelölése, a „keresztény makáma” az arab eredetű rímes próza
+                        hagyományára utal, melyet a magyar irodalomban már <persName>Arany
+                            János</persName> is művelt, s Babits ezt a retorikus, játékos, mégis
+                        didaktikus műfajt alakítja át a teológiai vízió hordozójává. A vers
+                        látomásos alaphelyzete ugyanakkor a már említett <persName>Dante</persName>
+                        pokoljárásának imaginatív perspektíváihoz köthető, s mindeközben a
+                        gigantikus test groteszksége <persName>Jonathan Swift</persName>
+                        <title><hi rend="italic">Gulliver</hi></title>jét is felidézi. A személyes
+                        réteghez Babits pécsi gyermekkori templomélményei, lidérces
+                        álomtapasztalatai, illetve korábbi istenes versei (főként az <title><hi
+                                rend="italic">Októberi ájtatosság</hi></title>) szolgálnak
+                        előzményül. (<bibl><hi rend="smallcaps">Rába</hi> 1981, 415–419.</bibl>)
+                            <persName>J. Soltész Katalin</persName>
+                        <title><hi rend="italic">A Danaidák</hi></title>kal állítja párhuzamba a
+                        verset: „<title><hi rend="italic">A Danaidák</hi></title> trocheusainak
+                        végtelen hömpölygése […] a magyar versolvasó számára immár több mint fél
+                        százada azonosult a görög hit szerinti túlvilág egyhangú árnyéletével, s az
+                        Isten kezében, amely alcímével ellentétben nem makáma, azaz rímes próza,
+                        hanem szabályos trocheusi sorok egyvégtébe írt szakadatlan sorozata, a maga
+                        keresztény miszticizmusával <title><hi rend="italic">A Danaidák</hi></title>
+                        ellendarabjának tekinthető.” (<bibl><hi rend="smallcaps">J. Soltész</hi>
+                            1965, 43.</bibl>) <persName>Földes Györgyi</persName> szerint az
+                                <title><hi rend="italic">Isten kezében</hi></title> óriás-motívuma
+                        Babits saját elmélete szerint a belső szorongás és létélmény objektivált
+                        fantáziaképe, az „óriás” a végtelennel és kiszolgáltatottsággal szembesülő
+                        tudat személyes szimbóluma. Az <title><hi rend="italic">Isten
+                            kezében</hi></title> a <hi rend="italic"><title>Theosophikus
+                                énekek</title>,</hi> az <title><hi rend="italic">Isten fogai
+                                közt</hi></title> és az <title><hi rend="italic">Isten
+                                gyertyája</hi></title> mellett továbbá olyan motívumháló részévé
+                        válik, melyet a monumentalitástól, az isteni test alatti Semmitől és a létet
+                        fenyegető, monoton kozmikus erőtől való félelem hat át. A szereplői és
+                        nézőpontbeli egybecsúszások, valamint a részletező, majd hirtelen irányt
+                        váltó képsorok poétikája a jamesi tudatfolyam modelljével rokonítható,
+                        melyben a visszatérő, variált gondolatritmusok, illetve asszociatív
+                        kitérések egy alakuló belső vízióként bontják ki az emberi lét
+                        alapkérdéseit. (<bibl><hi rend="smallcaps">Földes</hi> 2008, 65,
+                            71–72.</bibl>) A már említett <title><hi rend="italic">Isten fogai
+                                közt</hi></title> több szempontból is párhuzamba állítható az
+                                <title><hi rend="italic">Isten kezében</hi></title> című verssel, a
+                        legszembetűnőbb egyezés formai és tematikus szempontú, ugyanis az 1920.
+                        december előtt keletkezett <title><hi rend="italic">Isten fogai
+                            közt</hi></title> szintén prózavers. <persName>Szabó Lőrinc</persName>
+                        is érzékeli a két mű közti párhuzamokat, amikor az <title><hi rend="italic"
+                                >Isten fogai közt</hi></title> előzményeként tekint a korábbi versre
+                                (<bibl><hi rend="smallcaps">Szabó</hi> 1921, 50.</bibl>),
+                            <persName>Nemes Nagy Ágnes</persName> szerint pedig ezekben a művekben,
+                        ahogyan a <title><hi rend="italic">Hadjárat a semmibe</hi></title> című
+                        versben is, „a létélmény témaként is megjelenik, bölcselet és látomás kettős
+                        fénykörében.” Hozzáteszi továbbá, hogy az <title><hi rend="italic">Isten
+                                kezében</hi></title> „alapötlete olyan különös módon rímel az
+                                <title><hi rend="italic">Elza pilótá</hi></title>ban található »Kis
+                        Föld« utópisztikus motívumára”. (<bibl><hi rend="smallcaps">Nemes Nagy</hi>
+                            1984, 34–35.</bibl>)</p>
+                    <p xml:id="crit.1.p.16">Babits az <title><hi rend="italic">Isten
+                            kezében</hi></title>t a <title><hi rend="italic">Recitativ</hi></title>
+                        kötetben az azonos című ciklus helyett a <title><hi rend="italic">Képek és
+                                jelenések</hi></title> című egységbe illeszti. Az <title><hi
+                                rend="italic">Isten kezében</hi></title> ciklus jórészt háborús
+                        tematikájú darabokat foglal magába, így például a <hi rend="italic"
+                                ><title>Fiatal katona</title>,</hi> a <hi rend="italic"
+                                ><title>Húsvét előtt</title></hi> vagy a <title><hi rend="italic"
+                                >Prológus</hi></title> című verseket.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness xml:id="I">Nyugat (Ny)</witness>
+                    <witness xml:id="II">Recitativ 1916 (R1)</witness>
+                    <witness xml:id="III">Recitativ 1920 (R2)</witness>
+                    <witness xml:id="IV">Versek (V)</witness>
+                    <witness xml:id="V">Összes versek (ÖV)</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1914-06" to="1914-07-15">1914. június; 1914. július 16. előtt</date>
+                <placeName> Budapest</placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title">Isten kezében</head>
+                <head type="subtitle"><app xml:id="app.1">
+                        <lem wit="#KK #III #IV #V" xml:id="lem.1"><hi rend="italic">Keresztény
+                                makáma</hi><!--jobbra zárt--><note type="critic" xml:id="note.1"
+                                >makáma: arab eredetű irodalmi műfaj <hi rend="italic"
+                                    >(maqāma),</hi> rövid, prózai-verses betétekkel tarkított,
+                                retorikailag díszített elbeszélés, mely általában vándorló vagy
+                                ravasz hős kalandjait, szellemes történeteit adja elő.</note></lem>
+                        <rdg wit="#I" xml:id="rdg.1">Keresztény makáma.</rdg>
+                        <rdg wit="#II" xml:id="rdg.2">Keresztény makáma</rdg>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l rend="level_1" xml:id="l.1">Mint a régi szentek száján írt szalag kilóg – úgy
+                        e versből e prológ. </l>
+                    <l rend="level_1" xml:id="l.2">Egy középkormélyi theológ – gondolhatta, gondolom
+                        – (nem skolasztikus talán, – ki üvegből <app xml:id="app.2">
+                            <lem wit="#KK #IV #V" xml:id="lem.2">fújja</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.3">fujja</rdg>
+                        </app> várát <app xml:id="app.3">
+                            <lem wit="#KK #IV #V" xml:id="lem.3">színtelenre</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.4">szintelenre</rdg>
+                        </app> – hanem kinek üveget fest lelke szennye – kinek minden régi szó egy
+                        régi kép, – testi misztikus talány, – mert az eszme hűs, átlátszó, tiszta,
+                            <app xml:id="app.4">
+                            <lem wit="#KK #IV #V" xml:id="lem.4">színtelen</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.5">szintelen</rdg>
+                        </app> üveg – s csak a test a misztikus, vak, s szennye szín és bűne <app
+                            xml:id="app.5">
+                            <lem wit="#KK #IV #V" xml:id="lem.5">szép)</lem>
+                            <rdg wit="#I #II" xml:id="rdg.6">szép –)</rdg>
+                            <rdg wit="#III" xml:id="rdg.7">szép )<note type="critic" xml:id="note.2"
+                                    >sh</note></rdg>
+                        </app> – egy ily ős poéta-doktor: nagy palást, tanársüveg – bájos régi
+                        doktorom – gondolhatta, gondolom – <app xml:id="app.6">
+                            <lem wit="#KK #IV #V" xml:id="lem.6">úgy</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.8">ugy</rdg>
+                        </app> mint én diákkoromban – pécsi kis templomban, – volt török mecsetben,
+                        pillér rejtekén, – zöldet látva, szédelegve illatsúlyos tömjénfüsttől, –
+                        ideges gyerek, szegény, – nézve nagy bizonytalan, hogy az oltár gyertyája
+                        füstöl, – láthatatlan száll a füst, hőn-olajzó gyertyapára: – látni mégis,
+                        mert mögötte… reszket az… <app xml:id="app.7">
+                            <lem wit="#KK #IV #V" xml:id="lem.7">aranyangyal…</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.9">arany angyal…</rdg>
+                        </app> lábaszára… – elcsavart barokk lábszára, <app xml:id="app.8">
+                            <lem wit="#KK #IV #V" xml:id="lem.8">sűrűn</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.10">sűrün</rdg>
+                        </app> arannyal eresztett, – mint hőforrás forró fürdejében gőzringatva
+                        reszket – meztelen. –</l>
+                </lg>
+                <p xml:id="p.1">*</p>
+                <lg xml:id="lg.2">
+                    <l rend="level_1" xml:id="l.3">„Elhiszem, mert esztelen.”<note type="critic"
+                            xml:id="note.3">„Elhiszem, mert esztelen.”: utalás a Tertullianushoz
+                            köthető, a hit és az ész határainak ellentmondásos viszonyát kifejező
+                            „Credo quia absurdum” („Hiszem, mert képtelenség”) mondásra.</note>
+                        –</l>
+                    <l rend="level_1" xml:id="l.4">Kép a szó és test a kép és szószerint a régi <app
+                            xml:id="app.9">
+                            <lem wit="#KK #I #II #III #V" xml:id="lem.9">Írás,</lem>
+                            <rdg wit="#IV" xml:id="rdg.11">Irás,</rdg>
+                        </app> – hogy az Úr saját alakját adta volt az <app xml:id="app.10">
+                            <lem wit="#KK #IV #V" xml:id="lem.10">ősagyagnak, –</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.12">ős-agyagnak, –</rdg>
+                        </app> istenképet az embernek, bár az Isten testtelen. – Testtelen és
+                        képtelen – testtelen, mert végtelen – végtelen és <app xml:id="app.11">
+                            <lem wit="#KK #I #II #III #IV" xml:id="lem.11">kezdtelen,</lem>
+                            <rdg wit="#V" xml:id="rdg.13">kezdtelen</rdg>
+                        </app> – – <app xml:id="app.12">
+                            <lem wit="#KK #I #II #III #IV" xml:id="lem.12">elhiszem,</lem>
+                            <rdg wit="#V" xml:id="rdg.14">elhiszem</rdg>
+                        </app> mert <app xml:id="app.13">
+                            <lem wit="#KK #I #II #III #IV" xml:id="lem.13">esztelen – –</lem>
+                            <rdg wit="#V" xml:id="rdg.15">esztelen –</rdg>
+                        </app> (gondolhatta, gondolom) – esztelen, mert végtelen, mint maga mélye az
+                        anyagnak. –</l>
+                    <l rend="level_1" xml:id="l.5"><app xml:id="app.14">
+                            <lem wit="#KK #I #II #III" xml:id="lem.14">Így:</lem>
+                            <rdg wit="#IV #V" xml:id="rdg.16">Igy:</rdg>
+                        </app> „Az Úr kezében <app xml:id="app.15">
+                            <lem wit="#KK #I #II #III #IV" xml:id="lem.15">élünk,”</lem>
+                            <rdg wit="#V" xml:id="rdg.17">élünk”</rdg>
+                        </app>… ez egy óriási Kéz – szószerint, – <hi rend="italic">testi</hi> kéz
+                        és végtelen tárt tenyerén mozgunk mi aprók</l>
+                    <l xml:id="l.6">– (képzeld bájos doktorunkat kúszni tupri<note type="critic"
+                            xml:id="note.4">tupri: tájnyelvi szó, jelentése „nagyon kicsi”, „törpe
+                            termetű”.</note> méltósággal – a hüvelyk alatti bütykön... ilyet tán már
+                        álmodál… – vagy szép nőt <app xml:id="app.16">
+                            <lem wit="#KK #IV #V" xml:id="lem.16">kínál</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.18">kinál</rdg>
+                        </app> a Nagy Kéz: ízes étket drága tál) – szószerint – test szerint –: mind
+                        az Úr kezén mi aprók, szende szentek, ravasz rablók, – én… <app
+                            xml:id="app.17">
+                            <lem wit="#KK #I #II #III #IV" xml:id="lem.17">te…</lem>
+                            <rdg wit="#V" xml:id="rdg.19">te. .<note type="critic" xml:id="note.5"
+                                    >sh</note></rdg>
+                        </app> mind… – (ez egy óriási Kéz) – itt úgy mint Amerikában, mindenütt a
+                        tenyerén, mert mindenütt van az egész – mindenütt van minden sejtje, minden
+                        sejtje végtelen – (képzelem, mert képtelen) – mindenütt épen tenyérrel emel
+                        e nagy égi Kéz. –</l>
+                    <l rend="level_1" xml:id="l.7">Néztél már kacsót nagyítón? ujja vastag, ránca
+                        mély, pórusokkal árkos. – Képzeld most, hogy pórusa tágul, ránca szétmegy,
+                        kék ere mállik – szerte híznak <app xml:id="app.18">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.18">ujjai;</lem>
+                            <rdg wit="#I" xml:id="rdg.20">újjai;</rdg>
+                        </app> s <app xml:id="app.19">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.19">nagy nagyítód</lem>
+                            <rdg wit="#I" xml:id="rdg.21">nagy-nagyítód</rdg>
+                        </app> távolítva már a kéz egy sárga táj, – nyúlt, alig hullámos, mind a
+                        láthatárig – és e sárga tájon minden-minden rajta – egy-egy tornyos város,
+                        mint egy cifra torta – hegy… kazal… víz… nagy hajó – messze sínen
+                            éjhált<note type="critic" xml:id="note.6">éjhált: egy éjszakát ott
+                            töltött.</note> waggon… szaladó <app xml:id="app.20">
+                            <lem wit="#KK #IV #V" xml:id="lem.20">masina-táltos –</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.22">masína-táltos –</rdg>
+                        </app> itt úgy mint Amerikában… rajta fellegkarcoló – rajta jár, ki merre
+                        megy – mindenütt van: ezer-egy – minden alatt, mindenütt e sárga Kéz –
+                        térdem alatt pécsi kis templomban – (gondolám diákkoromban) – kóruson,
+                        földszinten, rajta térdel minden néki hódoló – szinte rémlik üvegárnya,
+                        füstbe, levegőbe, – hogy a <app xml:id="app.21">
+                            <lem wit="#KK #III #IV #V" xml:id="lem.21">szószéket, papostul,
+                                tartja</lem>
+                            <rdg wit="#I" xml:id="rdg.23">szószéket papostul tartja</rdg>
+                            <rdg wit="#II" xml:id="rdg.24">szószéket papostul, tartja</rdg>
+                        </app> lebegőbe – s talpa alatt a pillérnek rajza terped e tenyérnek –
+                        messze málló jósvonások nagy memento „M”-je vásog – minden alatt e nagy „M”
+                        láttalan és sejttelen – mérő szemeink elől a méretlenbe szétfolyó, – mert
+                        egy teljes végtelenség minden isten-sejt-elem – végtelenbe vastagodva Isten
+                        minden ujja szétáll, – olyan nagy, hogy meg se látod, mert csupán a határt
+                        látod s ez határ nélkül való. – E tenyérnek bőre színén mozog hát a
+                        féregember – nem mint egy kató-bogár,<note type="critic" xml:id="note.7"
+                            >kató-bogár: katicabogár</note> mely <app xml:id="app.22">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.22">ujjról-ujjra sétál:</lem>
+                            <rdg wit="#I" xml:id="rdg.25">ujjról-ujjrasétál:<note type="critic"
+                                    xml:id="note.8">sh</note></rdg>
+                        </app> – még a szomszéd pórusig sem álmodhatik <app xml:id="app.23">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.23">sejteni…</lem>
+                            <rdg wit="#I" xml:id="rdg.26">sejteni. ... –</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.8"><app xml:id="app.24">
+                            <lem wit="#KK #IV #V" xml:id="lem.24">Ó, ha</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.27">Ó ha</rdg>
+                        </app> egyszer ez a nagy Kéz le találna ejteni!</l>
+                    <l rend="level_1" xml:id="l.9">– Vagy leejt, ha meghalok? – (Szédültem
+                        diákkoromban – pécsi kis templomban – szédültem és reszkettek az <app
+                            xml:id="app.25">
+                            <lem wit="#KK #I #II #IV #V" xml:id="lem.25">aranylábú</lem>
+                            <rdg wit="#III" xml:id="rdg.28">aranylábu</rdg>
+                        </app><app xml:id="app.26">
+                            <lem wit="#KK #I #II #III" xml:id="lem.26">angyalok.) –</lem>
+                            <rdg wit="#IV #V" xml:id="rdg.29">angyalok). –</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.10"><app xml:id="app.27">
+                            <lem wit="#KK #IV #V" xml:id="lem.27">Ó, nem</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.30">Ó nem</rdg>
+                        </app> ejt, hová is ejtene le, – ahol őrt nem állna tárt tenyere? – Hanem
+                        minket, akik itt, – kívül húsa <app xml:id="app.28">
+                            <lem wit="#KK #V" xml:id="lem.28">végtelenjén, –</lem>
+                            <rdg wit="#I #II #III #IV" xml:id="rdg.31">végtelenjén –</rdg>
+                        </app> végtelenje színe fennjén – kivirágzunk egy kicsit, – <app
+                            xml:id="app.29">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.29">egyenkint</lem>
+                            <rdg wit="#I" xml:id="rdg.32">egyenként</rdg>
+                        </app> e roppant – kéz a nagy sötét Maroknak tompa végtelenébe roppant – és
+                        szorít, szorít, szorít – <app xml:id="app.30">
+                            <lem wit="#KK #I #II #IV #V" xml:id="lem.30">úgy</lem>
+                            <rdg wit="#III" xml:id="rdg.33">ugy</rdg>
+                        </app> mint rég a bájos Doktort, a középkorit: – előbb szemét elborítá, –
+                        aztán lelkét kiszorítá, – aztán húsát szétporlítá – aztán-aztán mindmaig –
+                        őrli-őrli csontjait… </l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

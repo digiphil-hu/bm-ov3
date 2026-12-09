@@ -1,0 +1,960 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">368.</title>
+                <title key="body" n="3682" type="main">[Új esztendő beköszön...]</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.368-k</idno>
+                <ref target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.368-k.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat, nyomtatvány, megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Kézirat: <hi rend="bold">k1</hi> (a kéziratkatalógusban
+                        k2) <bibl>OSZK Fond III/2356.</bibl>
+                        <title><hi rend="italic">(Angyalos könyv)</hi></title> 197. f. rektó,
+                        ceruzaírású fogalmazványrészlet aláírás nélkül, a második versszak első négy
+                        sorának változata; <hi rend="bold">k2</hi> (a kéziratkatalógusban k1)
+                            <bibl>MTA Ms 10.506/35.</bibl>, cerzaírású fogalmazványrészlet aláírás
+                        nélkül Babits névjegyének rektóján és verzóján, a vers 5–8. és 9–16. sorának
+                        változata, együtt a <title><hi rend="italic">[Hová lett lelkem régi
+                                tisztasága...]</hi></title> töredékkel; <hi rend="bold">k3</hi>
+                        <bibl>OSZK Fond 253/918/2.</bibl> 4 f. (11 fóliós papír 3–6. fóliójának
+                        rektóján), tintaírású fogalmazvány ceruzaírású javításokkal, a <title><hi
+                                rend="italic">Szilveszteri novella</hi></title> – mely <title><hi
+                                rend="italic">Líra, kalendárium, mese, vers, kabala</hi></title>
+                        címmel jelent meg – nyomdai kéziratában. Aláírás a 11. fólió alján: Babits
+                        Mihály.</p>
+                    <p xml:id="crit.1.p.3">Nyomtatvány: <hi rend="bold">ny</hi>
+                        <bibl>OSZK Fond 253/918/1.</bibl> 4 f. (7 fóliós papír 2–5. fóliójának
+                        rektóján), a <hi rend="italic"><title>Nyugat</title></hi> nyomdai levonata,
+                        tintaírású javításokkal. Aláírás a 7. fólió alján ceruzával: Babits
+                        Mihály.</p>
+                    <p xml:id="crit.1.p.4">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 5,
+                            1. sz. (1912. jan. 1.): 2–4.</bibl> – További megjelenések: <bibl>G1
+                            309–312</bibl>; <bibl>G2 309–312</bibl>; <bibl><hi rend="italic">Tolnai
+                                Világlapja</hi> 29, 51–52. sz. (1929. dec. 25.): 34</bibl> (a vers
+                        12. szakasza); <bibl>TVf2 155–158</bibl>; <bibl>ÖN 125–128</bibl>.</p>
+                    <p xml:id="crit.1.p.5"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.6">Alapszövegünk az ÖN. A <hi rend="bold">k1</hi> és a <hi
+                            rend="bold">k2</hi> néhány soros töredékek csupán, valószínűleg a vers
+                        ötletét rögzítő első sorok. A <hi rend="bold">k3</hi> az eredetileg
+                                <title><hi rend="italic">Szilveszteri novella</hi></title> című
+                        elbeszélés tintaírású kéziratfogalmazványa, utólagos ceruzajavításokkal,
+                        amely egyben a <title><hi rend="italic">Nyugat</hi></title> nyomdai kézirata
+                        is. Magán viseli a Babits-versfogalmazványok tipikus következetlenségeit, a
+                        központozás, valamint a kis- és nagybetűhasználat bizonytalanságait. A
+                        szöveg a kézirat leadásakor még nem érlelődött ki teljesen, ezért a <hi
+                            rend="bold">ny</hi> – a <title><hi rend="italic">Nyugat</hi></title>
+                        korrektúralevonata – számos korrekciót, illetve jelentős átdolgozást jelez.
+                        A <hi rend="bold">ny</hi>-ra a végrehajtandó javításokat és módosításokat a
+                        költő fekete tintával vezette rá a megfelelő korrektúrajelekkel. A <hi
+                            rend="bold">k3</hi>-ban az ünnepek neve piros tintával van beírva – az
+                        első két strófa kivételével, ahol előbb fekete tintával írta Babits, majd
+                        pirossal újraírta –, ahogyan a 4., 7., 10., 12. és 13. szakasz sorszáma is.
+                        (A <title><hi rend="italic">Nyugat</hi></title>ban ugyanígy jelent meg; a
+                            <hi rend="bold">ny</hi>-ben félkövér, az ÖN-ben és a TVf2-ben kurzív a
+                        kiemelés, a <hi rend="bold">G1</hi>-ben és a <hi rend="bold">G2</hi>-ben
+                        nincs kiemelve – ezt a szövegeltérések között külön nem jeleztük.) A 13.
+                        versszak sorszáma a <title><hi rend="italic">Nyugat</hi></title>ban nem az
+                        első sor, hanem a Szilveszter nevet tartalmazó negyedik sor előtt áll. A
+                        vers végleges szövege a <hi rend="bold">ny</hi>-on kért és végrehajtott
+                        javításokkal alakult ki. A kézirat hiányos központozását a <title><hi
+                                rend="italic">Nyugat</hi></title> szedője igyekezett pótolni,
+                        következetlenség azonban így is maradt. Emendálást a nyilvánvaló sajtóhibák,
+                        a központozás, a kis- és nagybetűhasználat egységesítése, illetve a
+                        feltehetően nyomdatechnikai okok miatt megváltoztatott szöveg helyreállítása
+                        érdekében végeztünk. Nem állítottuk vissza a 37. sor <hi rend="italic">Ej
+                            jaj</hi> alakját, jóllehet a <hi rend="bold">k3,</hi> a <hi rend="bold"
+                            >ny</hi> és a <title><hi rend="italic">Nyugat</hi></title> is ezt az
+                        alakot tartalmazza. Nem egyértelmű ugyanis, hogy banalizálás történt. A <hi
+                            rend="italic">j</hi> származhat tollhibából is, amit a <hi rend="bold"
+                            >ny</hi> és a <title><hi rend="italic">Nyugat</hi></title> átvett, s
+                        Babits nem javított. Az is lehetséges, hogy ugyan a szöveg banalizálódott a
+                        szedők keze nyomán, ám Babits szándékosan nem javított, hogy az ötödik sorok
+                        refrénjellegét az azonos alak ismétlődésével hangsúlyozza. A vers utolsó
+                        négy sora ugyanezen novella másik betétversének változata. (Lásd <hi
+                            rend="italic"><title>[Klepetusán...]</title></hi> című verset.)</p>
+                    <p xml:id="crit.1.p.7">Javításaink:</p>
+                    <p xml:id="crit.1.p.8">5. Az azonos szerkezetű sorok alapján a sor végére
+                        vesszőt tettünk.</p>
+                    <p xml:id="crit.1.p.9">10. Az előzmények alapján a sor végére vesszőt
+                        tettünk.</p>
+                    <p xml:id="crit.1.p.10">62. A sorvégi kettőspont sajtóhibából maradhatott le,
+                        visszaállítottuk.</p>
+                    <p xml:id="crit.1.p.11">63. A <hi rend="italic">Minden</hi>
+                        <hi rend="italic">M</hi>-jét a kettőspont után <hi rend="italic">m</hi>-re
+                        változtattuk.</p>
+                    <p xml:id="crit.1.p.12">69. A sor végére az előzmények alapján kitettük a
+                        vesszőt.</p>
+                    <p xml:id="crit.1.p.13">82. A sorvégi sajtóhibából származó pont helyébe vesszőt
+                        írtunk.</p>
+                    <p xml:id="crit.1.p.14">99. A kettőspont után a sorkezdő nagybetűt kisbetűre
+                        javítottuk.</p>
+                    <p xml:id="crit.1.p.15"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.16">Az év liturgikus rendjét végigkövető és tizenhárom
+                        számozott szakaszból álló vers 1911 decemberében keletkezik, és Babits a
+                                <title><hi rend="italic">Szilveszteri novella</hi></title> prózai
+                        keretébe helyezi, mely nyomtatásban <title><hi rend="italic">Líra,
+                                kalendárium, mese, vers, kabala</hi></title> címmel (<bibl><hi
+                                rend="smallcaps">Babits</hi> 2010.</bibl>) lát napvilágot a
+                                <title><hi rend="italic">Nyugat</hi></title> 1912. január 1-jei
+                        számában. A kéziratos anyag több darabból áll, fennmarad a második strófa
+                        korai változata, illetve részletek Babits névjegyének rektó–verzóján, majd a
+                        novella nyomdai kéziratában egy tintaírású, ceruzával javított fogalmazvány,
+                        továbbá a <title><hi rend="italic">Nyugat</hi></title> korrektúrája is.
+                        Mindez a szöveg fokozatos kimunkálását, illetve prózai kontextusba
+                        illesztését dokumentálja.</p>
+                    <p xml:id="crit.1.p.17">A ritmizált és dalformára épülő kompozíciójú vers a
+                        prózai bevezetés programját valósítja meg, mely az évet ünneptől ünnepig
+                        tartó utazásként értelmezi, és az emberiség „nagy lírájaként” felfogott
+                        ünnepkör élményét kínálja az olvasónak, a liturgikus állomások (Vízkereszt,
+                        Gyümölcsoltó, Nagypéntek, Húsvét, Pünkösd, Mindenszentek, Karácsony) a
+                        keresztény időszemlélet ciklikus rendjében követik egymást. A záró strófa
+                        „Klepetusán – ő az év – / minden gomb egy nap” képe a novella látomásos
+                        jelenetéhez kapcsolódik, melyben az elbeszélő hosszú, sűrűn gombolt csuhában
+                        pillantja meg az öreg Szilvesztert. A gombok az év napjainak allegóriáivá
+                        válnak, és a vers a prózai keretben felvázolt „örök esztendő” metaforikus
+                        megélését teljesíti ki ritmikus, refrénszerű formában. Az utolsó négy sor
+                        variánsa alkotja a szintén a novellában szereplő <title><hi rend="italic"
+                                >[Klepetusán…]</hi></title> kezdetű négysoros szövegét.</p>
+                    <p xml:id="crit.1.p.18">A vers megírásának ideje a <title><hi rend="italic"
+                                >Líra, kalendárium, mese, vers, kabala</hi></title>
+                        keletkezéstörténetével együttesen ragadható meg. A kompozíció időrendjének
+                        rekonstruálásában döntő szerepe van Babits levelezésének, a levelekből
+                        ugyanis az derül ki, hogy 1911. december 25-én a szilveszteri összeállítás
+                        már teljes egészében elkészült. Egyetlen szöveg maradt ekkor még kívül a
+                        lezárt egészen, a <hi rend="italic"><title>Kabala</title>,</hi> melyet
+                        Babits másnap, december 26-án küld el <persName>Osvát Ernő</persName>nek.
+                        (Részletesen lásd <title><hi rend="italic">[A naptár az év
+                            himnusza…]</hi></title> keletkezéstörténeti jegyzetét.) Ebből
+                        következik, hogy az <title><hi rend="italic">[Új esztendő
+                            beköszön…]</hi></title> a kompozíció egyik betétdarabjaként legkésőbb
+                        1911. december 25-ét megelőzően megszületett. A vers keletkezése tehát 1911
+                        decemberére, a karácsony előtti időszakra tehető.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness rend="lead-pencil" style="draft" xml:id="I">k1 OSZK Fond III/2356. 197.
+                        f.</witness>
+                    <witness rend="lead-pencil" style="draft" xml:id="II">k2 MTA Ms
+                        10.506/35.</witness>
+                    <witness rend="ink" style="draft" xml:id="III">k3 OSZK Fond 253/918/2.</witness>
+                    <witness rend="print" style="fair-copy" xml:id="IV">ny OSZK Fond
+                        253/918/1.</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                    <physDesc>
+                        <handDesc>
+                            <handNote medium="lead-pencil" xml:id="c">Ceruzával írt
+                                változtatás</handNote>
+                            <handNote medium="ink" xml:id="t">Tintával írt változtatás</handNote>
+                        </handDesc>
+                    </physDesc>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1911-12-01" to="1911-12-25">1911. december; 1911. december 25.
+                    előtt</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK" xml:id="lem.1">[Új esztendő beköszön...]</lem>
+                        <rdg wit="#I #II #III #IV" xml:id="rdg.1"/>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1"><app xml:id="app.2">
+                            <lem wit="#KK" xml:id="lem.2">1. Új esztendő beköszön</lem>
+                            <rdg wit="#I #II" xml:id="rdg.2"/>
+                            <rdg wit="#III" xml:id="rdg.3">1. <hi rend="bold">Uj esztendő</hi>
+                                beköszön</rdg>
+                            <rdg wit="#IV" xml:id="rdg.4">1. <hi rend="bold">Új esztendő</hi>
+                                beköszön</rdg>
+                        </app></l>
+                    <l xml:id="l.2"><app xml:id="app.3">
+                            <lem wit="#KK #IV" xml:id="lem.3">régi könyvben új lap</lem>
+                            <rdg wit="#I #II" xml:id="rdg.5"/>
+                            <rdg wit="#III" xml:id="rdg.6"><add hand="handNote#c" type="insert">régi
+                                    könyvben</add>
+                                <del>krónikában</del> uj lap</rdg>
+                        </app></l>
+                    <l xml:id="l.3"><app xml:id="app.4">
+                            <lem wit="#KK" xml:id="lem.4">új topán a küszöbön</lem>
+                            <rdg wit="#I #II" xml:id="rdg.7"/>
+                            <rdg wit="#III" xml:id="rdg.8">uj <del>láb van</del>
+                                <add hand="handNote#c" place="above" type="insert">vendég</add> a
+                                küszöbön</rdg>
+                            <rdg wit="#IV" xml:id="rdg.9">új <del>vengéd</del>
+                                <del>cip</del>
+                                <add hand="handNote#t" type="corr">topán</add> a készöbön</rdg>
+                        </app></l>
+                    <l xml:id="l.4"><app xml:id="app.5">
+                            <lem wit="#KK" xml:id="lem.5">ég küszöbén új nap.</lem>
+                            <rdg wit="#I #II" xml:id="rdg.10"/>
+                            <rdg wit="#III" xml:id="rdg.11">és az égen uj nap</rdg>
+                            <rdg wit="#IV" xml:id="rdg.12"><del>és az égen</del>
+                                <add hand="handNote#t" type="corr">ég küszöbén</add> új nap.</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.5"><app xml:id="app.6">
+                            <lem wit="#KK" xml:id="lem.6">Ej haj dús az év,</lem>
+                            <rdg wit="#I" xml:id="rdg.13"/>
+                            <rdg wit="#II #IV" xml:id="rdg.14">Ej haj dús az év</rdg>
+                            <rdg wit="#III" xml:id="rdg.15">Ej haj dús az év <del>min</del></rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.6"><app xml:id="app.7">
+                            <lem wit="#KK" xml:id="lem.7">minden jót igér,</lem>
+                            <rdg wit="#I" xml:id="rdg.16"/>
+                            <rdg wit="#II" xml:id="rdg.17"><del>annyi</del>
+                                <add type="insert">minden</add> jót igér</rdg>
+                            <rdg wit="#III" xml:id="rdg.18">minden jót igér</rdg>
+                            <rdg wit="#IV" xml:id="rdg.19">minden jót ígér,</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.7"><app xml:id="app.8">
+                            <lem wit="#KK #II #III #IV" xml:id="lem.8">minden napja cél és</lem>
+                            <rdg wit="#I" xml:id="rdg.20"/>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.8"><app xml:id="app.9">
+                            <lem wit="#KK #III #IV" xml:id="lem.9">minden éje kéj.</lem>
+                            <rdg wit="#I" xml:id="rdg.21"/>
+                            <rdg wit="#II" xml:id="rdg.22">minden éje kéj</rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.9"><app xml:id="app.10">
+                            <lem wit="#KK" xml:id="lem.10">2. <hi rend="italic">Vízkereszt:</hi> a
+                                világ vár</lem>
+                            <rdg wit="#I" xml:id="rdg.23">Itt van a három király</rdg>
+                            <rdg wit="#II" xml:id="rdg.24"><del>Itt van a három király</del>
+                                <add place="above" type="insert">Vízkeresztnek éje jár</add></rdg>
+                            <rdg wit="#III" xml:id="rdg.25"><del>Vízkereszt</del><add type="corr"
+                                        ><hi rend="bold">Vizkereszt</hi></add>nek éje jár</rdg>
+                            <rdg wit="#IV" xml:id="rdg.26"><hi rend="bold">Vízkereszt</hi><del>nek
+                                    éje jár</del>
+                                <add hand="handNote#t" type="corr">: a világ vár</add></rdg>
+                        </app></l>
+                    <l xml:id="l.10"><app xml:id="app.11">
+                            <lem wit="#KK #IV" xml:id="lem.11">csillag ég az égen,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.27">Csillag ég az égen</rdg>
+                            <rdg wit="#III" xml:id="rdg.28">csillag ég az égen</rdg>
+                        </app></l>
+                    <l xml:id="l.11"><app xml:id="app.12">
+                            <lem wit="#KK #IV" xml:id="lem.12">Gáspár, Menyhért,</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.29">Gáspár Menyhért</rdg>
+                        </app> Boldizsár</l>
+                    <l xml:id="l.12">jönnek a <app xml:id="app.13">
+                            <lem wit="#KK #IV" xml:id="lem.13">tevéken.</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.30">tevéken</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.13"><app xml:id="app.14">
+                            <lem wit="#KK #IV" xml:id="lem.14">Ej haj szép az év,</lem>
+                            <rdg wit="#I" xml:id="rdg.31"/>
+                            <rdg wit="#II #III" xml:id="rdg.32">Ej haj szép az év</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.14"><app xml:id="app.15">
+                            <lem wit="#KK #IV" xml:id="lem.15">minden napja szép,</lem>
+                            <rdg wit="#I" xml:id="rdg.33"/>
+                            <rdg wit="#II #III" xml:id="rdg.34">minden napja szép</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.15"><app xml:id="app.16">
+                            <lem wit="#KK #IV" xml:id="lem.16">minden éj egy álom,</lem>
+                            <rdg wit="#I" xml:id="rdg.35"/>
+                            <rdg wit="#II #III" xml:id="rdg.36">minden éj egy álom</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.16"><app xml:id="app.17">
+                            <lem wit="#KK #II #III #IV" xml:id="lem.17">minden nap egy kép.</lem>
+                            <rdg wit="#I" xml:id="rdg.37"/>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.17"><app xml:id="app.18">
+                            <lem wit="#KK" xml:id="lem.18">3. <hi rend="italic">Gyümölcsoltó:</hi>
+                                boldogan </lem>
+                            <rdg wit="#I #II" xml:id="rdg.38"/>
+                            <rdg wit="#III" xml:id="rdg.39">3. <hi rend="bold">Gyümölcsoltó</hi>:
+                                boldogan </rdg>
+                            <rdg wit="#IV" xml:id="rdg.40">3. <hi rend="bold">Gyümölcsoltó</hi><add
+                                    hand="handNote#t" type="insert">:</add> boldogan</rdg>
+                        </app>
+                    </l>
+                    <l xml:id="l.18"><app xml:id="app.19">
+                            <lem wit="#KK #IV" xml:id="lem.19">angyal kél a szélben,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.41"/>
+                            <rdg wit="#III" xml:id="rdg.42">angyal kél a szélben</rdg>
+                        </app></l>
+                    <l xml:id="l.19"><app xml:id="app.20">
+                            <lem wit="#KK" xml:id="lem.20">a Megváltó megfogan</lem>
+                            <rdg wit="#I #II" xml:id="rdg.43"/>
+                            <rdg wit="#III" xml:id="rdg.44">a <del>m</del><add type="corr"
+                                >M</add>egváltó megfogan</rdg>
+                            <rdg wit="#IV" xml:id="rdg.45">a Megváltó<del><gap unit="unknown"
+                                    /></del> megfog<del><gap unit="unknown"/></del><add
+                                    hand="handNote#t" place="bottom" type="insert">an</add></rdg>
+                        </app></l>
+                    <l xml:id="l.20"><app xml:id="app.21">
+                            <lem wit="#KK #IV" xml:id="lem.21">tiszta szűz méhében.</lem>
+                            <rdg wit="#I #II" xml:id="rdg.46"/>
+                            <rdg wit="#III" xml:id="rdg.47">tiszta szűz méhében</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.21"><app xml:id="app.22">
+                            <lem wit="#KK #IV" xml:id="lem.22">Ej haj mély az év,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.48"/>
+                            <rdg wit="#III" xml:id="rdg.49">Ej haj mély az év</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.22"><app xml:id="app.23">
+                            <lem wit="#KK #IV" xml:id="lem.23">minden napja mély,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.50"/>
+                            <rdg wit="#III" xml:id="rdg.51">minden napja mély</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.23"><app xml:id="app.24">
+                            <lem wit="#KK #IV" xml:id="lem.24">születés a nappal,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.52"/>
+                            <rdg wit="#III" xml:id="rdg.53">születés a nappal</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.24"><app xml:id="app.25">
+                            <lem wit="#KK #III #IV" xml:id="lem.25">foganás az éj.</lem>
+                            <rdg wit="#I #II" xml:id="rdg.54"/>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.4">
+                    <l xml:id="l.25"><app xml:id="app.26">
+                            <lem wit="#KK" xml:id="lem.26">4. Kelj vasárnap <hi rend="italic"
+                                    >Palmárum</hi></lem>
+                            <rdg wit="#I #II" xml:id="rdg.55"/>
+                            <rdg wit="#III" xml:id="rdg.56">
+                                <hi rend="bold">4.</hi> Szép vasárnap <hi rend="bold"
+                                >Palmárum</hi></rdg>
+                            <rdg wit="#IV" xml:id="rdg.57">4. <del>Szép</del>
+                                <add hand="handNote#t" type="insert">Kelj</add> vasárnap <hi
+                                    rend="bold">Palmárum</hi></rdg>
+                        </app></l>
+                    <l xml:id="l.26"><app xml:id="app.27">
+                            <lem wit="#KK" xml:id="lem.27">bujj elő, zöld zsenge:</lem>
+                            <rdg wit="#I #II" xml:id="rdg.58"/>
+                            <rdg wit="#III" xml:id="rdg.59">a fa zöldje zsenge:</rdg>
+                            <rdg wit="#IV" xml:id="rdg.60"><del>a fa zöldje</del>
+                                <add hand="handNote#t" type="insert">bujj elő, zöld</add>
+                                zsenge:</rdg>
+                        </app></l>
+                    <l xml:id="l.27"><app xml:id="app.28">
+                            <lem wit="#KK #III #IV" xml:id="lem.28">Krisztus urunk szamáron</lem>
+                            <rdg wit="#I #II" xml:id="rdg.61"/>
+                        </app></l>
+                    <l xml:id="l.28"><app xml:id="app.29">
+                            <lem wit="#KK #III #IV" xml:id="lem.29">megy Jeruzsálembe.</lem>
+                            <rdg wit="#I #II" xml:id="rdg.62"/>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.29"><app xml:id="app.30">
+                            <lem wit="#KK" xml:id="lem.30">Ej haj nyől az év</lem>
+                            <rdg wit="#I #II" xml:id="rdg.63"/>
+                            <rdg wit="#III" xml:id="rdg.64">Ej haj nyíl az év</rdg>
+                            <rdg wit="#IV" xml:id="rdg.65">Ej haj <del>nyíl</del>
+                                <add hand="handNote#t" type="insert">nyől</add> az év</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.30"><app xml:id="app.31">
+                            <lem wit="#KK" xml:id="lem.31">bársony barkaként:</lem>
+                            <rdg wit="#I #II" xml:id="rdg.66"/>
+                            <rdg wit="#III" xml:id="rdg.67">bársonyos a barka</rdg>
+                            <rdg wit="#IV" xml:id="rdg.68">bársony<del>os a</del> barka<del>,</del>
+                                <add hand="handNote#t" type="insert">ként</add></rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.31"><app xml:id="app.32">
+                            <lem wit="#KK" xml:id="lem.32">barka síma, bársony</lem>
+                            <rdg wit="#I #II" xml:id="rdg.69"/>
+                            <rdg wit="#III" xml:id="rdg.70">olyan síma, bársonyos,</rdg>
+                            <rdg wit="#IV" xml:id="rdg.71"><add hand="handNote#t" type="insert"
+                                    >barka</add>
+                                <del>olyan</del> síma, bársony<del>os,</del></rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.32"><app xml:id="app.33">
+                            <lem wit="#KK" xml:id="lem.33">macska talpaként.</lem>
+                            <rdg wit="#I #II" xml:id="rdg.72"/>
+                            <rdg wit="#III" xml:id="rdg.73">mint a macska talpa.</rdg>
+                            <rdg wit="#IV" xml:id="rdg.74"><del>mint a</del> macska
+                                    talpa<del>.</del>
+                                <add hand="handNote#t" type="insert">ként</add></rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.5">
+                    <l xml:id="l.33"><app xml:id="app.34">
+                            <lem wit="#KK" xml:id="lem.34">5. <hi rend="italic">Nagypénteken</hi>
+                                délután</lem>
+                            <rdg wit="#I #II" xml:id="rdg.75"/>
+                            <rdg wit="#III" xml:id="rdg.76">5. <hi rend="bold">Nagypénteken</hi>
+                                délután</rdg>
+                            <rdg wit="#IV" xml:id="rdg.77">5. <hi rend="bold">Nagypénteken</hi>
+                                délután</rdg>
+                        </app></l>
+                    <l xml:id="l.34"><app xml:id="app.35">
+                            <lem wit="#KK #IV" xml:id="lem.35">szél nyög a kereszten,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.78"/>
+                            <rdg wit="#III" xml:id="rdg.79">szél nyög a kereszten</rdg>
+                        </app></l>
+                    <l xml:id="l.35"><app xml:id="app.36">
+                            <lem wit="#KK #III #IV" xml:id="lem.36">fenn a bús Kálvárián</lem>
+                            <rdg wit="#I #II" xml:id="rdg.80"/>
+                        </app></l>
+                    <l xml:id="l.36"><app xml:id="app.37">
+                            <lem wit="#KK #III #IV" xml:id="lem.37">meghal a bús Isten.</lem>
+                            <rdg wit="#I #II" xml:id="rdg.81"/>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.37"><app xml:id="app.38">
+                            <lem wit="#KK #IV" xml:id="lem.38">Ej haj bús az év,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.82"/>
+                            <rdg wit="#III" xml:id="rdg.83">Ej jaj bús az év</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.38"><app xml:id="app.39">
+                            <lem wit="#KK #IV" xml:id="lem.39">minden napja bús,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.84"/>
+                            <rdg wit="#III" xml:id="rdg.85">minden napja bús</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.39"><app xml:id="app.40">
+                            <lem wit="#KK #III #IV" xml:id="lem.40">nappala borús és</lem>
+                            <rdg wit="#I #II" xml:id="rdg.86"/>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.40"><app xml:id="app.41">
+                            <lem wit="#KK #III #IV" xml:id="lem.41">éje háborús.</lem>
+                            <rdg wit="#I #II" xml:id="rdg.87"/>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.6">
+                    <l xml:id="l.41"><app xml:id="app.42">
+                            <lem wit="#KK" xml:id="lem.42">6. <hi rend="italic">Husvét</hi> reggel
+                                felragyog</lem>
+                            <rdg wit="#I #II" xml:id="rdg.88"/>
+                            <rdg wit="#III" xml:id="rdg.89">6. <hi rend="bold">Husvét</hi> reggel
+                                felragyog</rdg>
+                            <rdg wit="#IV" xml:id="rdg.90">6. <hi rend="bold">Husvét</hi> reggel
+                                felragyog</rdg>
+                        </app></l>
+                    <l xml:id="l.42"><app xml:id="app.43">
+                            <lem wit="#KK #IV" xml:id="lem.43">alleluja szólal,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.91"/>
+                            <rdg wit="#III" xml:id="rdg.92">alleluja szólal</rdg>
+                        </app></l>
+                    <l xml:id="l.43"><app xml:id="app.44">
+                            <lem wit="#KK #IV" xml:id="lem.44">Sírból Krisztus kilobog</lem>
+                            <rdg wit="#I #II" xml:id="rdg.93"/>
+                            <rdg wit="#III" xml:id="rdg.94"><del>Sir</del>Sirból Krisztus
+                                kilobog</rdg>
+                        </app></l>
+                    <l xml:id="l.44"><app xml:id="app.45">
+                            <lem wit="#KK #III #IV" xml:id="lem.45">piros lobogóval.</lem>
+                            <rdg wit="#I #II" xml:id="rdg.95"/>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.45"><app xml:id="app.46">
+                            <lem wit="#KK" xml:id="lem.46">Ej haj, halál ellen</lem>
+                            <rdg wit="#I #II" xml:id="rdg.96"/>
+                            <rdg wit="#III" xml:id="rdg.97"><del>h</del><add type="corr">H</add>aj,
+                                az idő balzsam</rdg>
+                            <rdg wit="#IV" xml:id="rdg.98"><del>Haj, az ido̗ balzsam</del>
+                                <add hand="handNote#t" type="insert">Ej haj, halál ellen</add></rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.46"><app xml:id="app.47">
+                            <lem wit="#KK" xml:id="lem.47">balzsamír az év,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.99"/>
+                            <rdg wit="#III" xml:id="rdg.100">balzsamir az év</rdg>
+                            <rdg wit="#IV" xml:id="rdg.101">balzsamir az év,</rdg>
+                        </app>
+                    </l>
+                    <l rend="level_1" xml:id="l.47"><app xml:id="app.48">
+                            <lem wit="#KK #III #IV" xml:id="lem.48">mert a nap feltámadás</lem>
+                            <rdg wit="#I #II" xml:id="rdg.102"/>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.48"><app xml:id="app.49">
+                            <lem wit="#KK #III #IV" xml:id="lem.49">és az éj csak rév.</lem>
+                            <rdg wit="#I #II" xml:id="rdg.103"/>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.7">
+                    <l xml:id="l.49"><app xml:id="app.50">
+                            <lem wit="#KK" xml:id="lem.50">7. Piros <hi rend="italic">Pünköst</hi>
+                                mosolyával</lem>
+                            <rdg wit="#I #II" xml:id="rdg.104"/>
+                            <rdg wit="#III" xml:id="rdg.105">
+                                <hi rend="bold">7.</hi> Piros <hi rend="bold">Pünköst</hi>
+                                mosolyával</rdg>
+                            <rdg wit="#IV" xml:id="rdg.106">7. Piros <hi rend="bold">Pünköst</hi>
+                                mosolyával</rdg>
+                        </app></l>
+                    <l xml:id="l.50"><app xml:id="app.51">
+                            <lem wit="#KK #III #IV" xml:id="lem.51">piros rózsa éled:</lem>
+                            <rdg wit="#I #II" xml:id="rdg.107"/>
+                        </app></l>
+                    <l xml:id="l.51"><app xml:id="app.52">
+                            <lem wit="#KK #III #IV" xml:id="lem.52">tüzes nyelvek záporával</lem>
+                            <rdg wit="#I #II" xml:id="rdg.108"/>
+                        </app></l>
+                    <l xml:id="l.52"><app xml:id="app.53">
+                            <lem wit="#KK #IV" xml:id="lem.53">harmatoz a lélek.</lem>
+                            <rdg wit="#I #II" xml:id="rdg.109"/>
+                            <rdg wit="#III" xml:id="rdg.110">harmatoz a lélek</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.53"><app xml:id="app.54">
+                            <lem wit="#KK" xml:id="lem.54">Ej haj, lélekév!</lem>
+                            <rdg wit="#I #II" xml:id="rdg.111"/>
+                            <rdg wit="#III" xml:id="rdg.112">Ej haj él az év</rdg>
+                            <rdg wit="#IV" xml:id="rdg.113">Ej ha<add type="corr">j</add><del><add
+                                        type="corr"><gap unit="unknown"/></add> él az év</del>
+                                <add hand="handNote#t" type="insert">lélekév!</add></rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.54"><app xml:id="app.55">
+                            <lem wit="#KK" xml:id="lem.55">meghal, mégis él:</lem>
+                            <rdg wit="#I #II" xml:id="rdg.114"/>
+                            <rdg wit="#III" xml:id="rdg.115"><del>mind</del> él a nap<add
+                                    hand="handNote#c" type="insert">,</add> az éj<del>;</del><add
+                                    type="corr">:</add></rdg>
+                            <rdg wit="#IV" xml:id="rdg.116"><del>Él a nap, az éj</del>
+                                <add hand="handNote#t" type="insert">meghal, mégis él:</add></rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.55"><app xml:id="app.56">
+                            <lem wit="#KK" xml:id="lem.56">az eleven napnak</lem>
+                            <rdg wit="#I #II" xml:id="rdg.117"/>
+                            <rdg wit="#III" xml:id="rdg.118">nappal él a lélek</rdg>
+                            <rdg wit="#IV" xml:id="rdg.119"><del>nappal él a lélek</del>
+                                <add hand="handNote#t" type="insert">Az eleven napnak</add></rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.56"><app xml:id="app.57">
+                            <lem wit="#KK" xml:id="lem.57">szelleme az éj.</lem>
+                            <rdg wit="#I #II" xml:id="rdg.120"/>
+                            <rdg wit="#III" xml:id="rdg.121">éjjel a test él.</rdg>
+                            <rdg wit="#IV" xml:id="rdg.122"><del>éjjel a test él</del>
+                                <add hand="handNote#t" type="insert">szelleme az éj.</add></rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.8">
+                    <l xml:id="l.57"><app xml:id="app.58">
+                            <lem wit="#KK" xml:id="lem.58">8. <hi rend="italic">Péter és Pál:</hi>
+                                Damaskus,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.123"/>
+                            <rdg wit="#III" xml:id="rdg.124"> 8. <hi rend="bold">Péter és Pál</hi>;
+                                Damascus;</rdg>
+                            <rdg wit="#IV" xml:id="rdg.125">8. <hi rend="bold">Péter és Pál;</hi>
+                                    Damas<del>cus</del>
+                                <add hand="handNote#t" type="insert">kus</add>;</rdg>
+                        </app></l>
+                    <l xml:id="l.58"><app xml:id="app.59">
+                            <lem wit="#KK #IV" xml:id="lem.59">Fény kel az útporbul:</lem>
+                            <rdg wit="#I #II" xml:id="rdg.126"/>
+                            <rdg wit="#III" xml:id="rdg.127"><del>f</del><add type="corr">F</add>ény
+                                kel az utporbul:</rdg>
+                        </app></l>
+                    <l xml:id="l.59"><app xml:id="app.60">
+                            <lem wit="#KK #III #IV" xml:id="lem.60">Paulussá Saulus</lem>
+                            <rdg wit="#I #II" xml:id="rdg.128"/>
+                        </app></l>
+                    <l xml:id="l.60"><app xml:id="app.61">
+                            <lem wit="#KK #IV" xml:id="lem.61">lováról lefordúl.</lem>
+                            <rdg wit="#I #II" xml:id="rdg.129"/>
+                            <rdg wit="#III" xml:id="rdg.130">lováról lefordul.</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.61"><app xml:id="app.62">
+                            <lem wit="#KK" xml:id="lem.62">Ej haj csodaév</lem>
+                            <rdg wit="#I #II" xml:id="rdg.131"/>
+                            <rdg wit="#III" xml:id="rdg.132">Ej haj fordulás az év</rdg>
+                            <rdg wit="#IV" xml:id="rdg.133">Ej haj <del>fordulás az év</del>
+                                <add hand="handNote#t" type="insert">csodaév</add></rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.62"><app xml:id="app.63">
+                            <lem wit="#KK" xml:id="lem.63">fordul és cserél:</lem>
+                            <rdg wit="#I #II" xml:id="rdg.134"/>
+                            <rdg wit="#III" xml:id="rdg.135">Ezer csoda ér.</rdg>
+                            <rdg wit="#IV" xml:id="rdg.136"><del>Ezer csoda ér</del>
+                                <add hand="handNote#t" type="insert">fordul és cserél:</add></rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.63"><app xml:id="app.64">
+                            <lem wit="#KK" xml:id="lem.64">minden éjből nap lesz,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.137"/>
+                            <rdg wit="#III" xml:id="rdg.138">Minden éjből nap lesz,</rdg>
+                            <rdg wit="#IV" xml:id="rdg.139">Minden éjb<del>o̗</del>
+                                <add hand="handNote#t" type="insert">ő</add>l nap lesz,</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.64"><app xml:id="app.65">
+                            <lem wit="#KK #III #IV" xml:id="lem.65">minden napból éj.</lem>
+                            <rdg wit="#I #II" xml:id="rdg.140"/>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.9">
+                    <l xml:id="l.65"><app xml:id="app.66">
+                            <lem wit="#KK" xml:id="lem.66">9. <hi rend="italic">Szent István</hi> a
+                                vánkoson</lem>
+                            <rdg wit="#I #II" xml:id="rdg.141"/>
+                            <rdg wit="#III" xml:id="rdg.142">9. <hi rend="bold">Szent István</hi> a
+                                vánkoson</rdg>
+                            <rdg wit="#IV" xml:id="rdg.143">9. <hi rend="bold">Szent István</hi> a
+                                vánkoson</rdg>
+                        </app></l>
+                    <l xml:id="l.66"><app xml:id="app.67">
+                            <lem wit="#KK #IV" xml:id="lem.67">nyújtja koronáját,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.144"/>
+                            <rdg wit="#III" xml:id="rdg.145">nyujtja koronáját</rdg>
+                        </app></l>
+                    <l xml:id="l.67"><app xml:id="app.68">
+                            <lem wit="#KK #III #IV" xml:id="lem.68">Magyarország köszönti</lem>
+                            <rdg wit="#I #II" xml:id="rdg.146"/>
+                        </app></l>
+                    <l xml:id="l.68"><app xml:id="app.69">
+                            <lem wit="#KK #IV" xml:id="lem.69">régi patrónáját.</lem>
+                            <rdg wit="#I #II" xml:id="rdg.147"/>
+                            <rdg wit="#III" xml:id="rdg.148">régi pátrónáját.</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.69"><app xml:id="app.70">
+                            <lem wit="#KK #IV" xml:id="lem.70">Ej haj örök év,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.149"/>
+                            <rdg wit="#III" xml:id="rdg.150">Ej haj örök év</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.70"><app xml:id="app.71">
+                            <lem wit="#KK #IV" xml:id="lem.71">örök reménység,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.151"/>
+                            <rdg wit="#III" xml:id="rdg.152">örök <del type="shaded">új</del>
+                                    remény<del>:</del><add hand="handNote#c" type="corr"
+                                >ség</add></rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.71"><app xml:id="app.72">
+                            <lem wit="#KK #IV" xml:id="lem.72">ahol a föld nem segít,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.153"/>
+                            <rdg wit="#III" xml:id="rdg.154"><add hand="handNote#c" type="insert"
+                                    >ahol a föld</add>
+                                <del type="shaded">földi lény hol</del> nem segít</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.72"><app xml:id="app.73">
+                            <lem wit="#KK #IV" xml:id="lem.73">megsegít az ég.</lem>
+                            <rdg wit="#I #II" xml:id="rdg.155"/>
+                            <rdg wit="#III" xml:id="rdg.156"><add hand="handNote#c" type="insert"
+                                    >meg</add>segít <del>égi lény.</del>
+                                <add hand="handNote#c" type="insert">az ég</add></rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.10">
+                    <l xml:id="l.73"><app xml:id="app.74">
+                            <lem wit="#KK" xml:id="lem.74">10. Névnap: <hi rend="italic">Mária
+                                    neve</hi></lem>
+                            <rdg wit="#I #II" xml:id="rdg.157"/>
+                            <rdg wit="#III #IV" xml:id="rdg.158"><hi rend="bold">10.</hi> Névnap:
+                                    <hi rend="bold">Mária neve</hi></rdg>
+                        </app></l>
+                    <l xml:id="l.74"><app xml:id="app.75">
+                            <lem wit="#KK #III #IV" xml:id="lem.75">zengi át a tengert,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.159"/>
+                        </app></l>
+                    <l xml:id="l.75"><app xml:id="app.76">
+                            <lem wit="#KK #III #IV" xml:id="lem.76">kit az Isten eleve</lem>
+                            <rdg wit="#I #II" xml:id="rdg.160"/>
+                        </app></l>
+                    <l xml:id="l.76"><app xml:id="app.77">
+                            <lem wit="#KK #IV" xml:id="lem.77">anyja gyanánt szentelt.</lem>
+                            <rdg wit="#I #II" xml:id="rdg.161"/>
+                            <rdg wit="#III" xml:id="rdg.162">anyja gyanánt <add hand="handNote#c"
+                                    type="corr">sz</add><del>r</del>en<del>d</del><add
+                                    hand="handNote#c" type="corr">t</add>elt</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.77"><app xml:id="app.78">
+                            <lem wit="#KK" xml:id="lem.78">Ej haj gyöngy a nap.</lem>
+                            <rdg wit="#I #II" xml:id="rdg.163"/>
+                            <rdg wit="#III" xml:id="rdg.164">Ej haj, gyöngy a nap</rdg>
+                            <rdg wit="#IV" xml:id="rdg.165">Ej haj gyöngy a nap,</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.78"><app xml:id="app.79">
+                            <lem wit="#KK #IV" xml:id="lem.79">Gyöngyfüzér az év:</lem>
+                            <rdg wit="#I #II" xml:id="rdg.166"/>
+                            <rdg wit="#III" xml:id="rdg.167">gyöngyfüzér az év:</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.79"><app xml:id="app.80">
+                            <lem wit="#KK #IV" xml:id="lem.80">minden nap egy névnap,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.168"/>
+                            <rdg wit="#III" xml:id="rdg.169">minden nap egy névnap</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.80"><app xml:id="app.81">
+                            <lem wit="#KK #IV" xml:id="lem.81">minden gyöngy egy név.</lem>
+                            <rdg wit="#I #II" xml:id="rdg.170"/>
+                            <rdg wit="#III" xml:id="rdg.171">minden gyöngy egy név</rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.11">
+                    <l xml:id="l.81"><app xml:id="app.82">
+                            <lem wit="#KK" xml:id="lem.82">11. <hi rend="italic">Mindenszentek:</hi>
+                                hideg ősz</lem>
+                            <rdg wit="#I #II" xml:id="rdg.172"/>
+                            <rdg wit="#III" xml:id="rdg.173">11. <hi rend="bold">Mindenszentek</hi>:
+                                hideg ősz</rdg>
+                            <rdg wit="#IV" xml:id="rdg.174">11. <hi rend="bold">Mindenszentek:</hi>
+                                hideg <del>o̗</del><add hand="handNote#t" type="insert"
+                                >ő</add>sz</rdg>
+                        </app></l>
+                    <l xml:id="l.82"><app xml:id="app.83">
+                            <lem wit="#KK #III #IV" xml:id="lem.83">bolyg a szellem fázva,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.175"/>
+                        </app></l>
+                    <l xml:id="l.83"><app xml:id="app.84">
+                            <lem wit="#KK #III" xml:id="lem.84">fázó népség temetőz</lem>
+                            <rdg wit="#I #II" xml:id="rdg.176"/>
+                            <rdg wit="#IV" xml:id="rdg.177">fázó népség temet<del>o̗</del>
+                                <add hand="handNote#t" type="insert">ő</add>z</rdg>
+                        </app></l>
+                    <l xml:id="l.84"><app xml:id="app.85">
+                            <lem wit="#KK" xml:id="lem.85">sírokon gyertyázva</lem>
+                            <rdg wit="#I #II" xml:id="rdg.178"/>
+                            <rdg wit="#III" xml:id="rdg.179">sirokon gyertyázva.</rdg>
+                            <rdg wit="#IV" xml:id="rdg.180">sírokon gyertyázva.</rdg>
+                        </app>
+                    </l>
+                    <l rend="level_1" xml:id="l.85"><app xml:id="app.86">
+                            <lem wit="#KK" xml:id="lem.86">Jaj az év temető,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.181"/>
+                            <rdg wit="#III" xml:id="rdg.182">Jaj az év temető</rdg>
+                            <rdg wit="#IV" xml:id="rdg.183">Jaj az év temet<del>o̗</del>
+                                <add hand="handNote#t" type="insert">ő</add>,</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.86"><app xml:id="app.87">
+                            <lem wit="#KK #IV" xml:id="lem.87">mindennap egy holt,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.184"/>
+                            <rdg wit="#III" xml:id="rdg.185"><add hand="handNote#c" type="insert"
+                                    >minden nap egy</add>
+                                <del>gyül belé a</del> holt</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.87"><app xml:id="app.88">
+                            <lem wit="#KK #III #IV" xml:id="lem.88">minden napra minden éj</lem>
+                            <rdg wit="#I #II" xml:id="rdg.186"/>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.88"><app xml:id="app.89">
+                            <lem wit="#KK #IV" xml:id="lem.89">ráírja, hogy: Volt.</lem>
+                            <rdg wit="#I #II" xml:id="rdg.187"/>
+                            <rdg wit="#III" xml:id="rdg.188">ráirja hogy: Volt.</rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.12">
+                    <l xml:id="l.89"><app xml:id="app.90">
+                            <lem wit="#KK" xml:id="lem.90">12. Fenyőillat: <hi rend="italic"
+                                    >Karácsony</hi></lem>
+                            <rdg wit="#I #II" xml:id="rdg.189"/>
+                            <rdg wit="#III" xml:id="rdg.190"><hi rend="bold">12.</hi> Fenyőillat:
+                                    <hi rend="bold">Karácsony</hi></rdg>
+                            <rdg wit="#IV" xml:id="rdg.191"><hi rend="bold">12.</hi>
+                                    Feny<del>o̗</del>
+                                <add hand="handNote#t" type="insert">ő</add>illat: <hi rend="bold"
+                                    >Karácsony</hi></rdg>
+                        </app></l>
+                    <l xml:id="l.90"><app xml:id="app.91">
+                            <lem wit="#KK #III #IV" xml:id="lem.91">Betlehem és jászol:</lem>
+                            <rdg wit="#I #II" xml:id="rdg.192"/>
+                        </app></l>
+                    <l xml:id="l.91"><app xml:id="app.92">
+                            <lem wit="#KK #IV" xml:id="lem.92">fügén élsz és kalácson,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.193"/>
+                            <rdg wit="#III" xml:id="rdg.194">fügén élsz és kalácson</rdg>
+                        </app></l>
+                    <l xml:id="l.92"><app xml:id="app.93">
+                            <lem wit="#KK #IV" xml:id="lem.93">de a szíved gyászol.</lem>
+                            <rdg wit="#I #II" xml:id="rdg.195"/>
+                            <rdg wit="#III" xml:id="rdg.196">de a szived gyászol</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.93"><app xml:id="app.94">
+                            <lem wit="#KK #IV" xml:id="lem.94">Szép az év, szép a nap,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.197"/>
+                            <rdg wit="#III" xml:id="rdg.198">szép az év, <del>és</del><add
+                                    type="corr">s</add>zép a nap,</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.94"><app xml:id="app.95">
+                            <lem wit="#KK #III #IV" xml:id="lem.95">de a szíved oly bús:</lem>
+                            <rdg wit="#I #II" xml:id="rdg.199"/>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.95"><app xml:id="app.96">
+                            <lem wit="#KK #IV" xml:id="lem.96">volt egy gazdag kis gyerek,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.200"/>
+                            <rdg wit="#III" xml:id="rdg.201">volt egy<del>szer egy</del><add
+                                    type="corr">gazdag</add> kis gyerek</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.96"><app xml:id="app.97">
+                            <lem wit="#KK #IV" xml:id="lem.97">aki most vén koldús.</lem>
+                            <rdg wit="#I #II" xml:id="rdg.202"/>
+                            <rdg wit="#III" xml:id="rdg.203">aki most vén koldus.</rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.13">
+                    <l xml:id="l.97"><app xml:id="app.98">
+                            <lem wit="#KK" xml:id="lem.98">13. Tizenkettő: tik, tak, tik…</lem>
+                            <rdg wit="#I #II" xml:id="rdg.204"/>
+                            <rdg wit="#III" xml:id="rdg.205"><hi rend="bold">13.</hi> Tizenkettő:
+                                tik, tak, tik…</rdg>
+                            <rdg wit="#IV" xml:id="rdg.206"><hi rend="bold">13.</hi>
+                                    Tizenkett<del>o̗</del>
+                                <add hand="handNote#t" type="insert">ő</add>: tik, t<del>o</del>
+                                <add hand="handNote#t" type="insert">a</add>k, tik…</rdg>
+                        </app></l>
+                    <l xml:id="l.98"><app xml:id="app.99">
+                            <lem wit="#KK #III #IV" xml:id="lem.99">Évet év most veszt el:</lem>
+                            <rdg wit="#I #II" xml:id="rdg.207"/>
+                        </app></l>
+                    <l xml:id="l.99"><app xml:id="app.100">
+                            <lem wit="#KK" xml:id="lem.100">versbe tizenharmadik</lem>
+                            <rdg wit="#I #II" xml:id="rdg.208"/>
+                            <rdg wit="#III" xml:id="rdg.209">Vers<del><gap unit="unknown"
+                                    /></del><add type="corr">be</add>’ tizenharmadik</rdg>
+                            <rdg wit="#IV" xml:id="rdg.210">Versbe tizenharmadik</rdg>
+                        </app></l>
+                    <l xml:id="l.100"><app xml:id="app.101">
+                            <lem wit="#KK" xml:id="lem.101">az öreg <hi rend="italic"
+                                    >Szilveszter.</hi></lem>
+                            <rdg wit="#I #II" xml:id="rdg.211"/>
+                            <rdg wit="#III" xml:id="rdg.212">az öreg <hi rend="bold"
+                                    >Szilveszter</hi></rdg>
+                            <rdg wit="#IV" xml:id="rdg.213">az öreg <hi rend="bold"
+                                    >Szilveszter.</hi></rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.101"><app xml:id="app.102">
+                            <lem wit="#KK #III" xml:id="lem.102">Klepetusán – ő az év –</lem>
+                            <rdg wit="#I #II" xml:id="rdg.214"/>
+                            <rdg wit="#IV" xml:id="rdg.215">Klepetusán – <del>o̗</del>
+                                <add hand="handNote#t" type="insert">ő</add> az év –</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.102"><app xml:id="app.103">
+                            <lem wit="#KK #III #IV" xml:id="lem.103">minden gomb egy nap:</lem>
+                            <rdg wit="#I #II" xml:id="rdg.216"/>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.103"><app xml:id="app.104">
+                            <lem wit="#KK #III #IV" xml:id="lem.104">gimbeli-gombolja</lem>
+                            <rdg wit="#I #II" xml:id="rdg.217"/>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.104"><app xml:id="app.105">
+                            <lem wit="#KK #IV" xml:id="lem.105">s megin belekap.</lem>
+                            <rdg wit="#I #II" xml:id="rdg.218"/>
+                            <rdg wit="#III" xml:id="rdg.219">s megin’ belekap.</rdg>
+                        </app></l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

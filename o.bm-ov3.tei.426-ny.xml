@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+        <teiHeader>
+                <fileDesc>
+                        <titleStmt>
+                                <title type="num">426.</title>
+                                <title key="body" n="4261" type="main">Ünnep</title>
+                                <author>
+                                        <persName>
+                                                <surname>Babits</surname>
+                                                <forename>Mihály</forename><idno type="ITIdata"
+                                                  >Q156</idno>
+                                        </persName>
+                                </author>
+                        </titleStmt>
+                        <editionStmt>
+                                <edition><objectName xml:lang="hu">Digitális kritikai
+                                                kiadás</objectName><objectName xml:lang="en">Digital
+                                                critical edition</objectName></edition>
+                                <respStmt>
+                                        <resp xml:lang="hu">Főszerkesztő: </resp>
+                                        <resp xml:lang="en">Editor-in-chief: </resp>
+                                        <persName>
+                                                <surname>Palkó</surname>
+                                                <forename>Gábor</forename>
+                                                <idno type="ITIdata">Q245084</idno><idno
+                                                  type="ORCID">0000-0002-4394-8577</idno>
+                                        </persName>
+                                </respStmt>
+                                <respStmt>
+                                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                                        <resp xml:lang="en">Editor: </resp>
+                                        <persName>
+                                                <surname>Major</surname>
+                                                <forename>Ágnes</forename><idno type="ITIdata"
+                                                  >Q470033</idno>
+                                                <idno type="ORCID">0000-0003-0586-0969</idno>
+                                        </persName>
+                                </respStmt>
+                                <respStmt>
+                                        <resp xml:lang="hu">TEI-specifikáció: </resp>
+                                        <resp xml:lang="en">TEI-specification: </resp>
+                                        <persName>
+                                                <surname>Fellegi</surname>
+                                                <forename>Zsófia</forename><idno type="ITIdata"
+                                                  >Q349971</idno><idno type="ORCID"
+                                                  >0000-0001-9199-1759</idno></persName>
+                                </respStmt>
+                        </editionStmt>
+                        <publicationStmt>
+                                <publisher><orgName>DigiPhil <ref type="url"
+                                                  >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                                                  Kutatóintézet<idno type="ITIdata">Q2256</idno><ref
+                                                  type="url"
+                                        >https://iti.abtk.hu</ref></orgName></publisher>
+                                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                                <date when="2026">2026</date>
+                                <availability>
+                                        <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs
+                                                4.0 International<ref type="url"
+                                                  >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                                </availability>
+                                <idno type="PID">o.bm-ov3.tei.426-ny</idno>
+                                <ref
+                                        target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.426-ny.xml"
+                                        type="url">A vers TEI XML átirata a DigiPhil GitHub
+                                        repozitóriumában</ref>
+                        </publicationStmt>
+                        <notesStmt>
+                                <note type="critIntro" xml:id="crit.1">
+                                        <p xml:id="crit.1.p.1"><title>Gép- és kézirat,
+                                                  megjelenés</title></p>
+                                        <p xml:id="crit.1.p.2">Gép- és kézirat: <hi rend="bold"
+                                                  >g+k</hi>
+                                                <bibl>MTA Ms 10.506/28.</bibl> 1 f., rektó, gép- és
+                                                ceruzaírású fogalmazvány aláírás nélkül, együtt a
+                                                  <title><hi rend="italic">[Felásva készen az
+                                                  árok...]</hi></title> kezdetű töredékkel; a verzón
+                                                az <title><hi rend="italic">Egy régi
+                                                  hasonlat</hi></title> fogalmazványtöredéke,
+                                                melynek motívumait Babits felhasználta az <title><hi
+                                                  rend="italic">Ünnep</hi></title>ben is.</p>
+                                        <p xml:id="crit.1.p.3">Első megjelenés: <bibl><hi
+                                                  rend="italic">Nyugat</hi> 7, 22. sz. (1914. nov.
+                                                  16.): 459.</bibl> (A <title><hi rend="italic"
+                                                  >Keserű órán [1906]</hi></title> és a <title><hi
+                                                  rend="italic">Kép egy falusi
+                                                  csárdában</hi></title> című versekkel együtt,
+                                                másodikként közli.) – Kötetben először posztumusz:
+                                                  <bibl><hi rend="smallcaps">Babits</hi> 1945,
+                                                  593–594.</bibl></p>
+                                        <p xml:id="crit.1.p.4"><title>Szövegkritika,
+                                                  szövegváltozatok</title></p>
+                                        <p xml:id="crit.1.p.5">A <hi rend="bold">g+k</hi> utolsó
+                                                nyolc sorát – melyet Babits végül nem vett fel a
+                                                végleges versbe – ceruzával írta a félbehajtott
+                                                fólió másik oldalára; alatta a <title><hi
+                                                  rend="italic">[Felásva készen az
+                                                  árok...]</hi></title> kezdetű töredék szerepel. A
+                                                  <hi rend="bold">g+k</hi> gépiratos részén néhány
+                                                gépiratos javítás, illetve két ceruzás törlés és
+                                                betoldás látható.</p>
+                                        <p xml:id="crit.1.p.6">Alapszövegünk a <title><hi
+                                                  rend="italic">Nyugat</hi></title>-közlés. Ez a
+                                                szöveg tekinthető a végső változatnak, mivel a <hi
+                                                  rend="bold">g+k</hi> kézirású javításai-betoldásai
+                                                közül Babits többet nem vett figyelembe, illetve
+                                                helyettük mást írt. Babits valószínűleg nem volt
+                                                elégedett a verssel, kötetbe nem vette fel.</p>
+                                        <p xml:id="crit.1.p.7"><title>Keletkezéstörténet</title></p>
+                                        <p xml:id="crit.1.p.8">Az <title><hi rend="italic"
+                                                  >Ünnep</hi></title> a kéziratkatalógus datálása
+                                                szerint 1914. augusztus–szeptember között
+                                                keletkezik. A felütésben a szekszárdi, ünnepi táj
+                                                derűje jelenik meg, ám egy idegenszerű rezgés
+                                                szövődik a kezdeti képekbe, mely fokozatosan
+                                                nyugtalansággá alakul át, s a dombvidék, a
+                                                harangszó, illetve a körhintaszerű ringás elvesztik
+                                                jelentésüket, és tengeri, majd pedig háborús
+                                                asszociációkat mozgósítanak, mintha a békés
+                                                környezet maga is egyfajta fenyegetett tér részévé
+                                                válna. A költemény – miként <persName>Kardos
+                                                  Pál</persName> rávilágít – azt bontja ki, hogy a
+                                                háború idején a legbiztonságosabb menedékben sem
+                                                kerülhető el a katasztrófa, és az ünneplés tere
+                                                lassanként a kollektív szorongás víziójává alakul
+                                                át. (<bibl><hi rend="smallcaps">Kardos</hi> 1972,
+                                                  150–153.</bibl>)<bibl><idno type="ITIdata"
+                                                  >Q329524</idno></bibl> Az ünnepi kontextus miatt a
+                                                vers feltehetőleg 1914. szeptember 8. körül,
+                                                Kisasszony napján, Szűz Mária születésének ünnepén
+                                                tartott szekszárdi búcsú idején keletkezik.
+                                                  (<bibl><hi rend="smallcaps">Róna</hi> 2013,
+                                                  697.</bibl>)</p>
+                                        <p xml:id="crit.1.p.9">A fennmaradt fogalmazvány szerint a
+                                                szöveg kialakulása során Babits intenzíven keresi a
+                                                megfelelő hangzást és képsort. A középső szakaszt
+                                                érintő, a kézirat alján látható ceruzás betoldások
+                                                (például a később elhagyott sorok: „s e dobbanva
+                                                hullámzó csendes őszön / elringva két szemem, két
+                                                méla csőszöm”) arra utalnak, hogy eredetileg líraibb
+                                                irányban bontotta volna ki a látványt, ezek helyett
+                                                azonban feszesebb megoldások mellett dönt, melyek
+                                                jobban kapcsolódnak a vihar, illetve a háború
+                                                képzetköréhez. A szintén ebben az időszakban
+                                                keletkezett <title><hi rend="italic">Egy régi
+                                                  hasonlat</hi></title> című verssel szövegszintű
+                                                egyezés is kimutatható, ugyanis az <title><hi
+                                                  rend="italic">Egy régi hasonlat</hi></title> sorai
+                                                („Veszve hány drága társ / menteni kinn van, / magam
+                                                szédülök a / sötét kabinban”) szinte szó szerint
+                                                megjelennek az <title>Ünnep</title> szövegében:
+                                                „hány drága társam a viharba kinn van / magam
+                                                szédülök a sötét kabinban”. A képek és a kulcsszavak
+                                                (drága társ/társam; kinn van; sötét kabinban) közös
+                                                szövegalkotási mozzanatra utalnak, s az egyezés nem
+                                                véletlen, ugyanis az <title><hi rend="italic"
+                                                  >Ünnep</hi></title> fogalmazványának verzóján
+                                                található az <title><hi rend="italic">Egy régi
+                                                  hasonlat</hi></title> fogalmazványtöredéke, mely
+                                                egyértelműen arra utal, hogy a két szöveg ugyanazon
+                                                alkotói periódusban, egymás közvetlen kontextusában
+                                                alakul.</p>
+                                        <p xml:id="crit.1.p.10">Ahogyan <persName>Kelevéz
+                                                  Ágnes</persName> felhívja rá a figyelmet, 1914.
+                                                július 23-án hatalmas vihar söpör végig az országon,
+                                                s több író és költő is összefüggésbe hozza a
+                                                háborúval a természeti jelenséget: „Az európai
+                                                kultúrában mélyen gyökerező, ősi toposzt követve
+                                                sokan kapcsolják össze úgy az országra lesújtó nyár
+                                                közepi katasztrófát és a »Nagy Háborúnak« nevezett
+                                                történelmi esemény kezdetét, hogy természetfölötti
+                                                vagy szimbolikus jelentést tulajdonítanak a
+                                                történteknek.” (<bibl><hi rend="smallcaps"
+                                                  >Kelevéz</hi> 2021, 313.</bibl>)<bibl><idno
+                                                  type="ITIdata">Q500083</idno></bibl> Voltaképpen
+                                                Babits is ezt a toposzt mozgósítja az 1914 nyár
+                                                végén–kora őszén keletkezett <title><hi
+                                                  rend="italic">Ünnep</hi></title>ben. </p>
+                                        <p xml:id="crit.1.p.11">A vers a <title><hi rend="italic"
+                                                  >Nyugat</hi></title> 1914. november 16-i számában
+                                                jelenik meg, és ez a szöveg tekinthető lezárt
+                                                változatnak, mivel Babits elveti a kéziraton
+                                                szereplő alternatívákat, és nem emeli át őket a
+                                                publikált verzióba. A verset nem veszi fel
+                                                kötetbe.</p>
+                                </note>
+                        </notesStmt>
+                        <sourceDesc>
+                                <listWit>
+                                        <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                                        <witness xml:id="I">Nyugat (Ny)</witness>
+                                </listWit>
+                                <msDesc>
+                                        <msIdentifier>
+                                                <repository>ITIdata</repository>
+                                        </msIdentifier>
+                                </msDesc>
+                                <bibl>
+                                        <title level="m">Babits Mihály összes versei
+                                                1911–1915</title>
+                                        <idno type="ISBN">978-963-672-046-9</idno>
+                                        <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                                        <publisher>
+                                                <orgName>reciti</orgName>
+                                                <ref type="url">https://www.reciti.hu/</ref>
+                                        </publisher>
+                                        <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                                                <resp xml:lang="en">Editor: </resp>
+                                                <persName>
+                                                  <surname>Major</surname>
+                                                  <forename>Ágnes</forename><idno type="ITIdata"
+                                                  >Q470033</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Szerkesztő: </resp>
+                                                <resp xml:lang="en">Editor: </resp>
+                                                <persName>
+                                                  <surname>Szénási</surname>
+                                                  <forename>Zoltán</forename>
+                                                  <idno type="ITIdata">Q330772</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Lektor: </resp>
+                                                <resp xml:lang="en">Lector: </resp>
+                                                <persName>
+                                                  <surname>Buda</surname>
+                                                  <forename>Attila</forename><idno type="ITIdata"
+                                                  >Q241995</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Tördelés: </resp>
+                                                <resp xml:lang="en">Typesetting: </resp>
+                                                <persName>
+                                                  <surname>Hegedüs</surname>
+                                                  <forename>Béla</forename>
+                                                  <idno type="ITIdata">Q469952</idno>
+                                                </persName>
+                                                <persName>
+                                                  <surname>Hernády</surname>
+                                                  <forename>Judit</forename>
+                                                  <idno type="ITIdata">Q349962</idno>
+                                                </persName>
+                                                <persName>
+                                                  <surname>Szilágyi N.</surname>
+                                                  <forename>Zsuzsa</forename>
+                                                  <idno type="ITIdata">Q293250</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <date when="2026">2026</date>
+                                        <ref target="https://github.com/digiphil-hu/bm-ov3"
+                                                type="url">A digitális kritikai kiadás TEI XML
+                                                átirata a GitHub repozitóriumban</ref>
+                                        <idno type="DOI"
+                                                >https://doi.org/10.5281/zenodo.25019202</idno>
+                                </bibl>
+                        </sourceDesc>
+                </fileDesc>
+                <encodingDesc>
+                        <variantEncoding location="internal" method="parallel-segmentation"/>
+                </encodingDesc>
+                <profileDesc>
+                        <langUsage>
+                                <language ident="hu"/>
+                        </langUsage>
+                        <textClass>
+                                <keywords corresp="poem" scheme="GETTY_AAT">
+                                        <term>Vers<idno type="GETTY_AAT"
+                                                >GETTY_AAT:300026451</idno></term>
+                                </keywords>
+                        </textClass>
+                        <creation>
+                                <date from="1914-08" to="1914-09">1914. augusztus–szeptember</date>
+                                <placeName> </placeName>
+                        </creation>
+                </profileDesc>
+        </teiHeader>
+        <text>
+                <body>
+                        <div xml:id="d.1">
+                                <head type="title"> Ünnep</head>
+                                <lg xml:id="lg.1">
+                                        <l xml:id="l.1">Ó honni halmok nyájas enyhesége,</l>
+                                        <l xml:id="l.2">friss gyermekségem gyönyörü vidéke,</l>
+                                        <l xml:id="l.3">szivem remegve veri: Béke! Béke!</l>
+                                        <l xml:id="l.4">ó hajóhinta, messze dobbanások!</l>
+                                        <l xml:id="l.5">A föld is enyhén dombokat dobog</l>
+                                        <l xml:id="l.6">s nagy emlei hulláma elcsobog</l>
+                                        <l xml:id="l.7">verdesve halkan, mint távol dobok,</l>
+                                        <l xml:id="l.8">ó hajóhinta, messze dobbanások!</l>
+                                        <l xml:id="l.9">Ünnepre dobban a falunk harangja</l>
+                                        <l xml:id="l.10">s a völgy teknőjét megingatja hangja,</l>
+                                        <l xml:id="l.11">hintaként ing a lanka, ring a lanka</l>
+                                        <l xml:id="l.12">ó hajóhinta, messze dobbanások,</l>
+                                        <l xml:id="l.13">minthogyha messze vihar volna kinn,</l>
+                                        <l xml:id="l.14">lassan inogna a teknős kabin,</l>
+                                        <l xml:id="l.15">mert teknején vihar dobolna kinn –</l>
+                                        <l xml:id="l.16">ó hajóhinta, messze dobbanások!</l>
+                                        <l xml:id="l.17">Dob… dob… harang… hajók harangja…
+                                                Bim-bam</l>
+                                        <l xml:id="l.18">hány drága társam a viharba kinn van</l>
+                                        <l xml:id="l.19">magam szédülök a sötét kabinban.</l>
+                                        <l xml:id="l.20">ó hajóhinta, messze dobbanások!</l>
+                                        <l xml:id="l.21">ó honni domb, sík földön enyhe ránc,</l>
+                                        <l xml:id="l.22">mi lelt, hogy szerte vadul ingva
+                                                rángsz?</l>
+                                        <l xml:id="l.23">– egyedem, begyedem, tengertánc –</l>
+                                        <l xml:id="l.24">ó hajóhinta, messze dobbanások,</l>
+                                        <l xml:id="l.25">dob… ágyuszó… haldoklók tompa szitka…</l>
+                                        <l xml:id="l.26">ó szent hazám, habokra kitaszítva:</l>
+                                        <l xml:id="l.27">merre az örvény és merre a szíkla?</l>
+                                        <l xml:id="l.28">ó hajóhinta, messze dobbanások!</l>
+                                        <l xml:id="l.29">lövés… harangok… távoli dobok…</l>
+                                        <l xml:id="l.30">hullámzó dombok… dombozó habok…</l>
+                                        <l xml:id="l.31">sziv mely földdé vál… föld amely dobog…</l>
+                                        <l xml:id="l.32">ó hajóhinta, messze dobbanások!</l>
+                                        <l xml:id="l.33">dob… ágyuszó…</l>
+                                        <l xml:id="l.34">Csak az ünnep harangja</l>
+                                        <l xml:id="l.35">és békét hullámzó domb, enyhe lanka,</l>
+                                        <l xml:id="l.36">s békét sovárgó szivem béna hangja –</l>
+                                        <l xml:id="l.37">ó hajóhinta, enyhe dobbanások!</l>
+                                </lg>
+                        </div>
+                </body>
+        </text>
+</TEI>

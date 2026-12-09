@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">380.</title>
+                <title key="body" n="3801" type="main">Július</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.380-ny</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.380-ny.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 8,
+                            16. sz. (1915. aug. 16.): 885.</bibl> (A <hi rend="italic"><title>Vile
+                                potabis</title>,</hi> az <hi rend="italic"><title>Édes az
+                                otthon</title>,</hi> a <title><hi rend="italic"
+                            >Gretna-Green</hi></title> [itt még <hi rend="italic">Gretna
+                        Green</hi>], a <hi rend="italic"><title>Játszottam a kezével</title>,</hi>
+                        az <title><hi rend="italic">Augusztus</hi></title> és a <title><hi
+                                rend="italic">Nincsen kísértet</hi></title> című versekkel,
+                        ötödikként közli.) – További megjelenések: <bibl>R1 40</bibl>; <bibl>R2
+                            42</bibl>; <bibl>V 189</bibl>; <bibl><hi rend="italic">Magyar Világ</hi>
+                            2, 4–5. sz. (1930. máj. 1.): 1</bibl>; <bibl>ÖV 170</bibl>; <bibl>VV
+                            37–38</bibl>.</p>
+                    <p xml:id="crit.1.p.3"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.4">Alapszövegünk a VV. A <hi rend="italic"><title>Magyar
+                                Világ</title></hi> minden sort nagy kezdőbetűvel szedett, ezt a
+                        szövegváltozatok között nem tüntettük fel; a szöveg központozása
+                        hasonlóképpen a szerkesztői önkény eredményének tekinthető, ahogyan a 13.
+                        sor <hi rend="italic">rebben</hi> alakja is. A V verzállal szedi a versek
+                        címét, azonban a tartalomjegyzékből kiderül, hogy a cím nem <hi
+                            rend="italic">Julius,</hi> hanem <hi rend="italic"
+                            ><title>Július</title>,</hi> hosszú ú-val.</p>
+                    <p xml:id="crit.1.p.5"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.6">A versnek nincs ismert kézirata, keletkezését
+                            <persName>Szilasi Vilmos</persName> saját <title><hi rend="italic"
+                                >Recitativ</hi></title>-példányának bejegyzése 1911 júliusára teszi
+                                (<bibl><hi rend="smallcaps">Kelevéz</hi> 1994, 756.</bibl>),
+                        ugyanakkor a végleges szöveg feltehetően csak jóval később, 1915 során
+                        alakul ki. Babits <persName>Szabó Lőrinc</persName>nek elmondott
+                        ihlettörténeti vallomása alapján a vers az <title><hi rend="italic"
+                                >Augusztus</hi></title> című költeménnyel párhuzamosan, azonos
+                        érzelmi helyzetből indul: „Ugyanakkor íródott. Ugyanaz a nő. Nem mondhatom
+                        el. Ua. helyzet, csak később íródott. Ugyanazon hónapban még egy csomó
+                        verset írtam, ugyanazon kézről…, de nagyon rosszak. Jelentéktelen szerelmes
+                        versek. Ebből csak egy pár sort írtam meg, és évek múlva, mikor az a nő
+                        egészen közönyös volt, fejeztem be ezt a verset. Ugyanakkor, mikor az
+                            <title>Augusztus</title>t.” (<bibl><hi rend="smallcaps">Gál</hi> 1975,
+                            449–450.</bibl>) A közvetlen, személyes élményanyag első lejegyzésének
+                        időpontja és a vers első közlésének dátuma alapján a <title><hi
+                                rend="italic">Július</hi></title> keletkezése az 1911 nyara és 1915.
+                        augusztus 16. közé eső időszakra tehető.</p>
+                    <p xml:id="crit.1.p.7">A vers ihletője <persName>Kiss Böske</persName>, Babits
+                        harmadfokú unokatestvére, akivel 1911 nyarán kerül közelebbi kapcsolatba. (A
+                            <persName>Kiss Böske</persName>-szerelemről lásd a <title><hi
+                                rend="italic">Bözsikének</hi></title> keletkezéstörténeti
+                        jegyzetét.) A <title><hi rend="italic">Július</hi></title> a szerelem
+                        hirtelen fellobbanását, illetve az azonnal vele járó bizonytalanságot
+                        tematizálja, s a közvetlen élményleírást követően fokozatosan emlékező
+                        perspektívából bontja ki a lelki folyamatokat, és ebben az értelemben
+                        összhangban van Babits <persName>Szabó Lőrinc</persName>nek elmondott, a
+                        megírás alakulására vonatkozó vallomásával. Miként a
+                            <persName>Poe</persName>-hatást feltételező <persName>Rába
+                            György</persName> hangsúlyozza, a vers kompozíciója és ritmikai
+                        megoldásai a balladai hangoltságot erősítik. (<bibl><hi rend="smallcaps"
+                                >Rába</hi> 1981, 378.</bibl>) <persName>Török Sophie</persName>
+                        <title><hi rend="italic">A második ének</hi></title> című, teljes
+                        terjedelmében Babits életében kiadatlan mesedráma elé írt bevezetőjében a
+                                <title><hi rend="italic">Július</hi></title>t szintén az 1911-es
+                        szekszárdi nyár élményanyagához kapcsolja, melyet „furcsa, ideges és boldog”
+                        időszakként jellemez, s úgy véli, Babits <persName>Kiss Böské</persName>ről
+                        mintázza a mesedráma királylányát. (<bibl><hi rend="smallcaps">Babits</hi>
+                            1942, 12.</bibl>) A kapcsolat, mely az eljegyzés lehetőségét is
+                        felvette, az 1911-es nyár végére azonban csalódást hoz Babits számára, az
+                        érzelmi törés pedig az <title><hi rend="italic">Augusztus</hi></title> című
+                        versben már nyíltabban megjelenik. (Lásd az <title><hi rend="italic"
+                                >Augusztus</hi></title> című verset.) Ezzel szemben a <title><hi
+                                rend="italic">Július</hi></title> inkább az élmény kezdeti
+                        állapotáról árulkodik, melyet az utólagos befejezés ténye reflexív távlatba
+                        helyez, a vers időben kettéhasadt keletkezéstörténete tehát a költemény
+                        belső feszültségével, illetve érzelmi rétegzettségével is összefügg.</p>
+                    <p xml:id="crit.1.p.8"><persName>Gál István</persName> a <title><hi
+                                rend="italic">Július</hi></title>ban <persName>Shelley</persName>
+                        hatását véli felfedezni, s több Babits-vers kapcsán is hangsúlyozza, hogy
+                            „<persName>Shelley</persName> panteizmusa, belső lángja, éteri
+                        szárnyalása időnkint kongeniális remekművekre ihlette
+                            <persName>Babits</persName>ot.” (<bibl><hi rend="smallcaps">Gál</hi>
+                            2003, 68.</bibl>) </p>
+                    <p xml:id="crit.1.p.9">A vers a <title><hi rend="italic">Recitativ</hi></title>
+                        kötetben az <title><hi rend="italic">Intermezzo (Szekszárd)</hi></title>
+                        ciklusban kap helyet.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness xml:id="I">Nyugat (Ny)</witness>
+                    <witness xml:id="II">Recitativ 1916 (R1)</witness>
+                    <witness xml:id="III">Recitativ 1920 (R2)</witness>
+                    <witness xml:id="IV">Versek (V)</witness>
+                    <witness xml:id="V">Magyar Világ (MV)</witness>
+                    <witness xml:id="VI">Összes versek (ÖV)</witness>
+                    <witness xml:id="VII">Válogatott versek (VV)</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1911-06" to="1915-08-15">1911 nyara és 1915. augusztus 16. között</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK #IV #VI #VII" xml:id="lem.1">Július</lem>
+                        <rdg wit="#I #II #III #V" xml:id="rdg.1">Julius</rdg>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Mint az ölyv két bús <app xml:id="app.2">
+                            <lem wit="#KK #I #II #III #IV #VI #VII" xml:id="lem.2">madárra</lem>
+                            <rdg wit="#V" xml:id="rdg.2">madárra,</rdg>
+                        </app></l>
+                    <l xml:id="l.2">vigyázatlan gyenge <app xml:id="app.3">
+                            <lem wit="#KK #I #II #III #IV #VI #VII" xml:id="lem.3">párra</lem>
+                            <rdg wit="#V" xml:id="rdg.3">párra,</rdg>
+                        </app></l>
+                    <l xml:id="l.3"><app xml:id="app.4">
+                            <lem wit="#KK #II #III #IV #VI #VII" xml:id="lem.4">úgy</lem>
+                            <rdg wit="#I #V" xml:id="rdg.4">ugy</rdg>
+                        </app> jött ránk e <app xml:id="app.5">
+                            <lem wit="#KK #I #II #III #IV #VI #VII" xml:id="lem.5">szerelem</lem>
+                            <rdg wit="#V" xml:id="rdg.5">szerelem,</rdg>
+                        </app></l>
+                    <l xml:id="l.4">mint a zápor a határra</l>
+                    <l xml:id="l.5">mint a nyári <app xml:id="app.6">
+                            <lem wit="#KK #I #II #III #IV #VI #VII" xml:id="lem.6">zivatar</lem>
+                            <rdg wit="#V" xml:id="rdg.6">zivatar</rdg>
+                        </app></l>
+                    <l xml:id="l.6">oly <app xml:id="app.7">
+                            <lem wit="#KK #IV #V #VI #VII" xml:id="lem.7">borusan</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.7">borussan</rdg>
+                        </app> és hamar.</l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.7">Most a felhők alatt <app xml:id="app.8">
+                            <lem wit="#KK #I #II #III #IV #VI #VII" xml:id="lem.8">állunk</lem>
+                            <rdg wit="#V" xml:id="rdg.8">állunk,</rdg>
+                        </app></l>
+                    <l xml:id="l.8">csillagokra nem találunk:</l>
+                    <l xml:id="l.9">minden csillag elaludt.</l>
+                    <l xml:id="l.10">Vigyázz! most az éjben járunk:</l>
+                    <l xml:id="l.11">sillanó <app xml:id="app.9">
+                            <lem wit="#KK #II #IV #V #VI #VII" xml:id="lem.9">síkos</lem>
+                            <rdg wit="#I #III" xml:id="rdg.9">sikos</rdg>
+                        </app> az <app xml:id="app.10">
+                            <lem wit="#KK #II #III #IV #V #VI #VII" xml:id="lem.10">út –</lem>
+                            <rdg wit="#I" xml:id="rdg.10">ut –</rdg>
+                        </app></l>
+                    <l xml:id="l.12">ki tudhatja, hova jut?</l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.13"><app xml:id="app.11">
+                            <lem wit="#KK #I #II #III #V #VI #VII" xml:id="lem.11">Láttam
+                                amint</lem>
+                            <rdg wit="#IV" xml:id="rdg.11">Láttam, amint</rdg>
+                        </app> szeme <app xml:id="app.12">
+                            <lem wit="#KK #I #II #III #IV #VI #VII" xml:id="lem.12">retten –</lem>
+                            <rdg wit="#V" xml:id="rdg.12">rebben –</rdg>
+                        </app></l>
+                    <l xml:id="l.14">ó a boldogság kegyetlen,</l>
+                    <l xml:id="l.15">nem valami <app xml:id="app.13">
+                            <lem wit="#KK #II #III #IV #VI #VII" xml:id="lem.13">víg</lem>
+                            <rdg wit="#I #V" xml:id="rdg.13">vig</rdg>
+                        </app> dolog –</l>
+                    <l xml:id="l.16"><app xml:id="app.14">
+                            <lem wit="#KK #I #II #III #IV #VI #VII" xml:id="lem.14">láttam
+                                amint</lem>
+                            <rdg wit="#V" xml:id="rdg.14">Láttam, amint</rdg>
+                        </app>
+                        <app xml:id="app.15">
+                            <lem wit="#KK #I #II #III #IV #VI #VII" xml:id="lem.15">sír</lem>
+                            <rdg wit="#V" xml:id="rdg.15">sir</rdg>
+                        </app> ijedten</l>
+                    <l xml:id="l.17">s mint veszélytől aki <app xml:id="app.16">
+                            <lem wit="#KK #I #II #III #IV #VI #VII" xml:id="lem.16">buj</lem>
+                            <rdg wit="#V" xml:id="rdg.16">búj,</rdg>
+                        </app></l>
+                    <l xml:id="l.18">finom feje rám borul.</l>
+                </lg>
+                <lg xml:id="lg.4">
+                    <l xml:id="l.19"><app xml:id="app.17">
+                            <lem wit="#KK #I #II #III #IV #VII" xml:id="lem.17">Hallottam hogy</lem>
+                            <rdg wit="#V" xml:id="rdg.17">Hallottam, hogy</rdg>
+                            <rdg wit="#VI" xml:id="rdg.18">Halottam hogy<note type="critic"
+                                    xml:id="note.1">sh</note></rdg>
+                        </app> hangja <app xml:id="app.18">
+                            <lem wit="#KK #I #II #III #IV #VI #VII" xml:id="lem.18">csuklott</lem>
+                            <rdg wit="#V" xml:id="rdg.19">csuklott,</rdg>
+                        </app></l>
+                    <l xml:id="l.20">láttam lelkében a poklot:</l>
+                    <l xml:id="l.21">szeme fényes ablakán</l>
+                    <l xml:id="l.22">félős lelke majd kiugrott</l>
+                    <l xml:id="l.23">óriási ablakán,</l>
+                    <l xml:id="l.24">amint fölvetette rám!</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">412.</title>
+                <title key="body" n="4122" type="main">[Ó sors a lelkem mindhiába kér…]</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.412-k</idno>
+                <ref target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.412-k.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat</title></p>
+                    <p xml:id="crit.1.p.2"><hi rend="bold">k</hi>
+                        <bibl>PIM V. 3482/95.</bibl> 1 f., rektó–verzó, ceruzaírású fogalmazvány
+                            <persName>Horvát Henrik</persName> névjegykártyáján. A rektón és a
+                        verzón <persName>Horvát Henrik</persName> ceruzával feljegyzett rímszavai
+                        olvashatók, Babits ezekhez írja hozzá a verssorokat. A kéziraton nem
+                        szerepel Babits aláírása, ugyanakkor <persName>Horvát Henrik</persName>
+                        azonosító feljegyzést tesz a rektón, mely tisztázza a szerzőséget és a
+                        keletkezés körülményeit: „Ezt a szonettet Babits Mihály írta 1913-ban a
+                        Baross kávéházban, az általam feladott &lt;vég&gt; rímekre. H. H.”</p>
+                    <p xml:id="crit.1.p.3"><title>Szövegkritika</title></p>
+                    <p xml:id="crit.1.p.4">A <hi rend="bold">k</hi>-n látható javítások
+                        túlnyomórészt szó-, illetve betűszintű korrekciók, ugyanakkor több helyen
+                        jelentősebb átírások is megfigyelhetők a szövegen. A teljes 7. sort (kivéve
+                        a rímszót) olvashatatlan sorra írja rá Babits, a 14. sorban pedig az „Unt
+                        lelkemnek”-et olvashatatlan variánsból javítja, mellyel a korábbi, „Mégis
+                        nekem” kezdetű, törölt változatot váltja fel.</p>
+                    <p xml:id="crit.1.p.5">A kézirat szövegét betűhíven közöljük. A rímszavakat
+                            <persName>Horvát Henrik</persName> jegyzi fel, Babits pedig ezek elé
+                        írja a sorokat, ezért a mondatok végén nem szerepelnek írásjelek. Az első
+                        sor végén álló vessző <persName>Horvát Henrik</persName> kezétől származik;
+                        az egységes közlés érdekében, és mivel nem Babits írja, ezt elhagytuk.</p>
+                    <p xml:id="crit.1.p.6">Javításunk:</p>
+                    <p xml:id="crit.1.p.7">1. A sor végéről elhagytuk a vesszőt.</p>
+                    <p xml:id="crit.1.p.8"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.9">Az <title><hi rend="italic">[Ó sors a lelkem mindhiába
+                                kér…]</hi></title> kezdetű fogalmazvány egyetlen fennmaradt autográf
+                        kézirata <persName>Horvát Henrik</persName> névjegykártyáján található,
+                        ceruzaírással, a kártya rektóján és verzóján. Az íráshordozó jellemzői,
+                        valamint a feljegyzésszöveg alapján viszonylag pontosan rekonstruálhatók a
+                        keletkezés körülményei. <persName>Horvát Henrik</persName> előzetesen jegyzi
+                        fel a rímszavakat, Babits pedig ezek elé írja a sorokat, mely tehát
+                        magyarázatot ad a mondatvégi írásjelek hiányára, illetve a központozás
+                        következetlenségére. A javítások jellege és elhelyezkedése alapján a
+                        módosítások közvetlenül az írás, illetve a lejegyzést követő átolvasás során
+                        keletkeznek, s ezek a(z elsősorban szóalakokra vonatkozó) módosítások már
+                        csak a kötött rímek miatt sem járnak együtt a vers szerkezetének
+                        átalakításával. A szöveg kialakítása tehát egyetlen, viszonylag zárt fázison
+                        belül megy végbe, a megfogalmazás részletei pedig még mérlegelés tárgyát
+                        képezik. <persName>Horvát Henrik</persName> rájegyzése szerint Babits
+                        1913-ban, a Baross kávéházban (VIII. kerület, József krt. 45.) írja a
+                        verset. Ennél pontosabb datálás a rendelkezésre álló adatok alapján nem
+                        lehetséges.</p>
+                    <p xml:id="crit.1.p.10">Az alkalmi jelleg összhangban van a javítások
+                        természetével, ugyanis a szöveg egy adott helyzetben, illetve hosszabb időn
+                        át tartó átdolgozás nyomai nélkül alakul ki, a javítások pedig a szöveg
+                        véglegesedésének folyamatát jelzik egyetlen írásaktuson belül. A kézirat nem
+                        utal későbbi visszatérésre vagy variánsképzésre, nem maradt fenn olyan
+                        szövegállapot, mely további átalakítást mutatna. A másik személy által
+                        megadott rímekre történő versírásra később is találunk példát Babits
+                        pályáján, ugyanis 1920 őszén <persName>Tóth Árpád</persName>dal, illetve
+                            <persName>Komjáthy Aladár</persName>ral együtt részt vesznek egy költői
+                        játékban, melynek keretében a <persName>Szabó Lőrinc</persName> által
+                        megadott rímekre kell erotikus témájú szonettet írniuk. (Erről részletesen
+                        lásd <bibl><hi rend="smallcaps">Szénási</hi> 2022b.</bibl>) Az <title><hi
+                                rend="italic">[Ó sors a lelkem mindhiába kér…]</hi></title>
+                        petrarcai típusú, rímelésében szabálytalan szonett; 14 soros, oktávra és
+                        szextettre tagolódó, a 9. sorban fordulatot alkalmazó vers, mely
+                        tipográfiailag nincs strófákra bontva.</p>
+                    <p xml:id="crit.1.p.11">A vers záró képében szereplő motívum tematikusan
+                        összekapcsolható az 1907. november 1. után keletkezett <title><hi
+                                rend="italic">Sirvers</hi></title>sel, ugyanis a koporsóval
+                        azonosított „néma ház” a szenvedést követő végső megnyugvás és az érzékelés
+                        megszűnésének jelképe („Ma föld fölöttem, föld alattam / koporsó kerít, néma
+                        ház.”), az <hi rend="italic"><title>[Ó sors a lelkem mindhiába
+                            kér…]</title></hi> esetében pedig a „néma ház” a halál felé tett tudatos
+                        elfordulás célpontjaként jelenik meg.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness rend="lead-pencil" style="draft" xml:id="I">k PIM V. 3482/95.</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date when="1913">1913</date>
+                <placeName> Budapest</placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <pb/>
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK" xml:id="lem.1">[Ó sors a lelkem mindhiába kér…]</lem>
+                        <rdg wit="#I" xml:id="rdg.1"/>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l rend="level_1" xml:id="l.1"><app xml:id="app.2">
+                            <lem wit="#KK" xml:id="lem.2">Ó sors a lelkem mindhiába kér</lem>
+                            <rdg wit="#I" xml:id="rdg.2">Ó sors a lelkem <del><gap unit="unknown"
+                                    /></del><add type="corr">mindhiába</add>
+                                <seg corresp="Horvát Henrik" type="handShift">kér,</seg></rdg>
+                        </app></l>
+                    <l xml:id="l.2"><app xml:id="app.3">
+                            <lem wit="#KK" xml:id="lem.3">Csöpp enyhet mindhiába kér a lelkem</lem>
+                            <rdg wit="#I" xml:id="rdg.3">Csöpp enyhet <del><gap unit="unknown"
+                                    /></del><add type="corr"> mindhiába kér</add> a <seg
+                                    corresp="Horvát Henrik" type="handShift">lelkem</seg></rdg>
+                        </app></l>
+                    <l xml:id="l.3"><app xml:id="app.4">
+                            <lem wit="#KK" xml:id="lem.4">Én vagyok az ki gyöngyöt sohse
+                                leltem</lem>
+                            <rdg wit="#I" xml:id="rdg.4">Én vagyok az ki
+                                        <del><unclear>mert</unclear></del>
+                                <add type="corr">gyöngyöt sohse</add>
+                                <seg corresp="Horvát Henrik" type="handShift">leltem</seg></rdg>
+                        </app></l>
+                    <l xml:id="l.4"><app xml:id="app.5">
+                            <lem wit="#KK" xml:id="lem.5">És akit minden kavics szíven ér</lem>
+                            <rdg wit="#I" xml:id="rdg.5">És akit minden kavics <del>szíves</del>
+                                <add type="corr">szíven</add>
+                                <seg corresp="Horvát Henrik" type="handShift">ér</seg></rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.5"><app xml:id="app.6">
+                            <lem wit="#KK" xml:id="lem.6">Ezer veszéllyel televolt a tér</lem>
+                            <rdg wit="#I" xml:id="rdg.6">Ezer veszéllyel televolt <del>e</del><add
+                                    type="corr">a</add>
+                                <seg corresp="Horvát Henrik" type="handShift">tér</seg></rdg>
+                        </app></l>
+                    <l xml:id="l.6"><app xml:id="app.7">
+                            <lem wit="#KK" xml:id="lem.7">Amelyben én, nem sejtve vészt,
+                                hevertem</lem>
+                            <rdg wit="#I" xml:id="rdg.7">Amelyben én, nem sejtve vészt, <seg
+                                    corresp="Horvát Henrik" type="handShift">hevertem</seg></rdg>
+                        </app></l>
+                    <l xml:id="l.7"><app xml:id="app.8">
+                            <lem wit="#KK" xml:id="lem.8">Kin az, mit vágyamért cserébe
+                                nyertem</lem>
+                            <rdg wit="#I" xml:id="rdg.8"><del><gap unit="unknown"/></del><add
+                                    type="corr">Kin az, mit vágyamért cserébe</add>
+                                <seg corresp="Horvát Henrik" type="handShift">nyertem</seg></rdg>
+                        </app></l>
+                    <l xml:id="l.8"><app xml:id="app.9">
+                            <lem wit="#KK" xml:id="lem.9">A bánat már szivemben el se fér</lem>
+                            <rdg wit="#I" xml:id="rdg.9">A bánat már szivemben el se <seg
+                                    corresp="Horvát Henrik" type="handShift">fér</seg></rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.9"><app xml:id="app.10">
+                            <lem wit="#KK" xml:id="lem.10">Megúntalak, megutáltalak, élet</lem>
+                            <rdg wit="#I" xml:id="rdg.10">Me<del><gap unit="unknown"/></del><add
+                                    type="corr">g</add>úntalak, megutáltalak, <seg
+                                    corresp="Horvát Henrik" type="handShift">élet</seg></rdg>
+                        </app></l>
+                    <l xml:id="l.10"><app xml:id="app.11">
+                            <lem wit="#KK" xml:id="lem.11">Isten veled, már torkig lakva véled</lem>
+                            <rdg wit="#I" xml:id="rdg.11">Isten veled, már torkig lakva <seg
+                                    corresp="Horvát Henrik" type="handShift">véled</seg></rdg>
+                        </app></l>
+                    <l xml:id="l.11"><app xml:id="app.12">
+                            <lem wit="#KK" xml:id="lem.12">megyek Halál honába, béna váz</lem>
+                            <rdg wit="#I" xml:id="rdg.12">megye<del>n</del><add type="corr">k</add>
+                                Halál honába, béna <seg corresp="Horvát Henrik" type="handShift"
+                                    >váz</seg></rdg>
+                        </app></l>
+                    <l xml:id="l.12"><app xml:id="app.13">
+                            <lem wit="#KK" xml:id="lem.13">Testem igádat bár még törve bírná</lem>
+                            <rdg wit="#I" xml:id="rdg.13"><del>Lelkem</del><add type="corr"
+                                    >Testem</add> igádat <del>m</del><add type="corr">b</add>ár még
+                                törve <seg corresp="Horvát Henrik" type="handShift"
+                                >bírná</seg></rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.13"><app xml:id="app.14">
+                            <lem wit="#KK" xml:id="lem.14">Amíg utolsó könnyeit kisírná</lem>
+                            <rdg wit="#I" xml:id="rdg.14">Amíg uto<del><gap unit="unknown"
+                                    /></del><add type="corr">ls</add>ó könnyeit <seg
+                                    corresp="Horvát Henrik" type="handShift"><del>el</del><add
+                                        type="corr">ki</add>sírná</seg></rdg>
+                        </app></l>
+                    <l xml:id="l.14"><app xml:id="app.15">
+                            <lem wit="#KK" xml:id="lem.15">Unt lelkemnek jobb ház a néma ház</lem>
+                            <rdg wit="#I" xml:id="rdg.15"><del>Mégis nekem</del>
+                                <add place="below" type="insert"><del><gap unit="unknown"/></del>
+                                    <add type="corr">Unt lelkemnek</add></add> jobb ház a néma <seg
+                                    corresp="Horvát Henrik" type="handShift"><del>v</del><add
+                                        type="corr">h</add>áz</seg></rdg>
+                        </app></l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title key="supplement" n="1" type="main">Sorozatszerkesztői előszó</title>
+                <author>
+                    <surname>Major</surname>
+                    <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.notes1</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.notes1.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title">Sorozatszerkesztői előszó</head>
+                <p xml:id="p.1">„Ekként a dal is légyen örökkön új, / a régi eszme váltson ezer
+                    köpenyt, / s a régi forma új eszmének / öltönyeként kerekedjen újra” –
+                    olvashatjuk <persName>Babits</persName> sokat idézett <title><hi rend="italic"
+                            >In Horatium</hi></title> című versében. Mennyire egyszerű is lenne a
+                    helyzetünk, ha elegendő lenne a versben megénekelt örök megújulás eszméjére
+                    hivatkoznunk, amikor a költő 1911 és 1915 között keletkezett verseinek
+                    kritikaikiadás-kötetét megújult formában átnyújtjuk az olvasónak és a szakmai
+                    közösségnek. A kötet a sorozat 3. darabja, és számunkra is nyilvánvaló, hogy nem
+                    szerencsés egy tudományos szövegkiadás-sorozat közlési tervén „menet közben”
+                    változtatni. Ennél csak egy döntés lehetett volna szerencsétlenebb: ha nem
+                    reagálunk az utóbbi évtizedekben a tudományterületünkön zajló episztemológiai és
+                    mediális változásokra, és nem használjuk ki a digitális filológia kínálta
+                    lehetőségeket. Az új metodika egyben új szövegközlési tervet is igényelt, és ezt
+                    szükségessé tette a feldolgozandó életmű jellege is, mindenekelőtt a
+                        <persName>Babits</persName> kéziratos hagyatékában megfigyelhető változás.
+                    Az 1910-es évektől ugyanis jelentősen megszaporodnak a fogalmazványok,
+                    publikálatlan vagy nyomtatás előtti szövegváltozatok, ezért a korábbi
+                    nyomtatottkönyv-formátumra kifejlesztett, a hagyományos textológia elveit követő
+                    közlési terv keretei között az anyag feldolgozhatatlannak tűnt számunkra. (A
+                    váltásról, annak indoklásáról és a szövegközlés elveiről bővebben lásd
+                            <title><hi rend="italic">A szövegközlésről</hi></title> című
+                    fejezetet.)</p>
+                <p xml:id="p.2">Az új metódus lényege, hogy a szövegek feldolgozása és a filológiai
+                    jegyzetapparátus elkészítése digitális filológiai környezetben történik. A sajtó
+                    alá rendező már nem Word dokumentumokon dolgozik, hanem a feldolgozandó anyag
+                    jellegére szabott XML szerkesztői keretrendszerben rögzíti a kritikai kiadás
+                    szövegét és a variánsok szövegeltéréseit, valamint a szövegkritikai,
+                    keletkezéstörténeti és magyarázó jegyzeteket. Az így előállított XML fájlokból a
+                    DigiPhil online felületén elérhető a kötet teljes – az ITIdata adatbázisával
+                    összekapcsolt – digitális kiadása, mely <hi rend="italic">born digital</hi>
+                    kiadásnak tekinthető. Ugyanezek az XML fájlok képezik az alapját a speciális
+                    informatikai eljárások segítségével létrehozott, a digitális kiadással
+                    tartalmilag azonos nyomdai PDF fájlnak, azaz jelen kötetnek.</p>
+                <p xml:id="p.3">A sorozat 3. kötetének egyik újdonsága tehát, hogy egy
+                    munkafolyamatban készülő, de két különböző médiumban publikált kritikai
+                    kiadásról beszélhetünk. A fentebb jelzett textológiai kérdések megoldásához
+                    azonban a nyomtatott kiadásban a variánsok (mindenekelőtt a nyomtatás előtti
+                    anyag) szövegeltéréseinek pontos rögzítéséhez a filológiai apparátuson is
+                    módosítanunk kellett. A legfontosabb változtatás, hogy a nyomtatás előtti, ún.
+                        <hi rend="italic">előszöveg</hi>eket (kézirat, gépirat, korrektúra stb.) –
+                    amennyiben a kritikai kiadás megállapított főszövegéhez képest tartalmaznak
+                    szövegeltérést vagy bármilyen szerzői beavatkozást (törlést, beszúrást, javítást
+                    stb.) – teljes átiratban közöljük. (Ha a főszöveg és az átirat nem mutat
+                    semmilyen eltérést, az átirat közlésétől eltekintettünk.) Az átíráshoz olyan
+                    jelrendszert alakítottunk ki, mely – reményeink szerint – áltátható és logikus,
+                    ezáltal az olvasó/kutató könnyen rekonstruálni tudja az előszövegen végrehajtott
+                    szerzői műveleteket, írásaktusokat. Ennek a változtatásnak az inspirálója a
+                    genetikus kritika volt, melynek azonban széles körben alkalmazott jelrendszere
+                    túl bonyolultnak bizonyult, és a digitális filológiai módszerünkkel sem volt
+                    teljességgel kompatibilis.</p>
+                <p xml:id="p.4">Figyelembe véve az utóbbi évtizedek médiumváltása következtében
+                    megváltozó olvasási és tudományos kutatási szokásokat, némileg módosítottunk a
+                    kísérőszövegeken és a kötet végén közölt mutatókon. Sorozatunk második kötete
+                    közli az adott periódus verseit publikáló antológiák <hi rend="italic">(<title>A
+                            Holnap</title>, <title>A Holnap uj versei</title>)</hi> és a
+                        <persName>Babits</persName>-kötetek <hi rend="italic">(<title>Levelek Iris
+                            koszorújából</title>; <title>Herceg, hátha megjön a tél
+                        is!</title>)</hi> kritikáinak szövegét. Ma a különféle online adatbázisokból
+                    ezeknek a kritikáknak jelentős része elérhető, ezért hasznosabbnak láttuk, ha az
+                    adott időszakban megjelent versek recepcióját elemző tanulmányban dolgozzuk fel.
+                    Mivel a nyomtatásban megjelent köteteink teljes terjedelmükben és kereshető PDF
+                    formátumban elérhetők lesznek a Reciti Kiadó oldalán (reciti.hu), ezért az első
+                    és a második kötetben található mutatók egy részét is mellőztük.</p>
+                <p xml:id="p.5">Ezzel együtt is a sorozat kötetei a tudományos szövegkiadás műfajai
+                    közül továbbra is a kritikai kiadások közé tartoznak, tehát a textológiailag
+                    legjobbnak ítélt szövegváltozat mint alapszöveg alapján megállapított főszöveg
+                    jelenti a kiadás törzsanyagát, melyhez a szövegek, előszövegek és variánsok
+                    szövegkritikai, bibliográfiai és filológiai jegyzetei, valamint különböző
+                    mutatók kapcsolódnak. Kutatóközösségünk a közlési terv új koncepciójának
+                    kialakításakor, a sajtó alá rendező pedig a textológiai-filológiai munkálatok
+                    során a legapróbb részletekig törekedett a kritikai kiadással szemben támasztott
+                    tudományos követelményeknek megfelelni. A szövegközléseket bevezető tanulmányok
+                    előzik meg, melyek összefoglalják az adott költői periódus poétikai
+                    sajátosságait és az adott időszakra eső Babits-kötet kiadásával és recepciójával
+                    kapcsolatos ismereteket, valamint a feldolgozott (nyomtatott és kéziratos)
+                    hagyaték textuális jellemzőit.</p>
+                <p xml:id="p.6">Ugyanakkor bízunk abban, hogy a szakmai érdeklődésen túl munkánk a
+                    szélesebb olvasóközönség figyelmére is számot tarthat. Jelen kötet – csakúgy,
+                    mint a sorozat első két kötete – több, korábban publikálatlan, kéziratban maradt
+                    művet, fogalmazványt közöl. Az olvasó ezáltal megismerheti a nagy művekkel egy
+                    időben született, de Babits által végül elvetett verskísérleteket, vagy akár
+                    ismert alkotások korábbi változatait, ennek révén az életmű keletkezésének eddig
+                    ismeretlen részleteibe, az alkotói műhely titkaiba is bepillantást nyerhet.</p>
+                <lg xml:id="lg.1">
+                    <l rend="6" xml:id="l.1"><hi rend="italic">Szénási
+                        Zoltán</hi><!--jobbra zárt--></l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,385 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">344.</title>
+                <title key="body" n="3441" type="main">Babona, varázs</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.344-ny</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.344-ny.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat, megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Kézirat: <hi rend="bold">k1</hi>
+                        <bibl>OSZK Fond III/2356.</bibl>
+                        <hi rend="italic">(<title>Angyalos könyv</title>)</hi> 143. f. verzó–144. f.
+                        rektó, tintaírású fogalmazvány ceruzás variációkkal, aláírás nélkül, a cím
+                            <persName>Török Sophie</persName> kezével központozás nélkül, az első
+                        megjelenés adatai („Nyugat I. 1055.”) és a megírás dátuma („Irta 911.
+                        tavasz”) szintén <persName>Török Sophie</persName> kezével, ceruzával; <hi
+                            rend="bold">k2</hi> a vers 1–4. sora <persName>Babits</persName>
+                        kézírásával, aláírás nélkül, <persName>Kerék Imre</persName> tulajdonában,
+                        melynek facsimiléjét lásd <bibl><hi rend="italic">Ünnep</hi>, 17. sz. (1940.
+                            szept. 1.): 15.</bibl> (A kéziratkatalógusban nem szerepel.)</p>
+                    <p xml:id="crit.1.p.3">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 4,
+                            11. sz. (1911. jún. 1.): 1055–1056.</bibl> (Az <hi rend="italic"
+                                ><title>Aranyfürdő, aranyeső, Danaé</title>,</hi> a <hi
+                            rend="italic"><title>Vágyak és Soha</title>,</hi> a <hi rend="italic"
+                                ><title>Hiszekegy</title>,</hi> a <hi rend="italic"><title>Dal,
+                                régimódi</title>,</hi> az <hi rend="italic"><title>Egy régi
+                                szerelmes Velencében</title></hi> és az <title><hi rend="italic">Egy
+                                kuruc a XX. században</hi></title> című versekkel együtt, elsőként
+                        közli.) – További megjelenések: <bibl>R1 25–26</bibl>; <bibl>R2
+                        27–28</bibl>; <bibl>V 179–180</bibl>; <bibl>ÖV 159</bibl>; <bibl>VV
+                            34–35</bibl>.</p>
+                    <p xml:id="crit.1.p.4"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.5">Az <title><hi rend="italic">Angyalos
+                        könyv</hi></title>-beli <hi rend="bold">k1</hi> javításai elsősorban
+                        lexikai, illetve stiláris jellegűek, s Babits több helyen törléssel vagy
+                        törlés nélküli variációk feljegyzésével pontosítja a vers képiségét. A
+                        verzón az első hat, a rektón pedig az utolsó három strófa olvasható. A 13.
+                        sorban a <hi rend="italic">gyümölcs</hi> elé olvashatatlan szót, felthetően
+                        jelzőt ír, ezt törli, majd föléírja az „egy arany” változatot. A 24. sorban
+                        Babits a <hi rend="italic">vésőd</hi> utolsó betűjét javítja, eredetileg <hi
+                            rend="italic">vésőt</hi> ír, majd ebből alakítja ki a végleges formát. A
+                        30. sorban törlés nélküli variáció figyelhető meg, a tintaírású „Ekkor a
+                        hold felszállt a fáról” sor elé ceruzával a bal margón a „feljött”
+                        változatot írja, hasonlóképpen a 34. sorban a „furcsa sejtelmek szele
+                        támadt” sor elé ceruzával a „hideg” jelző kerül, szintén törlés nélkül. Bár
+                        ezek a variánsok törlés nélkül szerepelnek a kéziraton, a nyomtatott
+                        közlésekben a ceruzával beírt változatok jelennek meg. A kéziraton ezek
+                        mellett kisebb betűjavítások láthatók. A <hi rend="bold">k2</hi> a vers első
+                        négy sorát tartalmazza a nyomtatott szövegektől eltérő központozással, a
+                        ceruzaírású kéziraton nincsenek javítások.</p>
+                    <p xml:id="crit.1.p.6">Alapszövegünk a VV. A vers szövege a V-ben nyerte el
+                        végleges formáját. A 16. sor <hi rend="italic">ílyet</hi> alakját Babits az
+                        első megjelenés után modorosnak érezhette; a 19. sorban a <hi rend="italic"
+                            >Kinek</hi> nagy kezdőbetűjét szimbolikus jelentéstöbblete miatt őriztük
+                        meg. Lehetetlen eldönteni, hogy a 26. sor áthajlásának megszüntetése
+                        nyomdászi vagy szerzői beavatkozás eredménye-e.</p>
+                    <p xml:id="crit.1.p.7"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.8">A <title><hi rend="italic">Babona, varázs</hi></title>
+                        keletkezését <persName>Szilasi Vilmos</persName> saját <title><hi
+                                rend="italic">Recitativ</hi></title>-példányának feljegyzése
+                            <placeName>Fogaras</placeName>ra, 1911 tavaszára teszi. (<bibl><hi
+                                rend="smallcaps">Kelevéz</hi> 1994, 756.</bibl>)<bibl><idno
+                                type="ITIdata">Q329528</idno></bibl> Babits <persName>Szabó
+                            Lőrinc</persName>nek elmondott visszaemlékezése részletesen körvonalazza
+                        a vers élményhátterét: „<placeName>Fogaras</placeName>on íródott. Kedves
+                        versem, éppúgy, mint az <title>Édes az otthon</title>. A <title>Gretna
+                            Green</title>t is szeretem… [olvashatatlan rész] és az már a
+                            <title>Július</title> volt. Vallásos célzat nincs az elején. A menny
+                        üressége gyakran foglalkoztatott régi versekben. »Elborult az élet« =
+                        sötétedett. <placeName>Fogaras</placeName>on írtam, szerte sétálva a »kertek
+                        alatt«, ott így hívják a város végét, közel laktam oda. Színt ad néki az
+                        »égő gyümölcs« stb. »Elnyomja a későt« = az éj keze; aki fennmarad,
+                        elálmosodik és azt elnyomja. (Ezt a fogarasi cukrász-kisasszonyra írtam, de
+                        nem mondtam meg neki, nem értette volna.)
+                        »<placeName>Ameriká</placeName>ról« = épp az imént
+                            <placeName>Ameriká</placeName>ban volt (a hold). Valami hangulati dolog:
+                        a <placeName>Fogaras</placeName> városkörnyéki síkságon, csupa közelieknek
+                        látszó havasok között, az egész környéken valami baljós van és furcsaság.
+                        Azért van ez így.” (<bibl><hi rend="smallcaps">Gál</hi> 1975, 452.</bibl>) A
+                        jambikus lejtésű, keresztrímes vers rejtett ihletője tehát
+                            <persName>Emma</persName>, a fogarasi cukrászkisasszony alakja, ezt
+                        azonban Babits (visszaemlékezése alapján legalábbis) nem tette számára
+                        explicitté, mivel úgy ítélte meg, hogy a költemény hangulati és jelentésbeli
+                        összetettsége nem lenne hozzáférhető számára. (Az
+                        <persName>Emma</persName>-szerelemhez lásd az <title><hi rend="italic"
+                                >Aranyfürdő, aranyeső, Danaé</hi></title> keletkezéstörténeti
+                        jegyzetét.) <persName>Rába György</persName> figyelmeztet arra, hogy a
+                            <persName>Szabó Lőrinc</persName>nek elmondott ihlettörténeti vallomás
+                        feszültségben áll az 1911. tavaszi keletkezéssel, mivel Babits és a
+                        cukrászkisasszony kapcsolata az időrend és az életrajzi adatok alapján ekkor
+                        már nem tarthat. Az <title><hi rend="italic">Aranyfürdő, aranyeső,
+                                Danaé</hi></title> keletkezéstörténetével összevetve tehát
+                        valószínűsíthető, hogy a <title><hi rend="italic">Babona,
+                            varázs</hi></title> nőalakja ekkorra már nem hús-vér múzsa, sokkal
+                        inkább képzelt, mellékszerepű alakzat. (<bibl><hi rend="smallcaps">Rába</hi>
+                            1981, 370–371.</bibl>)<bibl><idno type="ITIdata">Q329563</idno></bibl>
+                        Mindez, illetve a <title><hi rend="italic">Babona, varázs</hi></title>
+                        <title><hi rend="italic">Angyalos könyv</hi></title>ben elfoglalt helye
+                        alapján a keletkezés 1911 tavaszára tehető.</p>
+                    <p xml:id="crit.1.p.9">A versben <placeName>Amerika</placeName> és
+                            <placeName>India</placeName> a képzelet szabadságát és a hétköznapi
+                        térből való kilépés lehetőségét jelölő metaforákként jelennek meg, ugyanis a
+                        hold „<placeName>Ameriká</placeName>ról” és
+                        „<placeName>Indiá</placeName>król” regélve kozmikus távlatot nyit a fogarasi
+                        esti táj fölé. Az 1920-ban keletkezett <title><hi rend="italic">[Vad
+                                udvarunk most jó sürü...]</hi></title> kezdetű versben („Szemem még
+                        most is rajt tapad / <placeName>Ameriká</placeName>ra,
+                            <placeName>Indiá</placeName>k / rétjére küldöm, hallgatag, / fantáziámat
+                        szállani”) ugyanez jelenik meg, ahol <placeName>Amerika</placeName> és
+                            <placeName>India</placeName> a fantázia célpontjaiként a szűkös,
+                        mindennapi térből való belső elszakadás lehetőségét implikálják. Babits
+                        költészetében <placeName>India</placeName> az ősi, egzotikus kultúra
+                        jelképe, mely a szintén 1920-ra datálható <title><hi rend="italic">[Künn
+                                kacag enyhe, tarka nyár…]</hi></title> kezdetű műben is jelen van
+                        („rajzolj nekem <placeName>Indiá</placeName>t / kifesteni mappa-tájat”; lásd
+                        ehhez a versek keletkezéstörténeti jegyzetét a kritikai kiadás negyedik
+                        kötetében), <placeName>Amerika</placeName> pedig a szabadság és az új világ
+                        képzetére utal a <hi rend="italic"><title>Büszkén mondom
+                            mindenkinek</title>,</hi> a <hi rend="italic"
+                                ><title>Mozgófénykép</title>,</hi> a <title><hi rend="italic"
+                                >Primitiv</hi></title> vagy <title><hi rend="italic">A szabadság
+                                szobra</hi></title> című versekben. <title><hi rend="italic">A
+                                gólyakalifá</hi></title>ban <placeName>Amerika</placeName> távoli
+                        ellenpontként, olyan helyként tűnik fel, mely az ébrenlét teréhez
+                        viszonyítva időben is fordított rend szerint működik, ezért az álom és a
+                        másik élet lehetséges színtere lesz. Amerika az <title><hi rend="italic"
+                                >Isten kezében</hi></title> című prózaversben is megjelenik („itt
+                        úgy mint Amerikában, mindenütt a tenyerén, mert mindenütt van az egész”;
+                        „itt úgy mint Amerikában… rajta fellegkarcoló”), de később esszéírói
+                        reflexió tárgyává is válik, amikor Babits <title><hi rend="italic">A másik
+                                Amerika</hi></title> (1932) című írásában így fogalmaz: „Ez
+                            <placeName>Amerika</placeName>! nekünk legalább, akik innen
+                            <placeName>Európa</placeName> felől nézzük… egy grandiózusan sivár
+                        jövendő előrevetett árnyéka” (<bibl><hi rend="smallcaps">Babits</hi> 1978a,
+                            273.</bibl>), s e kettős, vonzó és baljós távlat visszahat a <title><hi
+                                rend="italic">Babona, varázs</hi></title> fantáziavilágára is. (Lásd
+                        még <bibl><hi rend="smallcap">Gál</hi> 1978.</bibl>)</p>
+                    <p xml:id="crit.1.p.10">Az éjjeli hold Babits több, 1910 körül keletkezett
+                        versében visszatérő motívumként jelenik meg, így a <hi rend="italic"
+                                ><title>Példa a Holdvilágról</title>,</hi> a <hi rend="italic"
+                                ><title>Szimbolum a holdvilágról</title></hi> és a <title><hi
+                                rend="italic">[Minthogyha ebben a kis udvarban…]</hi></title>
+                        versekben. A „nagy Érlelő” továbbá párhuzamba állítható a feltehetően
+                        ugyanebben az évben keletkezett <title><hi rend="italic">Egy
+                                tintafoltról</hi></title> című versnek a teremtés folyamatára
+                        rákérdező „bölcs Keverő”-metaforájával, mivel mindkét esetben egy
+                        személyesített, rejtett alkotó princípium szerepel.</p>
+                    <p xml:id="crit.1.p.11">Babits a <title><hi rend="italic">Recitativ</hi></title>
+                        kötet <title><hi rend="italic">Fogaras</hi></title> című ciklusába illeszti
+                        a verset.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness xml:id="I">Nyugat (Ny)</witness>
+                    <witness xml:id="II">Recitativ 1916 (R1)</witness>
+                    <witness xml:id="III">Recitativ 1920 (R2)</witness>
+                    <witness xml:id="IV">Versek (V)</witness>
+                    <witness xml:id="V">Összes versek (ÖV)</witness>
+                    <witness xml:id="VI">Válogatott versek (VV)</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1911-03" to="1911-05">1911. tavasz</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title">Babona, varázs</head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Nem szánom én az ostobát,</l>
+                    <l xml:id="l.2">kinek üres a mennyek boltja:</l>
+                    <l xml:id="l.3">ki méltó látni a csodát</l>
+                    <l xml:id="l.4">az a csodát magában hordja.</l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.5">Az este a kertek alatt</l>
+                    <l xml:id="l.6">jártam és <app xml:id="app.1">
+                            <lem wit="#KK #IV #V #VI" xml:id="lem.1">elborult</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.1">elborúlt</rdg>
+                        </app> az élet:</l>
+                    <l xml:id="l.7">az Este varázspoharat</l>
+                    <l xml:id="l.8"><app xml:id="app.2">
+                            <lem wit="#KK #I #III #IV #V #VI" xml:id="lem.2">boritott</lem>
+                            <rdg wit="#II" xml:id="rdg.2">borított</rdg>
+                        </app> a <app xml:id="app.3">
+                            <lem wit="#KK #IV #V #VI" xml:id="lem.3">földre, hogy</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.3">földre hogy</rdg>
+                        </app> éj lett.</l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.9">Hirtelen, árva éjszaka</l>
+                    <l xml:id="l.10"><app xml:id="app.4">
+                            <lem wit="#KK #I #III #IV #V #VI" xml:id="lem.4">(szomoru,</lem>
+                            <rdg wit="#II" xml:id="rdg.4">szomorú,</rdg>
+                        </app> mégis szép varázs volt);</l>
+                    <l xml:id="l.11">és a fák alatt egymaga</l>
+                    <l xml:id="l.12">lassan feljött az óriás hold.</l>
+                </lg>
+                <lg xml:id="lg.4">
+                    <l xml:id="l.13">Lám, mondtam, egy arany gyümölcs!</l>
+                    <l xml:id="l.14">Égő gyümölcs az ében ágon!</l>
+                    <l xml:id="l.15">Ó melyik napkeleti bölcs</l>
+                    <l xml:id="l.16">varázsol <app xml:id="app.5">
+                            <lem wit="#KK #II #III #IV #V #VI" xml:id="lem.5">ilyet</lem>
+                            <rdg wit="#I" xml:id="rdg.5">ílyet</rdg>
+                        </app> Indiákon?</l>
+                </lg>
+                <lg xml:id="lg.5">
+                    <l xml:id="l.17">Ó nagy varázsló, titkos Est</l>
+                    <l xml:id="l.18">ki elborítod e világot,</l>
+                    <l xml:id="l.19">Kinek nedves ecsetje fest</l>
+                    <l xml:id="l.20">zajtalan éjjel száz virágot:</l>
+                </lg>
+                <lg xml:id="lg.6">
+                    <l xml:id="l.21">varázsköpönyeget terít</l>
+                    <l xml:id="l.22">kezed és elnyomja a későt; –</l>
+                    <l xml:id="l.23"><app xml:id="app.6">
+                            <lem wit="#KK #I #III #IV #V #VI" xml:id="lem.6">Szüzeknek</lem>
+                            <rdg wit="#II" xml:id="rdg.6">Szűzeknek</rdg>
+                        </app> alvó testeit</l>
+                    <l xml:id="l.24">érni mintázza néma vésőd:</l>
+                </lg>
+                <lg xml:id="lg.7">
+                    <l xml:id="l.25">Te mintáztad őt is, te bölcs,</l>
+                    <l xml:id="l.26">sok régi lányos <app xml:id="app.7">
+                            <lem wit="#KK #IV #V #VI" xml:id="lem.7">éjszakáján,</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.7">éjszakáján</rdg>
+                        </app></l>
+                    <l xml:id="l.27">hogy érve majd arany gyümölcs</l>
+                    <l xml:id="l.28">legyen életem ében fáján;</l>
+                </lg>
+                <lg xml:id="lg.8">
+                    <l xml:id="l.29">mert te vagy a nagy Érlelő. –</l>
+                    <l xml:id="l.30">Ekkor a hold feljött a fáról</l>
+                    <l xml:id="l.31">furcsán mozogva jött fel ő</l>
+                    <l xml:id="l.32">regélve még Amerikáról.</l>
+                </lg>
+                <lg xml:id="lg.9">
+                    <l xml:id="l.33">Felhők kapkodtak szerteszét</l>
+                    <l xml:id="l.34">hideg sejtelmek szele támadt,</l>
+                    <l xml:id="l.35">s hallottam ideges neszét</l>
+                    <l xml:id="l.36">a rángatózó ijedt fának.</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

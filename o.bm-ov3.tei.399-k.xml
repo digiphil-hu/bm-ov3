@@ -1,0 +1,558 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">399.</title>
+                <title key="body" n="3992" type="main">[Nem bűnös ki szive szerint…]</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.399-k</idno>
+                <ref target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.399-k.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat</title></p>
+                    <p xml:id="crit.1.p.2">Kézirat: <hi rend="bold">k1</hi>
+                        <bibl>OSZK Fond III/2356.</bibl>
+                        <hi rend="italic">(<title>Angyalos könyv</title>)</hi> 201. f. rektó,
+                        tintaírású fogalmazvány ceruzaírású kiegészítésekkel, aláírás nélkül; <hi
+                            rend="bold">k2</hi>
+                        <bibl>OSZK Fond III/1969/63.</bibl> 1 f. verzó, a vers utolsó három sorának
+                        ceruzaaírású variánsa aláírás nélkül. A rektón <title><hi rend="italic">A
+                                Szabadság Szobra</hi></title> című vers, a <title><hi rend="italic"
+                                >[Fa vagyok, porban a lábam...]</hi></title> és <title><hi
+                                rend="italic">[Az árnyak bársonyát...]</hi></title> kezdetű töredék.
+                        A verzón részben olvashatatlan jegyzetek, töredékek. Fordítva: <title><hi
+                                rend="italic">[Az élet száll felette mint az álom...]</hi></title>
+                        töredék. Keresztben: ,,<persName>H.[ans] Kayser</persName>: <title>Lehrbuch
+                            der Physik für Studierenden</title>. V. kiadás.
+                            <placeName>Dresden</placeName>.” [<placeName>Stuttgart</placeName>,
+                        1916.]</p>
+                    <p xml:id="crit.1.p.3">Első megjelenés posztumusz: <bibl><hi rend="smallcaps"
+                                >Babits</hi> 1985, 52–54.</bibl></p>
+                    <p xml:id="crit.1.p.4"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.5">Alapszövegünk a <hi rend="bold">k1.</hi> A kézirat
+                        szövegét betűhíven közöljük. Babits két oszlopba írja a verset: az első
+                        oszlopban az 1–6. strófa, a második oszlopban pedig a 7–10. strófa áll.
+                        Helyhiány miatt a 10. strófa első sorát nem tudja végigírni, ezért a <hi
+                            rend="italic">bárd</hi> szó a sor alá, a lap szélére kerül. </p>
+                    <p xml:id="crit.1.p.6">Az <title><hi rend="italic">Angyalos
+                        könyv</hi></title>-beli <hi rend="bold">k1</hi>-en kevés javítás figyelhető
+                        meg, ezek többsége betűjavítás és kisebb lexikai módosítás, melyeket Babits
+                        tintával végzett, emellett néhány ceruzás beavatkozás is látható. Két
+                        esetben törlés utáni ceruzás javítás történik: a 18. sorban a „<hi
+                            rend="italic">dolgozva</hi> tűrjön józanul” szerkezetet „<hi
+                            rend="italic">munkálva</hi> tűrjön józanul”-ra módosítja, a 22. sorban
+                        „s <hi rend="italic">munkához</hi> lásson biztosan” helyett pedig „s <hi
+                            rend="italic">dologhoz</hi> lásson biztosan” alakot ír. Két helyen
+                        törlés nélküli variáció is megfigyelhető, a 16. sorban a „bölcs ész a
+                        zsarnokész” sorban az „ész” fölé ceruzával a „volt” létigét írja, s a
+                        főszövegben ezt, a későbbi változatot tartottuk meg, a 24. sorban viszont a
+                        „céda parlament” alá írja ceruzával a „pajkos” jelzőt, törlés nélkül. Utóbbi
+                        esetben az eredeti alakot hagytuk meg a főszövegben, indoklásunkat lásd a
+                        keletkezéstörténeti jegyzetben.</p>
+                    <p xml:id="crit.1.p.7">Javításunk: </p>
+                    <p xml:id="crit.1.p.8">40. A kézirat utolsó sorában hiányzik a záró idézőjel;
+                        mivel a vers lezárt egésznek tűnik, pótoltuk a záró idézőjelet.</p>
+                    <p xml:id="crit.1.p.9"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.10">A <title><hi rend="italic">[Nem bűnös ki szive
+                                szerint...]</hi></title> keletkezési idejének meghatározása
+                        egyrészről kronológiai kérdés, de a vers értelmezésének is feltétele, mivel
+                        a dátum kijelölése eldönti, hogy aktuálpolitikai állásfoglalásként vagy
+                        pedig erkölcsi-filozófiai gondolatkísérletként olvassuk-e a szöveget.
+                            <persName>Kelevéz Ágnes</persName> 1997-ben megjelent, részletes és
+                        meggyőző tanulmányában (<bibl><hi rend="smallcaps">Kelevéz</hi>
+                            1997b.</bibl>) elvégezte a vers datálását, és 1912 tavaszára helyezte
+                        keletkezését, s a kritikai kiadásban is ezt az időpontot fogadjuk el.</p>
+                    <p xml:id="crit.1.p.11">A vers Babits életében nem jelenik meg. Első közlésére
+                        1985-ben kerül sor, s a verset közreadó <persName>Melczer Tibor</persName>
+                        1916. november 21. utánra teszi a költemény megszületését, és
+                            <persName>Ferenc József</persName> halálának, illetve <persName>IV.
+                            Károly</persName> trónra lépésének történelmi kontextusába illeszti azt.
+                        E datálás alapján a vers a frissen trónra lépő uralkodó személyéhez fűzött
+                        remények és illúziók dokumentumának tűnhet, tehát egyértelmű politikai
+                        színezetű értelmezést kapcsolhatnánk hozzá. <persName>Melczer</persName>
+                        érvelésének kiindulópontja az a ceruzaírású cédula (<hi rend="bold"
+                        >k2</hi>), melyen a vers három sorának variánsa („halljátok meg nagyok /
+                        népemnek hangja gyenge bár / de néma nem vagyok!”) mellett egy 1916-ban
+                        megjelent fizikatankönyv ötödik kiadására történő utalás is olvasható:
+                            „<persName>H. [Hans] Kayser</persName>: <title>Lehrbuch der Physik für
+                            Studierende</title>. V. kiadás. <placeName>Dresden</placeName>.” Amint
+                        arra <persName>Melczer</persName> rámutat, a mű ötödik kiadása 1916-ban
+                        látott napvilágot, ugyanakkor nem <placeName>Drezdá</placeName>ban, ahogyan
+                        a feljegyzés állítja, hanem <placeName>Stuttgart</placeName>ban.
+                            <persName>Melczer</persName> ebből a magán a papíron nem szereplő,
+                        csupán a kiadás történetéből kikövetkeztetett évszámból indul ki, amikor
+                        1916-ra teszi a vers keletkezését. Feltételezése szerint a ceruzaírású
+                        töredék időben megelőzi az <title><hi rend="italic">Angyalos
+                            könyv</hi></title>ben fennmaradt, tintaírású teljes változatot, s mivel
+                        a cédulán az ötödik kiadás szerepel, érvelése szerint a feljegyzésegyüttes
+                        nem lehet 1916-nál korábbi. Az így meghatározott évhez ezután olyan külső
+                        történelmi eseményt keres, mely összefüggésbe hozható a verssel, és ezt
+                            <persName>Ferenc József</persName> 1916. november 21-én bekövetkezett
+                        halálában véli megtalálni. „A zsarnok dicsőítése mögött politikai ábránd
+                        húzódhatott meg. Az a várakozás, az az illúzió, amely az 1916 végén trónra
+                        lépő <persName>IV. Károly</persName> személyéhez kötődött. Tőle várták a kor
+                        felelősen gondolkodó emberei közül számosan a békeszerzést. És hajlandók
+                        lettek volna ennek fejében melléállni akkor is, ha tudván tudták […][,]
+                        könnyen abszolutisztikus eszközökhöz folyamodhat.” (<bibl><hi
+                                rend="smallcaps">Babits</hi> 1985, 122.</bibl>)</p>
+                    <p xml:id="crit.1.p.12"><persName>Kelevéz Ágnes</persName> ezzel szemben arra
+                        hívja fel a figyelmet, hogy a könyvre vonatkozó feljegyzés jelenléte nem
+                        feltétlenül bizonyítja a vers keletkezésének évét. A teljes, tintaírású
+                        autográf szöveg az <title><hi rend="italic">Angyalos könyv</hi></title>ben
+                        található, melynek belső kronológiája jóval korábbi időpontot valószínűsít,
+                        a harmadik füzet 201. fólióján, tehát olyan művek közvetlen közelében
+                        szerepel, melyek 1912 tavaszán, <placeName>Rákospalotá</placeName>n
+                        keletkeztek, és a kérdéses vers közvetlenül a <title><hi rend="italic"
+                                >Palotai est</hi></title> után szerepel benne. A <title><hi
+                                rend="italic">Palotai est</hi></title> keletkezését Babits maga 1912
+                        tavaszára teszi, s ez időben pontosan körülhatárolható, mivel még ugyanabban
+                        az évben új lakóhelyre költözik. A két szöveget továbbá azonos tintával,
+                        hasonló írásképpel, illetve azonos javítási technikával jegyzi le Babits,
+                        mely rövid időbeli különbséget valószínűsít. Az 1916-os keletkezési időpont
+                        mellett szóló érvelés tartalmi szempontból is problematikus – érvel
+                            <persName>Kelevéz</persName> –, mivel semmi nem utal arra, hogy Babits
+                        az új uralkodó trónra lépését verssel kívánta volna megünnepelni, és még
+                        kevésbé valószínű, hogy ehhez <persName>Arany János</persName> nemzeti
+                        jelentőségű balladájának ellenpontozó újraírását választaná, melyben az
+                            <persName>Edvárd király</persName> alakjával való azonosítás eleve
+                        félreérthető és kockázatos gesztusnak tűnne. A feltételezett 1916-os
+                        kontextust tovább gyengíti, hogy 1917-ben a <title><hi rend="italic">Háborús
+                                anthológiák</hi></title> című versében kifejezetten bíráló hangon
+                        említi az „Eduárdoknak éljenektül zengő poéták”-at, s
+                            <persName>Arany</persName> centenáriuma alkalmából nyilvánosan méltatja
+                        a költőt, ez pedig nehezen egyeztethető össze egy korábbi,
+                            <persName>Arany</persName> tekintélyét relativizáló vagy politikailag
+                        félreérthető vállalkozással. (<bibl><hi rend="smallcaps">Kelevéz</hi> 1997,
+                            699.</bibl>) A verset közlő Melczer Tibor szerint a 24. sorban a „céda”
+                        és „pajkos” jelzők között Babits habozhatott, s jelzi, hogy „egyértelmű
+                        költői szándékról itt nem beszélhetünk”. <persName>Melczer</persName>
+                        szerint <persName>Babits</persName> azért nem döntött, mert bár a „pajkos”
+                        hangzásban az alliterációhoz illene, jelentése a modern nyelvérzék számára
+                        könnyedebb és játékosabb árnyalatú, mint a „céda”. Alkamazásával a gyengülne
+                        vers pátosza, a „céda” viszont erősebb, súlyosabb értelmű jelző, mely jobban
+                        illik a vers komolyabb hangvételéhez. (<bibl><hi rend="smallcaps"
+                                >Babits</hi> 1985, 110.</bibl>) Melczer tehát közlésében a „céda”
+                        alakot választja, döntését pedig a kritikai kiadásban is elfogadja, s ez a
+                        jelző kerül a főszövegbe.</p>
+                    <p xml:id="crit.1.p.13">A vers történeti és morális perspektívában értelmezi
+                        Edvárd király alakját, és a jóhiszeműen vállalt eszme tragikus torzulását
+                        elemzi. Miként <persName>Kelevéz</persName> felhívja rá a figyelmet, ez a
+                        gondolkodásmód rokonságban áll Babits 1912 körüli esszéinek programjával,
+                        főként <title><hi rend="italic">A kételkedés kötelessége</hi></title> című
+                        írással, mely a tolerancia és a szkeptikus mérlegelés szükségességét
+                        hangsúlyozza, de ugyanezt a szemléletet fejti ki a <title><hi rend="italic"
+                                >Játékfilozófia</hi></title> is, mely az ellentétes álláspontok
+                        belülről való megértését tekinti a művészi magatartás alapjának. A vers e
+                        filozófiai attitűd lírai megfelelője, mivel a történelmi ellenfél
+                        nézőpontját is megkísérli rekonstruálni. A <title><hi rend="italic">[Nem
+                                bűnös ki szive szerint…]</hi></title> tehát nem tekinthető egyetlen
+                        politikai eseményhez kötődő állásfoglalásnak, mivel gondolatmenete általános
+                        érvényű, s a történelmi figura gondolati kísérlet tárgyaként jelenik meg a
+                        morális dilemmák feltárását megcélzó versben..</p>
+                    <p xml:id="crit.1.p.14">A <hi rend="bold">k2</hi>-n olyan töredékek olvashatók,
+                        amelyek motívum- és szóhasználati szempontból évekkel később írt művekhez
+                        kapcsolhatók. A filológiai vizsgálat eredményei szerint a ceruzaírású cédula
+                            (<hi rend="bold">k2</hi>) tehát mindenképp későbbi keletkezésű, mint az
+                                <title><hi rend="italic">Angyalos könyv</hi></title>ben szereplő
+                        tintaírású tisztázat (<hi rend="bold">k1</hi>), és nem tekinthető a vers
+                        első fogalmazványának. (<bibl><hi rend="smallcaps">Kelevéz</hi>
+                        1997b</bibl>) A <title><hi rend="italic">[Nem bűnös ki szive
+                            szerint…]</hi></title> utolsó három sora átalakítva <title><hi
+                                rend="italic">A könnytelenek könnyei</hi></title> című versben tér
+                        vissza, s bár ez alapján a <hi rend="bold">k2</hi>-t megalapozottnak tűnhet
+                        kizárólag <title><hi rend="italic">A könnytelenek könnyei</hi></title>nek
+                        szövegváltozataként felvenni, azonban a kéziratkatalógus beosztása, illetve
+                        a <title><hi rend="italic">[Nem bűnös ki szive szerint...]</hi></title>
+                        datálás- és értelmezéstörténetében betöltött szerepe miatt a kritikai kiadás
+                        az 1912-ben keletkezett vers későbbi szövegváltozataként is feltünteti.</p>
+                    <p xml:id="crit.1.p.15"><title><hi rend="italic">A walesi bárdok</hi></title>
+                        tematikusan, illetve hagyománykövetési szempontból kétségkívül meghatározó a
+                                <title><hi rend="italic">[Nem bűnös ki szive szerint…]</hi></title>
+                        esetében, mindemellett verstani értelemben is fontos, ugyanis Babits az
+                            <persName>Arany</persName>-balladához hasonlóan Chevy Chase-strófában
+                        írja a költeményt. Ez a skót–angol eredetű, négysoros, jambikus lejtésű
+                        strófatípus nyolc és hatszótagos sorok váltakozására épül, keresztrímes
+                        (xaxa) szerkezetben, a forma időmértékes jelleggel kerül át a magyar
+                        költészetbe. (<bibl><hi rend="smallcaps">Csehy</hi>–<hi rend="smallcaps"
+                                >Polgár</hi> 2018, 245.</bibl>) Babits a már említett <title><hi
+                                rend="italic">A könnytelenek könnyei</hi></title> című versében
+                        szintén ezt a versformát alkalmazza, ez pedig megmagyarázhatja, hogy miért
+                        használja fel a <title><hi rend="italic">[Nem bűnös ki szive
+                            szerint…]</hi></title> utolsó sorait az évekkel később, 1919 és 1920
+                        táján keletkezett versben.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness rend="ink" style="draft" xml:id="I">k1 OSZK Fond III/2356. 201.
+                        f.</witness>
+                    <witness rend="lead-pencil" style="draft" xml:id="II">k2 OSZK Fond
+                        III/1969/63.</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                    <physDesc>
+                        <handDesc>
+                            <handNote medium="lead-pencil" xml:id="c">Ceruzával írt
+                                változtatás.</handNote>
+                        </handDesc>
+                    </physDesc>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1912-03" to="1912-05">1912. tavasz</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <pb/>
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK" xml:id="lem.1">[Nem bűnös ki szive szerint…]</lem>
+                        <rdg wit="#I #II" xml:id="rdg.1"/>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1"><app xml:id="app.2">
+                            <lem wit="#KK #I" xml:id="lem.2">Nem bűnös ki szive szerint</lem>
+                            <rdg wit="#II" xml:id="rdg.2"/>
+                        </app></l>
+                    <l xml:id="l.2"><app xml:id="app.3">
+                            <lem wit="#KK #I" xml:id="lem.3">tesz, bár a tette rossz</lem>
+                            <rdg wit="#II" xml:id="rdg.3"/>
+                        </app></l>
+                    <l xml:id="l.3"><app xml:id="app.4">
+                            <lem wit="#KK #I" xml:id="lem.4">Edvárd király, angol király</lem>
+                            <rdg wit="#II" xml:id="rdg.4"/>
+                        </app></l>
+                    <l xml:id="l.4"><app xml:id="app.5">
+                            <lem wit="#KK" xml:id="lem.5">se volt talán gonosz.</lem>
+                            <rdg wit="#I" xml:id="rdg.5">se volt talán gon<del><gap unit="unknown"
+                                    /></del><add type="corr">o</add>sz.</rdg>
+                            <rdg wit="#II" xml:id="rdg.6"/>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.5"><app xml:id="app.6">
+                            <lem wit="#KK" xml:id="lem.6">Hiszem: lelkes volt, mint aki</lem>
+                            <rdg wit="#I" xml:id="rdg.7"><del>h</del><add type="corr">H</add>iszem:
+                                lelkes volt, mint aki</rdg>
+                            <rdg wit="#II" xml:id="rdg.8"/>
+                        </app></l>
+                    <l xml:id="l.6"><app xml:id="app.7">
+                            <lem wit="#KK #I" xml:id="lem.7">szent célra intetett</lem>
+                            <rdg wit="#II" xml:id="rdg.9"/>
+                        </app></l>
+                    <l xml:id="l.7"><app xml:id="app.8">
+                            <lem wit="#KK #I" xml:id="lem.8">s nem ismert benne habozást</lem>
+                            <rdg wit="#II" xml:id="rdg.10"/>
+                        </app></l>
+                    <l xml:id="l.8"><app xml:id="app.9">
+                            <lem wit="#KK #I" xml:id="lem.9">melléktekintetet</lem>
+                            <rdg wit="#II" xml:id="rdg.11"/>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.9"><app xml:id="app.10">
+                            <lem wit="#KK" xml:id="lem.10">S ha zsarnok volt: tán látta már</lem>
+                            <rdg wit="#I" xml:id="rdg.12"><del><gap unit="unknown"/></del><add
+                                    type="corr">S ha</add> zsarnok volt: <del><gap unit="unknown"
+                                    /></del>
+                                <add place="above" type="insert">tán</add> látta már</rdg>
+                            <rdg wit="#II" xml:id="rdg.13"/>
+                        </app></l>
+                    <l xml:id="l.10"><app xml:id="app.11">
+                            <lem wit="#KK #I" xml:id="lem.11">hogy más itt nem segít</lem>
+                            <rdg wit="#II" xml:id="rdg.14"/>
+                        </app></l>
+                    <l xml:id="l.11"><app xml:id="app.12">
+                            <lem wit="#KK #I" xml:id="lem.12">s az ő erős kezeivel</lem>
+                            <rdg wit="#II" xml:id="rdg.15"/>
+                        </app></l>
+                    <l xml:id="l.12"><app xml:id="app.13">
+                            <lem wit="#KK #I" xml:id="lem.13">lehet csak úr a britt.</lem>
+                            <rdg wit="#II" xml:id="rdg.16"/>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.4">
+                    <l xml:id="l.13"><app xml:id="app.14">
+                            <lem wit="#KK #I" xml:id="lem.14">Hiszem hogy önfeláldozó</lem>
+                            <rdg wit="#II" xml:id="rdg.17"/>
+                        </app></l>
+                    <l xml:id="l.14"><app xml:id="app.15">
+                            <lem wit="#KK #I" xml:id="lem.15">és nagy tettekre kész</lem>
+                            <rdg wit="#II" xml:id="rdg.18"/>
+                        </app></l>
+                    <l xml:id="l.15"><app xml:id="app.16">
+                            <lem wit="#KK #I" xml:id="lem.16">s a hon baján segíteni</lem>
+                            <rdg wit="#II" xml:id="rdg.19"/>
+                        </app></l>
+                    <l xml:id="l.16"><app xml:id="app.17">
+                            <lem wit="#KK" xml:id="lem.17">bölcs volt a zsarnokész</lem>
+                            <rdg wit="#I" xml:id="rdg.20">bölcs <seg type="variations">ész</seg>
+                                <seg type="variations"><add hand="handNote#c" place="above"
+                                        type="insert">volt</add></seg> a zsarnokész</rdg>
+                            <rdg wit="#II" xml:id="rdg.21"/>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.5">
+                    <l xml:id="l.17"><app xml:id="app.18">
+                            <lem wit="#KK #I" xml:id="lem.18">Hogy éljen még az ideál</lem>
+                            <rdg wit="#II" xml:id="rdg.22"/>
+                        </app></l>
+                    <l xml:id="l.18"><app xml:id="app.19">
+                            <lem wit="#KK #I" xml:id="lem.19">melyet korcs kora tép</lem>
+                            <rdg wit="#II" xml:id="rdg.23"/>
+                        </app></l>
+                    <l xml:id="l.19"><app xml:id="app.20">
+                            <lem wit="#KK" xml:id="lem.20">munkálva tűrjön józanul</lem>
+                            <rdg wit="#I" xml:id="rdg.24"><add hand="handNote#c" type="insert"
+                                    >munkálva</add>
+                                <del>dolgozva</del> tűrjön józanul</rdg>
+                            <rdg wit="#II" xml:id="rdg.25"/>
+                        </app></l>
+                    <l xml:id="l.20"><app xml:id="app.21">
+                            <lem wit="#KK #I" xml:id="lem.21">az istenadta nép</lem>
+                            <rdg wit="#II" xml:id="rdg.26"/>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.6">
+                    <l xml:id="l.21"><app xml:id="app.22">
+                            <lem wit="#KK #I" xml:id="lem.22">Hogy szentül és zavartalan</lem>
+                            <rdg wit="#II" xml:id="rdg.27"/>
+                        </app></l>
+                    <l xml:id="l.22"><app xml:id="app.23">
+                            <lem wit="#KK #I" xml:id="lem.23">álljon a régi rend</lem>
+                            <rdg wit="#II" xml:id="rdg.28"/>
+                        </app></l>
+                    <l xml:id="l.23"><app xml:id="app.24">
+                            <lem wit="#KK" xml:id="lem.24">s dologhoz lásson biztosan</lem>
+                            <rdg wit="#I" xml:id="rdg.29"><add hand="handNote#c" type="insert">s
+                                    dologhoz </add>
+                                <del>s m<del><gap unit="unknown"/></del><add type="corr"
+                                    >u</add>nkához</del> lásson biztosan</rdg>
+                            <rdg wit="#II" xml:id="rdg.30"/>
+                        </app></l>
+                    <l xml:id="l.24"><app xml:id="app.25">
+                            <lem wit="#KK" xml:id="lem.25">a céda parlament</lem>
+                            <rdg wit="#I" xml:id="rdg.31">a <seg type="variations">céda</seg>
+                                <seg type="variations">
+                                    <add hand="handNote#c" place="below" type="insert"
+                                    >pajkos</add></seg> parlament</rdg>
+                            <rdg wit="#II" xml:id="rdg.32"/>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.7">
+                    <l xml:id="l.25"><app xml:id="app.26">
+                            <lem wit="#KK" xml:id="lem.26">De az oroszlán is nemes</lem>
+                            <rdg wit="#I" xml:id="rdg.33">De az oroszlán is neme<del><gap
+                                        unit="unknown"/></del><add type="corr">s</add></rdg>
+                            <rdg wit="#II" xml:id="rdg.34"/>
+                        </app></l>
+                    <l xml:id="l.26"><app xml:id="app.27">
+                            <lem wit="#KK #I" xml:id="lem.27">mégis amerre jár</lem>
+                            <rdg wit="#II" xml:id="rdg.35"/>
+                        </app></l>
+                    <l xml:id="l.27"><app xml:id="app.28">
+                            <lem wit="#KK #I" xml:id="lem.28">csak szitkokat hall és sikojt</lem>
+                            <rdg wit="#II" xml:id="rdg.36"/>
+                        </app></l>
+                    <l xml:id="l.28"><app xml:id="app.29">
+                            <lem wit="#KK #I" xml:id="lem.29">ez a nemes király</lem>
+                            <rdg wit="#II" xml:id="rdg.37"/>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.8">
+                    <l xml:id="l.29"><app xml:id="app.30">
+                            <lem wit="#KK #I" xml:id="lem.30">Ideálja nem védi meg</lem>
+                            <rdg wit="#II" xml:id="rdg.38"/>
+                        </app></l>
+                    <l xml:id="l.30"><app xml:id="app.31">
+                            <lem wit="#KK #I" xml:id="lem.31">mert régen könyvbe halt</lem>
+                            <rdg wit="#II" xml:id="rdg.39"/>
+                        </app></l>
+                    <l xml:id="l.31"><app xml:id="app.32">
+                            <lem wit="#KK" xml:id="lem.32">egy uj nagy eszme születik</lem>
+                            <rdg wit="#I" xml:id="rdg.40">egy uj <del><gap unit="unknown"
+                                    /></del><add type="corr">n</add>agy <del><gap unit="unknown"
+                                    /></del><add type="corr">es</add>zme születik</rdg>
+                            <rdg wit="#II" xml:id="rdg.41"/>
+                        </app></l>
+                    <l xml:id="l.32"><app xml:id="app.33">
+                            <lem wit="#KK #I" xml:id="lem.33">de ő nem látja majd</lem>
+                            <rdg wit="#II" xml:id="rdg.42"/>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.9">
+                    <l xml:id="l.33"><app xml:id="app.34">
+                            <lem wit="#KK #I" xml:id="lem.34">S a madár akit ő etet</lem>
+                            <rdg wit="#II" xml:id="rdg.43"/>
+                        </app></l>
+                    <l xml:id="l.34"><app xml:id="app.35">
+                            <lem wit="#KK #I" xml:id="lem.35">kit ő kalitba zár</lem>
+                            <rdg wit="#II" xml:id="rdg.44"/>
+                        </app></l>
+                    <l xml:id="l.35"><app xml:id="app.36">
+                            <lem wit="#KK #I" xml:id="lem.36">a kalit ablakán kinéz</lem>
+                            <rdg wit="#II" xml:id="rdg.45"/>
+                        </app></l>
+                    <l xml:id="l.36"><app xml:id="app.37">
+                            <lem wit="#KK" xml:id="lem.37">s megszólal a madár.</lem>
+                            <rdg wit="#I" xml:id="rdg.46">s megszólal a madár</rdg>
+                            <rdg wit="#II" xml:id="rdg.47"/>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.10">
+                    <l xml:id="l.37"><app xml:id="app.38">
+                            <lem wit="#KK #I" xml:id="lem.38">Kiáll miként egy welszi bárd</lem>
+                            <rdg wit="#II" xml:id="rdg.48"/>
+                        </app></l>
+                    <l xml:id="l.38"><app xml:id="app.39">
+                            <lem wit="#KK" xml:id="lem.39">megszólal: „Halljatok</lem>
+                            <rdg wit="#I" xml:id="rdg.49">megszólal <del><gap unit="unknown"
+                                    /></del><add type="corr">:</add><add type="insert">
+                                „</add>Halljatok</rdg>
+                            <rdg wit="#II" xml:id="rdg.50">halljátok meg nagyok,</rdg>
+                        </app></l>
+                    <l xml:id="l.39"><app xml:id="app.40">
+                            <lem wit="#KK #I" xml:id="lem.40">hazámnak hangja gyenge bár</lem>
+                            <rdg wit="#II" xml:id="rdg.51">népemnek hangja gyenge bár</rdg>
+                        </app></l>
+                    <l xml:id="l.40"><app xml:id="app.41">
+                            <lem wit="#KK" xml:id="lem.41">de néma nem vagyok.”</lem>
+                            <rdg wit="#I" xml:id="rdg.52">de néma nem vagyok.</rdg>
+                            <rdg wit="#II" xml:id="rdg.53">de néma nem vagyok!</rdg>
+                        </app></l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

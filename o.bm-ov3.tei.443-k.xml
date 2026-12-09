@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">443.</title>
+                <title key="body" n="4432" type="main">[Ó szégyen örökre szégyen…]</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.443-k</idno>
+                <ref target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.443-k.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat</title></p>
+                    <p xml:id="crit.1.p.2"><hi rend="bold">k1</hi>
+                        <bibl>MTA Ms 10.506/38.</bibl> 1 f., 2 fóliós papír 1. fóliójának verzóján,
+                        a rektón a <title><hi rend="italic">Szekszárd, 1915 nyarán</hi></title> című
+                        vers fogalmazványa, alatta, vízszintes vonallal elválasztva: <hi
+                            rend="italic"><title>[Én láttam az Embert, láttam őt...]</title></hi>,
+                        ceruzaírású töredék aláírás nélkül; <hi rend="bold">k2</hi>
+                        <bibl>OSZK Fond III/735/230.</bibl> 1 f., verzó, ceruzaírású töredék
+                            <persName>Stefan Klein</persName> Babitshoz írt, 1916. július 18. után
+                        kelt levelének verzóján, aláírás nélkül.</p>
+                    <p xml:id="crit.1.p.3"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.4">A <hi rend="bold">k1</hi> és a <hi rend="bold">k2</hi>
+                        szövege közel azonos; betűhíven közöljük. A <hi rend="bold">k1</hi>-en egy
+                        kisebb javítás figyelhető meg: Babits először „igazság” szót kezdi el írni
+                        („ig”), törli, majd ezután következik a „jog igazság hit szeretet”
+                        felsorolása.</p>
+                    <p xml:id="crit.1.p.5"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.6">A kéziratkatalógus az <title><hi rend="italic">[Ó
+                                szégyen, örökre szégyen…]</hi></title> kezdetű töredék mindkét
+                        fennmaradt kéziratát 1915 nyarára vagy az 1915 nyara utáni időszakra
+                        datálja, illetve a <hi rend="bold">k2</hi> esetében a keletkezés <hi
+                            rend="italic">terminus post quem</hi>jét a rektón olvasható levél
+                                (<bibl><hi rend="smallcaps">Babits</hi> 2008, 172.</bibl>) kelte
+                        alapján 1916. július 18. utánra teszi.</p>
+                    <p xml:id="crit.1.p.7">A <hi rend="bold">k1</hi> rektóján szerepel az 1915
+                        nyarán, illetve 1915 nyara után keletkezett <title><hi rend="italic"
+                                >Szekszárd, 1915 nyarán</hi></title> című vers fogalmazványa, és a
+                        kézirategyüttállás, valamint a szövegek írásképe alapján feltételezhetjük,
+                        hogy egyazon alkotói periódushoz kapcsolódhatnak. Mindezt a tematika is
+                        megerősíti, hiszen a „volt jog igazság hit szeretet” sor feltehetően a
+                        világháború okozta megrendülésre utal. Mindezek alapján a vers keletkezése
+                        valószínűleg 1915 nyarára, illetve 1915. nyár utánra tehető, tehát
+                        elfogadjuk a kéziratkatalógus datálását. (A <title><hi rend="italic"
+                                >Szekszárd, 1915 nyarán</hi></title> datálásáról, illetve a
+                        költemény visszatekintő perspektívájáról lásd a vers keletkezéstörténeti
+                        jegyzetét.)</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness rend="lead-pencil" style="draft" xml:id="I">k1 MTA Ms
+                        10.506/38.</witness>
+                    <witness rend="lead-pencil" style="draft" xml:id="II">k2 OSZK Fond
+                        III/735/230.</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1915-06">1915. nyár; 1915. nyár után</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK" xml:id="lem.1">[Ó szégyen örökre szégyen…]</lem>
+                        <rdg wit="#I #II" xml:id="rdg.1"/>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l rend="level_2" xml:id="l.1">Ó szégyen örökre szégyen</l>
+                    <l rend="level_1" xml:id="l.2">Volt egy világ – könnyen feledd</l>
+                    <l rend="level_1" xml:id="l.3">Volt <app xml:id="app.2">
+                            <lem wit="#KK #II" xml:id="lem.2">jog</lem>
+                            <rdg wit="#I" xml:id="rdg.2"><del>ig</del><add type="corr"
+                                >jog</add></rdg>
+                        </app> igazság hit szeretet</l>
+                    <l rend="level_2" xml:id="l.4">Könnyen felejteni szégyen</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,586 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title key="supplement" n="4" type="main">A Recitativ kötet recepciója</title>
+                <author>
+                    <surname>Major</surname>
+                    <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.notes4</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.notes4.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title">A <hi rend="italic">Recitativ</hi> kötet recepciója</head>
+                <p xml:id="p.1">Babits harmadik, <title><hi rend="italic">Recitativ</hi></title>
+                    című verseskötete az 1916. április 16-i héten jelent meg a Nyugat Szépirodalmi
+                    Szemle kiadásában, a borítón <persName>Falus Elek</persName> lángokban álló fát
+                    ábrázoló szecessziós grafikájával. (<bibl>Babits 1916c.</bibl>)<bibl><idno
+                            type="ITIdata">Q329416</idno></bibl> A kötet kortársi recepcióján belül
+                    viszonylag pontosan kijelölhető azoknak a kritikáknak és megszólalásoknak a
+                    köre, melyek Babits közvetlen irodalmi környezetéhez, mindenekelőtt a <title><hi
+                            rend="italic">Nyugat</hi></title> szerzőihez és holdudvarához köthetők.
+                    Ezek az írások eltérő hangsúlyokkal ugyan, de egyértelműen pozitív értékelést
+                    adnak a kötetről, és a Babits-életmű belső fejlődésének összefüggésében
+                    értelmezik a <title><hi rend="italic">Recitativ</hi></title> poétikai
+                    sajátosságait. Feltűnő ugyanakkor, hogy ezt a befogadói attitűdöt nem az
+                    értelmező visszafogottság határozza meg. Az értékelések egy része a poétikai
+                    kérdések tárgyalása mellett a Babitsot érő (vagy a későbbiekben várható)
+                    politikai és közéleti támadásokra is reagál, s e szövegek Babits költészetének
+                    esztétikai értékeit hangsúlyozva egyúttal védelmi pozíciót is felvesznek, és
+                    expliciten vagy burkoltan tagadják a költőt hazafiatlansággal illető korábbi
+                    vádakat, illetve megkérdőjelezhetetlenül legitimnek tekintik líráját, mellyel
+                    elébe kívánnak menni a további ideologikus értelmezéseknek.</p>
+                <p xml:id="p.2"><persName>Schöpflin Aladár</persName> a <title><hi rend="italic"
+                            >Nyugat</hi></title> június 1-jén megjelent <title><hi rend="italic"
+                            >Recitativ</hi></title>-kritikájában a mértéktartás, illetve a belső
+                    fegyelem fogalmaival írja le Babits líráját, s azt hangsúlyozza, hogy költészete
+                    távol áll a közvetlen közéleti megszólalástól: „Semmi sem áll messzebb
+                    Babitstól, mint a heves, széles akció, a harsány hangú retorika, a világ sodrába
+                    való energikus belerohanás. Teljesen és tisztán lírikus, az egész világ lelki
+                    izgalmakban és hangulatokban olvad fel benne.” (<bibl><hi rend="smallcaps"
+                            >Schöpflin</hi> 1916, 633.</bibl>) Az aktuális vádakra reagáló
+                    összegzésében pedig kimondja, hogy Babits modern és művelt magyar ember,
+                    költészete mélyen magyar és egyben egyetemes, háborús verseiben pedig a
+                    közösségi szenvedés, illetve a békevágy kivételes erejű megszólaltatójává válik.
+                        <persName>Rozványi Vilmos</persName> ugyancsak ebben a lapszámban értékeli a
+                    kötetet, s olyan költőként jellemzi Babitsot, akit elsősorban emberi és
+                    filozófiai kérdések foglalkoztatnak, és a modern kultúrember alapvető lelki
+                    formájaként éli meg a szkepszist. Értelmezésében Babits újraszervező alkotóként
+                    nyúl a múlt esztétikai anyagához, hiszen a jelen világnézeti tapasztalatával
+                    tölti fel a hagyományt, költészete pedig a vágy, a kétely, illetve a megismerés
+                    feszültségéből építkezik. (<bibl>Rozványi 1916.</bibl>) <persName>Kosztolányi
+                        Dezső</persName>
+                    <persName>Schöpflin</persName> és <persName>Rozványi</persName> írását követő,
+                            <title><hi rend="italic">Babits Mihály</hi></title> című esszéje nem a
+                    klasszikus értelemben vett kritika, inkább összegző portré, mely a <title><hi
+                            rend="italic">Recitativ</hi></title> megjelenése kapcsán azt
+                    hangsúlyozza, hogy Babits versei időtlen egységet alkotnak, mivel a korai és
+                    friss művek között alig érzékelhető fejlődési törés, mindegyiket ugyanaz a
+                    „babitsi” teljesség jellemzi. Írásának visszatekintő részében pedig a fiatal
+                    Babits áll a középpontban, aki már húszévesen is kész költői egyéniségként
+                    lépett fel egy sokszínű, vitákkal teli szellemi közegben, s költészete egyaránt
+                    volt új, személyes és izgalmasan magyar. Az esszé végül személyes emlékezéssé
+                    tágul, melyben <persName>Kosztolányi</persName> Babits magyarságáról szóló korai
+                    vallomását idézi, s a költő szellemi folytonosságát, illetve nemzedéki
+                    jelentőségét emeli ki. (<bibl><hi rend="smallcaps">Kosztolányi</hi>
+                    1916.</bibl>)</p>
+                <p xml:id="p.3">E „belső kör” fogadtatásának rendhagyó formája <persName>Ady
+                        Endre</persName> gesztusa, aki költészettel, azaz verssel reagál a
+                            <title><hi rend="italic">Recitativ</hi></title> megjelenésére a
+                            <title><hi rend="italic">Nyugat</hi></title> július 16-i számában. A
+                            <title><hi rend="italic">Babits Mihály könyve</hi></title> című
+                    költemény elismerő megszólalás és egyben értelmező kommentár, ugyanis
+                        <persName>Ady</persName> a kötet poétikai sajátosságainak elemzése helyett a
+                    benne megnyilvánuló költői törekvést ismeri fel és erősíti meg. A vers zárlata –
+                    „Öntött szavak, kik egyre olvadóbbak, / Szálljatok szét jóságokként a jóknak”
+                        (<bibl>Ady 1916, 138.</bibl>) – éppen annak a költői nyelvnek a fontosságát
+                    hangsúlyozza, melynek ellehetetlenülését a címadó Babits-vers tematizálja,
+                        <persName>Ady</persName> verse továbbá egyfajta magaslatként jelöli ki
+                    Babits költészetét, a pusztító erőkkel szemben olyan szellemi „bércként”, mely
+                    egyetemes műveltségből táplálkozik és a magyarság mély, belső minőségét is
+                    képviseli, így határozottan visszautasítja az eredetiségét vagy „magyarságát”
+                    kétségbe vonó vádakat. A „keveseknek szóló” költészet gondolatát („Szép könyv,
+                    talán ha csak a keveseknek / Tetszenél ma: dicsőséged s bajod”) Ady kettős
+                    értelmű dicséretté fordítja versében, hiszen veszteség, ha a költőt félreértik,
+                    ugyanakkor dicsőség, hogy szavai azokhoz jutnak el, akik a háborúval szemben a
+                    béke vágyát vallják. Babits később maga is kiemelt jelentőséget tulajdonít
+                        <persName>Ady</persName> megszólalásának, visszaemlékezése szerint
+                        <persName>Ady</persName> „verseimet mindjobban szerette, annyira, hogy egy
+                    könyvemet, a <title><hi rend="italic">Recitativ</hi></title>ot, mindig magával
+                    hordotta”, s úgy véli, hogy „nincsen olyan kritikus, aki költői szándékaimat
+                    igazabban és mélyebben felfoghatta volna”. (<bibl>F. J. 1923, 5.</bibl>)
+                    Visszatekintő megjegyzése kiemeli a költői szolidaritás gesztusát, továbbá a
+                    kortárs kritika ambivalens fogadtatásával állítja szembe
+                        <persName>Ady</persName> versét, mely Babits értelmezésében így a
+                    legautentikusabb „kritikává” válik. Ez a válaszforma felettébb beszédes a
+                            <title><hi rend="italic">Recitativ</hi></title> recepciójának egészét
+                    tekintve. Míg a kötet egyes darabjai (elsősorban a <title><hi rend="italic"
+                            >Játszottam a kezével</hi></title>) politikai és morális értelmezések
+                    tárgyává váltak a nyilvános vitákban, <persName>Ady</persName> verse azt a
+                    poétikai közösséget hangsúlyozza, melyben a nyelvi közlés problémája nem
+                    félreértés forrása, inkább egyfajta közös tapasztalat. A <title><hi
+                            rend="italic">Nyugat</hi></title> köréhez tartozó recepció tehát
+                    elsősorban a költői teljesítmény felől közelíti meg a kötet értékelését, s
+                    hallgatólagos védelmi gesztussal hárítja el a körülötte kibontakozó támadásokat.
+                    Az elismerés mellett az említett kritikák (és a vers) pozitív, evidens értékként
+                    tárgyalják Babits magyarságát, anélkül, hogy egészen konkrétan reflektálnának
+                    arra, milyen diskurzus tette ezt a kérdést egyáltalán hangsúlyossá.</p>
+                <p xml:id="p.4">Ezen a „belső körön” kívül azonban korántsem volt egyöntetű a
+                    lelkesedés a kritikusok körében. <persName>György Mátyás</persName>, <title><hi
+                            rend="italic">A Tett</hi></title> és a <title><hi rend="italic"
+                        >Ma</hi></title> állandó munkatársa 1917-ben ír fanyalgó értékelést a
+                    kötetről, melyben az „új költészet”, azaz az avantgárd forma- és
+                    hagyománytagadása felől nézve korszerűtlennek és avíttnak ítéli meg Babits
+                    líráját. Igaz, az az avantgárd felől elismeri a <title><hi rend="italic">Vakok a
+                            hídon</hi></title> és a <title><hi rend="italic">Recitativ</hi></title>
+                    című verseket, kritikájában egészében belső, illetve önmagába záruló lírai
+                    beszédként jellemzi a <title><hi rend="italic">Recitativ</hi></title> költői
+                    világát: „Benncsiráskodik ő mindnyájunkban kételyeivel, halálfélelmével,
+                    »nargiléh-kesergéseivel«, de úgy kell lenni, hogy csak mulasztásainkra
+                    emlékeztessen ernyedt óráinkon furkálása és hirtelen annál szívósabb
+                    antitoxin-felrajoztatásra öklözzük vérünk száguldását.” (<bibl>György 1917,
+                        35.</bibl>) Bár az avantgárd kritikát képviselő <persName>György
+                        Mátyás</persName> elmarasztalja a <title><hi rend="italic"
+                        >Recitativ</hi></title>ot, azt nem lehet elvitatni tőle, hogy esztétikai
+                    alapon, s nem külső (politikai vagy morális) szempontok szerint értékeli Babits
+                    költészetét. Ebben az értelemben kritikája elkülönül a kötet körül kibontakozó
+                    sajtóviták jelentős részétől, melyekben az esztétikai megfontolások sok esetben
+                    háttérbe szorulnak, s a költő személye, társadalmi szerepe, illetve hazafias
+                    elköteleződése kerül az értelmezés középpontjába.</p>
+                <p xml:id="p.5">Erre a sajátos recepciós helyzetre reflektál <persName>Bálint
+                        Lajos</persName> is, aki a <title><hi rend="italic">Világ</hi></title>
+                    hasábjain megjelent, a <title><hi rend="italic">Recitativ</hi></title>ot
+                    egyébként elismeréssel szemléző kritikájában nem annyira a kötet poétikai
+                    sajátosságaira, mint inkább a fogadtatás körülményeire irányítja a figyelmet,
+                    szerinte a Babits körül kialakult indulatok aránytalanok a költő lírai alkatához
+                    képest: „Ha <persName>Arany János</persName>ról mondaná valaki, hogy lázadó
+                    forradalmi egyénisége irodalmi harcok központja volt, bármily erősnek érezzem is
+                        <persName>Arany</persName> emberi és demokratikus hajlandóságait – épp oly
+                    elbámultan hallgatnám ez irodalmi harci regéket, mint amilyen furcsán támad fel
+                    bennem alig elmúlt hetek emléke, amikor e csendesen fájdalmas és aggódó Babits
+                    Mihály körül hangos kiáltással csaptak össze az irodalmi hit és művészi
+                    meggyőződés mindkét partjáról.” (<bibl>Bálint 1916, 20.</bibl>)
+                        <persName>Bálint</persName> megállapítása azt érzékelteti, hogy nem
+                    kizárólag eltérő esztétikai álláspontok ütköztek a <title><hi rend="italic"
+                            >Recitativ</hi></title> fogadtatásában, de maga a költői habitus és
+                    annak közéleti értelmezése is vita tárgyává vált. Tehát a kötet recepciója az
+                    avantgárd poétikai szempontú elutasítását és a kritikai nyilvánosság értelmezési
+                    zavarát is jelzi, s arra is rámutat, hogy a viták hevessége túlsúlyba kerül a
+                    poétikai ítéletekkel szemben.</p>
+                <p xml:id="p.6">Látható, hogy a <title><hi rend="italic">Recitativ</hi></title>
+                    megjelenése „hagyományos” kritikai megszólalásokat is ösztönöz az irodalmi
+                    színtéren, egyúttal újraaktiválja azokat az irodalmi és politikai
+                    csatározásokat, melyekkel Babits egy évvel korábban már szembenézni kényszerül,
+                    és melynek az az elsődleges oka, hogy a kötet <title><hi rend="italic"
+                            >Intermezzo (Szekszárd)</hi></title> című ciklusában a <title><hi
+                            rend="italic">Játszottam a kezével</hi></title> című verset is
+                    újraközli. Az 1915-ben lezárt, s elsőként a <title><hi rend="italic"
+                        >Nyugat</hi></title> 1915. augusztus 16-i számában publikált, feltehetően
+                        <persName>Révész Ilona</persName> (Ilus) mozdulatművészhez írt vers ártatlan
+                    szerelmi életképként indul, hogy végül egészen váratlanul háborúellenes
+                    állásfoglalásba csapjon át. Utolsó négy sora („szivesen halnék azután / nagyobb
+                    örömmel ontanám / kis ujjáért a csobogó vért, / mint száz királyért,
+                    lobogóért!”) egyértelmű tiltakozás a háború ellen, mely indulatokat szít a
+                    különféle sajtóorgánumokban. A háborúellenesség tényét persze maga Babits is
+                    elismeri: „Háború volt és így írtam be készakarva, háború elleni célzattal. Nem
+                    gondoltam, hogy botrány lesz, csak hogy dühöngeni fognak, a hazafiak. Csak egy
+                    hónap múlva tört ki a baj.” (<bibl>Gál 1975, 450.</bibl>) A „baj kitörése” a
+                            <title><hi rend="italic">Budapesti Hírlap</hi></title>
+                    főszerkesztőjéhez, a <persName>Dunántúli</persName> álnéven hamis olvasói
+                    levelet közlő <persName>Rákosi Jenő</persName> nevéhez köthető, aki –
+                    párhuzamosan az <persName>Ady</persName> elleni támadásokkal – egész
+                    sajtóhadjáratot indít Babits ellen: „Aki ezt [ti. a <title><hi rend="italic"
+                            >Játszottam a kezével</hi></title> utolsó sorait] írta, magyar állami
+                    gimnáziumban, az állam jóvoltából hazafiságra oktatja a gondjaira bizott
+                    gyermekeket. Milyen lehet egy olyan ember hazafias érzülete, aki ebben a
+                    rettenetes, hekatombák alatt nyögő időben ilyen cinikus kijelentésre
+                    hajlandó[?]” (<bibl><hi rend="smallcaps">Dunántúli</hi> [<hi rend="smallcaps"
+                            >Rákosi</hi>] 1915, 4.</bibl>) <persName>Rákosi</persName> írását több,
+                    azzal egyetértő (sőt, a nyugatos líra egészét becsmérlő), illetve
+                        <persName>Babits</persName> mellett kiálló cikk követi a <hi rend="italic"
+                            ><title>Budapesti Hírlap</title>,</hi> a <hi rend="italic"
+                            ><title>Világ</title>,</hi> a <hi rend="italic"><title>Pesti
+                            Napló</title>,</hi> a <hi rend="italic"><title>Népszava</title></hi>
+                    vagy a <title><hi rend="italic">Magyarország</hi></title> hasábjain, de Babits a
+                            <title><hi rend="italic">Nyugat</hi></title>ban <title><hi rend="italic"
+                            >Vers, támadásokra</hi></title> címmel – korábbi nyilatkozatai mellett –
+                    egészen konkrétan reagál a botrányra. (Részletesen lásd ehhez <bibl><hi
+                            rend="smallcaps">Téglás</hi> 1996</bibl>; <bibl><hi rend="smallcaps"
+                            >Szénási</hi> 2018, 153–167</bibl>, illetve a <title><hi rend="italic"
+                            >Játszottam a kezével</hi></title> keletkezéstörténeti jegyzetét.)</p>
+                <p xml:id="p.7">A <title><hi rend="italic">Recitativ</hi></title>ot értékelő
+                    ellenséges hangú kritika a megjelenéskor természetesen nem mulasztja el
+                    felemlegetni a <title><hi rend="italic">Játszottam a kezével</hi></title> körül
+                    kialakult botrányt, sőt több esetben is kimondottan erre építi elutasító
+                    ítéletét. A kötetet bíráló megszólalások egy része megkérdőjelezi az egyes
+                    versek poétikai megoldásait, illetve a korábbi sajtóviták tanulságait is beemeli
+                    az értelmezésbe, mely mintegy igazolja a költővel szembeni fenntartásokat.
+                        <persName>Várdai Béla</persName> a <title><hi rend="italic">Magyar
+                            Kultúra</hi></title> hasábjain megjelent írásában mesterkéltnek, illetve
+                    életidegennek minősíti Babits líráját, s kritikájában a Játszottam a kezével
+                    című verset emeli ki példaként: „Vékonyan csörgedez a költői véna Babits
+                    Mihálynak gondos és hangzatos formákba szorított, mesterkélt szóhalmazai alatt
+                        is.<title> Játszottam a kezével</title> c. verse pl. igen bágyadt,
+                    levegőtlen »arisztikum« […]. Hírhedt befejezését […] nem tennők itt újra szóvá,
+                    ha szerző jónak nem látta volna ezt a versét e támadt részében is változatlanul
+                    közölni <title><hi rend="italic">Recitativ</hi></title> című új kötetében, mely
+                    pathologikusan mesterkélt darabjaiban a differenciáltság kínos keresésével,
+                        <persName>Shelley</persName>–<persName>Verlaine</persName> motívumaival s
+                    forma-bravúrjaival egészében inkább részvétet kelt az egyén, mint műélvezetért
+                    adós hálát a költő iránt.” (<bibl>Várdai 1916, 182.</bibl>) Tehát
+                        <persName>Várdai</persName> szerint a <title><hi rend="italic"
+                            >Recitativ</hi></title> nem önálló poétikai teljesítmény, ráadásul egy
+                    előzetesen kompromittálódott költői magatartás bizonyítéka. A <title><hi
+                            rend="italic">Játszottam a kezével</hi></title> „hírhedt befejezésére”
+                    való hivatkozás közismert vádként jelenik meg, melynek már csak a felelevenítése
+                    is elegendőnek látszik a kötet egészének elmarasztalásához, az esztétikai ítélet
+                    tehát összekapcsolódik a nem sokkal korábbi botrány emlékével, s a kritika a
+                    költői szöveg értékelése helyett a szerzői döntések ideológiai szempontú
+                    megítélésére helyezi a hangsúlyt.</p>
+                <p xml:id="p.8">Olyan hangok is megjelennek a kritikai megszólalások között, melyek
+                    épp erre az elfogult értékelési gyakorlatra hívják fel a figyelmet, és a
+                            <title><hi rend="italic">Recitativ</hi></title> értékeinek későbbi,
+                    illetve nyugodtabb mérlegelését sürgetik. <persName>Bors László</persName> a
+                            <title><hi rend="italic">Kolozsvári Szemlé</hi></title>ben megjelent
+                    írásában kissé ironikus hangnemben, és jövőbe tekintve reflektál a kötet körül
+                    kibontakozó indulatokra, az érdemi értékelés előfeltételét pedig az aktuális
+                    politikai viszonyoktól való eltávolodásban látja meg: „Ha majd tauglich lesz
+                    minden untauglich és untauglich minden tauglich és kínjukban a jobb
+                    középosztályig az emberek a falat fogják lerágni, ha majd már minden magyar
+                    táblabiró talpáról lekopik a magakészítette facipő, – ha egyszer megint béke
+                    lesz még más mondanivalónk is talán akadni fog ezekről a dolgokról […] És ki fog
+                    még egyszer gyúlni az örök láng a <title><hi rend="italic"
+                        >Recitativ</hi></title> dicséretére. Akkor Canossát fogunk még járatni a ma
+                    gőgöseivel a megbántott szegény költőhöz. S az ifjak, akik egynehányan mégis
+                    hazatérnek, be fogják látni, hogy bizony »kedvesük kis ujjáért« de érdemesebb
+                    lett volna ontani a csobogó vért.” (<bibl><hi rend="smallcaps">Bors</hi> 1916,
+                        38–39.</bibl>)</p>
+                <p xml:id="p.9">Babits azzal, hogy a <title><hi rend="italic"
+                    >Recitativ</hi></title>ban az <title><hi rend="italic">Intermezzo
+                            (Szekszárd)</hi></title> című ciklusban közli a <title><hi rend="italic"
+                            >Játszottam a kezével</hi></title> című verset, egyúttal a
+                        <persName>Kiss Böske</persName>-szerelemhez kapcsolja azt, továbbá
+                    feltehetően a politikusság felőli elsődleges értelmezést kísérli meg kiiktatni,
+                    vagy legalábbis tompítani. A vers ennek köszönhetően az otthonosság, az
+                    emlékezés, illetve a személyes élmények megjelenítését megcélzó ciklus része
+                    lesz. A szerelmi jelenetből kibomló háborúellenes kijelentés tehát a kötet
+                    szerkezetében nem közvetlen politikai állásfoglalásként értelmezhető, mely
+                    (Babits szándéka szerint) enyhíthette volna a vers direkt aktualitását. Mindez
+                    azonban nem jelenti azt, hogy ne lett volna tisztában az újraközlés
+                    kockázataival, a kötet összeállításakor aligha számolhat azzal, hogy a
+                            <title><hi rend="italic">Játszottam a kezével</hi></title>
+                    jelentésessége „megváltozik”, sokkal inkább számíthatott arra, hogy a korábbi
+                    indulatok ismét felszínre kerülnek, s a kötet fogadtatása során újra előtérbe
+                    kerül a politikai olvasat. A <title><hi rend="italic">Recitativ</hi></title>
+                    tisztán irodalmi szempontok szerinti értékelése tehát ebben az értelemben már a
+                    megjelenés pillanatában veszélyben van, s a kötet recepcióját eleve a költői
+                    teljesítmény nyilvános értelmezéséből fakadó konfliktus határozza meg és
+                    alakítja. Ez magyarázhatja, hogy Babits miért választ a kötet élére olyan
+                    költeményt, mely, noha valamivel korábban keletkezik, mint a <title><hi
+                            rend="italic">Játszottam a kezével</hi></title>, és így nem a vers
+                    körüli botrány közvetlen hatására születik, a megjelenés idején mégis újfajta
+                    aktualitást nyer. A címadó vers kiválasztása előzetesen keretezi az olvasást,
+                    ugyanis elsősorban a költői megszólalás problémája, a közlés nehézsége és
+                    félreérthetősége felől irányítja a befogadást. A szerkezet tehát bizonyos
+                    értelemben megelőző gesztus lehet, mely a várható recepciós reakciókra
+                    reflektál, s megkísérli egy átgondolt, poétikai önértelmezés keretébe helyezni a
+                            <title><hi rend="italic">Recitativ</hi></title> egészét.</p>
+                <p xml:id="p.10">A <hi rend="italic"><title>Recitativ</title></hi> című vers
+                    voltaképpen „a szavak ellen intézett vádbeszéd” sajátos megfogalmazása.
+                            (<bibl><hi rend="smallcaps">Rába</hi> 1981, 474.</bibl>) Keletkezésének
+                    körülményeit maga Babits adja meg <persName>Szilasi Vilmos</persName> saját
+                            <title><hi rend="italic">Recitativ</hi></title>-példányában, ahol a vers
+                    megszületését konkrét élményhez köti. Feljegyzése szerint a költemény 1915
+                    tavaszán, <persName>Richard Wagner</persName>
+                    <title><hi rend="italic">Trisztán és Izolda</hi></title> című operájának
+                    hatására keletkezik, Babits feltehetően április 15-én látja az előadást.
+                            (<bibl><hi rend="smallcaps">Róna</hi> 2014, 48</bibl>; lásd ehhez a vers
+                    keletkezéstörténeti jegyzetét.) Valószínűleg a <persName>Révész
+                    Ilus</persName>sal való beteljesületlen szerelme miatt fedezi fel a
+                        <persName>Wagner</persName>-művel kapcsolatos párhuzamot, a zenei élmény
+                    hangsúlyozása ugyanakkor nem csupán életrajzi adalékként gondolható el, de a
+                    vers poétikai alaphelyzetére is rámutat, hiszen a zene mint a nyelvi közlést
+                    meghaladó kifejezésformára tett hivatkozás a <title><hi rend="italic"
+                            >Recitativ</hi></title> nyelvszkeptikus, illetve önreflexív jellegéhez
+                    is hozzáilleszthető:</p>
+                <lg xml:id="lg.1">
+                    <l rend="level_3" xml:id="l.1"
+                        ><!--a versidézetet kisebb betűmérettel, kiemelt idézetként szeretném, ha megoldható-->Ó,
+                        ti kemény<!--az első sor behúzva, level 3 vagy 4--></l>
+                    <l xml:id="l.2">magvak, ti lelkem magvai, szók!</l>
+                    <l xml:id="l.3">művészetemnek nincs sava hát</l>
+                    <l xml:id="l.4">mely felolvasszon annyira csak</l>
+                    <l xml:id="l.5">hogy a gondolat salakja szent</l>
+                    <l xml:id="l.6">italomnak színét és izét</l>
+                    <l xml:id="l.7">el ne busítsa? Szók, keserű</l>
+                    <l xml:id="l.8">őstengerekből üllepedett</l>
+                    <l xml:id="l.9">szók, rég kiszáradt tengerek alja, ti</l>
+                    <l xml:id="l.10">felejtett könnyek alja, ti gondolat</l>
+                    <l xml:id="l.11">kegyetlen izgatói – ha szótalan</l>
+                    <l xml:id="l.12">tudnám zenémnek önteni gyógyvizét</l>
+                    <l xml:id="l.13">tán elringatna – de balzsamomul</l>
+                    <l xml:id="l.14">szók emlékittas mérgeit oldozám</l>
+                    <l xml:id="l.15">s fürdőmnek annyi éles a kavicsa</l>
+                    <l xml:id="l.16">hogy lábam egy seb – s szemvizem oly teli</l>
+                    <l xml:id="l.17">homokkal, hogy szemem csupa vér.</l>
+                    <l xml:id="l.18">Ó, szótlan, tiszta, homoktalan</l>
+                    <l xml:id="l.19">zene! mért nem lettem én zenész?!</l>
+                </lg>
+                <p xml:id="p.11">Nyelvi eszközökkel megfogalmazni a nyelv tagadását önmagában is
+                    paradox és ironikus alaphelyzet, mely a <title><hi rend="italic"
+                        >Recitativ</hi></title> című vers egészét meghatározza. A <hi rend="italic"
+                        >recitativ</hi> vagy <hi rend="italic">recitativo</hi> eredetileg egyetlen
+                    vagy kevés hangra épülő, az elbeszélt tartalomra koncentráló dallamos
+                    énekbeszédet jelöl, mely a zenei megszólalásban a cselekmény közvetítését
+                    szolgálja, s háttérbe szorítja a lírai kiteljesedést. A költészetre
+                    vonatkoztatva ez a fogalom a beszédmód egyszerűsödését, a kifejezés eszközeinek
+                    visszafogását jelezheti (<bibl><hi rend="smallcaps">Rába</hi> 1981</bibl>;
+                            <bibl><hi rend="smallcaps">Visy</hi> 2019, 138</bibl>), ugyanakkor
+                    magában foglalja a hagyományos lírai formáktól való eltávolodás szándékát is. A
+                    muzsikusi lét utáni sóvárgás ebben az összefüggésben egyfelől tematikus elem,
+                    másfelől pedig egyfajta poétikai vágy megfogalmazása, mely a nyelvi közlés
+                    elégtelenségével szemben egy másik, közvetlenebb megszólalási mód lehetőségét
+                    keresi. A megírás idejekor azonban még egyértelműen a keresésen van a hangsúly,
+                    miként arra <persName>Rába György</persName> rámutat: „a vers maga a program, és
+                    azt is csak félig mondja ki, hiszen elsősorban az előző költői világkép
+                    tagadása, de jelentős részben még annak a formanyelvén.” (<bibl><hi
+                            rend="smallcaps">Rába</hi> 1981, 474.</bibl>) Tehát a <title><hi
+                            rend="italic">Recitativ</hi></title> egy átmeneti állapot lenyomata,
+                    melyben problematikussá váltak a korábbi lírai megszólalás formái, az új hang
+                    azonban még nem kristályosodott ki. Babits e verssel leszámol korábbi költői
+                    gyakorlatával, de annak keretei között is marad, ez pedig még inkább megerősíti
+                    a szöveg feszült önreflexivitását.</p>
+                <p xml:id="p.12">Ebben az értelemben Babits valóban új poétikai programot hirdet a
+                            <title><hi rend="italic">Recitativ</hi></title>val, ugyanakkor a cím
+                    kötetcímként a pálya e szakaszát kísérő recepciós véleményekre adott válaszként
+                    is értelmezhető. Ha a szavak nem alkalmasak a tudósításra, ha a mondás általános
+                    értelemben is sikertelennek bizonyul és a nyelv csupán félreértések forrásává
+                    válik, felmerül a kérdés, nem hiábavalók-e maguk a közlésre tett kísérletek. A
+                    versben megfogalmazott nyelvszkepszis ekképp nem elvont filozófiai probléma,
+                    sokkal inkább konkrét, a költői gyakorlatból, illetve a befogadás
+                    tapasztalatából fakadó felismerés. Az irodalmi megszólalás elsődleges
+                    kifejezőeszközének, az írott nyelvnek a vágyott megszüntetése ugyanakkor
+                    látszólag ellentmondásosan éppen a félreértés lehetőségét kívánja felszámolni: a
+                    „szótlan”, „tiszta” zene eszménye olyan közvetlenséget ígér, melyben a
+                    mondanivaló nem torzul el az értelmezés során, s ezt erősíti meg, hogy Babits
+                    végül a kötet utolsó, a háborús események hatásait tematizáló ciklusába, az
+                            <title><hi rend="italic">Isten kezében</hi></title> című egységbe
+                    sorolja a <title><hi rend="italic">Recitativ</hi></title>ot.</p>
+                <p xml:id="p.13">A költészet csatasorba állítását célul kitűző reakció
+                    (összefüggésben a keserű tapasztalatok nyomatékosításával) nem példa nélküli
+                    Babits életében, ugyanis jóval a <title><hi rend="italic">Recitativ</hi></title>
+                    megjelenése előtt is találkozunk olyan esetekkel, melyek során a költő nyilvános
+                    megítélése, illetve irodalmi megszólalásai összekapcsolódnak. Amikor 1911
+                    nyarán-őszén fogarasi állásából áthelyezik a főváros közelébe, az Újpesti Magyar
+                    Királyi Állami Főgimnáziumba, ezt a kedvező szakmai változást beárnyékolja a
+                    vád, miszerint az áthelyezés kizárólag Babits Mária kongregációhoz való
+                    csatlakozásának köszönhető, s a személyes, valamint az intézményi döntések
+                    efféle politikai-ideológiai értelmezése már ekkor is olyan recepciós helyzetet
+                    teremt, melyben a költői teljesítmény és az életrajzi körülmények
+                    elválaszthatatlanok lesznek. Az ügy nyilvános visszhangja gyors és intenzív,
+                    ugyanis számos vitriolos hangvételű cikk és híradás kommentálja a napisajtóban
+                        (<bibl>[n. n.] 1911b, 13.</bibl>) az áthelyezést, sőt több gúnyvers is
+                    megjelenik (<bibl>[n. n.] 1911a, 2.</bibl>), melyek Babits személyét, illetve
+                    költői magatartását veszik célba. A támadások tehát megelőlegezik azokat a
+                    mechanizmusokat, melyek a <title><hi rend="italic">Recitativ</hi></title>
+                    recepciójában is fontosak lesznek, az esztétikai megfontolások mellett közéleti
+                    szempontok szerint is számon kérik a költőt, megszólalásait pedig politikai
+                    lojalitásának bizonyítékaiként vagy cáfolataiként olvassák.</p>
+                <p xml:id="p.14">Babits a támadásokra részben nyilvános megszólalásokkal reagál,
+                    hosszabb-rövidebb írásokban tagadja a vádakat, s igyekszik elhatárolni költői
+                    működését azoktól az ideológiai olvasatoktól, melyeket ráerőltetnek. Így tesz
+                            <title><hi rend="italic">Művészet és szabadság</hi></title> című
+                    írásában is: „Uraim! ha nekem tetszik a katolicizmus, önöknek abba semmi
+                    beleszólásuk; ha önök a művészet iránt érzékkel bírnának, gyönyörködnének velem
+                    abban, amiben én is gyönyörködöm, s ezzel talán nem is vétenének a szent
+                    szocializmus ellen. Követelem magamnak azt a jogot, hogy mindenben
+                    gyönyörködhessem, még az önök mulatságos korlátoltságában is. És követelem
+                    magamnak azt a jogot, hogy ne kelljen tartoznom semmiféle klikkbe, ahol a
+                    szabadságot megkötik. Nem is vagyok tagja egynek sem. A kongregációnak persze
+                    legkevésbé.” (<bibl><hi rend="smallcaps">Babits</hi> 1911, 782.</bibl>)
+                    Pályatársai közül többen is védelmükbe veszik, tehát a <title><hi rend="italic"
+                            >Nyugat</hi></title> körében egyértelműen kirajzolódik az a
+                    „szolidaritási háló”, mely évekkel később a <title><hi rend="italic"
+                            >Recitativ</hi></title> körüli viták során is működésbe lép.
+                        <persName>Gellért Oszkár</persName>, amikor a <title><hi rend="italic"
+                            >Nyugat</hi></title> 1911. október 1-jei számában Babits költészetéről
+                    értekezik, írása zárlatában finom, mégis félreérthetetlen utalással reflektál az
+                    aktuális eseményekre, s azt jelzi, hogy a költő megítélése nem függhet össze az
+                    őt körülvevő nyilvános diskurzussal. (<bibl>Gellért 1911, 506.</bibl>) Ebben az
+                    összefüggésben nagy jelentősége lesz annak a szerkesztői döntésnek, hogy
+                        <persName>Gellért</persName> írását közvetlenül Babits mesedráma-részlete
+                    követi a lapban. A mű <title><hi rend="italic">A második ének</hi></title> című,
+                    négyrészes mesedráma harmadik felvonása (<title><hi rend="italic">A
+                        vihar</hi></title>), mely teljes egészében csak Babits halála után, 1942-ben
+                    jelenik meg. (<bibl>Babits 1942.</bibl>) Központi alakja, a dalos pásztorból
+                    lett ifjú király önként vállal némaságot a nyilvánosság előtt, a külvilág
+                    ellenségessége és meg nem értése miatt lemond a dalról, s a legszűkebb, intim
+                    térbe vonja vissza a megszólalás jogát. Ez a mesedráma poétikai rendjén túl
+                    Babits korabeli recepciós tapasztalatainak allegorikus megszövegezéseként is
+                    olvasható, a hallgatás választása pedig ebben az összefüggésben a költészet
+                    megóvását fejezi ki: a nyilvános félreértések közegében a megszólalás radikális
+                    visszafogását.</p>
+                <p xml:id="p.15"><!--ezt is kiemelt idézetként szeretném szedetni, köszönöm!-->A
+                    KIRÁLYNŐ:</p>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.20">De szólj, mért nem danolsz?</l>
+                </lg>
+                <p xml:id="p.16"/>
+                <p xml:id="p.17">AZ IFJÚ KIRÁLY:</p>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.21">Semmi kedvem sincsen</l>
+                    <l xml:id="l.22">kivinni világgá lélekbeli kincsem</l>
+                    <l xml:id="l.23">a profán világba tenni ki cégérré,</l>
+                    <l xml:id="l.24">dalomat, amelynek ritmusa a véré</l>
+                    <l xml:id="l.25">s hagyni pelengéren rideg embereknél</l>
+                    <l xml:id="l.26">dalomat mely tette, hogy te megszerettél.</l>
+                    <l xml:id="l.27">Azért vagyok néma s ha a dalvágy éget</l>
+                    <l xml:id="l.28">énekelek édes, – de egyedül néked! (<bibl><hi rend="smallcaps"
+                                >Babits</hi> 1911, 511.</bibl>)</l>
+                </lg>
+                <p xml:id="p.18">Ez a korai epizód is mutatja, hogy Babits pályáján jóval a
+                            <title><hi rend="italic">Recitativ</hi></title> előtt kialakul a
+                    mintázat, melyben a költő a nyilvános támadásokra irodalmi szövegek segítségével
+                    is reagál. A költészet segítségül hívása tehát tudatos és vállalt stratégia,
+                    melynek a költői megszólalás autonómiájának megőrzése a tétje az ellenségesnek
+                    érzékelt nyilvánosságban. Babits az egészen egyértelmű nyilatkozatok mellett a
+                    költészet eszközeivel, illetve magával a mesedráma-közléssel is önmaga védelmére
+                    kel, vagy legalábbis nyomatékosítja a fennálló helyzet miatti csalódottságát.
+                    Ez, ahogyan láthattuk, nem egyszeri reakció, sőt, pályájának későbbi szakaszait
+                    is végigkísérik hasonló esetek. A következő években, a <title><hi rend="italic"
+                            >Húsvét előtt</hi></title>-, illetve a <title><hi rend="italic"
+                            >Fortissimo</hi></title>-botrány idején Babits már sokkal direktebb és
+                    harcosabb költői pozíciót foglal el, s egyre határozottabban vállalja az
+                    irodalom társadalmi felelősségét, e megszólalásokban már pacifista
+                    elköteleződése is kirajzolódik, ez azonban nem mond ellent a korábbi időszak
+                    tanulságainak, inkább azok következményeként értelmezhető.</p>
+                <p xml:id="p.19">A <title><hi rend="italic">Recitativ</hi></title> azon túl, hogy
+                    egy új költői nyelv kidolgozásának igényét jelzi, a nyelvi közlés korlátaival és
+                    kudarcával való szembesülést is tematizálja. A versben megfogalmazott
+                    nyelvszkeptikus alapállás (a szavak elégtelenségének, félreérthetőségének
+                    hangsúlyozása) kapcsolatban áll a kötet körüli recepciós konfliktusokkal,
+                    kötetcímként a <title><hi rend="italic">Recitativ</hi></title> ezért távlati és
+                    aktuális jelentést is hordoz: egyrészt előre jelzi a Babits-líra további
+                    alakulását, a költői megszólalás formáinak átalakulását, másrészt közvetlen
+                    reakcióként is felfogható a kurrens irodalompolitikai helyzetre és a költészet
+                    társadalmi funkcióját érintő vitákra. A cím műfajkijelölő funkciója, ahogyan
+                    erről már ejtettünk szót, szintén ebbe az összefüggésbe illeszkedik. A
+                            <title><hi rend="italic">Recitativ</hi></title> vers- és kötetcím,
+                    egyben a kötet egészére kiterjesztett beszédmódként is működhet, hiszen az ének
+                    és a beszéd határán mozgó, intenzív megszólalásmódot nevezi meg, s ebbe a
+                    keretbe rendeződnek azok a költemények is, melyek címükben vagy poétikai
+                    jellegükben a dalszerűséget hangsúlyozzák (mint az <title><hi rend="italic"
+                            >Ecetdal</hi></title>, a <title><hi rend="italic"
+                    >Cigánydal</hi></title>, a <title><hi rend="italic">Naiv ballada</hi></title>, a
+                            <title><hi rend="italic">Fájó, fázó ének</hi></title> vagy a <title><hi
+                            rend="italic">Reggeli ének</hi></title>), még akkor is, ha a kötet
+                    egymástól távol eső pontjain, más és más ciklusokban kapnak helyet.</p>
+                <p xml:id="p.20">A kötet recepciója strukturálisan is konfliktusos, hiszen különböző
+                    diskurzusok egyszerre, illetve egymást keresztezve próbálják meghatározni a
+                    jelentését. Persze nem csak a kritikai viták és sajtótámadások felől közelíthető
+                    meg a hatástörténet, ugyanis a kötet az olvasóközönség körében láthatóan sikeres
+                    volt, legalábbis erre enged következtetni <persName>ifj. Gaal Mózes</persName>
+                    1918-ból származó, Babitsnak írt levele, miszerint „a Recitatív itt vidéken is
+                    hódít, fiatal nők hordják a reticule mellett a strandra”. (<bibl>Babits 2011,
+                        123.</bibl>) A megjegyzés könnyed hangvétele kontrasztban áll a kötet körül
+                    zajló esztétikai és irodalompolitikai vitákkal, s arra a recepciós tényre is
+                    rámutat, hogy bár a <title><hi rend="italic">Recitativ</hi></title> a korabeli
+                    kritikai diskurzusban megosztó és problematikus műként jelenik meg, az olvasói
+                    befogadás szintjén mindez nem akadályozza meg a népszerűségét.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

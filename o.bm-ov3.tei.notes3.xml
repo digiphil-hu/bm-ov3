@@ -1,0 +1,872 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+        <teiHeader>
+                <fileDesc>
+                        <titleStmt>
+                                <title key="supplement" n="3" type="main">Babits Mihály 1911 és 1915
+                                        közötti költészete és a Recitativ kötet kompozíciója</title>
+                                <author>
+                                        <surname>Major</surname>
+                                        <forename>Ágnes</forename><idno type="ITIdata"
+                                                >Q470033</idno>
+                                </author>
+                        </titleStmt>
+                        <editionStmt>
+                                <edition><objectName xml:lang="hu">Digitális kritikai
+                                                kiadás</objectName><objectName xml:lang="en">Digital
+                                                critical edition</objectName></edition>
+                                <respStmt>
+                                        <resp xml:lang="hu">Főszerkesztő: </resp>
+                                        <resp xml:lang="en">Editor-in-chief: </resp>
+                                        <persName>
+                                                <surname>Palkó</surname>
+                                                <forename>Gábor</forename>
+                                                <idno type="ITIdata">Q245084</idno><idno
+                                                  type="ORCID">0000-0002-4394-8577</idno>
+                                        </persName>
+                                </respStmt>
+                                <respStmt>
+                                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                                        <resp xml:lang="en">Editor: </resp>
+                                        <persName>
+                                                <surname>Major</surname>
+                                                <forename>Ágnes</forename><idno type="ITIdata"
+                                                  >Q470033</idno>
+                                                <idno type="ORCID">0000-0003-0586-0969</idno>
+                                        </persName>
+                                </respStmt>
+                                <respStmt>
+                                        <resp xml:lang="hu">TEI-specifikáció: </resp>
+                                        <resp xml:lang="en">TEI-specification: </resp>
+                                        <persName>
+                                                <surname>Fellegi</surname>
+                                                <forename>Zsófia</forename><idno type="ITIdata"
+                                                  >Q349971</idno><idno type="ORCID"
+                                                  >0000-0001-9199-1759</idno></persName>
+                                </respStmt>
+                        </editionStmt>
+                        <publicationStmt>
+                                <publisher><orgName>DigiPhil <ref type="url"
+                                                  >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                                                  Kutatóintézet<idno type="ITIdata">Q2256</idno><ref
+                                                  type="url"
+                                        >https://iti.abtk.hu</ref></orgName></publisher>
+                                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                                <date when="2026">2026</date>
+                                <availability>
+                                        <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs
+                                                4.0 International<ref type="url"
+                                                  >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                                </availability>
+                                <idno type="PID">o.bm-ov3.tei.notes3</idno>
+                                <ref
+                                        target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.notes3.xml"
+                                        type="url">A vers TEI XML átirata a DigiPhil GitHub
+                                        repozitóriumában</ref>
+                        </publicationStmt>
+                        <sourceDesc>
+                                <bibl>
+                                        <title level="m">Babits Mihály összes versei
+                                                1911–1915</title>
+                                        <idno type="ISBN">978-963-672-046-9</idno>
+                                        <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                                        <publisher>
+                                                <orgName>reciti</orgName>
+                                                <ref type="url">https://www.reciti.hu/</ref>
+                                        </publisher>
+                                        <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                                                <resp xml:lang="en">Editor: </resp>
+                                                <persName>
+                                                  <surname>Major</surname>
+                                                  <forename>Ágnes</forename><idno type="ITIdata"
+                                                  >Q470033</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Szerkesztő: </resp>
+                                                <resp xml:lang="en">Editor: </resp>
+                                                <persName>
+                                                  <surname>Szénási</surname>
+                                                  <forename>Zoltán</forename>
+                                                  <idno type="ITIdata">Q330772</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Lektor: </resp>
+                                                <resp xml:lang="en">Lector: </resp>
+                                                <persName>
+                                                  <surname>Buda</surname>
+                                                  <forename>Attila</forename><idno type="ITIdata"
+                                                  >Q241995</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Tördelés: </resp>
+                                                <resp xml:lang="en">Typesetting: </resp>
+                                                <persName>
+                                                  <surname>Hegedüs</surname>
+                                                  <forename>Béla</forename>
+                                                  <idno type="ITIdata">Q469952</idno>
+                                                </persName>
+                                                <persName>
+                                                  <surname>Hernády</surname>
+                                                  <forename>Judit</forename>
+                                                  <idno type="ITIdata">Q349962</idno>
+                                                </persName>
+                                                <persName>
+                                                  <surname>Szilágyi N.</surname>
+                                                  <forename>Zsuzsa</forename>
+                                                  <idno type="ITIdata">Q293250</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <date when="2026">2026</date>
+                                        <ref target="https://github.com/digiphil-hu/bm-ov3"
+                                                type="url">A digitális kritikai kiadás TEI XML
+                                                átirata a GitHub repozitóriumban</ref>
+                                        <idno type="DOI"
+                                                >https://doi.org/10.5281/zenodo.25019202</idno>
+                                </bibl>
+                        </sourceDesc>
+                </fileDesc>
+        </teiHeader>
+        <text>
+                <body>
+                        <div xml:id="d.1">
+                                <head type="title">Babits Mihály 1911 és 1915 közötti költészete és
+                                        a <hi rend="italic">Recitativ</hi> kötet kompozíciója</head>
+                                <p xml:id="p.1">Babits Mihály 1911 és 1915 közötti pályaszakasza nem
+                                        kizárólag költői teljesítménye miatt jelentős, ebben az
+                                        időszakban ugyanis alkotói tevékenysége látványosan több
+                                        irányba ágazik szét. E néhány év során párhuzamosan zajlik a
+                                                <persName>Dante</persName>-fordítás nagy
+                                        vállalkozásának előkészítése és kivitelezése, prózaírói
+                                        pályájának megnyitása <title><hi rend="italic">A
+                                                  gólyakalifa</hi></title> megírásával, valamint
+                                        esszé- és tanulmányírói munkásságának megerősödése. Mindez
+                                        azzal jár együtt, hogy a versírás tematikus és poétikai
+                                        értelemben is új helyzetbe kerül, és mennyiségét tekintve
+                                        visszaszorul a korábbi évekhez képest. A versek kritikai
+                                        kiadásának második kötete több mint 200, míg jelen kötet 114
+                                        szöveget közöl, e csökkenő tendencia hátterében tehát többek
+                                        között az áll, hogy a költészet ekkor egy tágabb, több
+                                        műnemben és műfajban egyszerre kibontakozó alkotói program
+                                        részeként működik.</p>
+                                <p xml:id="p.2">Az 1911 és 1915 közötti időhatár kijelölése a
+                                        kritikai kiadás szerkesztési rendjéből következik. Az ötéves
+                                        bontás megkönnyíti az életmű áttekinthetőségét, a
+                                        periodizáció ugyanakkor nyilvánvalóan nem hoz létre poétikai
+                                        szempontból zárt egységet, a versek egy része ugyanis
+                                        továbbviszi a megelőző évek kérdésfelvetéseit, más részük
+                                        pedig a későbbi költői átrendeződés irányába mutat. A
+                                        korszakhatár épp ezért külsődleges konstrukcióként
+                                        gondolható el, melynek alkalmazásakor érdemes szem előtt
+                                        tartani az életmű folytonosságát. Ez amiatt is lényeges,
+                                        mert verseiben Babits a jelzett időszakban egymással
+                                        párhuzamos problémaköröket is érint, például a költői szerep
+                                        nyilvánosságbeli lehetőségeit, a megélhetés, illetve az
+                                        alkotás konfliktusát, a személyes és általános viszonyát,
+                                        valamint a történelmi tapasztalatok egyre fokozódó súlyát.
+                                        Ezek a kérdések különböző megszólalásmódokban vannak jelen,
+                                        és számos esetben az 1916-ban kiadott, javarészt a szóban
+                                        forgó néhány év alatt keletkezett verseket közlő <title><hi
+                                                  rend="italic">Recitativ</hi></title> című kötet
+                                        kompozíciójának szintjén is összefüggésbe kerülnek
+                                        egymással</p>
+                                <p xml:id="p.3">Kétségtelen azonban, hogy bizonyos fokú poétikai
+                                        hangsúlyeltolódás és átrendeződés egyértelműen megfigyelhető
+                                        a vizsgált időszakban. A szakirodalom többnyire
+                                        korszakváltásként írja le a Babits-líra 1910-es évekbeli
+                                        átalakulását, a változás értelmezésének hangsúlyai azonban
+                                        eltérnek abban a tekintetben, hogy az első világháború
+                                        kitörése vagy a háborút megelőző évek eseményei, illetve
+                                        belső poétikai folyamatai tekinthetők-e meghatározónak.
+                                                  <title><hi rend="italic">Rába György</hi></title>
+                                        és <persName>Kardos Pál</persName> is arra mutat rá, hogy a
+                                        fordulat jelei már az 1915 előtti években felfedezhetők, s a
+                                        döntően a jelzett korszakban keletkezett verseket közreadó
+                                                  <title><hi rend="italic">Recitativ</hi></title>
+                                        darabjai ennek az átalakulási folyamatnak egyfelől
+                                        következményei, másfelől pedig összegző dokumentumai is. A
+                                        kötet a korábbi lírai modellhez képest új hangsúlyokat
+                                        érvényesít, ugyanis Babits költői személyiségét, filozófiai
+                                        beállítottságát, illetve poétikai formakészletét is érinti.
+                                                <persName>Kardos</persName> szerint a <title><hi
+                                                  rend="italic">Recitativ</hi></title>ban
+                                        megtalálható „a fiatal <persName>Babits</persName>
+                                        művészetének minden ragyogása a formák játékosságig menő
+                                        virtuozitásától a témák hallatlan sokoldalúságáig. De
+                                        megmutatkozik e kötetben egy új magatartás is: a közösség
+                                        sorsáért felelősséget érző és vállaló költőé.” (<bibl><hi
+                                                  rend="smallcaps">Kardos</hi> 1972,
+                                                  197.</bibl>)<bibl><idno type="ITIdata"
+                                                  >Q329524</idno></bibl>
+                                        <persName>Rába György</persName> a költői attitűd változásán
+                                        keresztül ragadja meg e folyamatot, s arra hívja fel a
+                                        figyelmet, hogy miként válik a személyes élményanyag
+                                        fokozatosan társadalmi és filozófiai kérdésfelvetések
+                                        hordozójává. (<bibl><hi rend="smallcaps">Rába</hi> 1981,
+                                                445.</bibl>)<bibl><idno type="ITIdata"
+                                                  >Q329563</idno></bibl>
+                                        <persName>Rábá</persName>nál a <title><hi rend="italic"
+                                                  >Recitativ</hi></title> a figyelem irányának
+                                        elmozdulását jelzi, a belső élet rögzítésének igénye a
+                                        történelmi és közösségi problémák felé mutat, ám az egyéni
+                                        megszólalás tétje nem vész el, sőt új hangsúlyokat kap.
+                                                <persName>Nemes Nagy Ágnes</persName>
+                                        korszakértelmezése több ponton összhangban van ezzel, de más
+                                        kiindulópontból építkezik. Olvasatában Babits költészete
+                                        kezdettől fogva összetett, illetve többirányú vállalkozás, a
+                                        változás ezért nem egyetlen pillanathoz köthető, de már a
+                                        korai versekben is jelen van mint lehetőség és feszültség. A
+                                        fordulat és a változás végül döntően mégis a háború sokkja
+                                        miatt következik be: „Akit csontjáig rázott meg a változás,
+                                        az Babits volt, a csontjáig rázta meg, vagyis nemcsak a
+                                        szóig, hanem a formáig, a versépítés módjáig. Nem tudott
+                                        többé úgy írni, mint eddig. Nem mintha egy akkora költői
+                                        változást, mint az övé, csakis a körülményekből – bármilyen
+                                        súlyosakból – magyarázni lehetne. Mondom, a körülmények
+                                        mögött ott van az alkat, az életrajz mögött a költői jellem.
+                                        Az átélés milyensége, foka, fajtája.” (<bibl><hi
+                                                  rend="smallcaps">Nemes Nagy</hi> 1984,
+                                                  108.</bibl>)<bibl><idno type="ITIdata"
+                                                  >Q500097</idno></bibl>
+                                        <persName>Nemes Nagy</persName> továbbá a kifejezés
+                                        problémáját teszi hangsúlyossá a korszak lírai anyagában, a
+                                        „dadogás” motívuma ugyanis a nyelv elégtelenségének
+                                        felismerését és a megszólalás kényszerét is jelzi, vagyis
+                                        azt a helyzetet, amikor a kimondás szükséges, de a nyelv már
+                                        nem biztosít problémátlan eszközt hozzá. <persName>Szilágyi
+                                                Péter</persName> a <title><hi rend="italic"
+                                                  >Recitativ</hi></title>ot verstani szempontból
+                                        elemző tanulmányában elutasítja az álláspontot, miszerint a
+                                        költői fordulat valamely életrajzi hatás vagy történeti
+                                        körülmény közvetlen következménye volna: „[n]ehezen
+                                        képzelhető el […], hogy egy költő életművének folyamatában
+                                        külső esemény hozzon gyökeres változást. Különösen érvényes
+                                        ez egy Babits típusú életműre, amelyben az új típusú
+                                        verseket meg kellett előznie egy filozófiai, magánéleti,
+                                        formai (stb.) érlelődésnek.” (<bibl><hi rend="smallcaps"
+                                                  >Szilágyi</hi> 1987, 389.</bibl>) Következtetése
+                                        szerint tehát sokkal inkább belső motiváltság eredménye a
+                                        költői fordulat, és leszögezi, hogy ebben az időszakban „új
+                                        költői, literátori, sőt emberi magatartásforma kezd […]
+                                        kibontakozni”, illetve hogy „<persName>Babits</persName>
+                                        fogarasi magánya és a világháború közt érik nagy formátumú,
+                                        tág horizontú költővé”. (<bibl><hi rend="smallcaps"
+                                                  >Szilágyi</hi> 1987, 389, 454.</bibl>) Az
+                                        értelmezések közös pontja, hogy egyfajta folyamatként,
+                                        illetve egymásra épülő tapasztalatok összességeként ragadják
+                                        meg a költői átalakulást. Ennek a rétegzettségnek a
+                                        szerkezeti megfelelője pedig a <title><hi rend="italic"
+                                                  >Recitativ</hi></title> ciklusainak belső rendje,
+                                        ugyanis Babits itt tematikus egységeket is létrehoz, a
+                                        ciklusok funkciója azonban túlmutathat a tematikán, hiszen
+                                        eltérő lírai, valamint egzisztenciális helyzeteket különít
+                                        el a kötetben.</p>
+                                <p xml:id="p.4">A <title><hi rend="italic">Recitativ</hi></title>
+                                        ebben az értelemben kivételes helyet foglal el az életműben.
+                                        A címválasztás a kompozíciós felfogást támogatja, mivel a
+                                                  <title><hi rend="italic">Recitativ</hi></title> az
+                                        olvasás irányát is meghatározó beszédmódot jelöl, ugyanis a
+                                                <hi rend="italic">recitativo</hi> zenei értelemben
+                                        átmeneti forma, mivel továbbviszi a cselekményt, és az
+                                        érzelmi kiteljesedéssel szemben magát a közlés
+                                        elsődlegességét érvényesíti. A kötetcím ehhez hasonlóan arra
+                                        figyelmeztet, hogy a versek inkább egymást követő, illetve
+                                        egymást építő megszólalások, nem pedig zárt, teljes lírai
+                                        egységek, beszédmódja ezért a közlés szükségességét állítja
+                                        előtérbe, és ezzel végig kapcsolatban marad a
+                                        válságtapasztalattal. Ennek egyik fontos darabja a címadó
+                                        Recitativ, mely Babits belső konfliktusát, a beszélő
+                                        önmagától való eltávolodását, illetve az ebből fakadó
+                                        önreflexivitást teszi poétikailag is érzékelhetővé. A vers
+                                        értelmezése a személyesség regiszterének aktivizálása
+                                        mellett olyan, az élőbeszéd ritmusához és szerkezetéhez
+                                        közelítő versbeszéd modelljét is felmutatja, mely tágítja a
+                                        megszólalás hagyományos kereteit. Igaz, a keletkezéstörténet
+                                        hátterében a <persName>Révész Ilus</persName> iránti
+                                        feloldatlan érzelmi kötődés áll, a vers működése poétikai
+                                        szinten elszakad az életrajzi determináltságtól, és
+                                        általánosabb érvényű beszédhelyzetet hoz létre. Kötetbeli
+                                        elhelyezése is alátámasztja ezt az értelmezést, ugyanis
+                                        Babits nem a személyes hangú költemények közé sorolja a
+                                                  <title><hi rend="italic">Recitativ</hi></title>ot,
+                                        hanem a záró, háborús tematikájú <title><hi rend="italic"
+                                                  >Isten kezében</hi></title> című ciklusba
+                                        illeszti, eszerint az egész kötet poétikai önértelmezésének
+                                        részeként kezeli a verset. A címadó recitativ kifejezés és a
+                                        vers kompozíciós pozíciója tehát egyfajta poétikai
+                                        állásfoglalást jelöl, mely az épp megújuló ars poetica
+                                        rangjára emeli a beszédszerű és drámai feszültségre épülő
+                                        lírát, és a kötet egészére kiterjeszti e beszédmód
+                                        érvényességét. A <persName>Falus Elek</persName> által
+                                        készített borítókép értelmező keretet is kínál a befogadó
+                                        számára, ugyanis a lángokban álló fa a pusztulás, de a
+                                        megtisztulás képzeteit is aktivizálhatja, és ennek
+                                        köszönhetően kapcsolható össze a <title><hi rend="italic"
+                                                  >Recitativ</hi></title> egyes verseiben tetten
+                                        érhető válságélménnyel. Organikus és élő elemként a fa a
+                                        költői szubjektumot is jelölheti, az azt körülvevő tűz pedig
+                                        a háborús közegre, valamint a nyelvi és egzisztenciális
+                                        krízisre utalhat. A grafika szecessziós stilizáltsága
+                                        ugyanakkor egyértelműen tompítja a kép naturalisztikus
+                                        brutalitását, ezért Babits költészetének azon törekvésével
+                                        is párhuzamba állítható, mely a közvetlen ábrázolás helyett
+                                        áttételesen, illetve esztétikailag fegyelmezett formában
+                                        kívánja megszólaltatni a történelmi traumát.</p>
+                                <p xml:id="p.5">A kötet a Babits-életműben egyedülálló módon
+                                        ciklusokba szervezi a verseket, továbbá ez az egyetlen
+                                        versgyűjtemény Babits pályáján, mely verscímet emel
+                                        kötetcímmé. Mindkét szerkesztési döntés arra utal, hogy a
+                                                  <title><hi rend="italic">Recitativ</hi></title>
+                                        esetében a költő a kötet egészét átfogó kompozícióban
+                                        gondolkodik. A cikluscímek <hi rend="italic"
+                                                  >(<title>Fogaras</title>; <title>Intermezzo
+                                                  [Szekszárd]</title>; <title>Az égő puszta</title>;
+                                                  <title>Képek és jelenések</title>; <title>Οίκεία
+                                                  καί καίρια</title>; <title>Isten
+                                                kezében</title>)</hi> rámutatnak, hogy a <title><hi
+                                                  rend="italic">Recitativ</hi></title> mélyen
+                                        személyes vállalkozás a költő számára, földrajzi helyek,
+                                        élethelyzetek, kulturális utalások és lelkiállapotok
+                                        váltakoznak bennük, és egyfajta belső térképet rajzolnak ki,
+                                        mely összefonódik Babits életének adott szakaszaival. Ezt az
+                                        olvasatot támogatja Babits egy, a <title><hi rend="italic"
+                                                  >Színházi Élet</hi></title>nek adott 1922-es
+                                        nyilatkozata is, melyben utólagos visszatekintéssel
+                                        értelmezi a kötetet: „Talán egy könyvemben sincs annyi az
+                                        életemből, mint a <title><hi rend="italic"
+                                                >Recitativ</hi></title>-ban. A <title><hi
+                                                  rend="italic">Recitativ</hi></title> nem tiszta
+                                        ének, hanem közlés és vallomás. Ha föllapozom, újraélem a
+                                        fogarasi magányt, régi örömöket és sivárságokat, a háború
+                                        éveinek heroikus békevágyát. Hosszú út ez a könyv.”
+                                                  (<bibl><hi rend="smallcaps">Babits</hi> 1922,
+                                                28.</bibl>) A nyilatkozat voltaképpen megerősíti a
+                                        kötet életrajzi beágyazottságát és azt az igényt is, hogy a
+                                        verseket ne pusztán önálló szövegekként, hanem egymással
+                                        összefüggő tapasztalati egységként olvassuk. Hasonló
+                                        számvetést végez 1925-ben, amikor a <title><hi rend="italic"
+                                                  >Sziget és tenger</hi></title> kötet megjelenése
+                                        alkalmából tekint vissza korábbi köteteire: „elképzelem régi
+                                        könyveimet s meglep, hogy mind-mind más […]. A <title><hi
+                                                  rend="italic">Recitativ</hi></title> már befelé
+                                        fordult, kényszerülten nyűgöző élmények, nagy magányok
+                                        sóvárgásai s a rettenetes háború első döbbenete töltik meg
+                                        ezt a könyvet.” (<bibl><hi rend="smallcaps">[n. n.]</hi>
+                                                1925, 21.</bibl>)</p>
+                                <p xml:id="p.6">A ciklusok tematikus és hangulati elkülönülése
+                                        világosan érzékelhető. A <title><hi rend="italic"
+                                                  >Fogaras</hi></title> és <title><hi rend="italic"
+                                                  >Az égő puszta</hi></title> című ciklusok a
+                                        magány, a bezártság, illetve a kilátástalanság élményét
+                                        közvetítő verseket tartalmaznak (például az 1909-ben
+                                        keletkezett <title><hi rend="italic">Levél
+                                                Tomiból</hi></title> vagy a <title><hi rend="italic"
+                                                  >Spleen</hi></title>), s ezekben a költői
+                                        megszólalás gyakran a létállapotok rögzítésére szorítkozik.
+                                        Az <title><hi rend="italic">Intermezzo
+                                                (Szekszárd)</hi></title> ezzel szemben az ismerős,
+                                        otthoni táj idilli pillanatait idézi meg (például <hi
+                                                rend="italic"><title>Július</title></hi><hi
+                                                rend="italic">;</hi>
+                                        <hi rend="italic"><title>Augusztus</title></hi><hi
+                                                rend="italic">;</hi>
+                                        <title><hi rend="italic">Anyám nagybátyja, régi
+                                                pap…</hi></title>), és a kötet szerkezetében
+                                        átmeneti egységként működik. <title><hi rend="italic">Az égő
+                                                  puszta</hi></title> egzisztenciális válság-versek
+                                        gyűjteménye (például <hi rend="italic"><title>Oly szomorú,
+                                                  hogy oly nehéz megélni</title></hi><hi
+                                                rend="italic">;</hi>
+                                        <title><hi rend="italic">Az életemet
+                                        elhibáztam</hi></title>), a <title><hi rend="italic">Képek
+                                                  és jelenések</hi></title> ciklus versei ipedig
+                                        smeretlen vagy elképzelt tájak és kultúrák felé fordulnak,
+                                        illetve érzékeny megfigyeléseket tárnak elénk (például <hi
+                                                rend="italic"><title>Merceria</title></hi><hi
+                                                rend="italic">;</hi>
+                                        <hi rend="italic"><title>Vakok a hídon</title></hi><hi
+                                                rend="italic">;</hi>
+                                        <title><hi rend="italic">Atlantisz</hi></title>). A görög
+                                        című <hi rend="italic"><title>Οίκεία καί καίρια</title></hi>
+                                        ciklus személyes és alkalmi jellegű verseket gyűjt egybe
+                                        (például <hi rend="italic"><title>Ady
+                                                Endrének</title></hi><hi rend="italic">;</hi>
+                                        <hi rend="italic"><title>A „Fiamhoz”</title></hi><hi
+                                                rend="italic">;</hi>
+                                        <title><hi rend="italic">Május huszonhárom
+                                                Rákospalotán</hi></title>), melyek a költő közvetlen
+                                        megszólalásait, reakcióit tartalmazzák, és kapcsolatban
+                                        állnak a kötet recepciós és történeti kontextusával is. A
+                                        kötet záró egysége, az <title><hi rend="italic">Isten
+                                                  kezében</hi></title> pedig a háború első éveiben
+                                        keletkezett, javarészt a háborús eseményekre reflektáló
+                                        versek ciklusa (<hi rend="italic"><title>Fiatal
+                                                  katona</title></hi><hi rend="italic">;</hi>
+                                        <hi rend="italic"><title>Miatyánk</title></hi><hi
+                                                rend="italic">;</hi>
+                                        <title><hi rend="italic">Húsvét előtt</hi></title> stb.),
+                                        mely tematikusan és értelmezői szempontból is központi
+                                        helyet foglal el a kötetben. A ciklus helye azt a benyomást
+                                        erősíti meg, hogy a <title><hi rend="italic"
+                                                >Recitativ</hi></title>nak a személyességtől a
+                                        történelmi krízis reflexiójáig vezető szerkezete tudatos
+                                        megoldás, mely egy egymásra rétegződő élményanyag
+                                        eredményeként mutatja fel a kötet egészét. A versek
+                                        sorrendje nem kronologikus, igaz, a ciklusok egymásutánja
+                                        akár időrendi elvet is jelölhet, amennyiben a fogarasi
+                                        évektől a világháborúig tartó időszakot öleli fel, a
+                                        ciklusokon belül azonban korábban vagy később keletkezett
+                                        versek kerülnek egymás mellé, ha megszólalásmódjuk vagy
+                                        tapasztalati horizontjuk ezt indokolja. A belső logika tehát
+                                        összefüggések mentén szerveződik, és ennek köszönhetően
+                                        válik a <title><hi rend="italic">Recitativ</hi></title>
+                                        Babits költészetének talán egyik legreflexívebb
+                                        teljesítményévé, ugyanis a költő úgy rendezi újra a
+                                        verseket, hogy közben saját pályáját, illetve megszólalási
+                                        lehetőségeit is értelmezi.</p>
+                                <p xml:id="p.7">A kötet a <title><hi rend="italic"
+                                                >Fogaras</hi></title> című, terjedelmes ciklussal
+                                        veszi kezdetét, melynek versei a földrajzi, társadalmi és
+                                        egzisztenciális elszigeteltség élményének hatására
+                                        keletkeztek. Az itt közölt költemények közül hat (<title><hi
+                                                  rend="italic">Cigánydal</hi></title>; <title><hi
+                                                  rend="italic">Spleen</hi></title>; <title><hi
+                                                  rend="italic">Babona, varázs</hi></title>;
+                                                  <title><hi rend="italic">Aranyfürdő, aranyeső,
+                                                  Danaé</hi></title>; <title><hi rend="italic"
+                                                  >Vágyak és Soha</hi></title>; <title><hi
+                                                  rend="italic">Hiszekegy</hi></title>) született a
+                                        jelen kritikai kiadás időhatárában, 1911-ben, a többi
+                                        darabot azonban korábban írja a költő, melyek közül az
+                                        1909-es <title><hi rend="italic">Levél Tomiból</hi></title>
+                                        mutat rá a legerőteljesebben az elszigeteltség élményére.
+                                        Babits erdélyi tanárévei ezekben a költeményekben egyfelől
+                                        életrajzi háttérként jelennek meg, másfelől pedig olyan
+                                        keretként, melyben saját helyzetét sorsszerű állapotként
+                                        kezdi el értelmezni. A <title><hi rend="italic"
+                                                >Fogaras</hi></title> verseiben a táj kiemelt
+                                        szerephez jut, ugyanis a hegyek, a zárt terek, illetve a
+                                        természeti környezet képi rendszere a versbeszélő kényszerű
+                                        bezártságát érzékelteti, s a földrajzi peremhelyzet poétikai
+                                        értelemben is peremhelyzetet jelöl, hiszen a költő
+                                        eltávolodva érzi magát attól a kulturális és szellemi
+                                        közegtől, melyhez tartozni akar, ez az élmény azonban
+                                        túlmutat az egyéni sérelem vagy nosztalgia regiszterén, és
+                                        mitikus, illetve filozófiai jelentésekkel telik meg. Ilyen
+                                        filozófiai hatás érhető tetten a <title><hi rend="italic"
+                                                  >Cigánydal</hi></title> című versben: a bergsoni
+                                        életlendület (élan vital) termékenyítő gondolatai jelennek
+                                        meg a szabadon élő, a természetet járó cigányasszony
+                                        alakjában. Mindemellett az érzékiség, a vágy is feltűnik az
+                                        első egységben, az <title><hi rend="italic">Aranyfürdő,
+                                                  aranyeső, Danaé</hi></title> című költeményben
+                                        például feltehetően az <persName>Emma</persName>-szerelem
+                                        ihlető hatását fedezhetjük fel. Poétikai szempontból a
+                                                  <title><hi rend="italic">Fogaras</hi></title>
+                                        bizonyos értelemben kijelöli a <title><hi rend="italic"
+                                                  >Recitativ</hi></title> lírai tónusát. A
+                                        megszólalás visszafogott, gyakran elmélkedő jellegű, s olyan
+                                        kérdések tárgyalására ad alkalmat, mint például a hit és a
+                                        kétely problémája a <title><hi rend="italic"
+                                                >Hiszekegy</hi></title>ben, vagy az életuntság és
+                                        reménytelenség létállapotának rögzítése a Spleenben. A
+                                        versbeszélő ebben a ciklusban még elsősorban szemlélő
+                                        pozícióban marad, de már érzékelhető az a belső nyomás, mely
+                                        később a meg- és felszólalás kényszerévé alakul.</p>
+                                <p xml:id="p.8">A második, tíz verset tartalmazó <title><hi
+                                                  rend="italic">Intermezzo (Szekszárd)</hi></title>
+                                        című egység átmeneti és közvetítőszerepet tölt be a kötet
+                                        egészében, mivel a <title><hi rend="italic"
+                                                >Fogaras</hi></title> zárt világa után a beszélő
+                                        ideiglenesen eltávolodik a bezártságtól és a
+                                        válságélménytől, s a ciklus címében szereplő intermezzo
+                                        megjelölés ezt a funkciót hangsúlyozza, hiszen a zenei
+                                        terminus is közjátékot, átmenetet jelez két hangsúlyosabb
+                                        egység között. A versek visszatérő motívuma a szülőváros és
+                                        az ismerős tájak felidézése, ahogy az elsősorban a
+                                                <persName>Kiss Böske</persName>-élményhez
+                                        kapcsolható szerelmi tapasztalat is teret kap a ciklusban. A
+                                                  <title><hi rend="italic">Július</hi></title>, az
+                                                  <title><hi rend="italic">Augusztus</hi></title>,
+                                        az <title><hi rend="italic">Édes az otthon</hi></title> vagy
+                                        az <title><hi rend="italic">Anyám nagybátyja, régi
+                                                pap…</hi></title> a nyár érzéki benyomásait, a
+                                        természet ritmusát, illetve családi emlékképeket
+                                        mozgósítanak, s ezekben a versekben a táj barátságosabb, az
+                                        idő lassabban telik, a világ nyugodtabbnak és könnyebben
+                                        megérthetőnek mutatkozik, a megszólalás hangneme pedig ennek
+                                        megfelelően oldottabb. A <title><hi rend="italic">Miként
+                                                  szélcsöndben a hajó</hi></title> című versben
+                                        például a jelen idilli állapota az elalvás lassú ritmusának
+                                        megfogalmazásával teljesedik ki: „Altass el, édes, engemet,
+                                        / s álom hajóján messze vigy / ah ez az álom – eltemet – /
+                                        és ah! maradna mindig így! / maradna mindig így… / így… /
+                                        mindig így…” A ciklus más verseiben a lírai beszéd a
+                                        szemlélődő és emlékező attitűdhöz közelít, az emlékezés
+                                        azonban nem idilli visszavonulásként működik. A múlt
+                                        felidézése bizonyos esetekben a jelen felől szerveződik, és
+                                        az emlékképek mögött végig érzékelhető marad a veszteség és
+                                        a távolság tudata. A kötet egészének ismeretében a
+                                        szekszárdi táj nem feltétlenül az aktuális léthelyzet tere,
+                                        inkább olyan időhorizontot képvisel, melyhez a versek alanya
+                                        már csak reflexív módon tud kapcsolódni, az <title><hi
+                                                  rend="italic">Intermezzo (Szekszárd)</hi></title>
+                                        darabjaiban fel-felbukkanó harmónia ezért törékeny és
+                                        átmeneti marad. Az egység egyik poétikai sajátossága ennek
+                                        fényében az időkezelés: a jelen és a múlt egymásra vetülése
+                                        és az emlékezés mozgása a versbeszéd alapvető elemei közé
+                                        tartoznak. Mindez egyes versek keletkezéstörténetével
+                                        hozható összefüggésbe, ugyanis a <title><hi rend="italic"
+                                                  >Július</hi></title>, az <title><hi rend="italic"
+                                                  >Augusztus</hi></title> vagy a <title><hi
+                                                  rend="italic">Játszottam a kezével</hi></title>
+                                        című költeményekhez éveken át elhúzódó írásfolyamat köthető,
+                                        mivel Babits az alapélmény átélését követően, 1911-ben kezd
+                                        hozzá a versek írásához, hogy majd csak évekkel később,
+                                        1915-ben zárja le azokat. Fontos kötetszerkesztői
+                                        tudatosságáról tanúskodik, hogy ebben az egységben helyezi
+                                        el az 1915-ös megjelenésekor botrányversként ismertté vált,
+                                        már említett <title><hi rend="italic">Játszottam a
+                                                  kezével</hi></title> című költeményt. A botrány
+                                        abból a politikai olvasatból fakadt, mely a korabeli
+                                        közéleti diskurzus felől értelmezte a megszólalást, a verset
+                                        ért támadások pedig allegorikus jelentésekkel terhelték a
+                                        lírai helyzetet, és elmozdították a szöveget a személyesség
+                                        és érzékiség regiszteréből. Szerkesztői döntése egyben
+                                        értelmező gesztus is, ekképp egy másik olvasási irányt tesz
+                                        hangsúlyossá, és elsősorban szerelmi költeményként keretezi
+                                        a verset. (Részletesen lásd <title><hi rend="italic">A
+                                                  Recitativ kötet recepciója</hi></title> című
+                                        kísérőtanulmányt.) Kompozíciós szempontból az <title><hi
+                                                  rend="italic">Intermezzo (Szekszárd)</hi></title>
+                                        tehát egyfajta pihenőpont a kötetben, ugyanis a bezártság
+                                        után az emlékezés, illetve az otthonosság felé fordulás
+                                        átmenetileg enyhíti a feszültséget, a ciklusban megszólaló
+                                        hang pedig a személyes múlt felé fordulva keresi a
+                                        stabilitás lehetőségét. A keresés eredménye azonban csak
+                                        ideiglenes marad, olyannyira, hogy a záró <title><hi
+                                                  rend="italic">A költő életének
+                                                pusztájáról</hi></title> című vers komor összegzése
+                                        („Mert éltem csak egy égő puszta láza”) átvezet a harmadik,
+                                        újabb válsághelyzetet tematizáló egységbe.</p>
+                                <p xml:id="p.9"><title><hi rend="italic">Az égő puszta</hi></title>
+                                        ciklusban a lírai beszéd terheltsége és egzisztenciális
+                                        feszültsége rajzolódik ki, és a versek többek között a
+                                        csalódottság-érzést, az élet elhibázásával való
+                                        szembenézést, valamint az alkotás és a mindennapi megélhetés
+                                        konfliktusát érintik. A „puszta” motívuma ebben az
+                                        összefüggésben erőteljes metaforikus jelentéssel telik meg,
+                                        ugyanis Az égő puszta a kiszáradás és az elszegényedés
+                                        képeit aktivizálja, melyek az emberi lét szellemi
+                                        dimenzióira is kiterjednek. A környezet sivársága, a magány
+                                        és a megélhetési kényszer egymással összefonódva jelennek
+                                        meg itt, ám ez az érzelmi alapállás egy-egy pillanatra
+                                        feloldódik, mint például a <title><hi rend="italic">Haza a
+                                                  telepre</hi></title>, <title><hi rend="italic">A
+                                                  csengetyűsfiú</hi></title> vagy a <title><hi
+                                                  rend="italic">Palotai est</hi></title> című
+                                        versekben. A ciklus nyitódarabja az <title><hi rend="italic"
+                                                  >Oly szomorú, hogy oly nehéz megélni</hi></title>,
+                                        mely címéhez híven a megélhetés problémáját fogalmazza meg.
+                                        A versbeszélő az élet fenntartásának kényszere és a szellemi
+                                        integritás megőrzésének igénye közötti ellentmondást tárja
+                                        fel, morális dilemmaként jeleníti meg a konfliktust, illetve
+                                        általános érvényű kérdéssé emeli a mindennapi tapasztalatot,
+                                        s ebbe belevonja a kitárulkozás kínzó élményét is. A ciklus
+                                        további darabjai (<title><hi rend="italic">Fájó, fázó
+                                                  ének</hi></title>; <title><hi rend="italic">Az
+                                                  életemet elhibáztam</hi></title>; <title><hi
+                                                  rend="italic">Ecetdal</hi></title> stb.) különböző
+                                        nézőpontokból bontják ki a nyitányból kirajzolódó
+                                        feszültséget, s a kudarc, a kimerülés, a pusztulás és a
+                                        csalódás képei visszatérően kapcsolódnak össze a megszólalás
+                                        lehetőségének problematikájával. Miként <title><hi
+                                                  rend="italic">Az életemet elhibáztam</hi></title>
+                                        című versben olvashatjuk: „Ah, mennyi szépre, mennyi jóra /
+                                        lett volna bennem késve mersz! / De hasztalan töpreng az
+                                        óra, / ha ihletet nem ád a perc.” A feltehetően 1914
+                                        áprilisában keletkezett <title><hi rend="italic">Fájó, fázó
+                                                  ének</hi></title> pedig fokozatosan jut el a
+                                        betegség és testi-lelki gyámoltalanság leírásán keresztül a
+                                        közösséget érintő fohászig, hogy aztán újra a saját
+                                        nézőpont, azaz a gondtalanság óhajtása kerülhessen előtérbe.
+                                        Kompozíciós értelemben Az égő puszta elmélyíti a Fogaras
+                                        által felvetett bezártság élményét, ám új hangsúlyokkal
+                                        bővíti azt, hiszen a földrajzi és szellemi elszigeteltség
+                                        után (rövid kitérővel) az egzisztenciális kiszolgáltatottság
+                                        és reményvesztettség kerül fókuszba. A versbeszélő
+                                        mozgástere tovább szűkül, ezzel szemben a megszólalás tétje
+                                        növekszik, a ciklus ezáltal előkészíti a kötet későbbi
+                                        egységeiben megjelenő poétikai elmozdulásokat, s ha
+                                        figyelembe vesszük Babitsnak a <title><hi rend="italic"
+                                                  >Recitativ</hi></title>ot egyfajta útként
+                                        értelmező visszaemlékezését, elmondhatjuk, hogy a látomásos
+                                        általánosítás, illetve a történelmi megszólalás irányába
+                                        vezető út innen már beláthatóvá válik.</p>
+                                <p xml:id="p.10">A kötet negyedik egysége, a <title><hi
+                                                  rend="italic">Képek és jelenések</hi></title>
+                                        poétikai értelemben újfajta szempontból kidolgozott
+                                        költeményeket gyűjt egybe. Míg az előző ciklusokban a
+                                        megszólalás szorosabban kötődött konkrét élethelyzetekhez és
+                                        személyes élményekhez, a beszédmód itt inkább általánosító,
+                                        látomásos irányt vesz. A versek képi szerveződése,
+                                        metaforikussága, illetve példázatszerű jellege azt mutatja,
+                                        hogy Babits a közvetlen élettapasztalatnál tágabb érvényű
+                                        kérdések megfogalmazására törekszik, és a ciklus címében
+                                        szereplő „képek” és „jelenések” jelzi ennek a beszédmódnak a
+                                        sajátosságát. A tipográfiai szempontból is különleges,
+                                        különböző képzőművészeti és irodalmi hatásokat mozgósító
+                                                  <title><hi rend="italic">Vakok a
+                                                hídon</hi></title> című vers az emberi lét
+                                        kiszolgáltatottságát és irányvesztettségét jeleníti meg: a
+                                        vakok tapogatódzó mozgása, a híd alatti zúgás, illetve a
+                                        hangok elbizonytalanodása által létrehozott térélményben
+                                        megszűnnek az emberi tájékozódás lehetőségei, s ezek a képek
+                                        ahelyett, hogy egészen konkrét társadalmi helyzeteket
+                                        mutatnának be, inkább általános létállapotot ragadnak meg,
+                                        melyben az ember elveszíti biztos támpontjait. Hasonló
+                                        példázatszerűség figyelhető meg az <title><hi rend="italic"
+                                                  >Atlantisz</hi></title>ban, melyben az elsüllyedt
+                                        város a pusztulás, valamint elveszett kultúra képzetét
+                                        aktivizálja, a versbeszéd pedig a civilizáció törékenységére
+                                        figyelmeztet, a költemény képi világa időtlen térben mozog,
+                                        és az elsüllyedés aktusa maga az emberi világ
+                                        maradandóságába vetett hit megingását is kifejezheti. A
+                                                  <title><hi rend="italic">Merceria</hi></title>
+                                        érzékletes leírásai szintén aprólékosan mutatják be a vers
+                                        teremtett világát. A hibátlan, angyali tisztaságú és
+                                        szépségű kirakatbábu ábrázolása, a részletek gondos
+                                        megfigyelése látszólag eltávolodik a nagy léptékű
+                                        látomásoktól, ám a költemény éppen ennek a mikroszkopikus
+                                        figyelemnek köszönhetően válik általános érvényűvé. Ebben az
+                                        egységben kapott helyet az <title><hi rend="italic"
+                                                  >Illusztrációk mindenféle könyvekhez</hi></title>
+                                        című, elsőként a <title><hi rend="italic"
+                                                >Nyugat</hi></title>ban közölt versgyűjtemény, mely
+                                        hét, korábban, illetve a kritikai kiadás időhatárában
+                                        keletkezett verset egyesít. Itt található a <title><hi
+                                                  rend="italic">Ligeti részlet</hi></title>, mely a
+                                        címével ellentétben nem az idillikus benyomások
+                                        megfogalmazására törekszik, vagy az illatokkal és hangokkal
+                                        túlzsúfolt örvénylő bált bemutató <title><hi rend="italic"
+                                                  >Utolsó kép</hi></title>. A ciklus egészére
+                                        jellemző, hogy a versbeszélő háttérbe húzódik, és a
+                                        megszólalás személyessége áttételes formában érvényesül,
+                                        ritkábban jelenik meg az önmegszólítás vagy a közvetlen
+                                        vallomás, s a helyüket az emberi helyzetet általános
+                                        érvénnyel megjelenítő képi konstrukciók veszik át. Ez a
+                                        poétikai megoldás (illetve a tudatos kompozícióalkotás)
+                                        összefügghet azzal, hogy, ha ideiglenesen is, a személyes
+                                        beszéd lehetőségei beszűkülnek, ezért a költő az
+                                        általánosítás eszközeihez nyúl. A <title><hi rend="italic"
+                                                  >Képek és jelenések</hi></title> darabjai
+                                        változatos formakészlettel dolgoznak, s ez igazodik a
+                                        látomásos jelleghez. Főként a <title><hi rend="italic">Vakok
+                                                  a hídon</hi></title> esetében, de más
+                                        költeményeknél (például az <title><hi rend="italic">Isten
+                                                  kezében</hi></title> című prózaversnél) is
+                                        érvényes, hogy a ritmus szabadabb, a sor- és mondathatárok
+                                        pedig elmosódnak. Ezek a formai megoldások a befogadást is
+                                        bizonytalanná teszik, az olvasó ugyanis a lineárisan
+                                        kibontakozó gondolatmenet követése helyett egymás mellé
+                                        rendelt képi egységekkel szembesül, melyek értelmezése
+                                        folyamatos és aktív részvételt igényel.</p>
+                                <p xml:id="p.11">A kötet legrövidebb, mindössze öt verset tartalmazó
+                                                  <title><hi rend="italic">Οίκεία καί
+                                                καίρια</hi></title> (Oikeia kai kairia) ciklusa már
+                                        címével is sajátos hangsúlyt kap a <title><hi rend="italic"
+                                                  >Recitativ</hi></title> szerkezetében. A kifejezés
+                                        jelentése (’személyes és alkalmi/időszerű’) arra utal, hogy
+                                        az itt olvasható versek konkrét alkalmakhoz, személyekhez
+                                        vagy történeti helyzetekhez kötődnek, ugyanakkor túl is
+                                        lépnek az esetlegességen, hiszen a személyes megszólalás
+                                        általánosabb elvi problémák és poétikai kérdések hordozójává
+                                        válik. Ebben az egységben szerepel a Babits és
+                                                <persName>Ady</persName> kapcsolatának összetett
+                                        érzelmi viszonyrendszerét bemutató <title><hi rend="italic"
+                                                  >Ady Endrének</hi></title> című költemény. Az
+                                                <persName>Ady</persName>hoz intézett megszólalás
+                                        közvetlen beszédhelyzetet teremt a versben, a beszélői
+                                        pozíció ugyanakkor végig reflektált marad, s Babits
+                                        elsősorban nem példaképként vagy esetleg személyes
+                                        ellenfélként mutatja be <persName>Ady</persName>t, hanem
+                                        sokkal inkább egyfajta tükörként, mely a saját felelősség és
+                                        szerep vizsgálatára is alkalmat ad, a testvériség, valamint
+                                        a különállás pedig a költői hivatás megosztottságának
+                                        elgondolásához járulhat hozzá. Ehhez hasonló személyes
+                                        megszólítás figyelhető meg a <title><hi rend="italic"
+                                                  >Komjáthy Aladár</hi></title>hoz írt, <title><hi
+                                                  rend="italic">A „Fiamhoz”</hi></title> című
+                                        versben is, mely a jövőre vonatkozó és egyben etikai
+                                        töltettel rendelkező intést, valamint a beszélő önmagára
+                                        irányuló keserű szemvetését fogalmazza meg. Az itt
+                                        működtetett megszólítás nemzedékek közötti viszonyt alakít
+                                        ki, a vers hangneme pedig felelősségteljes, ugyanakkor
+                                        bensőséges is. A <title><hi rend="italic">Május huszonhárom
+                                                  Rákospalotán</hi></title> című vers az 1912-es
+                                        munkástüntetés, vagyis a „vérvörös csütörtök” eseményeire
+                                        reflektál, a versbeszélő személyes jelenléte pedig lehetővé
+                                        teszi a közösségi kérdések végiggondolását. Babits
+                                        disztichonokban írja meg a gyászt és tiltakozást is impikáló
+                                        verset, s mindez nem csupán alkalmi reakcióként
+                                        értelmezhető, ugyanis a tágabb történelmi felelősséget is
+                                        aktivizálja. <persName>Rába</persName> arra figyelmeztet,
+                                        hogy Babits „újabb költői versbeszéde” a vers megírása utáni
+                                        két éven belül alakul ki, ezzel pedig ellentmond azoknak az
+                                        értelmezőknek, akik szerint Babits pályáján kimondottan a
+                                        világháború kitörése katalizálta volna a poétikai
+                                        fordulatot. (<bibl>Rába 1981, 445.</bibl>)<bibl><idno
+                                                  type="ITIdata">Q329563</idno></bibl> Az <title><hi
+                                                  rend="italic">Οίκεία καί καίρια</hi></title>
+                                        ciklus költeményeiben sokkal határozottabban körvonalazódik
+                                        a beszélői pozíció, mint az előző, a <title><hi
+                                                  rend="italic">Képek és jelenések</hi></title>
+                                        darabjaiban, itt már közvetlenebb a megszólalás, a beszéd
+                                        gyakran megszólításos formát ölt, s a személyes érintettség
+                                        is nyíltabban vállalt. A fegyelmezett versretorika arra
+                                        mutat rá, hogy a személyesség egyben felelősséget is jelent
+                                        Babits számára, az érzelmi kontroll tehát mindvégig
+                                        érzékelhető marad a versekben. A címzettek kijelölése miatt
+                                        pedig a beszéd iránya világosabb lesz, a szövegek továbbá
+                                        megőrzik a reflexió összetettségét is, s bár korábbi
+                                                  (<title><hi rend="italic">Palinódia</hi></title>;
+                                                  <title><hi rend="italic">Régi vers</hi></title>),
+                                        illetve 1911 és 1915 között keletkezett költemények is
+                                        helyet kapnak a ciklusban, a költő minden esetben
+                                        egyértelművé teszi és aláhúzza a konkrét szándékot és az
+                                        alkalomszerűséget. Babits itt, ebben a ciklusban próbálja ki
+                                        először a versbeszéd erkölcsi terhelhetőségét, ezzel pedig
+                                        voltaképpen a <title><hi rend="italic"
+                                                >Recitativ</hi></title> záró egységében megjelenő,
+                                        nyíltan társadalmi megszólalás feltételeit készíti elő.</p>
+                                <p xml:id="p.12">Az utolsó, <title><hi rend="italic">Isten
+                                                  kezében</hi></title> című egység a kötet poétikai
+                                        és etikai tétjét fogalmazza meg, hiszen versei közvetlenül
+                                        reflektálnak a világháborúra, a fókuszban ugyanakkor
+                                        elsősorban azok az egzisztenciális kérdések szerepelnek,
+                                        melyeket a történelmi krízis hív elő. A címadó metafora,
+                                        azaz az emberi élet és sors „Isten kezében” való elhelyezése
+                                        kiszolgáltatottságot, valamint bizonytalanságot implikál, és
+                                        egyben eltávolodik a megnyugvás vagy a teodicea hangnemétől.
+                                        A <title><hi rend="italic">Miatyánk</hi></title> című vers
+                                        az imádság jól ismert szövegét írja át a történelmi-háborús
+                                        események fényében, s a vers szerkezete és megszólítási
+                                        módja az imádság formáját idézi fel, ám a megszokott
+                                        könyörgés helyét a kérdésfeltevés, illetve az értelmezés
+                                        veszi át, a versbeszélő ugyanis annak a lehetőségét
+                                        vizsgálja, hogy miként maradhat érvényes a hit nyelve a
+                                        tömeges pusztítás által meghatározott világban: „s mondjuk,
+                                        de nyögve, szomoruan, / – add, hogy mondhassuk könnyebben –:
+                                        / Legyen meg a te akaratod!” Az 1916-ban keletkezett
+                                                  <title><hi rend="italic">Húsvét előtt</hi></title>
+                                        a háborús gépezet embertelensége elleni egyértelmű
+                                        tiltakozás és a békevágy verse, a <title><hi rend="italic"
+                                                  >Fiatal katona</hi></title> pedig a háború
+                                        személyesebb vetületét mutatja be, következésképp a harcok
+                                        leírása helyett az egyéni sors kiszolgáltatottságáról ad
+                                        hírt. A katona a vers értelmében a választás nélküli
+                                        áldozattá válás lehetőségének hordozójaként jelenik meg, a
+                                        beszédmód ennek megfelelően visszafogott, hiszen a tragikum
+                                        itt az egyszerű, fegyelmezett megfogalmazásban rejlik. Ebben
+                                        az egységben kapott helyet a <title><hi rend="italic">Pro
+                                                  Domo</hi></title> című költemény, melyet Babits a
+                                                  <title><hi rend="italic">Játszottam a
+                                                kezével</hi></title> körül kialakult botrányra ír
+                                        válaszul, s ennek fényében a vers valójában jobban illene az
+                                        előző ciklusba, azonban funkcióját a háborús helyzet
+                                        kommentálásában sem nehéz megtalálni. A három részre
+                                        tagolódó <title><hi rend="italic">Magamról</hi></title>
+                                        szonettjei pedig akár az egész kötet miniatűrjeként is
+                                        elgondolhatók, ugyanis a személyes élmények bemutatását
+                                        követően a társadalmat érintő problémák is előtérbe kerülnek
+                                        bennük. Mindent egybevetve, a ciklus darabjai a <title><hi
+                                                  rend="italic">Recitativ</hi></title> egészének a
+                                        közlés és az értelmezés elsődlegességét hangsúlyozó, illetve
+                                        azt problematizáló beszédmódjához illeszkednek. Kompozíciós
+                                        értelemben az <title><hi rend="italic">Isten
+                                                kezében</hi></title> záró helyzete azért jelentéses,
+                                        mert, ahogyan már utaltunk rá, a kötet korábbi egységeit
+                                        tekintve a versbeszéd fokozatosan halad a személyes
+                                        tapasztalattól az általánosabb, közösségi kérdések felé, a
+                                        háborús ciklus pedig e folyamat végpontjaként jelenik meg,
+                                        melyben a lét értelmezhetősége kerül középpontba egy
+                                        alapvetően szélsőséges és kiszámíthatatlan történelmi
+                                        helyzetben.</p>
+                                <p xml:id="p.13">A <title><hi rend="italic">Recitativ</hi></title>
+                                        néhány versének, illetve magának a kötetnek a kompozíciós
+                                        áttekintése is arról árulkodik, hogy az 1910-es évek első
+                                        felében a megszólalás feltételeit és státuszát érintő
+                                        poétikai átrendeződés figyelhető meg Babits lírájában,
+                                        melynek következtében a beszélői pozíció elmozdul, a
+                                        tárgyias beszédmód stabilitása megbomlik, s a képalkotás, a
+                                        mondatszervezés, valamint a versbeszéd formái is új,
+                                        funkcionális összefüggésekbe kerülnek. Ez a folyamat a
+                                        történeti kontextus hatására alakul ki, de azoknak az
+                                        immanens kérdéseknek a felerősödésével is összefügg, melyek
+                                        kezdettől fogva meghatározzák Babits költészetét.
+                                                (<bibl>Visy 2019, 141.</bibl>)</p>
+                                <p xml:id="p.14">A költő a kötet első megjelenését követően több
+                                        ponton módosít a kompozíción. Az első (Nyugat, 1916) és a
+                                        második kiadás (Táltos, 1920) szerkezete lényegében
+                                        megegyezik, ám már ebben is megfigyelhető egy apró
+                                        elmozdulás, ugyanis utóbbiban a <title><hi rend="italic"
+                                                  >Kabala</hi></title> című vers mintegy önálló
+                                        egységként szerepel. Erre a szöveg elhelyezése mellett a
+                                        tartalomjegyzék tipográfiája is utal, ahol a vers címe a
+                                        cikluscímekkel azonos, kurzív szedést kap. Az 1928-as Versek
+                                        kiadásában a szerkesztési elv annyiban változik, hogy a
+                                        költemény már nem a ciklusokkal azonos rangon jelenik meg,
+                                        de továbbra is elkülönül a kötet többi részétől, önálló
+                                        darabként. Az 1937-es <title><hi rend="italic">Összes
+                                                  versek</hi></title> kiadásában Babits ennél
+                                        jelentősebb szerkezeti módosítást hajt végre, ugyanis a
+                                                  <title><hi rend="italic">Képek és
+                                                jelenések</hi></title> ciklus után külön közölt
+                                                  <title><hi rend="italic">Kabalá</hi></title>t
+                                        követően új kötetegységet iktat be, mely azonban korábban
+                                        nem jelent meg önálló kötetként. Ez a <title><hi
+                                                  rend="italic">Béke és háború közt</hi></title>,
+                                        melybe az 1925-ös <title><hi rend="italic">Sziget és
+                                                  tenger</hi></title> kötetbe felvett filozófiai
+                                        tankölteményt, a <title><hi rend="italic">Hadjárat a
+                                                  semmibe</hi></title> című művet sorolja, majd ezt
+                                        követően illeszti be a <title><hi rend="italic"
+                                                  >Recitativ</hi></title> utolsó két ciklusát
+                                                  (<title><hi rend="italic">Οίκεία καί
+                                                καίρια</hi></title>; <title><hi rend="italic">Isten
+                                                  kezében</hi></title>) és azok verseit.</p>
+                                <p xml:id="p.15">A <title><hi rend="italic"
+                                        >Recitativ</hi></title>ban közölt versek természetesen
+                                        önmagukban nem nyújtanak teljes képet Babits 1911 és 1915
+                                        közötti költői működéséről. Egyfelől a kötet olyan fontos
+                                        műveket is tartalmaz, melyek nem ebben az időszakban
+                                        keletkeznek (például a <title><hi rend="italic">Levél
+                                                  Tomiból</hi></title> [1909] vagy a <title><hi
+                                                  rend="italic">Húsvét előtt</hi></title> [1916]),
+                                        másfelől számos olyan vers is ismert, melyek ebben az
+                                        időszakban születnek és nyomtatásban meg is jelennek, Babits
+                                        azonban nem veszi fel őket a kötetbe (például az <title><hi
+                                                  rend="italic">Örökségem</hi></title>, az <hi
+                                                rend="italic"><title>Egy kuruc a XX.
+                                                  században</title></hi> vagy az <title><hi
+                                                  rend="italic">Ünnep</hi></title>). Emellett
+                                        jelentős számú szöveg kéziratban marad, ezek között találunk
+                                        kidolgozott vagy nagy terjedelmű verseket (mint a <title><hi
+                                                  rend="italic">Századvégi költő éneke</hi></title>,
+                                        a <title><hi rend="italic">Magdolna szeretője</hi></title>
+                                        vagy a <persName>Kiss Böske</persName>-szerelemhez köthető
+                                                  <title><hi rend="italic"
+                                        >[Pargoletta]</hi></title>), valamint számos, a költői
+                                        műhelybe betekintést engedő töredéket és fogalmazványt is. A
+                                        kritikai kiadás e különböző státuszú szövegek együttes
+                                        közreadásával igyekszik átfogó képet adni Babits 1911 és
+                                        1915 közötti költői tevékenységéről.</p>
+                        </div>
+                </body>
+        </text>
+</TEI>

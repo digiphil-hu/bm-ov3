@@ -1,0 +1,425 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">414.</title>
+                <title key="body" n="4141" type="main">A csengetyűsfiú</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.414-ny</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.414-ny.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 7,
+                            10. sz. (1914. máj. 16.): 679–680.</bibl> (Együtt a <title><hi
+                                rend="italic">Fájó, fázó ének</hi></title> című verssel,
+                        másodikként.) – További megjelenések: <bibl>R1 58–59</bibl>; <bibl>R2
+                            60–61</bibl>; <bibl>V 199–201</bibl>; <bibl>ÖV 182–183</bibl>; <bibl><hi
+                                rend="italic">Kisfaludy Társaság Évlapjai</hi> Új folyam 60
+                            (1937–1940): 33–34</bibl>; <bibl>VV 40–42</bibl>.</p>
+                    <p xml:id="crit.1.p.3"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.4">A 4., 16., 18. és 32. sor „nyilt”, „nyiló”, „nyilnak”
+                        szavainak rövid ékezése a V-től megváltozik. A 8. sor utolsó szavának
+                        „gyönyörüség” alakja csak az első két megjelenésre jellemző. A 11. sor
+                        utolsó szavának „csengetyüsség” alakja, az utolsó előtti magánhangzó
+                        rövidülése a V-től hosszúra változik. A 17. sor utolsó előtti szavának, a
+                        25. sor harmadik szavának rövid ékezése csak a <hi rend="italic"
+                        >Nyugat</hi>-ban található meg. Ugyancsak kizárólag itt olvasható a 31. sor
+                        két igéjének – „fesziti”, „nyujtja” – rövid ékezése. A 29. sor ötödik
+                        szavának hosszú ékezése – „kapúig” – a V-ben jelenik meg először. A
+                        verzállal szedett cím a <hi rend="italic">Nyugat</hi>ban, valamint az R1-ben
+                        és R2-ben rövid „ü”-s alakban közli a címet, ugyanakkor az R1 és R2
+                        tartalomjegyzékéből egyértelműen kiderül, hogy a cím helyes alakja hosszú
+                        „ű”-t tartalmaz <hi rend="italic">(<title>A csengetyűsfiú</title>).</hi>
+                        Ezért az R1 és R2 közléseit a cím tekintetében nem vettük fel a főszövegtől
+                        eltérő szövegváltozatként.</p>
+                    <p xml:id="crit.1.p.5">Alapszövegünk a VV. A szöveg végleges formája a V-ben
+                        alakult ki, amely az előző változatokhoz viszonyítva kevesebb jambust
+                        alkalmaz. A <hi rend="italic"><title>Nyugat</title></hi>ban az összes <hi
+                            rend="italic">í</hi> és <hi rend="italic">ú</hi> rövid; az, hogy az R1 a
+                                <title><hi rend="italic">Nyugat</hi></title>hoz képest több eltérést
+                        mutat, feltehetően a szedésre szánt kézirat központozásából fakad, nem pedig
+                        sajtóhibából. A <hi rend="italic"><title>Kisfaludy Társaság
+                            Évlapjai</title></hi> az utolsó kilenc sort elhagyja.</p>
+                    <p xml:id="crit.1.p.6"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.7">A versnek nincs ismert kézirata. <persName>Szilasi
+                            Vilmos</persName> saját <title><hi rend="italic"
+                        >Recitativ</hi></title>-példányának bejegyzése szerint a keletkezés ideje és
+                        helye: „1914. május, <placeName>Budapest</placeName>.” (<bibl><hi
+                                rend="smallcaps">Kelevéz</hi> 1994, 756.</bibl>)<bibl><idno
+                                type="ITIdata">Q329528</idno></bibl> Ez és az első közlés dátuma
+                        alapján <title><hi rend="italic">A csengetyűsfiú</hi></title> keletkezése
+                        1914 májusára, pontosabban 1914. május 16. előttre tehető.</p>
+                    <p xml:id="crit.1.p.8">Babits <persName>Szabó Lőrinc</persName>nek a keletkezés
+                        körülményeiről tett visszaemlékezésében rámutat a vers és a <title><hi
+                                rend="italic">Nyugalmas téli kép</hi></title> azonos érzelmi
+                        hátterére: „Szép derűs reggelek emléke, amikor mentem a
+                            <placeName>Tisztviselőtelep</placeName>en az iskolába. A nyugalmas téli
+                        kép emóciója is, ez reggel, az délután.” (Babits
+                            <placeName>Tisztviselőtelep</placeName>re költözéséről lásd a <title><hi
+                                rend="italic">Nyugalmas téli kép</hi></title> keletkezéstörténeti
+                        jegyzetét, illetve a tisztviselőtelepi évek dokumentumgyűjteményét lásd
+                                <bibl><hi rend="smallcaps">Babits</hi> 1991.</bibl>) Babits továbbá
+                                <title><hi rend="italic">A csengetyűsfiú</hi></title> fogadtatásáról
+                        is szót ejt: „Népszerű vers volt a Csöngettyűs fiúról, aki a saját nevében
+                        beszélt és utána eltűnt. Mikor megjelent, volt aki (a <title>Nyugat</title>
+                        emberei közül <persName>Laczkó Géza</persName> is) azt mondta, hogy hát
+                        kétfajta költő van, van aki a csöngettyűs fiút kereskedelmi problémának írja
+                        le és olyan aki… szóval nem helyeselte, hogy szépet lássunk benne. Mikor
+                        írtam, akkor jött hozzám (délután írtam le a reggeli témát), éppen akkor
+                        jött hozzám az öreg <persName>Gaál Mózes</persName>. Meg is mutattam,
+                        tetszett neki.” (<bibl><hi rend="smallcaps">Gál</hi> 1975, 447.</bibl>)
+                            <persName>Laczkó</persName> reakciója fontos értelmezői magatartásra
+                        mutat rá, mivel kifogásolja, hogy a szemétszállítás motívuma a versben
+                        esztétizált látvánnyá alakul. <persName>Rába György</persName> ezt a vers
+                        erősségeként tünteti fel, hiszen „[a] szemetesfiú diadalmenete a rothadásból
+                        vezet az átszellemítő szépség felé” (<bibl><hi rend="smallcaps">Rába</hi>
+                            1981, 436.</bibl>)<bibl><idno type="ITIdata">Q329563</idno></bibl>, a
+                        hétköznapi és a szent, az alantas és a magasztos ellentétpárja között
+                        átjárhatóság terem, s a szemétszállítás mindennapos rutinja, az értéktelen
+                        szemét esztétikai és erkölcsi értelemben is felértékelődik. Szintén
+                            <persName>Rába</persName> hívja fel rá a figyelmet, hogy <title><hi
+                                rend="italic">A csengetyűsfiú</hi></title> tematikus szinten
+                        összefüggésbe hozható az 1904–1905 telén keletkezett <title><hi
+                                rend="italic">A világosság udvara</hi></title> című verssel, ám míg
+                        utóbbi az élet elfojtott, tudattalan mélyrétegeként értelmezi a bérház
+                        rejtett terében felhalmozódó szemetet, <title><hi rend="italic">A
+                                csengetyűsfiú</hi></title> egyfajta rituális fényben tünteti fel
+                        ugyanezt a motívumot. (<bibl><hi rend="smallcaps">Rába</hi> 1981,
+                            436.</bibl>)<bibl><idno type="ITIdata">Q329563</idno></bibl></p>
+                    <p xml:id="crit.1.p.9"><persName>Széchenyi Ágnes</persName> azt hangsúlyozza a
+                        verssel kapcsolatban, hogy Babits tudatosan választ városi, sőt „rút” témát
+                        (a szemeteskocsit), mellyel a századfordulós modernség jegyében szembefordul
+                        a falusi idillt előíró hagyománnyal, és egyúttal a városi lét tárgyait is
+                        költői rangra emeli. (<bibl><hi rend="smallcaps">Széchenyi</hi> 2013,
+                            32.</bibl>) <persName>Nemes Nagy Ágnes</persName> szerint „az
+                        impresszionistán induló, annak tetsző versben szó sincs impresszionizmusról,
+                        itt valóban látomás nyílik ki előttünk, egy hatalmas panoráma, amelyből
+                        lefelé tekintve egybemosódik a Tisztviselőtelep és a Parthenon, a görög
+                        papnő és a cselédlány, a király avagy ministránsfiú és a szemetesgyerek, s a
+                        rothadó szemét mintegy alkatrészévé, szükséges elemévé válik az egésznek. Az
+                        arisztotelészi harmóniaelméletet érinti itt a vers – s még annyi más hasonló
+                        bölcseleti feltételezést –, amelybe a tragédia, a pusztulás összetevőként
+                        van belekombinálva. A katartikus szemét – erről szól <persName>Babits
+                            Mihály</persName> verse.” (<bibl><hi rend="smallcaps">Nemes Nagy</hi>
+                            1988, 933.</bibl>)</p>
+                    <p xml:id="crit.1.p.10"><title><hi rend="italic">A csengetyüsfiú</hi></title> a
+                                <title><hi rend="italic">Recitativ</hi></title> kötetben <title><hi
+                                rend="italic">Az égő puszta</hi></title> című ciklusban kap
+                        helyet.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness xml:id="I">Nyugat (Ny)</witness>
+                    <witness xml:id="II">Recitativ 1916 (R1)</witness>
+                    <witness xml:id="III">Recitativ 1920 (R2)</witness>
+                    <witness xml:id="IV">Versek (V)</witness>
+                    <witness xml:id="V">Összes versek (ÖV)</witness>
+                    <witness xml:id="VI">Kisfaludy Társaság Évlapjai Új Folyam (KisfTÉÚjF)</witness>
+                    <witness xml:id="VII">Válogatott versek (VV)</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1914-05-01" to="1914-05-16">1914. május; 1914. május 16. előtt</date>
+                <placeName> Budapest, Tisztviselőtelep</placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <pb/>
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK #II #III #IV #V #VII" xml:id="lem.1">A csengetyűsfiú</lem>
+                        <rdg wit="#I" xml:id="rdg.1">A csengetyüsfiú</rdg>
+                        <rdg wit="#VI" xml:id="rdg.2">A csengetyűs fiú</rdg>
+                    </app>
+                </head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Minden reggeli látomásból</l>
+                    <l xml:id="l.2">szemem mögött dal erjed, érik</l>
+                    <l xml:id="l.3">mint <app xml:id="app.2">
+                            <lem wit="#KK #IV #V #VI #VII" xml:id="lem.2">nyílt</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.3">nyilt</rdg>
+                        </app> hordóban aromás bor.</l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.4">Ázik az utca friss aranyban</l>
+                    <l xml:id="l.5">reggeli csengő csengi <app xml:id="app.3">
+                            <lem wit="#KK #I #II #III #IV #V #VII" xml:id="lem.3">végig:</lem>
+                            <rdg wit="#VI" xml:id="rdg.4">végig;</rdg>
+                        </app></l>
+                    <l xml:id="l.6">ezüst hal az arany folyamban.</l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.7"><app xml:id="app.4">
+                            <lem wit="#KK #IV #V #VI #VII" xml:id="lem.4">Ó, reggel,</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.5">Ó reggel,</rdg>
+                        </app> gyermek, <app xml:id="app.5">
+                            <lem wit="#KK #III #IV #V #VI #VII" xml:id="lem.5">gyönyörűség!</lem>
+                            <rdg wit="#I #II" xml:id="rdg.6">gyönyörüség!</rdg>
+                        </app></l>
+                    <l xml:id="l.8">kertek falán át egy karaj lomb</l>
+                    <l xml:id="l.9">tán a csengő szavára hajlong</l>
+                    <l xml:id="l.10"><app xml:id="app.6">
+                            <lem wit="#KK #IV #V #VI #VII" xml:id="lem.6">ó, szent</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.7">ó szent</rdg>
+                        </app> reggeli <app xml:id="app.7">
+                            <lem wit="#KK #IV #V #VI #VII" xml:id="lem.7">csengetyűsség!</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.8">csengetyüsség!</rdg>
+                        </app></l>
+                    <l xml:id="l.11">a kapu árnya aranyat vág.</l>
+                </lg>
+                <lg xml:id="lg.4">
+                    <l xml:id="l.12">Gyenge a nap, <app xml:id="app.8">
+                            <lem wit="#KK #IV #V #VI #VII" xml:id="lem.8">szelíd</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.9">szelid</rdg>
+                        </app> az árnyék</l>
+                    <l xml:id="l.13">s a lombok zöldje halovány még</l>
+                    <l xml:id="l.14">kacag a csengő tiszta zajjal</l>
+                    <l xml:id="l.15">s <app xml:id="app.9">
+                            <lem wit="#KK #IV #V #VI #VII" xml:id="lem.9">nyíló</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.10">nyiló</rdg>
+                        </app> kapukból friss leányok</l>
+                    <l xml:id="l.16">csengetnek vissza <app xml:id="app.10">
+                            <lem wit="#KK #II #III #IV #V #VI #VII" xml:id="lem.10">víg</lem>
+                            <rdg wit="#I" xml:id="rdg.11">vig</rdg>
+                        </app> kacajjal.</l>
+                    <l xml:id="l.17"><app xml:id="app.11">
+                            <lem wit="#KK #IV #V #VI #VII" xml:id="lem.11">Nyíló</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.12">Nyiló</rdg>
+                        </app> kapukba mind kiállnak</l>
+                    <l xml:id="l.18">sorfalat állva mint királynak</l>
+                    <l xml:id="l.19">hónuk alatt egy kicsi teknő:</l>
+                    <l xml:id="l.20">hódolni drága adományok</l>
+                    <l xml:id="l.21">(drága nap aranyozza reggel)</l>
+                    <l xml:id="l.22">s a csengő egyre közelebb jő</l>
+                    <l xml:id="l.23">a nagy csengő a kis gyerekkel</l>
+                    <l xml:id="l.24">s mögötte <app xml:id="app.12">
+                            <lem wit="#KK #II #III #IV #V #VI #VII" xml:id="lem.12">súlyosan</lem>
+                            <rdg wit="#I" xml:id="rdg.13">sulyosan</rdg>
+                        </app> döbög</l>
+                    <l xml:id="l.25">a méltóságos nagy szekér</l>
+                    <l xml:id="l.26">rejtelmes szürke födelekkel</l>
+                    <l xml:id="l.27">a verőfényes távol utcán</l>
+                    <l xml:id="l.28">s <app xml:id="app.13">
+                            <lem wit="#KK #IV #V #VI #VII" xml:id="lem.13">megáll, ha</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.14">megáll ha</rdg>
+                        </app> egy <app xml:id="app.14">
+                            <lem wit="#KK #IV #V #VI #VII" xml:id="lem.14">kapúig</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.15">kapuig</rdg>
+                        </app> ér.</l>
+                    <l xml:id="l.29">S az egyik leány közeleg,</l>
+                    <l xml:id="l.30"><app xml:id="app.15">
+                            <lem wit="#KK #II #III #IV #V #VI #VII" xml:id="lem.15">feszíti</lem>
+                            <rdg wit="#I" xml:id="rdg.16">fesziti</rdg>
+                        </app> mellét, <app xml:id="app.16">
+                            <lem wit="#KK #II #III #IV #V #VI #VII" xml:id="lem.16">nyújtja</lem>
+                            <rdg wit="#I" xml:id="rdg.17">nyujtja</rdg>
+                        </app> karját;</l>
+                    <l xml:id="l.31">s <app xml:id="app.17">
+                            <lem wit="#KK #II #III #IV #V #VI #VII" xml:id="lem.17">nyílnak</lem>
+                            <rdg wit="#I" xml:id="rdg.18">nyilnak</rdg>
+                        </app> az ajtós födelek,</l>
+                    <l xml:id="l.32">melyek a tág kocsit takarják.</l>
+                    <l xml:id="l.33"><app xml:id="app.18">
+                            <lem wit="#KK #II #III #IV #V #VI #VII" xml:id="lem.18">Úgy</lem>
+                            <rdg wit="#I" xml:id="rdg.19">Ugy</rdg>
+                        </app> tartja, <app xml:id="app.19">
+                            <lem wit="#KK #II #III #IV #V #VI #VII" xml:id="lem.19">nyújtja</lem>
+                            <rdg wit="#I" xml:id="rdg.20">nyujtja</rdg>
+                        </app> válla, karja</l>
+                    <l xml:id="l.34">az adományt, a drága ládát</l>
+                    <l xml:id="l.35">mint antik urnát régi szobrok;</l>
+                    <l xml:id="l.36">s amint a vak szekérbe önti</l>
+                    <l xml:id="l.37">ezüstből látsz fellengni fodrot</l>
+                    <l xml:id="l.38">a por gyémántját, füst ezüstjét,</l>
+                    <l xml:id="l.39">szent áldozatnak ritka füstjét</l>
+                    <l xml:id="l.40">nap felé szállni a szekérből.</l>
+                </lg>
+                <lg xml:id="lg.5">
+                    <l xml:id="l.41"><app xml:id="app.20">
+                            <lem wit="#KK #IV #V #VII" xml:id="lem.20">Ó, mit nekem hogy a
+                                szemétből!</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.21">Ó mit nekem hogy a
+                                szemétből!</rdg>
+                            <rdg wit="#VI" xml:id="rdg.22"/>
+                        </app></l>
+                    <l xml:id="l.42"><app xml:id="app.21">
+                            <lem wit="#KK #I #II #III #IV #V #VII" xml:id="lem.21">Isten szemében
+                                nincs szemét:</lem>
+                            <rdg wit="#VI" xml:id="rdg.23"/>
+                        </app></l>
+                    <l xml:id="l.43"><app xml:id="app.22">
+                            <lem wit="#KK #I #II #III #IV #V #VII" xml:id="lem.22">fürtödnek,
+                                melyből borod erjed,</lem>
+                            <rdg wit="#VI" xml:id="rdg.24"/>
+                        </app></l>
+                    <l xml:id="l.44"><app xml:id="app.23">
+                            <lem wit="#KK #II #III #IV #V #VII" xml:id="lem.23">ne hányjad el rohadt
+                                szemét:</lem>
+                            <rdg wit="#I" xml:id="rdg.25">ne hányjad el rohadt szemét,</rdg>
+                            <rdg wit="#VI" xml:id="rdg.26"/>
+                        </app></l>
+                    <l xml:id="l.45"><app xml:id="app.24">
+                            <lem wit="#KK #I #II #III #IV #V #VII" xml:id="lem.24">attól édesebb
+                                lesz a bor.</lem>
+                            <rdg wit="#VI" xml:id="rdg.27"/>
+                        </app></l>
+                    <l xml:id="l.46"><app xml:id="app.25">
+                            <lem wit="#KK #I #II #III #IV #V #VII" xml:id="lem.25">Inkább
+                                gyönyörködve figyeljed,</lem>
+                            <rdg wit="#VI" xml:id="rdg.28"/>
+                        </app></l>
+                    <l xml:id="l.47"><app xml:id="app.26">
+                            <lem wit="#KK #I #II #III #IV #V #VII" xml:id="lem.26">hogy napban
+                                gyémánt lesz a por</lem>
+                            <rdg wit="#VI" xml:id="rdg.29"/>
+                        </app></l>
+                    <l xml:id="l.48"><app xml:id="app.27">
+                            <lem wit="#KK #I #II #III #IV #V #VII" xml:id="lem.27">s hallgasd a
+                                szemetes-zenét</lem>
+                            <rdg wit="#VI" xml:id="rdg.30"/>
+                        </app></l>
+                    <l xml:id="l.49"><app xml:id="app.28">
+                            <lem wit="#KK #I #II #III #IV #V #VII" xml:id="lem.28">amint utcádon
+                                csengve terjed.</lem>
+                            <rdg wit="#VI" xml:id="rdg.31"/>
+                        </app></l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

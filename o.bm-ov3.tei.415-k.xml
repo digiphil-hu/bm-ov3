@@ -1,0 +1,481 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">415.</title>
+                <title key="body" n="4152" type="main">Ecetdal</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.415-k</idno>
+                <ref target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.415-k.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat, gépirat, megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Kézirat: <hi rend="bold">k</hi>
+                        <bibl>OSZK Fond III/1969/94.</bibl> 1 f., rektó, ceruzaírású
+                        fogalmazványtöredék aláírás nélkül, a vers 9–12. sora.</p>
+                    <p xml:id="crit.1.p.3">Gépirat: <hi rend="bold">g</hi>
+                        <bibl>PIM V. 5094.</bibl> 1 f., rektó, gépirat, papírlapra két darabban
+                        felragasztva, gép- és tintaírású javításokkal. A cím és az aláírás
+                            <persName>Babits</persName> kézírásával, tintával. </p>
+                    <p xml:id="crit.1.p.4">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 7,
+                            16. sz. (1914. júl. 16.): 61.</bibl> (Együtt a <title><hi rend="italic"
+                                >Haza a telepre</hi></title> és az <hi rend="italic"><title>Isten
+                                kezében</title></hi> című versekkel, elsőként.) – További
+                        megjelenések: <bibl>R1 60–61</bibl>; <bibl>R2 62–63</bibl>; <bibl>V
+                            201–202</bibl>;<bibl> ÖV 184.</bibl></p>
+                    <p xml:id="crit.1.p.5"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.6">A <hi rend="bold">k</hi> fogalmazványtöredék, a vers
+                        9–12. sorát tartalmazza. Két javítás figyelhető meg a fólión, az 1. sorban
+                        (mely a vers 9. sorának variánsa) Babits előbb a „De azt is nem becsülted”
+                        alakot írja, majd az első három szó fölé a „De jaj ma” változatot jegyzi,
+                        melyet aztán elvet és kihúz. A 3. sorban (mely a vers 11. sorának variánsa)
+                        „A vén” jelzővel kezdi a sort, ezt azonban törli. </p>
+                    <p xml:id="crit.1.p.7">A <hi rend="bold">g</hi> a 7., utolsó versszaknál
+                        kettévágott fólión szerepel, Babits az alsó és felső részt egy általa
+                        felragasztott fólión egyesítette; a felragasztott fóliórész 238×170 mm, a
+                        kisebb pedig 39×155 mm méretű. A 6. és 7., azaz az utolsó előtti és az
+                        utolsó versszak között eredetileg az írógép elválasztó jelével készült
+                        szaggatott vonal húzódott, mely mentén Babits kettévágta a fóliót. A
+                        gépiraton több javítás figyelhető meg, Babits tollal pótolja a 3. sorban a
+                            <hi rend="italic">szúrás,</hi> az 5. sorban az <hi rend="italic"
+                            >úgy-e,</hi> illetve a 19. sorban a <hi rend="italic">nyúgalomnak</hi>
+                        <hi rend="italic">ú</hi>-jának ékezetét, valamint ugyanígy a 9. sor <hi
+                            rend="italic">visszarínád</hi> és a 10. sor <hi rend="italic"
+                            >visszahínád</hi>
+                        <hi rend="italic">í</hi>-jének ékezetét. Több helyen X betűkkel üti át a
+                        korábbi, elvetett szövegrészeket, és föléjük gépeli az új változatot,
+                        például a 8. sorban a „lelkedbe sugárzó fényzenét?” helyett „szürődött,
+                        lelkedbe szürt zenét?” kerül. Hasonló átütéses és föléírásos javítás
+                        figyelhető meg a 16., 19., 20., 22. és 28. sorokban.</p>
+                    <p xml:id="crit.1.p.8">Alapszövegünk az ÖV. Ettől a V csupán a 19. sor
+                        sajtóhibájával (<hi rend="italic">keverve</hi> helyett <hi rend="italic"
+                            >keserve</hi>) tér el.</p>
+                    <p xml:id="crit.1.p.9"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.10">Az <title><hi rend="italic">Ecetdal</hi></title>
+                        <persName>Szilasi Vilmos</persName> saját <title><hi rend="italic"
+                                >Recitativ</hi></title>-példányának bejegyzése szerint 1914
+                        májusában, <placeName>Budapest</placeName>en keletkezik (<bibl><hi
+                                rend="smallcaps">Kelevéz</hi> 1994, 756.</bibl>), majd 1914. július
+                        16-án jelenik meg a <title><hi rend="italic">Nyugat</hi></title>ban, a
+                        megírás és az első közlés között tehát rövid idő telik el. A <persName>Szabó
+                            Lőrinc</persName>nek elmondott ihlettörténeti visszaemlékezések között
+                        Babits nem említi meg a verset. A versből fennmaradt egy ceruzával írt, egy
+                        fólión található fogalmazványtöredék a 9–12. sorokkal, valamint egy külön
+                        papírlapra két részben felragasztott, gépiratos változat, melyen gép- és
+                        tintaírású javítások is láthatók. A <hi rend="bold">g</hi>-n fennmaradt
+                        javítások alapján nem változik meg a vers szerkezete és hangoltsága, a
+                        módosítások a képek és szóválasztások pontosítását szolgálják (pl. a
+                        „savanykás” helyett a „szesztelen” alkalmazása).</p>
+                    <p xml:id="crit.1.p.11">A vers keletkezésének hátterében <persName>Rába
+                            György</persName>
+                        <persName>Bergson</persName> hatását azonosítja. Rámutat továbbá, hogy az
+                                <title><hi rend="italic">Ecetdal</hi></title>ban a végig belső
+                        dialógusú megszólalás feszültséggel telíti a vers egyenletes lüktetését, az
+                        önmegszólítás pedig önmagára fordul, s ezáltal érzékelteti a költői indulat
+                        mélyrétegeiben működő lelki mechanizmust. (<bibl><hi rend="smallcaps"
+                                >Rába</hi> 1981, 436–438.</bibl>) <persName>Szemlér
+                            Ferenc</persName> pedig arra hívja fel a figyelmet, hogy a vers olyan
+                        alkotói fordulóponton jön létre, amikor Babits a személyesen átélt lelki
+                        folyamatok megszólaltatását tűzi ki célul, és az addig tematikusan kezelt
+                        feszültségek belső kényszerként szervezik a versbeszédet. Ez az önmagára
+                        irányuló hang abba a szemléleti keretbe illeszkedik, melyet a világháború
+                        nem sokkal később még tovább mélyít, és egy érettebb, illetve
+                        felelősségteljesebb költői önkép kialakulását jelzi. (<bibl><hi
+                                rend="smallcaps">Szemlér</hi> 1938, 142.</bibl>)</p>
+                    <p xml:id="crit.1.p.12"><persName>J. Soltész Katalin</persName>
+                        <persName>Töttős Gábor</persName>hoz hasonlóan megállapítja, hogy a borhoz
+                        kapcsolódó képek Babits költészetében a szülőföldhöz kötődnek, hiszen „a
+                        bortermő <placeName>Szekszárd</placeName> vidéke csillog vissza” e motívumok
+                        mögött, így az <title><hi rend="italic">Ecetdal</hi></title> esetében is. A
+                        bor-fogalomkörből merített hasonlatok és metaforák Babits természeti
+                        képeinek jellegzetes elemei, teljes költemények szerveződnek erre a
+                        szimbolikára (például <hi rend="italic"><title>Ősz, kripta, ciprus, szüret,
+                                tánc, kobold</title>,</hi> a <title><hi rend="italic"
+                            >Laodameia</hi></title> „Milyen bort adtak…” kezdetű kardala, a <hi
+                            rend="italic"><title>Vile potabis</title></hi>), s a bor motívuma számos
+                        más versben is visszatér, például az <hi rend="italic"><title>Éji
+                                dal</title>,</hi> a <hi rend="italic"><title>Homérosz</title>,</hi>
+                        a <hi rend="italic"><title>Két nővér</title>,</hi> az <hi rend="italic"
+                                ><title>Új könyvekre</title>,</hi> az <title><hi rend="italic">Oly
+                                szomorú, hogy oly nehéz megélni</hi></title> és <title><hi
+                                rend="italic">A csengetyűsfiú</hi></title> soraiban. (<bibl><hi
+                                rend="smallcaps">J. Soltész</hi> 1959, 191</bibl>; <bibl><hi
+                                rend="smallcaps">Töttős</hi> 2009.</bibl>) A költő az <title><hi
+                                rend="italic">Ecetdal</hi></title> 14., „s emlék-levendulából lett
+                        almod ecetágy” sorát később átalakítva felhasználja a <title><hi
+                                rend="italic">Halálfiai</hi></title>ban: „ez únott sorsok ülledékén
+                        különös új kis lelkek forrtak már, mint édeskés levendulaágyán forr az
+                        ecet.” (<bibl><hi rend="smallcaps">Babits</hi> 2006, 1:168.</bibl>)</p>
+                    <p xml:id="crit.1.p.13">Babits a <title><hi rend="italic">Recitativ</hi></title>
+                        kötetben <title><hi rend="italic">Az égő puszta</hi></title> ciklusba
+                        illesztve közli a verset.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness rend="lead-pencil" style="draft" xml:id="I">k OSZK Fond
+                        III/1969/94.</witness>
+                    <witness rend="typewriting" style="fair-copy" xml:id="II">g PIM V.
+                        5094.</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                    <physDesc>
+                        <handDesc>
+                            <handNote medium="ink" xml:id="t">Tintával írt változtatás</handNote>
+                        </handDesc>
+                    </physDesc>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1914-05" to="1914-07-15">1914. május; 1914. július 16. előtt</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title">
+                    <app xml:id="app.1">
+                        <lem wit="#KK" xml:id="lem.1">Ecetdal</lem>
+                        <rdg wit="#I" xml:id="rdg.1"/>
+                        <rdg wit="#II" xml:id="rdg.2"><handShift corresp="handNote#t"/><hi
+                                rend="doubleunderline">Ecet-dal.</hi><handShift corresp="handNote#c"
+                            /></rdg>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1"><app xml:id="app.2">
+                            <lem wit="#KK #II" xml:id="lem.2">Gondoltad volna egyszer, erődben és
+                                szabadban,</lem>
+                            <rdg wit="#I" xml:id="rdg.3"/>
+                        </app></l>
+                    <l xml:id="l.2"><app xml:id="app.3">
+                            <lem wit="#KK" xml:id="lem.3">robogva tüskön által, mint kit a nap
+                                vakít,</lem>
+                            <rdg wit="#II" xml:id="rdg.4">robogva tüskön által, mint kit a nap
+                                vakit,</rdg>
+                            <rdg wit="#I" xml:id="rdg.5"/>
+                        </app></l>
+                    <l xml:id="l.3"><app xml:id="app.4">
+                            <lem wit="#KK" xml:id="lem.4">hogy lesz hogy fáj a szúrás, hogy este
+                                félsz magadban</lem>
+                            <rdg wit="#II" xml:id="rdg.6">hogy lesz hogy <add type="insert"
+                                        ><del>d</del>f</add>áj a szúrás, hogy este félsz
+                                magadban</rdg>
+                            <rdg wit="#I" xml:id="rdg.7"/>
+                        </app></l>
+                    <l xml:id="l.4"><app xml:id="app.5">
+                            <lem wit="#KK #II" xml:id="lem.5">és milyen jól esik majd szeretni
+                                valakit?</lem>
+                            <rdg wit="#I" xml:id="rdg.8"/>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.5"><app xml:id="app.6">
+                            <lem wit="#KK" xml:id="lem.6">Nem fogsz szeretni senkit, gondoltad,
+                                úgy-e, bátor,</lem>
+                            <rdg wit="#II" xml:id="rdg.9">Nem fogsz szeretni senkit, gondoltad,
+                                úgy-e, bátor,</rdg>
+                            <rdg wit="#I" xml:id="rdg.10"/>
+                        </app></l>
+                    <l xml:id="l.6"><app xml:id="app.7">
+                            <lem wit="#KK" xml:id="lem.7">csak lányok gyenge mellét, üdítő hűs
+                                szemét,</lem>
+                            <rdg wit="#II" xml:id="rdg.11">csak lányok gyenge mellét, üditő hüs
+                                szemét,</rdg>
+                            <rdg wit="#I" xml:id="rdg.12"/>
+                        </app></l>
+                    <l xml:id="l.7"><app xml:id="app.8">
+                            <lem wit="#KK" xml:id="lem.8">friss fénybe fürdő fürtét, mely nyílt
+                                hajnali sátor</lem>
+                            <rdg wit="#II" xml:id="rdg.13">friss fénybe fürdő fürtét, mely nyilt
+                                    hajnali<del>m</del> sátor</rdg>
+                            <rdg wit="#I" xml:id="rdg.14"/>
+                        </app></l>
+                    <l xml:id="l.8"><app xml:id="app.9">
+                            <lem wit="#KK" xml:id="lem.9">s a testükből szürődött, lelkedbe szürt
+                                zenét?</lem>
+                            <rdg wit="#II" xml:id="rdg.15">s a testükből <del>lelkedbe sugárzó
+                                    fényzenét?</del>
+                                <add place="above" type="insert">szürődött, lelkedbe szürt
+                                    zenét?</add></rdg>
+                            <rdg wit="#I" xml:id="rdg.16"/>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.9"><app xml:id="app.10">
+                            <lem wit="#KK #II" xml:id="lem.10">De ezt is</lem>
+                            <rdg wit="#I" xml:id="rdg.17">De azt is <add place="above" type="insert"
+                                        ><del>De jaj ma</del></add></rdg>
+                        </app> nem becsülted – bezzeg ma <app xml:id="app.11">
+                            <lem wit="#KK #I" xml:id="lem.11">visszarínád</lem>
+                            <rdg wit="#II" xml:id="rdg.18">visszarínád</rdg>
+                        </app></l>
+                    <l xml:id="l.10">lehetne, <app xml:id="app.12">
+                            <lem wit="#KK #I" xml:id="lem.12">visszahínád</lem>
+                            <rdg wit="#II" xml:id="rdg.19">visszahínád</rdg>
+                        </app> elejtett <app xml:id="app.13">
+                            <lem wit="#KK #II" xml:id="lem.13">perceid,</lem>
+                            <rdg wit="#I" xml:id="rdg.20">perceid</rdg>
+                        </app></l>
+                    <l xml:id="l.11"><app xml:id="app.14">
+                            <lem wit="#KK #II" xml:id="lem.14">lenézett</lem>
+                            <rdg wit="#I" xml:id="rdg.21"><del>A vén</del>Lenézett</rdg>
+                        </app> zsenge mustod tapadós ajkkal <app xml:id="app.15">
+                            <lem wit="#KK #II" xml:id="lem.15">innád:</lem>
+                            <rdg wit="#I" xml:id="rdg.22">innád</rdg>
+                        </app></l>
+                    <l xml:id="l.12"><app xml:id="app.16">
+                            <lem wit="#KK #II" xml:id="lem.16">de</lem>
+                            <rdg wit="#I" xml:id="rdg.23">De</rdg>
+                        </app> ecet lett belőle, hogy elvont szájjal idd.</l>
+                </lg>
+                <lg xml:id="lg.4">
+                    <l xml:id="l.13"><app xml:id="app.17">
+                            <lem wit="#KK #II" xml:id="lem.17">Forratlan zsenge mustod, hogy
+                                forrjon, hagyni vesztéd</lem>
+                            <rdg wit="#I" xml:id="rdg.24"/>
+                        </app></l>
+                    <l xml:id="l.14"><app xml:id="app.18">
+                            <lem wit="#KK #II" xml:id="lem.18">s emlék-levendulából lett almod
+                                ecetágy</lem>
+                            <rdg wit="#I" xml:id="rdg.25"/>
+                        </app></l>
+                    <l xml:id="l.15"><app xml:id="app.19">
+                            <lem wit="#KK" xml:id="lem.19">borát is újra forrni erjesztéd és
+                                eresztéd</lem>
+                            <rdg wit="#II" xml:id="rdg.26">borát is ujra forrni erjesztéd és
+                                eresztéd</rdg>
+                            <rdg wit="#I" xml:id="rdg.27"/>
+                        </app></l>
+                    <l xml:id="l.16"><app xml:id="app.20">
+                            <lem wit="#KK" xml:id="lem.20">s ó jaj, mi jaj-izű lesz, ha kétszer forr
+                                a vágy!</lem>
+                            <rdg wit="#II" xml:id="rdg.28">s ó jaj, mi jaj-izü lesz, ha
+                                    <del>ujra</del>
+                                <add place="above" type="insert">kétszer</add> forr a vágy!</rdg>
+                            <rdg wit="#I" xml:id="rdg.29"/>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.5">
+                    <l xml:id="l.17"><app xml:id="app.21">
+                            <lem wit="#KK" xml:id="lem.21">Most temetőn dülöngesz eceted únt
+                                izével,</lem>
+                            <rdg wit="#II" xml:id="rdg.30">Most temetőn dülöngesz eceted unt
+                                izével,</rdg>
+                            <rdg wit="#I" xml:id="rdg.31"/>
+                        </app></l>
+                    <l xml:id="l.18"><app xml:id="app.22">
+                            <lem wit="#KK #II" xml:id="lem.22">készen már, régi részeg, hogy a vizet
+                                papold,</lem>
+                            <rdg wit="#I" xml:id="rdg.32"/>
+                        </app></l>
+                    <l xml:id="l.19"><app xml:id="app.23">
+                            <lem wit="#KK" xml:id="lem.23">s izetlen nyúgalomnak keverve hűs
+                                vizével</lem>
+                            <rdg wit="#II" xml:id="rdg.33">s izetlen nyúg<add place="above"
+                                    type="insert"><del>á</del>a</add>lomnak keverve hűs
+                                vizével</rdg>
+                            <rdg wit="#I" xml:id="rdg.34"/>
+                        </app></l>
+                    <l xml:id="l.20"><app xml:id="app.24">
+                            <lem wit="#KK" xml:id="lem.24">hűs szeretet borát idd, szesztelen enyhe
+                                bort.</lem>
+                            <rdg wit="#II" xml:id="rdg.35">hüs szeretet borát idd,
+                                    <del>savanykás</del>
+                                <add place="above" type="insert">szesztelen</add> enyhe bort.</rdg>
+                            <rdg wit="#I" xml:id="rdg.36"/>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.6">
+                    <l xml:id="l.21"><app xml:id="app.25">
+                            <lem wit="#KK #II" xml:id="lem.25">De benned enyhe nedv is hamar forr
+                                égetővé,</lem>
+                            <rdg wit="#I" xml:id="rdg.37"/>
+                        </app></l>
+                    <l xml:id="l.22"><app xml:id="app.26">
+                            <lem wit="#KK" xml:id="lem.26">szesztelen nem maradhat kádadban
+                                érzelem;</lem>
+                            <rdg wit="#II" xml:id="rdg.38"><del>lelkedben</del>
+                                <add place="above" type="insert">szesztelen</add> nem maradhat
+                                    <del>szesztelen</del>
+                                <add place="above" type="insert">kádadban</add> érzelem;</rdg>
+                            <rdg wit="#I" xml:id="rdg.39"/>
+                        </app></l>
+                    <l xml:id="l.23"><app xml:id="app.27">
+                            <lem wit="#KK" xml:id="lem.27">így válik könnyü könnyed maróvá,
+                                étetővé</lem>
+                            <rdg wit="#II" xml:id="rdg.40">igy válik könnyü könnyed maróvá;
+                                étetővé</rdg>
+                            <rdg wit="#I" xml:id="rdg.41"/>
+                        </app></l>
+                    <l xml:id="l.24"><app xml:id="app.28">
+                            <lem wit="#KK" xml:id="lem.28">és cseppjeit sziszegve nyeled szegény…
+                                nyelem…</lem>
+                            <rdg wit="#II" xml:id="rdg.42">és cseppjeit sziszegve nyeled
+                                szegény…nyelem…</rdg>
+                            <rdg wit="#I" xml:id="rdg.43"/>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.7">
+                    <l xml:id="l.25"><app xml:id="app.29">
+                            <lem wit="#KK #II" xml:id="lem.29">Szegény most, gyenge versem, menj
+                                árva kis pityergő,</lem>
+                            <rdg wit="#I" xml:id="rdg.44"/>
+                        </app></l>
+                    <l xml:id="l.26"><app xml:id="app.30">
+                            <lem wit="#KK #II" xml:id="lem.30">véremnek verse mégis és nékem drága
+                                vers,</lem>
+                            <rdg wit="#I" xml:id="rdg.45"/>
+                        </app></l>
+                    <l xml:id="l.27"><app xml:id="app.31">
+                            <lem wit="#KK #II" xml:id="lem.31">ki vallod a világnak, hogy még erembe
+                                csergő</lem>
+                            <rdg wit="#I" xml:id="rdg.46"/>
+                        </app></l>
+                    <l xml:id="l.28"><app xml:id="app.32">
+                            <lem wit="#KK" xml:id="lem.32">a régi furcsa taktus s helyettem sírni
+                                mersz.</lem>
+                            <rdg wit="#II" xml:id="rdg.47">a régi furcsa <del>vér és</del>
+                                <add place="above" type="insert">taktus s</add> helyettem sirni
+                                mersz.</rdg>
+                            <rdg wit="#I" xml:id="rdg.48"/>
+                        </app></l>
+                </lg>
+                <p xml:id="p.1"><app xml:id="app.33">
+                        <lem wit="#KK #I" xml:id="lem.33"/>
+                        <rdg wit="#II" xml:id="rdg.49"><seg hand="handNote#t" type="signature"
+                                >Babits Mihály</seg></rdg>
+                    </app></p>
+            </div>
+        </body>
+    </text>
+</TEI>

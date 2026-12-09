@@ -1,0 +1,511 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+        <teiHeader>
+                <fileDesc>
+                        <titleStmt>
+                                <title type="num">438.</title>
+                                <title key="body" n="4381" type="main">Néma költő mentsége</title>
+                                <author>
+                                        <persName>
+                                                <surname>Babits</surname>
+                                                <forename>Mihály</forename><idno type="ITIdata"
+                                                  >Q156</idno>
+                                        </persName>
+                                </author>
+                        </titleStmt>
+                        <editionStmt>
+                                <edition><objectName xml:lang="hu">Digitális kritikai
+                                                kiadás</objectName><objectName xml:lang="en">Digital
+                                                critical edition</objectName></edition>
+                                <respStmt>
+                                        <resp xml:lang="hu">Főszerkesztő: </resp>
+                                        <resp xml:lang="en">Editor-in-chief: </resp>
+                                        <persName>
+                                                <surname>Palkó</surname>
+                                                <forename>Gábor</forename>
+                                                <idno type="ITIdata">Q245084</idno><idno
+                                                  type="ORCID">0000-0002-4394-8577</idno>
+                                        </persName>
+                                </respStmt>
+                                <respStmt>
+                                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                                        <resp xml:lang="en">Editor: </resp>
+                                        <persName>
+                                                <surname>Major</surname>
+                                                <forename>Ágnes</forename><idno type="ITIdata"
+                                                  >Q470033</idno>
+                                                <idno type="ORCID">0000-0003-0586-0969</idno>
+                                        </persName>
+                                </respStmt>
+                                <respStmt>
+                                        <resp xml:lang="hu">TEI-specifikáció: </resp>
+                                        <resp xml:lang="en">TEI-specification: </resp>
+                                        <persName>
+                                                <surname>Fellegi</surname>
+                                                <forename>Zsófia</forename><idno type="ITIdata"
+                                                  >Q349971</idno><idno type="ORCID"
+                                                  >0000-0001-9199-1759</idno></persName>
+                                </respStmt>
+                        </editionStmt>
+                        <publicationStmt>
+                                <publisher><orgName>DigiPhil <ref type="url"
+                                                  >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                                                  Kutatóintézet<idno type="ITIdata">Q2256</idno><ref
+                                                  type="url"
+                                        >https://iti.abtk.hu</ref></orgName></publisher>
+                                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                                <date when="2026">2026</date>
+                                <availability>
+                                        <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs
+                                                4.0 International<ref type="url"
+                                                  >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                                </availability>
+                                <idno type="PID">o.bm-ov3.tei.438-ny</idno>
+                                <ref
+                                        target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.438-ny.xml"
+                                        type="url">A vers TEI XML átirata a DigiPhil GitHub
+                                        repozitóriumában</ref>
+                        </publicationStmt>
+                        <notesStmt>
+                                <note type="critIntro" xml:id="crit.1">
+                                        <p xml:id="crit.1.p.1"><title>Kézirat, gépirat,
+                                                  megjelenés</title></p>
+                                        <p xml:id="crit.1.p.2">Kézirat: <hi rend="bold">k</hi>
+                                                <bibl>OSZK Fond III/1698/7.</bibl> 1 f., verzó,
+                                                ceruzaírású fogalmazvány aláírás nélkül, áthúzva, a
+                                                cím a rektó alján, más kéztől. A rektón Kilián
+                                                Frigyes utóda könyvkereskedésének számlája.</p>
+                                        <p xml:id="crit.1.p.3">Gépirat: <hi rend="bold">g</hi>
+                                                <bibl>OSZK Fond III/1698/7.</bibl> 1 f., rektó,
+                                                gépírású tisztázat gépírású aláírással, a cím és
+                                                egyes ékezetek ceruzával,
+                                                  <persName>Babits</persName> kézírásával.</p>
+                                        <p xml:id="crit.1.p.4">Első megjelenés: <bibl><hi
+                                                  rend="italic">Pesti Napló</hi>, 1917. márc. 11.,
+                                                  1.</bibl> – Kötetben elsőként posztumusz:
+                                                  <bibl><hi rend="smallcaps">Babits</hi> 1945,
+                                                  544.</bibl> (A <title><hi rend="italic">Pesti
+                                                  Napló</hi></title> szövegének átvétele,
+                                                sajtóhibával, a sajtó alá rendezőtől származó
+                                                átírással.)</p>
+                                        <p xml:id="crit.1.p.5"><title>Szövegkritika,
+                                                  szövegváltozatok</title></p>
+                                        <p xml:id="crit.1.p.6">Babits a <hi rend="bold">k</hi>-n még
+                                                intenzíven alakítja a szöveg lexikai, illetve képi
+                                                megoldásait, a <hi rend="bold">g</hi> pedig
+                                                tisztázat-jellegű, ahol a beavatkozások főként
+                                                helyesírási pontosításokra korlátozódnak. 4. sorban
+                                                a <hi rend="bold">k</hi>-n a „gyúrni tudná” változat
+                                                olvasható, melyet Babits nem húz ki, de aláírja a
+                                                „merné” igét, így törlés nélküli variációként adja
+                                                meg a végleges megoldást. A 9. sorban több egymás
+                                                fölé írt variáns látható, előbb a „S boldog kinek
+                                                bőre”, majd a „S boldog akinek…”, végül ismét a „S
+                                                boldog kinek bőre” szerkezet. A 10. sorban
+                                                jelentősebb tartalmi módosítást hajt végre, a
+                                                „Siegfried meztelen meze” kifejezést a korábbi „az
+                                                istenek […] keze” alakból alakítja ki. A 20. sorban
+                                                a „bomlott hurjain” változat a későbbi „tépett
+                                                hurjain” előzménye. A <hi rend="bold">g</hi>
+                                                javításai ezzel szemben inkább helyesírási
+                                                jellegűek, több helyen utólag, ceruzával kerülnek be
+                                                az ékezetek, az 1–2. sorban a <hi rend="italic"
+                                                  >cívódj</hi> és <hi rend="italic">szíve</hi>
+                                                szavak <hi rend="italic">í</hi>-je, illetve a 19.
+                                                sorban a <hi rend="italic">kínok</hi>
+                                                <hi rend="italic">í</hi>-je esetében. Babits a <hi
+                                                  rend="bold">g</hi>-n egy betűhellyel beljebb kezdi
+                                                gépelni a vers első sorát.</p>
+                                        <p xml:id="crit.1.p.7">Alapszövegünk a <hi rend="bold"
+                                                  >g,</hi> amelyet Babits látott el ékezetekkel. Az
+                                                  <hi rend="italic">ultima editió</hi>t jelentő
+                                                  <title><hi rend="italic">Pesti
+                                                Napló</hi></title>-közlés központozásában és
+                                                ékezeteiről nem deríthető ki megnyugtatóan, hogy a
+                                                szerzői szándék megvalósulását hol és mennyiben
+                                                akadályozta a szerkesztői önkény, illetve a nyomdai
+                                                betűkészlet. (A <title><hi rend="italic">Pesti
+                                                  Napló</hi></title> csak rövid <hi rend="italic"
+                                                  >u</hi>-t és <hi rend="italic">ü</hi>-t használ.)
+                                                A <hi rend="bold">g</hi> szövegét betűhíven
+                                                közöljük.</p>
+                                        <p xml:id="crit.1.p.8"><title>Keletkezéstörténet</title></p>
+                                        <p xml:id="crit.1.p.9">A <title><hi rend="italic">Néma költő
+                                                  mentsége</hi></title> 1915. március 18. után
+                                                keletkezik, abban az időszakban, amikor Babits
+                                                háborús megszólalásai átmenetileg megszakadnak.
+                                                Keletkezése tehát azzal a belső feszültséggel
+                                                hozható összefüggésbe, melyet a költő hallgatása,
+                                                illetve a közvélemény elvárása idézhetett elő, a
+                                                vers eszerint egyfajta önigazoló reflexió. Ezzel
+                                                összhangban a versből kirajzolódó képek, vagyis a
+                                                forró vassal dolgozó kovács, illetve a nyílt sebek a
+                                                nyilvános megszólalás kockázatát hangsúlyozzák.</p>
+                                        <p xml:id="crit.1.p.10">A fennmaradt kéz- és gépirat alapján
+                                                a keletkezés ideje nem határozható meg teljes
+                                                bizonyossággal. A <title><hi rend="italic">Néma
+                                                  költő mentsége</hi></title> ceruzával írt
+                                                fogalmazványa egy 1915. március 18-án kelt számla
+                                                hátoldalán maradt fenn, mely annyit tesz bizonyossá,
+                                                hogy a szöveg csak ezt az időpontot követően
+                                                keletkezhetett. <persName>Rába György</persName>
+                                                ugyanakkor arra hívja fel a figyelmet, hogy a
+                                                számlán szereplő március 18-i dátum csupán egy
+                                                időközi előleg kifizetésére utal, ennek
+                                                következtében a <title><hi rend="italic">Néma költő
+                                                  mentsége</hi></title> keletkezése tágabb
+                                                időintervallumban, 1915 áprilisa és 1917 márciusa,
+                                                tehát a vers közlése között bármikor
+                                                megtörténhetett. (<bibl><hi rend="smallcaps"
+                                                  >Rába</hi> 1981, 513.</bibl>)<bibl><idno
+                                                  type="ITIdata">Q329563</idno></bibl> Babits az
+                                                1917-es napilapbeli közléskor azonban a vers alatt
+                                                az 1915-ös évszámot tünteti fel, mely arra utal,
+                                                hogy visszaemlékezése szerint valóban ebben az évben
+                                                írta a költeményt. Elképzelhető, hogy a „s máris
+                                                annyi hév vas égetett: / csupa fájó hólyag tenyerem”
+                                                sorok a <title><hi rend="italic">Játszottam a
+                                                  kezével</hi></title> című vers miatt 1915
+                                                októberében kirobbant, <persName>Rákosi
+                                                  Jenő</persName> által a <hi rend="italic"
+                                                  >Budapesti Hírlap</hi> hasábjain elindított
+                                                sajtóhadjáratra utalnak, tehát nem zárható ki, hogy
+                                                a <title><hi rend="italic">Néma költő
+                                                  mentsége</hi></title> már ennek a fényében, 1915.
+                                                október 20. után keletkezik. (A botrányról lásd a
+                                                  <title><hi rend="italic">Játszottam a
+                                                  kezével</hi></title> keletkezéstörténeti
+                                                jegyzetét.) Ugyanakkor ez a feltevés konkrétan nem
+                                                bizonyítható, hiszen <persName>Babits</persName>ot
+                                                már 1915 előtt is érték hasonló támadások, ezért
+                                                óvatosabb álláspontot képviselünk, és a keletkezés
+                                                idejére tágabb időhatárt (a számla kelte alapján
+                                                1915. március 18. utáni, illetve az első megjelenés
+                                                alapján 1917. március 11. előtti) időhatárt jelölünk
+                                                meg.</p>
+                                        <p xml:id="crit.1.p.11"><persName>Kardos Pál</persName>
+                                                hívja fel a figyelmet arra, hogy Babits 1915-ben, a
+                                                háborút közvetlenül tematizáló versei, köztük a
+                                                  <title><hi rend="italic">Kép egy falusi
+                                                  csárdában</hi></title> és az <title><hi
+                                                  rend="italic">Ünnep</hi></title> után átmenetileg
+                                                elhallgat a háborús lírában. (<bibl><hi
+                                                  rend="smallcaps">Kardos</hi> 1972, 154.</bibl>) Ez
+                                                az elnémulás belső önvádként, illetve annak a
+                                                közvélekedésnek a nyomásaként értelmezhető, mely a
+                                                költőtől egyértelmű és azonnali megszólalást vár el
+                                                a háborús eseményekkel kapcsolatban, a hallgatás
+                                                azonban nem csupán poétikai vagy morális dilemma
+                                                következménye lehet, hanem a háború személyes
+                                                vetületéből is fakad. A világháború kitörése idején
+                                                Babits idegileg kimerült állapotban van, ráadásul
+                                                közvetlen környezetében is kézzelfoghatóvá válik a
+                                                konfliktus, és a hadüzenetet követően több hozzá
+                                                közel álló személyt, köztük <persName>Komjáthy
+                                                  Aladár</persName>t is besorozzák. Bár Babits és
+                                                  <persName>Komjáthy</persName> a többszöri
+                                                sorozáson alkalmatlannak minősülnek, öccsét,
+                                                  <persName>Babits István</persName>t 1915. március
+                                                17-én, azaz éppen a számla kelte előtti napon
+                                                önkéntesként bevonultatják. Ez a személyes
+                                                fenyegetettség és bizonytalanság szintén
+                                                hozzájárulhat ahhoz a beszédképtelenséghez, melyre a
+                                                  <title><hi rend="italic">Néma költő
+                                                  mentsége</hi></title> reflektál.</p>
+                                        <p xml:id="crit.1.p.12">A vers keletkezésének körülményeiről
+                                                további konkrét adatok nem állnak rendelkezésre, az
+                                                1917-es közlés kontextusa azonban figyelmet érdemel.
+                                                A <title><hi rend="italic">Néma költő
+                                                  mentsége</hi></title> a <title><hi rend="italic"
+                                                  >Fortissimo</hi></title> megjelenését és az azt
+                                                követő botrányt közvetlenül követő napokban lát
+                                                napvilágot a <title><hi rend="italic">Pesti
+                                                  Napló</hi></title> hasábjain. A <title><hi
+                                                  rend="italic">Fortissimo</hi></title> a <title><hi
+                                                  rend="italic">Nyugat</hi></title> 1917. március
+                                                1-jei <persName>Arany</persName>-emlékszámában
+                                                jelenik meg, majd azonnal elkobozzák „vallás elleni
+                                                vétség” címén, mivel a hatóságok a vers Istenhez
+                                                intézett, kétségbeesett és indulatos megszólalásait
+                                                közbotrányra alkalmasnak minősítik. Babits a hír
+                                                hatására attól tart, hogy őt is besorozzák, ám az
+                                                alkalmassági vizsgálaton felmentik, de időközben
+                                                idézést kap a bíróságtól. <title><hi rend="italic"
+                                                  >Istenkáromlás</hi></title> címmel megírt
+                                                védőbeszédében amellett érvel, hogy az ilyen
+                                                kétségbeesett felkiáltás épphogy a hit mélységéből
+                                                fakad, és különféle bibliai és magyar irodalmi
+                                                példákkal igyekszik igazolni az álláspontját. Az
+                                                ítélet a vers nélküli újranyomásra kötelezi a
+                                                folyóiratot, Babits ellen azonban további eljárás
+                                                lehetőségét helyezi kilátásba, a költő hónapokig
+                                                jogi ügyekkel küzd, a betiltott vers pedig kéziratos
+                                                másolatokban terjed. (A <title><hi rend="italic"
+                                                  >Fortissimo</hi></title>-botrányról lásd <bibl><hi
+                                                  rend="smallcaps">Téglás</hi> 1996</bibl>;
+                                                  <bibl><hi rend="smallcaps">Szénási</hi>
+                                                  2020a.</bibl>)</p>
+                                        <p xml:id="crit.1.p.13">A <title><hi rend="italic"
+                                                  >Fortissimo</hi></title> közlése utáni botrány
+                                                tehát a <title><hi rend="italic">Néma költő
+                                                  mentsége</hi></title> megjelenésének közvetlen
+                                                időszakában zajlik. A <title><hi rend="italic">Pesti
+                                                  Napló</hi></title>ban, ahol a vers majd március
+                                                11-én napvilágot lát, a <title><hi rend="italic"
+                                                  >Fortissimo</hi></title> elkobzását követően a
+                                                költemény közlése előtt több, Babitsot védelmező
+                                                írás jelenik meg, <persName>Hatvany Lajos</persName>
+                                                március 5-én <hi rend="italic"><title>Az elkobzott
+                                                  koboz</title>,</hi> március 7-én pedig <title><hi
+                                                  rend="italic">A költő a bíróság előtt</hi></title>
+                                                címmel lép fel mellette. Ez a sajtóközeg adja a vers
+                                                aktuális hátterét, ugyanis a költőt istenkáromlással
+                                                vádolják egy kétségbeesett Istenhez intézett
+                                                megszólalás miatt, és ebben a feszült helyzetben
+                                                kerül a nyilvánosság elé a <hi rend="italic"
+                                                  ><title>Néma költő mentsége</title>,</hi> mely a
+                                                megszólalásképtelenség, valamint az önigazolás
+                                                problémáját tematizálja. Jelentéses, hogy Babits a
+                                                közléskor feltünteti a vers 1915-ös évszámát, ezzel
+                                                mintegy időbeli távolságot jelöl ki, és azt
+                                                sugallja, hogy míg két évvel korábban a megszólalás
+                                                elmaradása vált vád tárgyává, 1917-ben éppen a
+                                                megszólalás ténye vezetett eljáráshoz. Babits tehát
+                                                tudatos időzítéssel nyúl a vershez, és a megjelenés
+                                                ideje ugyanannyira beszédes, mint maga a szöveg. A
+                                                  <title><hi rend="italic">Fortissimo</hi></title>
+                                                körüli botrányban túlfűtött költőként bélegyzik meg,
+                                                ám a háború eleji hallgatása miatt már korábban is
+                                                érhette az a vád, miszerint nem szólal meg a „nagy
+                                                időkben”. A <title><hi rend="italic">Néma költő
+                                                  mentsége</hi></title> utólagos önértelmezésként
+                                                lép színre ebben a helyzetben, mivel azt magyarázza
+                                                el, miért is volt a hallgatás jogos, és miért nem
+                                                azonos a némaság és a közöny. Babits azért közli
+                                                éppen ekkor ezt a versét, mert a <title><hi
+                                                  rend="italic">Fortissimo</hi></title> botránya
+                                                után olyan szöveggel kíván a közönség elé lépni,
+                                                mely rámutathat, hogy sokszor kétségbeesettség áll a
+                                                kiáltás hátterében, és hogy a némaság, illetve a
+                                                megszólalás ugyanannak a felelősségnek két, egymást
+                                                feltételező formája.</p>
+                                        <p xml:id="crit.1.p.14">Az <title><hi rend="italic"
+                                                  >Istenkáromlás</hi></title>ban Babits a
+                                                következőket írja: „Aki a verset [ti. a <title><hi
+                                                  rend="italic">Fortissimó</hi></title>t] ismeri,
+                                                tudja, hogy a legtávolabbról sem gondolhattam arra,
+                                                hogy akár a legaggodalmasabb ügyész is
+                                                megbotránkozhasson benne; s az előtt védekeznem sem
+                                                kellene; megpróbálom azonban a közönség
+                                                tájékoztatására – amely a verset nem ismerheti –
+                                                fölhozni azon érvek főbbjeit, melyekkel a bíróság
+                                                előtt védekezem: mert a közönségnek is bírói
+                                                fennhatósága van írói fölött, s joga elítélni
+                                                némaságukat ítélőszéke előtt.” (<bibl><hi
+                                                  rend="smallcaps">Babits</hi> 1996a, 248.</bibl>)
+                                                Babits itt két bíróságot nevez meg: a jogit és a
+                                                nyilvánosat. Miközben az ügyészséggel szemben védi a
+                                                  <title><hi rend="italic">Fortissimó</hi></title>t,
+                                                a „közönség ítélőszéke” előtt a hallgatást kell
+                                                igazolnia, s amikor azt írja, hogy a közönségnek
+                                                „joga elítélni némaságukat”, azt a nyomást
+                                                fogalmazza meg, melyre a <title><hi rend="italic"
+                                                  >Néma költő mentsége</hi></title> válaszol,
+                                                ugyanis a költőt megszólalásaiért és hallgatásáért
+                                                is felelősségre vonják. A vers tehát alkalmi
+                                                jellegű, s nem eseményvers abban az értelemben, hogy
+                                                reagál valamire, sokkal inkább konkrét történeti és
+                                                pszichés helyzethez kötődő önigazoló gesztus.
+                                                Feltehetőleg ez az oka annak, hogy nem veszi fel
+                                                köteteibe. <persName>Kardos Pál</persName> szerint
+                                                az újraközlés elmaradása mögött az áll, hogy „[a]
+                                                  <title><hi rend="italic">Húsvét előtt</hi></title>
+                                                és a <title><hi rend="italic"
+                                                  >Fortissimo</hi></title> költőjének már nem
+                                                kellett némasága miatt mentegetni magát.” (<bibl><hi
+                                                  rend="smallcaps">Kardos</hi> 1972,
+                                                154.</bibl>)</p>
+                                </note>
+                        </notesStmt>
+                        <sourceDesc>
+                                <listWit>
+                                        <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                                        <witness xml:id="I">Pesti Napló (PN)</witness>
+                                </listWit>
+                                <msDesc>
+                                        <msIdentifier>
+                                                <repository>ITIdata</repository>
+                                        </msIdentifier>
+                                </msDesc>
+                                <bibl>
+                                        <title level="m">Babits Mihály összes versei
+                                                1911–1915</title>
+                                        <idno type="ISBN">978-963-672-046-9</idno>
+                                        <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                                        <publisher>
+                                                <orgName>reciti</orgName>
+                                                <ref type="url">https://www.reciti.hu/</ref>
+                                        </publisher>
+                                        <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                                                <resp xml:lang="en">Editor: </resp>
+                                                <persName>
+                                                  <surname>Major</surname>
+                                                  <forename>Ágnes</forename><idno type="ITIdata"
+                                                  >Q470033</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Szerkesztő: </resp>
+                                                <resp xml:lang="en">Editor: </resp>
+                                                <persName>
+                                                  <surname>Szénási</surname>
+                                                  <forename>Zoltán</forename>
+                                                  <idno type="ITIdata">Q330772</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Lektor: </resp>
+                                                <resp xml:lang="en">Lector: </resp>
+                                                <persName>
+                                                  <surname>Buda</surname>
+                                                  <forename>Attila</forename><idno type="ITIdata"
+                                                  >Q241995</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Tördelés: </resp>
+                                                <resp xml:lang="en">Typesetting: </resp>
+                                                <persName>
+                                                  <surname>Hegedüs</surname>
+                                                  <forename>Béla</forename>
+                                                  <idno type="ITIdata">Q469952</idno>
+                                                </persName>
+                                                <persName>
+                                                  <surname>Hernády</surname>
+                                                  <forename>Judit</forename>
+                                                  <idno type="ITIdata">Q349962</idno>
+                                                </persName>
+                                                <persName>
+                                                  <surname>Szilágyi N.</surname>
+                                                  <forename>Zsuzsa</forename>
+                                                  <idno type="ITIdata">Q293250</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <date when="2026">2026</date>
+                                        <ref target="https://github.com/digiphil-hu/bm-ov3"
+                                                type="url">A digitális kritikai kiadás TEI XML
+                                                átirata a GitHub repozitóriumban</ref>
+                                        <idno type="DOI"
+                                                >https://doi.org/10.5281/zenodo.25019202</idno>
+                                </bibl>
+                        </sourceDesc>
+                </fileDesc>
+                <encodingDesc>
+                        <variantEncoding location="internal" method="parallel-segmentation"/>
+                </encodingDesc>
+                <profileDesc>
+                        <langUsage>
+                                <language ident="hu"/>
+                        </langUsage>
+                        <textClass>
+                                <keywords corresp="poem" scheme="GETTY_AAT">
+                                        <term>Vers<idno type="GETTY_AAT"
+                                                >GETTY_AAT:300026451</idno></term>
+                                </keywords>
+                        </textClass>
+                        <creation>
+                                <date from="1915-03-18" to="1917-03-10">1915. március 18. után;
+                                        1917. március 11. előtt</date>
+                                <placeName> </placeName>
+                        </creation>
+                </profileDesc>
+        </teiHeader>
+        <text>
+                <body>
+                        <div xml:id="d.1">
+                                <head type="title">Néma költő mentsége</head>
+                                <head type="subtitle"><app xml:id="app.1">
+                                                <lem wit="#KK" xml:id="lem.1"/>
+                                                <rdg wit="#I" xml:id="rdg.1">1915</rdg>
+                                        </app></head>
+                                <lg xml:id="lg.1">
+                                        <l xml:id="l.1">Ó ne <app xml:id="app.2">
+                                                  <lem wit="#KK" xml:id="lem.2">cívódj</lem>
+                                                  <rdg wit="#I" xml:id="rdg.2">civódj</rdg>
+                                                </app> a szegény <app xml:id="app.3">
+                                                  <lem wit="#KK" xml:id="lem.3">müvésszel</lem>
+                                                  <rdg wit="#I" xml:id="rdg.3">müvészszel<note
+                                                  type="critic" xml:id="note.1">sh</note></rdg>
+                                                </app></l>
+                                        <l xml:id="l.2">hogy <app xml:id="app.4">
+                                                  <lem wit="#KK" xml:id="lem.4">néma bár</lem>
+                                                  <rdg wit="#I" xml:id="rdg.4">néma, bár</rdg>
+                                                </app> a <app xml:id="app.5">
+                                                  <lem wit="#KK" xml:id="lem.5">szíve</lem>
+                                                  <rdg wit="#I" xml:id="rdg.5">szive</rdg>
+                                                </app> meghasad:</l>
+                                        <l xml:id="l.3">mely kovács <app xml:id="app.6">
+                                                  <lem wit="#KK" xml:id="lem.6">az aki</lem>
+                                                  <rdg wit="#I" xml:id="rdg.6">az, aki</rdg>
+                                                </app> puszta kézzel</l>
+                                        <l xml:id="l.4">gyurni merné a meleg vasat.</l>
+                                </lg>
+                                <lg xml:id="lg.2">
+                                        <l xml:id="l.5">Könnyü <app xml:id="app.7">
+                                                  <lem wit="#KK" xml:id="lem.7">annak ki</lem>
+                                                  <rdg wit="#I" xml:id="rdg.7">annak, ki</rdg>
+                                                </app> hideg viasszal</l>
+                                        <l xml:id="l.6">formálgatja játékbábuját:</l>
+                                        <l xml:id="l.7">laza forma; mégis percig azzal</l>
+                                        <l xml:id="l.8">gondjainak játszat csicsuját.<note
+                                                  type="critic" xml:id="note.2">csicsuja: a <hi
+                                                  rend="italic">csicsija</hi> (a csecsemő
+                                                  altatására, nyugtatására, rendszerint ringatás
+                                                  közben használt mondatszó) sajátos, feltehetően a
+                                                  rímkényszer miatti átalakítása; itt a gondok
+                                                  átmeneti lecsendesítésére, eljelentéktelenítésére
+                                                  utal.</note></l>
+                                </lg>
+                                <lg xml:id="lg.3">
+                                        <l xml:id="l.9">S boldog kinek bőre <app xml:id="app.8">
+                                                  <lem wit="#KK" xml:id="lem.8">sérthetetlen</lem>
+                                                  <rdg wit="#I" xml:id="rdg.8">sérthetetlen,</rdg>
+                                                </app></l>
+                                        <l xml:id="l.10">mint a Siegfried<note type="critic"
+                                                  xml:id="note.3">Siegfried: a középkori <hi
+                                                  rend="italic">Nibelung-ének</hi> hőse, aki a
+                                                  sárkány legyőzése után annak vérében megfürödve
+                                                  csaknem sebezhetetlenné vált.</note> meztelen
+                                                meze</l>
+                                        <l xml:id="l.11">minden-értő, mindig <app xml:id="app.9">
+                                                  <lem wit="#KK" xml:id="lem.9">érthetetlen</lem>
+                                                  <rdg wit="#I" xml:id="rdg.9">érthetetlen,</rdg>
+                                                </app></l>
+                                        <l xml:id="l.12">mint az asbest<note type="critic"
+                                                  xml:id="note.4">asbest: azbeszt; hő- és tűzálló
+                                                  ásványi anyag, régen szigetelésre és védőanyagként
+                                                  használták.</note> istenek keze.</l>
+                                </lg>
+                                <lg xml:id="lg.4">
+                                        <l xml:id="l.13">Jaj de lelkem nem szilárd <app
+                                                  xml:id="app.10">
+                                                  <lem wit="#KK" xml:id="lem.10">sziget</lem>
+                                                  <rdg wit="#I" xml:id="rdg.10">sziget,</rdg>
+                                                </app></l>
+                                        <l xml:id="l.14">hanem hányt hajó e tengeren</l>
+                                        <l xml:id="l.15">s máris annyi hév vas égetett:</l>
+                                        <l xml:id="l.16">csupa hólyag fájó tenyerem.</l>
+                                </lg>
+                                <lg xml:id="lg.5">
+                                        <l xml:id="l.17">Nyilt seb bőröm minden pórusa</l>
+                                        <l xml:id="l.18">minden uj érintés ujra kin:</l>
+                                        <l xml:id="l.19">s vakon zsong a kínok kórusa</l>
+                                        <l xml:id="l.20">idegjeim tépett hurjain.</l>
+                                </lg>
+                        </div>
+                </body>
+        </text>
+</TEI>

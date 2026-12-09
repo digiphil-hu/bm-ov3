@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">410.</title>
+                <title key="body" n="4101" type="main">Detektívregény</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.410-ny</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.410-ny.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 6,
+                            9. sz. (1913. máj. 1.): 660.</bibl> (Az <title><hi rend="italic"
+                                >Illusztrációk mindenféle könyvekhez</hi></title> második verseként,
+                                <title><hi rend="italic">Egy kép, csak egy pillanatra</hi></title>
+                        címmel.) – További megjelenések: <bibl>R1 80–81</bibl>; <bibl>R2
+                            82–83</bibl>; <bibl>V 214</bibl>; <bibl>ÖV 194.</bibl></p>
+                    <p xml:id="crit.1.p.3">Babits a <hi rend="italic"><title>Nyugat</title></hi>
+                        hasábjain <title><hi rend="italic">Illusztrációk mindenféle
+                            könyvekhez</hi></title> címmel egy hét darabból álló versfüzért közöl,
+                        amely különböző időszakokban keletkezett költeményeket egyesít. A végleges
+                        szövegközlésben, az ÖV-ben a ciklus darabjai többnyire új címet kapnak. A
+                        füzér a következő versekből áll (zárójelben megadjuk a korábbi címeket is):
+                            <hi rend="italic">1. [<title>Álom</title>] <title>Világhistória</title>;
+                            2. [<title>Egy kép, csak egy pillanatra</title>]
+                                <title>Detektívregény</title>; 3. [<title>Régi magyar
+                            arckép</title>] <title>Régi magyar irodalom</title>; 4. [<title>Modern
+                                festmény. B. M. modorában</title>] <title>Modern vázlat. B. M.
+                                verskötetéhez</title>; 5. [<title>Nyugalmas téli kép</title>]
+                                <title> Nyugalmas téli kép. Életem margójáról</title>; 6.
+                                <title>Ligeti részlet</title>; 7. <title>Utolsó
+                        kép</title>.</hi></p>
+                    <p xml:id="crit.1.p.4"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.5">Alapszövegünk az ÖV. A cím kivételével ezzel megegyezik a
+                        V szövege, mely a 9. sorban ugyanazt a – R2-ből eredő – sajtóhibát
+                        tartalmazza. A hibát javítottuk. A <hi rend="italic"
+                            ><title>Nyugat</title></hi>-közlésben a 4. sor után nem marad ki üres
+                        sor, mely sajtóhibának tekintendő.</p>
+                    <p xml:id="crit.1.p.6">Javításunk:</p>
+                    <p xml:id="crit.1.p.7">9. A sor végén álló vessző helyett korábbi nyomtatott
+                        megjelenések (<hi rend="italic"><title>Nyugat</title></hi> és R1), illetve a
+                        következő sor nagy kezdőbetűje alapján pontot tettünk.</p>
+                    <p xml:id="crit.1.p.8"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.9">A <hi rend="italic"><title>Detektívregény</title></hi>
+                        azok közé a rövid, „pillanatképszerű” Babits-versek közé tartozik, melyek
+                        később az <title><hi rend="italic">Illusztrációk mindenféle
+                            könyvekhez</hi></title> című ciklus részeként jelennek meg a <title><hi
+                                rend="italic">Nyugat</hi></title>ban. <persName>Szilasi
+                            Vilmos</persName>
+                        <title><hi rend="italic">Recitativ</hi></title>-példányának bejegyzése
+                        „1912–13. / Bpest” megjelöléssel adja meg a vers keletkezését. (<bibl><hi
+                                rend="smallcaps">Kelevéz</hi> 1994, 757</bibl>)<bibl><idno
+                                type="ITIdata">Q329528</idno></bibl></p>
+                    <p xml:id="crit.1.p.10">A keletkezés inspirációjára vonatkozóan Babits
+                            <persName>Szabó Lőrinc</persName>nek elmondott ihlettörténeti vallomása
+                        nyújt fogódzót. A költő <title><hi rend="italic">Mozipark</hi></title> címen
+                        hivatkozik a versre (első négy kiadásában <title><hi rend="italic">Egy kép
+                                csak egy pillanatra</hi></title> címmel szerepel, csak az
+                        ÖV-közléstől kapja a <title><hi rend="italic">Detektívregény</hi></title>
+                        címet). Elmondása szerint <persName>Dienes Pál</persName>ékkal együtt részt
+                        vett egy film vetítésén, melynek története tartalmilag rokon <title><hi
+                                rend="italic">A gólyakalifá</hi></title>éval:
+                            „<persName>Dienes</persName>ékkel (Pali) voltam moziban, a Rákóczi-úti
+                        Uránia-épületben és azért mentem el, mert azt mondták, hogy egy bizonyos
+                            »<title>Egy test, két lélek</title>« c. darabot adnak –
+                            <persName>Wegener</persName> játszotta a főszerepet – amelyik
+                        tartalmilag hasonlít <title>A gólyakalifá</title>hoz. Ez a mozifilm talán
+                            <persName>Stevenson</persName> regényéből van csinálva és az van benne,
+                        hogy valaki, aki nappal előkelő úr, éjjel csavargó lesz, betöréseket követ
+                        el, gyilkol. A versben is az a jelenet van, ahogy kilép az ablakon.”
+                                (<bibl><hi rend="smallcaps">Gál</hi> 1975,
+                                445–446.</bibl>)<bibl><idno type="ITIdata">Q329493</idno></bibl>
+                        <persName>Róna Judit</persName> kronológiája ezzel szemben rámutat, hogy
+                        Babits tévesen köti a főszerepet <persName>Paul Wegener</persName>hez, mivel
+                        az <title><hi rend="italic">Egy test, két lélek</hi></title>
+                        <hi rend="italic">(<title>Der Andere</title>)</hi> című, 1913-as,
+                            <persName>Max Mack</persName>-film főszereplője (dr. Hallerst)
+                            <persName>Albert Bassermann</persName>, a film <persName>Paul
+                            Lindau</persName> színdarabjából készült, és a történet a
+                            <persName>Robert Louis Stevenson</persName>-féle Jekyll és Hyde-típusú
+                        „kettős személyiség” sémát meséli el. (<bibl><hi rend="smallcaps">Róna</hi>
+                            2013, 603.</bibl>)<bibl><idno type="ITIdata">Q420343</idno></bibl></p>
+                    <p xml:id="crit.1.p.11">A film középpontjában Dr. Hallers berlini ügyvéd áll, s
+                        kezdetben elutasítja a kettős személyiség elméletét, majd egy balesetet
+                        követően olyan állapotba kerül, melyben alvás és ébrenlét határán egy „másik
+                        én” lép működésbe. Ez a hasonmás bűncselekményeket követ el, például
+                        kifosztja saját lakását, s a főszereplő mindeközben tudomást sem szerez az
+                        eseményekről. Végül a cselekmény a kettős állapot megszűnésével és a polgári
+                        rend helyreállításával zárul. (<bibl>Mack 1913.</bibl>) A történet
+                        szerkezete és motívumkészlete (az alteregó megjelenése, a bűncselekmény mint
+                        öntudatlan cselekvés, valamint az emlékezetkiesés) összefüggésbe hozható
+                        azzal a jelenettel, melyet Babits a <title><hi rend="italic"
+                                >Detektívregény</hi></title>ben megragad: a betörő alakjának
+                        egyetlen, filmszerű pillanatfelvételével. A források alapján mindez
+                        megerősíti, hogy a vers inspirációs hátterében egy 1913 elején átélt
+                        moziélmény (is) állhat.</p>
+                    <p xml:id="crit.1.p.12">Babits filmművészet iránti érdeklődése végigkíséri
+                        pályáját, a moziélmény költői formába való átültetése lírájában időben távol
+                        eső alkotói szakaszokban is visszatérően jelen van (<bibl><hi
+                                rend="smallcaps">Péter</hi> 1943, 12.</bibl>), melynek nyomai
+                        tematikusan is követhetők a <title><hi rend="italic"
+                            >Mozgófénykép</hi></title> (1907/1908) és a <title><hi rend="italic"
+                                >Detektívhistória</hi></title> (1920) című versekben. Babitsnak a
+                        médium iránti nyitottságát <title><hi rend="italic">A
+                            gólyakalifa</hi></title> 1917-es filmadaptációja is jelzi, melynek
+                        forgatókönyvét <persName>Karinthy Frigyes</persName> és <persName>Korda
+                            Sándor</persName> készítette. (Lásd ehhez még a <title><hi rend="italic"
+                                >Mozgófénykép</hi></title> című vers keletkezéstörténeti jegyzetét:
+                                <bibl><hi rend="smallcaps">Babits</hi> 2022,
+                                370–374</bibl><bibl><idno type="ITIdata">Q480283</idno></bibl>,
+                        továbbá <bibl><hi rend="smallcaps">Bodri</hi> 1987</bibl><bibl><idno
+                                type="ITIdata">Q487722</idno></bibl>; <bibl><hi rend="smallcaps"
+                                >Benyovszky</hi> 2011</bibl><bibl><idno type="ITIdata"
+                                >Q487719</idno></bibl>; <bibl><hi rend="smallcaps">Füzi</hi>
+                            2016.</bibl><bibl><idno type="ITIdata">Q500078</idno></bibl>)
+                            <persName>Rába György</persName> mutat rá, hogy a <title><hi
+                                rend="italic">Nyugat</hi></title>-közlés címe, az <title><hi
+                                rend="italic">Egy kép, csak egy pillanatra</hi></title> valójában
+                        sokkal pontosabban utal a vers nyelvpoétikai eszközhasználatára, mint a
+                                <title><hi rend="italic">Detektívregény</hi></title> cím, mivel „a
+                        vizuális mozzanatok gyors, nominális stílusban […] peregnek: az események
+                        drámai mozgását […] az expresszionista, kihagyásos, fölsoroló mondatfűzés
+                        érzékelteti”. (<bibl><hi rend="smallcaps">Rába</hi> 1981,
+                                394.</bibl>)<bibl><idno type="ITIdata">Q329563</idno></bibl></p>
+                    <p xml:id="crit.1.p.13">A kronológia a mozihelyszín kérdésében szintén
+                        kiegészítést ad, ugyanis a filmbemutató helyszíneként az Apolló mozit is
+                        említi, ugyanakkor elképzelhető, hogy ténylegesen az Uránia is érintett
+                        lehetett, mivel 1913 nyarán az Apolló tulajdonosai megvásárolják az Uránia
+                        Színházat. Az is előfordulhat, hogy Babits emlékeiben két film motívumai
+                        keveredhettek, <persName>Wegener</persName> miatt ugyanis felmerül
+                                <title><hi rend="italic">A prágai diák</hi></title> című film mint
+                        lehetséges inspirációforrás. A <persName>Hanns Heinz Ewers</persName> és
+                            <persName>Stellan Rye</persName> rendezte, a <title><hi rend="italic"
+                                >William Wilson</hi></title> című <persName>Poe</persName>-novellát
+                        adaptáló filmet bemutatásának évében, 1913-ban
+                            <placeName>Magyarország</placeName>on is játszották a mozik. A
+                        főszereplő <persName>Paul Wegener</persName>, ráadásul itt is előkerül a
+                        hasonmás-problematika, tehát elképzelhető, hogy Babits valóban keveri a két
+                        moziélményt. (<bibl><hi rend="smallcaps">Róna</hi> 2013,
+                                603.</bibl>)<bibl><idno type="ITIdata">Q420343</idno></bibl></p>
+                    <p xml:id="crit.1.p.14">A vers elsőként 1913. május 1-jén, a <title><hi
+                                rend="italic">Nyugat</hi></title>ban jelenik meg, ennek fényében a
+                        megírás 1913. május előttre esik. Bár <persName>Szilasi Vilmos</persName>
+                        bejegyzése az 1912–1913-as datálást adja meg, a keletkezéshez kapcsolódó
+                        moziélmény filológiailag rekonstruálható elemei (a <title><hi rend="italic"
+                                >Der Andere</hi></title> 1913-as bemutatója és hazai vetítései,
+                        valamint <title><hi rend="italic">A prágai diák</hi></title> ugyancsak
+                        1913-as magyarországi játszása) egyaránt az 1913-as évre mutatnak. Mindezek
+                        alapján arra következtethetünk, hogy a <title><hi rend="italic"
+                                >Detektívregény</hi></title> 1913. január 1. és 1913. május 1.
+                        között keletkezik.</p>
+                    <p xml:id="crit.1.p.15">Babits a verset (<title><hi rend="italic">Egy kép, csak
+                                egy pillanatra</hi></title> címmel) a <title><hi rend="italic"
+                                >Recitativ</hi></title> kötetben a <title><hi rend="italic">Képek és
+                                jelenések</hi></title> című ciklusba illeszti.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness xml:id="I">Nyugat (Ny)</witness>
+                    <witness xml:id="II">Recitativ 1916 (R1)</witness>
+                    <witness xml:id="III">Recitativ 1920 (R2)</witness>
+                    <witness xml:id="IV">Versek (V)</witness>
+                    <witness xml:id="V">Összes versek (ÖV)</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1913-01-01" to="1913-05-01">1913. január 1. és 1913. május 1.
+                    között</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title">
+                    <app xml:id="app.1">
+                        <lem wit="#KK #V" xml:id="lem.1">Detektívregény</lem>
+                        <rdg wit="#I #II #III #IV" xml:id="rdg.1">Egy kép, csak egy pillanatra
+                        </rdg>
+                    </app></head>
+                <head type="subtitle"><app xml:id="app.2">
+                        <lem wit="#KK" xml:id="lem.2"><hi rend="italic">[Illusztrációk mindenféle
+                                könyvekhez, 2.]</hi></lem>
+                        <rdg wit="#I #II #III #IV #V" xml:id="rdg.2"/>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Egy mozipark, egy pompás mozipark</l>
+                    <l xml:id="l.2">fenyvek, veranda és az éji fény,</l>
+                    <l xml:id="l.3">mely elsikamlik a lépcsők kövén;</l>
+                    <l xml:id="l.4">egy rács, amelyet markol durva mark:</l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.5">a betörőé; hág a durva sark</l>
+                    <l xml:id="l.6">nyomát a fehér kőre letevén;</l>
+                    <l xml:id="l.7">egy rándulás – és feltünik a vén</l>
+                    <l xml:id="l.8">fej: szántott homlok, vad szem, görcsös ajk…</l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.9">Egy mozipark, egy pompás <app xml:id="app.3">
+                            <lem wit="#KK #I #II" xml:id="lem.3">mozipark.</lem>
+                            <rdg wit="#III #IV #V" xml:id="rdg.3">mozipark,<note type="critic"
+                                    xml:id="note.1">sh</note></rdg>
+                        </app></l>
+                    <l xml:id="l.10">Benn a villában a kisasszony alszik</l>
+                    <l xml:id="l.11">és szerteszéjjel szunnyad annyi rét.</l>
+                </lg>
+                <lg xml:id="lg.4">
+                    <l xml:id="l.12">Csodás <app xml:id="app.4">
+                            <lem wit="#KK #IV #V" xml:id="lem.4">nyugalmu</lem>
+                            <rdg wit="#III" xml:id="rdg.4">nyugaImú<note type="critic"
+                                    xml:id="note.2">sh</note></rdg>
+                            <rdg wit="#I #II" xml:id="rdg.5">nyugalmú</rdg>
+                        </app> éjjel. És a halk,</l>
+                    <l xml:id="l.13">sík vászonégen végig szinte hallszik</l>
+                    <l xml:id="l.14">a tücsök, hogy bezengi a cserét.</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">342.</title>
+                <title key="body" n="3421" type="main">Aranyfürdő, aranyeső, Danaé</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.342-ny</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.342-ny.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat, megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Kézirat: <hi rend="bold">k</hi>
+                        <bibl>OSZK Fond III/2356.</bibl>
+                        <hi rend="italic">(<title>Angyalos könyv</title>)</hi> 142. f. rektó,
+                        tintaírású fogalmazvány, ceruzaírású kiegészítéssel, aláírás nélkül. A cím
+                        központozás nélkül, <persName>Török Sophie</persName> kézírásával került a
+                        vers fölé. Szintén <persName>Török Sophie</persName> kezével, ceruzával az
+                        első megjelenés helye („Nyugat 911. I. 1056.”), valamint a megírás ideje
+                        („Irta 911. tavasz.”) </p>
+                    <p xml:id="crit.1.p.3">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 4,
+                            11. sz. (1911. jún. 1.): 1056.</bibl> (A <hi rend="italic"
+                                ><title>Babona, varázs</title>,</hi> a <hi rend="italic"
+                                ><title>Vágyak és Soha</title>,</hi> a <hi rend="italic"
+                                ><title>Hiszekegy</title>,</hi> a <hi rend="italic"><title>Dal,
+                                régimódi</title>,</hi> az <hi rend="italic"><title>Egy régi
+                                szerelmes Velencében</title></hi> és az <title><hi rend="italic">Egy
+                                kuruc a XX. században</hi></title> című versekkel együtt,
+                        másodikként közli.) – További megjelenések: <bibl>R1 27</bibl>; <bibl>R2
+                            29</bibl>; <bibl>V 180–181</bibl>; <bibl>ÖV 160.</bibl></p>
+                    <p xml:id="crit.1.p.4"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.5">A vers kézirata egy fólión, tintaírású fogalmazvány
+                        formájában maradt fenn az <title><hi rend="italic">Angyalos
+                            könyv</hi></title> harmadik füzetében. A címet, a datálást és az első
+                        megjelenés helyét utólag <persName>Török Sophie</persName> jegyzi a fólióra.
+                        Az <hi rend="italic"><title>Aranyfürdő, aranyeső, Danaé</title></hi>
+                        viszonylag egységes szövegként rögzül, jelentősebb átdolgozás nyoma nélkül.
+                        A <hi rend="bold">k</hi> javításai elsősorban kisebb lexikai és stiláris
+                        pontosítások, valamint betoldások formájában jelennek meg; például az 1.
+                        sorban a <hi rend="italic">csipkéz</hi> ige <hi rend="italic">p</hi> betűje
+                        javított (<hi rend="italic">k</hi>-ból), ugyanitt a „lomb. Azt” szerkezetben
+                            <persName>Babits</persName> zárójelbe teszi a mutató névmást, föléírja
+                        az „és” kötőszót, amely a végleges mondatszerkezet alapja lesz. A tintaírású
+                        fogalmazványon a 4. sor után egyszakasznyi hely üresen maradt, ahova
+                            <persName>Babits</persName> ceruzával írja be az 5–8. sorokat. A 4.
+                        sorban a <hi rend="italic">holt</hi>
+                        <hi rend="italic">t</hi> betűjét <hi rend="italic">d</hi>-ből, a 6. sorban
+                        pedig a <hi rend="italic">levelek</hi> utolsó betűjét <hi rend="italic"
+                            >(levelen)</hi> javítja. A 11. sorban több variáns is megjelenik: a <hi
+                            rend="italic">gyenge</hi> jelző fölé a <hi rend="italic">finom,</hi> alá
+                        pedig a <hi rend="italic">lenge</hi> szó kerül beszúrásként, törlés nélkül,
+                        zárójelben. A 15. sorban az <hi rend="italic">ínnád</hi> ige írása javított,
+                        az <hi rend="italic">aranyat</hi> második és harmadik betűje szintén
+                        korrekció nyomát mutatja.</p>
+                    <p xml:id="crit.1.p.6">Alapszövegünk az ÖV. A V már ezt a szöveget tartalmazza,
+                        de az R1 és az R2 is csupán a 4. sor nyomdai jellegzetessége miatt mutat
+                        minimális eltérést.</p>
+                    <p xml:id="crit.1.p.7"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.8">Az <title><hi rend="italic">Aranyfürdő, aranyeső,
+                                Danaé</hi></title> keletkezését <persName>Szilasi Vilmos</persName>
+                        saját <title><hi rend="italic">Recitativ</hi></title>-példányának
+                        feljegyzése 1911 tavaszára teszi. (<bibl><hi rend="smallcaps">Kelevéz</hi>
+                            1994, 756.</bibl>) <persName>Babits</persName> későbbi, <persName>Szabó
+                            Lőrinc</persName>nek elmondott ihlettörténeti vallomásában részletesen
+                        beszámol a vers keletkezési körülményeiről: „A vár körül
+                            <placeName>Fogaras</placeName>on, a város sétányán, ott írtam, talán a
+                        cukrász-kisasszonyról, de inkább egy képzelt alakról. Sok medencés: csonka
+                        kút, amelyben egyik medencéből a másikba folyik le a víz. Nagyon sok görögöt
+                        olvastam. Ez ugyan a korábbi korszak végén volt, amikor már a »Herceg, hátha
+                        megjön a tél« [!] verset írtam. De ez nem sokkal az után való versem.”
+                                (<bibl><hi rend="smallcaps">Gál</hi> 1975, 13–14.</bibl>) A
+                        keletkezés helyének megfelelően <persName>Babits</persName> a verset a
+                                <title><hi rend="italic">Recitativ</hi></title> kötetben az első,
+                                <title><hi rend="italic">Fogaras</hi></title> című ciklusba
+                        illeszti.</p>
+                    <p xml:id="crit.1.p.9">A szóban forgó lehetséges inspirációforrás, a
+                        cukrászkisasszony, vagyis az <persName>Emma</persName>-szerelem történetéről
+                        kevés pontos adat áll rendelkezésre. A kapcsolat történetét elsőként
+                            <persName>Bisztray Gyula</persName> tárta fel, amelyet „idillikus
+                        szerelemként” ír le, kutatásaihoz pedig <persName>Török Sophie</persName>
+                        személyes emlékeit is felhasználta. (<bibl><hi rend="smallcaps"
+                                >Bisztray</hi> 1956, 444.</bibl>) Eszerint a fogarasi viszony rejtve
+                        marad <persName>Babits</persName> közvetlen környezete előtt: tanártársai
+                        sem tudnak róla, a történet pedig a <persName>Babits</persName> későbbi
+                        házasságán belüli bizalmas elbeszélés szintjén rögzül. A fő forrás
+                            <persName>Török Sophie</persName> kéziratban maradt novellája, a <hi
+                            rend="italic"><title>Keretes elbeszélés</title>,</hi> ami egy közös
+                        gyónás keretében egy férfi és egy nő vallomását közli. A férfi elbeszélése
+                        több ponton egybeesik az életrajzi adatokkal, ezért a kutatás
+                            <persName>Babits</persName> önvallomásaként olvassa azt; a nőalak Emma
+                        néven jelenik meg a műben. A történet helyszíneként a fogarasi főtér és a
+                        Chyba cukrászda rajzolódik ki, ahol <persName>Babits</persName> rendszeres
+                        vendégként találkozik a fiatal cukrászlánnyal. A novella műfaji szempontból
+                        a szépirodalmi elbeszélés és a naplószerű önvallomás határán áll, ami
+                        óvatosságra int az értelmezés kialakításakor, ugyanakkor jelentős
+                        forrásértékként is elgondolható. Az elbeszélés erotikusan telített,
+                        ambivalens képet fest a lányról, aki a vágy tárgya és egyben az inspiráció
+                        forrása, miközben közömbössége növeli a kapcsolat feszültségét. Buda Attila
+                        kutatásai alapján tudjuk, hogy a <title><hi rend="italic">Keretes
+                                elbeszélés</hi></title> két változatban marad fenn, egy korábbi
+                        kéziratos és egy későbbi gépiratos formában, eltérő hangsúlyokkal: a
+                        kéziratos változat erősebben emeli ki a kapcsolat költői ösztönző szerepét,
+                        és explicitebb módon kapcsolja össze a szerelmi élményt a versírással.
+                            <persName>Buda</persName> hangsúlyozza az utólagos elbeszélés tudatos
+                        szerkesztettségét is, ami megnehezíti az események zavartalan életrajzi
+                        megfeleltetését. (<bibl><hi rend="smallcaps">Buda</hi> 2007b,
+                            216–220.</bibl>) A cukrászlány személyazonossága körül számos kérdés
+                        maradt fenn: előfordulhat, hogy a névhasználat valójában fiktív (<bibl><hi
+                                rend="smallcaps">Buda</hi> 2007b, 206–218</bibl>), ugyanakkor
+                            <persName>Marosi Barna</persName> fogarasi visszaemlékezései alapján a
+                        Chyba cukrászdában valóban dolgozott egy <persName>Emma</persName> nevű
+                        szász cukrászlány (<bibl><hi rend="smallcaps">Marosi</hi> 1969, 4.</bibl>),
+                            <persName>Gál István</persName> ezzel szemben <persName>Róth
+                            Mici</persName>ként hivatkozik a cukrászkisasszonyra. (<bibl><hi
+                                rend="smallcaps">Gál</hi> 2003, 282.</bibl>)
+                            <persName>Csokonai-Illés Sándor</persName> 2004-ben
+                            <placeName>Fogaras</placeName>on és a környező szász településeken
+                        végzett kiterjedt anyakönyvi kutatást <persName>Emma</persName>
+                        azonosításának reményében, a vizsgálat azonban nem vezetett eredményre.
+                                (<bibl><hi rend="smallcaps">Csokonai-Illés</hi> 2010, 8.</bibl>) A
+                        kapcsolat mindenesetre több <persName>Babits</persName>-versben is nyomot
+                        hagy, amire a versek keletkezése kapcsán <persName>Szabó
+                        Lőrinc</persName>nek elmondott ihlettörténeti megjegyzések utalnak (például
+                            <hi rend="italic"><title>Sugár</title>,</hi>
+                        <hi rend="italic"><title>Szerenád</title>,</hi>
+                        <hi rend="italic"><title>Babona, varázs</title>,</hi>
+                        <hi rend="italic"><title>Dal, régimódi</title></hi>), de prózai művek
+                        forrásaként is jelen van <persName>Babits</persName> egyes műveiben: a
+                                <title><hi rend="italic">Halálfiai</hi></title>
+                        <title><hi rend="italic">Epilóg</hi></title>ja például regényes formában
+                        idézi fel az ismerkedés körülményeit. (Az
+                        <persName>Emma</persName>-szerelemről részletesen lásd a <title><hi
+                                rend="italic">Sugár</hi></title> című vers keletkezéstörténeti
+                        jegyzetét: <bibl><hi rend="smallcaps">Babits</hi> 2022, 482–484.</bibl>)</p>
+                    <p xml:id="crit.1.p.10"><persName>Babits</persName> visszaemlékezése szerint az
+                                <title><hi rend="italic">Aranyfürdő, aranyeső, Danaé</hi></title>
+                        keletkezésének idején intenzíven olvassa a görög irodalmat; ez az érdeklődés
+                        tematikus, formai és képalkotó szinten is érvényesül. A Danaé-mítosz – Danaé
+                        alakjának megidézése – itt a természeti jelenségek erotikusan telített
+                        leírásával kapcsolódik össze: az aranyeső egyszerre kozmikus, természeti és
+                        mitológiai motívum. A költemény <persName>Babits</persName> szerint a
+                                <title><hi rend="italic">Herceg, hátha megjön a tél is!</hi></title>
+                        keletkezési időszakának végéhez kapcsolódik: elmondása alapján ez már a
+                        kötet megírása után keletkezett vers, de közvetlenül ehhez az alkotói
+                        korszakhoz köthető. Ennek megfelelően az <title><hi rend="italic"
+                                >Aranyfürdő, aranyeső, Danaé</hi></title> a korai,
+                        szimbolista-mitologikus ihletésű <persName>Babits</persName>-líra egyik
+                        kései darabja, amelyben az antik motívumok a természeti látvány közvetlen
+                        tapasztalatából nőnek ki. <persName>Rába György</persName> amellett érvel,
+                        hogy a költeményben a női figura személye majdnem közömbös, mivel a vers a
+                        külső benyomások intenzitásából építkezik, ugyanakkor túlmutat a puszta
+                        impresszionista rögzítésen; a belső lelki reflexió csak annyiban érvényesül,
+                        amennyiben azt a külső érzéki tapasztalatok által kijelölt keretek lehetővé
+                        teszik. (<bibl><hi rend="smallcaps">Rába</hi> 1981, 372.</bibl>)
+                            <persName>Gál István</persName> szerint a versben <persName>Oscar
+                            Wilde</persName> hatása fedezhető fel. (<bibl><hi rend="smallcaps"
+                                >Gál</hi> 2003, 66.</bibl>)</p>
+                    <p xml:id="crit.1.p.11">A kézirat <title><hi rend="italic">Angyalos
+                            könyv</hi></title>ben elfoglalt helye, illetve
+                            <persName>Babits</persName> visszaemlékezései alapján a kritikai kiadás
+                        az 1911. tavaszi keletkezést fogadja el.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness xml:id="I">Nyugat (Ny)</witness>
+                    <witness xml:id="II">Recitativ 1916 (R1)</witness>
+                    <witness xml:id="III">Recitativ 1920 (R2)</witness>
+                    <witness xml:id="IV">Versek (V)</witness>
+                    <witness xml:id="V">Összes versek (ÖV)</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1911-03" to="1911-05">1911. tavasz</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title">Aranyfürdő, aranyeső, Danaé<note type="critic" xml:id="note.1"
+                        >Danaé: görög mitológiai alak, argoszi királylány; egy delphoi jóslat
+                        szerint apjának, Akrisziosznak Danaé majdani gyermeke oltja ki az életét, s
+                        hogy ezt megakadályozza, a király vártoronyba záratja a lányt. Zeusz azonban
+                        aranyeső képében teherbe ejti Danaét, aki aztán életet ad gyermekének,
+                        Perszeusznak. Danaé fia évekkel később beteljesíti a jóslatot: egy
+                        diszkosszal agyonüti Akriszioszt.</note></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Napsugárt csipkéz a lomb és mondja: „Napsugár!</l>
+                    <l xml:id="l.2">Minden aranyod a földre lehullatni kár:</l>
+                    <l xml:id="l.3">lásd, mi mily örömmel isszuk égi italod!</l>
+                    <l xml:id="l.4">Kár a holt földre hullatni minden <app xml:id="app.1">
+                            <lem wit="#KK #I #IV #V" xml:id="lem.1">aranyod.”</lem>
+                            <rdg wit="#II #III" xml:id="rdg.1">aranyod”.</rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.5">És a vastag fény a lombon végighömpölyög</l>
+                    <l xml:id="l.6">és a levelek szélén a földre lepörög;</l>
+                    <l xml:id="l.7">vagy levélről más levélre – csordultas pohár –</l>
+                    <l xml:id="l.8">mint a <app xml:id="app.2">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.2">sok-medencés</lem>
+                            <rdg wit="#I" xml:id="rdg.2">sok medencés</rdg>
+                        </app>
+                        <app xml:id="app.3">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.3">kútban,</lem>
+                            <rdg wit="#I" xml:id="rdg.3">kutban,</rdg>
+                        </app> kézről kézre száll.</l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.9">Minden levél tartja néki pici tenyerét;</l>
+                    <l xml:id="l.10">mindenik kap, mindenik ad, hiszen van elég;</l>
+                    <l xml:id="l.11">meg se nyomja gyenge markát ez a drága súly</l>
+                    <l xml:id="l.12">zöld széléről halkan piros napernyődre hull.</l>
+                </lg>
+                <lg xml:id="lg.4">
+                    <l xml:id="l.13">Ó te kedves, mért nem vagy most tiszta meztelen,</l>
+                    <l xml:id="l.14">hogy napernyőd napos árnyát élném testeden</l>
+                    <l xml:id="l.15">s szomjas hússal innád ezt az égi aranyat,</l>
+                    <l xml:id="l.16">mint Danaé teste hajdan görög ég alatt!</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">404.</title>
+                <title key="body" n="4041" type="main">Merceria</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.404-ny</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.404-ny.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 5,
+                            18. sz. (1912. szept. 16.): 393.</bibl> (Az <title><hi rend="italic"
+                                >Őszi harangozó</hi></title> című verssel együtt, elsőként közli.) –
+                        További megjelenések: <bibl>R1 67</bibl>; <bibl>R2 69</bibl>; <bibl>MMK
+                            12–14</bibl>; <bibl>MaMK 9</bibl>; <bibl><hi rend="italic">Salon</hi> 3,
+                            3. sz. (1928. márc. 1.): 19</bibl>; <bibl>V 204</bibl>; <bibl>EHk
+                            15</bibl>; <bibl>ÖV 186.</bibl></p>
+                    <p xml:id="crit.1.p.3"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.4">Alapszövegünk a V, mivel nem tartalmazza az ÖV 8. sorának
+                        sajtóhibáját, ahol a <hi rend="italic">sohasem</hi> alak elrontja a
+                        szótagszámot. A MaMK az MMK szövegét veszi át, és rontja tovább. A <hi
+                            rend="italic">Salon</hi> olyan szövegeltéréseket mutat, amelyek nem
+                        származhatnak a szerző kezétől, sajtóhibáknak tekintendők. Ezek közé
+                        tartozik az is, hogy a <hi rend="italic">Salon</hi> a 20. sor után nem hagy
+                        ki egy sort. Bár a MMK, a MaMK, a <hi rend="italic">Salon</hi> és az EHk
+                        szövegének központozása közelebb áll a mai helyesírás követelményeihez,
+                        javaslataikat nem vettük figyelembe, mert azok minden kétséget kizáróan a
+                        szöveget értelmező szerkesztőktől, nem pedig a szerzőtől származnak. A
+                        bizonyíthatóan a szerző szándékát tükröző szövegek központozása az R1-től
+                        nagyfokú állandóságot mutat. Nem emendáltunk.</p>
+                    <p xml:id="crit.1.p.5"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.6">A versnek nincs ismert kézirata, keletkezése Babits 1912
+                        nyarán tett olaszországi útjához, azon belül is velencei tartózkodásához
+                        kapcsolódik. Babits 1912. július 18–20. között biztosan a városban jár, majd
+                        augusztusban tér vissza <placeName>Szekszárd</placeName>ra, ahol a hónap
+                        folyamán dolgozik korábbi élményeinek versbe foglalásán. A <title><hi
+                                rend="italic">Merceria</hi></title> esetében tehát kettős
+                        keletkezési folyamattal kell számolni, a vers gondolati és imaginatív
+                        megszületése <placeName>Velencé</placeName>hez, írásba foglalása pedig
+                            <placeName>Szekszárd</placeName>hoz köthető. <persName>Szabó
+                            Lőrinc</persName>nek tett visszaemlékezése alapján Babits egy velencei
+                        utcához kapcsolja a vers alapélményét: „Velencében írtam. Ott van egy utca,
+                        olyan díszes, elegáns és szűk, kirakatos utca, mint nálunk a Váci-utca; ott
+                        szoktam sétálni. <title>Merceria</title>. Mikor legutóbb voltam
+                            <placeName>Velencé</placeName>ben, <persName>[Komjáthy]
+                            Aladár</persName> is ott volt… akkor [!] készült. Leírni csak hazatérve,
+                            <placeName>Szekszárd</placeName>on írtam, de teljesen kész volt már.
+                        Egyszerűen a kirakatban láttam egy forgóbabát.” (<bibl><hi rend="smallcaps"
+                                >Gál</hi> 1975, 445.</bibl>)<bibl><idno type="ITIdata"
+                                >Q329493</idno></bibl> Ez a visszaemlékezés is megerősíti
+                            <persName>Kelevéz Ágnes</persName> megállapítását a korai versek
+                        kapcsán, miszerint Babits „fejben alkotta meg a verseit, s csak aztán
+                        jegyezte le őket”. (<bibl><hi rend="smallcaps">Kelevéz</hi> 1998,
+                                24.</bibl>)<bibl><idno type="ITIdata">Q329528</idno></bibl></p>
+                    <p xml:id="crit.1.p.7">Babits azonban nem pontosan emlékszik a keletkezés
+                        időpontjára, ugyanis azt állítja, ekkor <persName>Komjáthy Aladár</persName>
+                        is vele volt <placeName>Velencé</placeName>ben. Ez a rendelkezésre álló
+                        adatok alapján nem támasztható alá: <persName>Komjáthy</persName>val együtt
+                        csak 1913-ban utazik <placeName>Olaszország</placeName>ba, a <title><hi
+                                rend="italic">Merceria</hi></title> viszont már 1912. szeptember
+                        16-án megjelenik a <title><hi rend="italic">Nyugat</hi></title>ban. Hogy az
+                        1912-es olasz úton nem tartózkodnak együtt, arról Babits 1912. július 18-án
+                        kelt, <placeName>Velencé</placeName>ből küldött képeslapja árulkodik, melyet
+                            <persName>Komjáthy</persName>nak címez <placeName>Újpest</placeName>re
+                                (<bibl><hi rend="smallcaps">Babits</hi> 2003b,
+                                157.</bibl>)<bibl><idno type="ITIdata">Q347485</idno></bibl>,
+                        1913-as, <persName>Komjáthy</persName>val közös utazásukra például a Babits
+                        húga, <persName>Angyal</persName> által írt, 1913. június 30-án kelt levél
+                        utal: „Mindannyian igen szeretnénk, ha a velencei út elött latná&lt;k&gt;nk
+                        benneteket. […] [É]n is eligazgatom annyira a házat hogy talán nem bánjátok
+                        &lt;ha&gt;meg, ha <placeName>Velence</placeName> előtt
+                            <persName>Aladár</persName>ral együtt bejöttök hozzánk.” (<bibl><hi
+                                rend="smallcaps">Babits</hi> 2007, 107.</bibl>)<bibl><idno
+                                type="ITIdata">Q487348</idno></bibl> Babits tehát összekeveri olasz
+                        útjainak emlékeit, és a későbbi, 1913-as utazás élményeit vetíti vissza a
+                                <title><hi rend="italic">Merceria</hi></title> keletkezésére. A
+                        téves emlékezést <persName>Szilasi Vilmos</persName> kötetének bejegyzése is
+                        megerősíti, mely a vers keletkezésének helyét és idejét
+                            „<placeName>Szekszárd</placeName>, 1913 ősz” megjelöléssel (az évszakot
+                        elsőként nyárként megadva, majd azt javítva) tünteti fel. (<bibl><hi
+                                rend="smallcaps">Kelevéz</hi> 1994, 756.</bibl>)<bibl><idno
+                                type="ITIdata">Q329528</idno></bibl></p>
+                    <p xml:id="crit.1.p.8">A rendelkezésre álló adatok alapján a <title><hi
+                                rend="italic">Merceria</hi></title> keletkezésének alakulását a
+                        következőképp határozhatjuk meg. Babitsot <placeName>Velencé</placeName>ben,
+                        1912. július 18–20. körül éri az alapélmény, ekkor alakul ki a látvány és a
+                        vers gondolati szerkezete. A dátum a levelezés alapján rekonstruálható,
+                        ugyanis két <placeName>Velencé</placeName>ből küldött képeslapról tudunk,
+                        melyet Babits ebben az időszakban, olasz útja alatt ír, az első a
+                            <persName>Komjáthy</persName>nak küldött, már említett, július 18án
+                        kelt, a második pedig egy <persName>Hendel Ödön</persName>nek címzett,
+                        július 20-án kelt lap. Babits olasz útjáról 1912. augusztus 5. után tér
+                        vissza <placeName>Szekszárd</placeName>ra, ahonnan csak augusztus 29-én
+                        utazik <placeName>Rákospalotá</placeName>ra, tehát ez alatt a néhány hét
+                        alatt kerül sor a vers írásba foglalására, illetve véglegesítésére. A
+                                <title><hi rend="italic">Merceria</hi></title> keletkezéstörténete
+                        ezek alapján tehát jól dokumentálható, s Babits visszaemlékezéseinek
+                        bizonytalanságára is példa. A vers a keletkezéstörténet rekonstruálása
+                        szempontjából pedig összefüggésbe hozható az ugyanebben az időszakban
+                        született (és ugyanabban a <hi rend="italic"
+                        ><title>Nyugat</title></hi>-számban közzétett) <title><hi rend="italic">Őszi
+                                harangozó</hi></title>val, melynek datálásánál is hasonló
+                        bizonytalanságokat kellett regisztrálni és korrigálni.</p>
+                    <p xml:id="crit.1.p.9"><persName>Rába György</persName> szerint a <title><hi
+                                rend="italic">Merceria</hi></title> az eszményítés, illetve az
+                        élettelenség ellentmondását bontja ki a kirakatbábun keresztül, ugyanis a
+                        kezdetben esztétizáló szalonnyelvi leírás („Mindig gálában, mindig új
+                        divatban”) az ironikus fordulattal leleplezi a látszat ürességét, és a hiány
+                        és a puszta lét problémájának emblémájává emeli a bábu öntudatlanságát.
+                            <persName>Rába</persName> továbbá a <title><hi rend="italic">Galáns
+                                ünnepség</hi></title>gel, valamint az <title><hi rend="italic"
+                                >Aliscum éjhajú leányá</hi></title>val hozza összefüggésbe a verset,
+                        azt hangsúlyozza ugyanakkor, hogy a <title><hi rend="italic"
+                            >Merceria</hi></title> ezeknél a verseknél tovább lép, mivel a kirakati
+                        figura révén elmélyíti a hiány, illetve a semmi bergsoni kérdésfelvetését.
+                                (<bibl><hi rend="smallcaps">Rába</hi> 1981,
+                                408–409.</bibl>)<bibl><idno type="ITIdata">Q329563</idno></bibl></p>
+                    <p xml:id="crit.1.p.10"><persName>J. Soltész Katalin</persName> mutat rá, hogy
+                        Babits költészetében gyakoriak az idegen nyelvű verscímek, a <title><hi
+                                rend="italic">Merceria</hi></title> mellett például az <hi
+                            rend="italic"><title>In Horatium</title>,</hi> a <hi rend="italic"
+                                ><title>Pictor Ignotus</title>,</hi> az <hi rend="italic"
+                                ><title>Immortale jecur</title>,</hi> a <hi rend="italic"
+                                ><title>Paysage intimes</title>,</hi> az <hi rend="italic"><title>O
+                                lyric love</title>,</hi> a <hi rend="italic"
+                            ><title>Spleen</title>,</hi> a <title><hi rend="italic"
+                            >Fortissimo</hi></title> vagy a <title><hi rend="italic"
+                            >Tremolo</hi></title> stb. esetében. (<bibl><hi rend="smallcaps">J.
+                                Soltész</hi> 1965, 335.</bibl>)<bibl><idno type="ITIdata"
+                                >Q329514</idno></bibl></p>
+                    <p xml:id="crit.1.p.11">Babits a <title><hi rend="italic">Recitativ</hi></title>
+                        kötet <title><hi rend="italic">Képek és jelenések</hi></title> című
+                        ciklusába illeszti a verset.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness xml:id="I">Nyugat (Ny)</witness>
+                    <witness xml:id="II">Recitativ 1916 (R1)</witness>
+                    <witness xml:id="III">Recitativ 1920 (R2)</witness>
+                    <witness xml:id="IV">Mai magyar költők (MMK)</witness>
+                    <witness xml:id="V">A ma magyar költői (MaMK)</witness>
+                    <witness xml:id="VI">Salon (Sal)</witness>
+                    <witness xml:id="VII">Versek (V)</witness>
+                    <witness xml:id="VIII">Az Est hármaskönyve (EHk)</witness>
+                    <witness xml:id="IX">Összes versek (ÖV)</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1912-08-05" to="1912-08-29">1912. augusztus 29. előtt</date>
+                <placeName>Szekszárd </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title">Merceria<note type="critic" xml:id="note.1">merceria (olasz):
+                        rövidáruval, textilneművel kereskedő üzlet.</note></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1"><app xml:id="app.1">
+                            <lem wit="#KK #I #II #III #IV #V #VII #VIII #IX" xml:id="lem.1"
+                                >Mindig</lem>
+                            <rdg wit="#VI" xml:id="rdg.1">Mindég<note type="critic" xml:id="note.2"
+                                    >sh</note></rdg>
+                        </app> gálában, <app xml:id="app.2">
+                            <lem wit="#KK #I #II #III #IV #V #VII #VIII #IX" xml:id="lem.2"
+                                >mindig</lem>
+                            <rdg wit="#VI" xml:id="rdg.2">mindég<note type="critic" xml:id="note.3"
+                                    >sh</note></rdg>
+                        </app>
+                        <app xml:id="app.3">
+                            <lem wit="#KK #I #II #III #IV #V #VI #VII #IX" xml:id="lem.3">új</lem>
+                            <rdg wit="#VIII" xml:id="rdg.3">uj</rdg>
+                        </app> divatban</l>
+                    <l xml:id="l.2">forog a drága hölgy a kirakatban.</l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.3"><app xml:id="app.4">
+                            <lem wit="#KK #I #II #III #IV #V #VII #VIII #IX" xml:id="lem.4"
+                                >Nincsen</lem>
+                            <rdg wit="#VI" xml:id="rdg.4">Nincs<note type="critic" xml:id="note.4"
+                                    >sh</note></rdg>
+                        </app> egy gombostűnyi hiba rajta:</l>
+                    <l xml:id="l.4">fehér a foga és piros az ajka.</l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.5">Szabályos arca mindig mosolyog,</l>
+                    <l xml:id="l.6">mindig vidáman, egyformán <app xml:id="app.5">
+                            <lem wit="#KK #I #II #III #IV #V #VI #VII #IX" xml:id="lem.5"
+                                >forog.</lem>
+                            <rdg wit="#VIII" xml:id="rdg.5">forog,<note type="critic"
+                                    xml:id="note.5">sh</note></rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.4">
+                    <l xml:id="l.7">Mindenfelé forog, jónevelésű:</l>
+                    <l xml:id="l.8"><app xml:id="app.6">
+                            <lem wit="#KK #I #II #III #V #VII #VIII" xml:id="lem.6">sohsem</lem>
+                            <rdg wit="#VI #IX" xml:id="rdg.6">sohasem<note type="critic"
+                                    xml:id="note.6">sh</note></rdg>
+                            <rdg wit="#IV" xml:id="rdg.7">Lohsem<note type="critic" xml:id="note.7"
+                                    >sh</note></rdg>
+                        </app> esik ki hajából a <app xml:id="app.7">
+                            <lem wit="#KK #IV #V #VI #VII #VIII #IX" xml:id="lem.7">fésű.</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.8">fésü.</rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.5">
+                    <l xml:id="l.9">Tartása egyenes, fejet nem <app xml:id="app.8">
+                            <lem wit="#KK #I #II #III #VII #IX" xml:id="lem.8">ingat</lem>
+                            <rdg wit="#IV #V #VI #VIII" xml:id="rdg.9">ingat,</rdg>
+                        </app></l>
+                    <l xml:id="l.10">merev szemével sohasem kacsingat.</l>
+                </lg>
+                <lg xml:id="lg.6">
+                    <l xml:id="l.11">Körülcukrozza fénnyel őt a villany</l>
+                    <l xml:id="l.12">s ő mosolya cukrával visszavillan.</l>
+                </lg>
+                <lg xml:id="lg.7">
+                    <l xml:id="l.13">Örök pompában <app xml:id="app.9">
+                            <lem wit="#KK #I #II #III #IV #V #VI #VII #IX" xml:id="lem.9"
+                                >úszik</lem>
+                            <rdg wit="#VIII" xml:id="rdg.10">uszik</rdg>
+                        </app> és <app xml:id="app.10">
+                            <lem wit="#KK #I #II #III #VII #IX" xml:id="lem.10">csodálják</lem>
+                            <rdg wit="#IV #V #VI #VIII" xml:id="rdg.11">csodálják,</rdg>
+                        </app></l>
+                    <l xml:id="l.14">a kirakatot érte körülállják.</l>
+                </lg>
+                <lg xml:id="lg.8">
+                    <l xml:id="l.15">De bármi szép kivágott melle, <app xml:id="app.11">
+                            <lem wit="#KK #I #II #III #VII #IX" xml:id="lem.11">karja</lem>
+                            <rdg wit="#IV #V #VI #VIII" xml:id="rdg.12">karja,</rdg>
+                        </app></l>
+                    <l xml:id="l.16">nem ér fel hozzá az óhajok alja.</l>
+                </lg>
+                <lg xml:id="lg.9">
+                    <l xml:id="l.17">Mert hol az <app xml:id="app.12">
+                            <lem wit="#KK #I #II #III #IV #VI #VII #VIII #IX" xml:id="lem.12">angyal
+                                végződnék</lem>
+                            <rdg wit="#V" xml:id="rdg.13">angyalok végződnek<note type="critic"
+                                    xml:id="note.8">sh</note></rdg>
+                        </app> a <app xml:id="app.13">
+                            <lem wit="#KK #I #II #III #VII #IX" xml:id="lem.13">nőben</lem>
+                            <rdg wit="#IV #V #VI #VIII" xml:id="rdg.14">nőben,</rdg>
+                        </app></l>
+                    <l xml:id="l.18">ottan végződik ez a nő: <app xml:id="app.14">
+                            <lem wit="#KK #I #II #III #VI #VII #VIII #IX" xml:id="lem.14"
+                                >csipőben.</lem>
+                            <rdg wit="#IV #V" xml:id="rdg.15">csípőben.</rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.10">
+                    <l xml:id="l.19">Oly tiszta, mint egy angyal s oly <app xml:id="app.15">
+                            <lem wit="#KK #I #II #III #VII #IX" xml:id="lem.15">tudatlan</lem>
+                            <rdg wit="#IV #V #VI #VIII" xml:id="rdg.16">tudatlan,</rdg>
+                        </app></l>
+                    <l xml:id="l.20">de mindig szép ruhában, <app xml:id="app.16">
+                            <lem wit="#KK #IV #V #VI #VII #IX" xml:id="lem.16">új</lem>
+                            <rdg wit="#I #II #III #VIII" xml:id="rdg.17">uj</rdg>
+                        </app> divatban</l>
+                </lg>
+                <lg xml:id="lg.11">
+                    <l xml:id="l.21"><app xml:id="app.17">
+                            <lem wit="#KK #II #III #IV #VI #VII #VIII #IX" xml:id="lem.17">forog a
+                                drága hölgy</lem>
+                            <rdg wit="#I" xml:id="rdg.18">Forog a drága hölgy</rdg>
+                            <rdg wit="#V" xml:id="rdg.19">Forog a hölgy<note type="critic"
+                                    xml:id="note.9">sh</note></rdg>
+                        </app> a kirakatban.</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

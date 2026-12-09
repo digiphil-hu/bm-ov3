@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">371.</title>
+                <title key="body" n="3712" type="main">Kabala</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.371-k</idno>
+                <ref target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.371-k.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat, megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Kézirat: <hi rend="bold">k1</hi> (a kéziratkatalógusban
+                        k2) <bibl>OSZK Fond 253/918/1.</bibl> 1 f. (7 fóliós papír 7. fóliójának
+                        rektóján), tintaírású tisztázat ceruzaírású aláírással, a <title><hi
+                                rend="italic">Líra, kalendárium, mese, vers, kabala</hi></title>
+                        című novella korrektúrájához fűzött kiegészítés; <hi rend="bold">k2</hi> (a
+                        kéziratkatalógusban k1) <bibl>PIM V. 950.</bibl> 1 f., rektó, tintaírású
+                        tisztázat, aláírással.</p>
+                    <p xml:id="crit.1.p.3">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 5,
+                            1. sz. (1912. jan. 1.): 7.</bibl> A <title><hi rend="italic">Líra,
+                                kalendárium, mese, vers, kabala</hi></title> című novella befejező
+                        versbetéte. További megjelenések: <bibl>G1 319</bibl> (novellabetétként);
+                            <bibl>R1 131</bibl> (önálló versként); <bibl>G2 319</bibl>
+                        (novellabetétként); <bibl>R2 133</bibl> (önálló versként); <bibl>V
+                            218</bibl> (önálló versként); <bibl>TVf2 162–163</bibl>
+                        (novellabetétként); <bibl>ÖV 198</bibl> (önálló versként); <bibl>ÖN
+                            132</bibl> (novellabetétként).</p>
+                    <p xml:id="crit.1.p.4"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.5">A vers novellabetétként és önálló költeményként is
+                        megjelent. Mivel a kétfajta közléstípus közötti eltérések döntően
+                        központozási és tipográfiai természetűek, a szöveg megállapításakor az <hi
+                            rend="italic">ultima editio</hi> elvét követtük. A fennmaradt
+                        kéziratokon, illetve az önálló versközlésekben nincsenek sorbehúzások.
+                        Alapszövegünk az ÖN. A 8. sor <hi rend="italic">nyíl,</hi> illetve a 10. sor
+                            <hi rend="italic">feltöröd</hi> alakja származhat Babits kezétől, de
+                        lehet sajtóhiba is. Nem emendáltunk.</p>
+                    <p xml:id="crit.1.p.6"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.7">A <title><hi rend="italic">Kabala</hi></title>
+                        keletkezése a <title><hi rend="italic">Líra, kalendárium, mese, vers,
+                                kabala</hi></title> című prózai kompozíció lezárásához kapcsolódik.
+                        A vers utólag kerül a mű végére, beillesztésének körülményeiről Babits
+                        levelezéséből tájékozódhatunk. A költő 1911. december 26-án
+                            <placeName>Szekszárd</placeName>ról ír <persName>Osvát
+                        Ernő</persName>nek, s levelében megjegyzi: „Utközben – vonat zörgés mellett,
+                        sötétben – csináltam a mellékelt <title>Kabalá</title>t. Talán jó lesz a
+                            <title>Szilveszteri novella</title> végére.” (<bibl><hi rend="smallcaps"
+                                >Babits</hi> 2003b, 70.</bibl>) A levél egyértelművé teszi, hogy a
+                        vers ekkor, frissen készült, és a már kész kompozíció záródarabjának szánta
+                        Babits.</p>
+                    <p xml:id="crit.1.p.8">Az expressz küldeményként feladott, a levelezésben
+                        december 24-re, <persName>Róna Judit</persName> datálása szerint december
+                        25-re tehető levél alapján Babits ekkor a <title><hi rend="italic">Líra,
+                                kalendárium, mese, vers, kabala</hi></title> korrektúráját küldi el
+                            <persName>Osvát</persName>nak, „az egyik választott
+                            <persName>Dante</persName>-résszel” együtt (<bibl><hi rend="smallcaps"
+                                >Babits</hi> 2003b, 69</bibl>; részletesen lásd <title><hi
+                                rend="italic">[A naptár az év himnusza…]</hi></title>
+                        keletkezéstörténeti jegyzetét). A december 25-i levélből az következik, hogy
+                        a novella szerkezete ekkor már kialakult és lezárt állapotban van, a
+                        december 26-án kelt levél alapján tudjuk, hogy Babits a <title><hi
+                                rend="italic">Kabalá</hi></title>t utólag illeszti a kompozíció
+                        végére. A vers tehát e néhány napos, év végi időszak terméke, keletkezése
+                        1911 decemberére, pontosabban december 26-a előttre, illetve az azt
+                        közvetlenül megelőző napokra tehető.</p>
+                    <p xml:id="crit.1.p.9"><persName>Rába György</persName> mutat rá, hogy a
+                                <title><hi rend="italic">Kabala</hi></title> számsorokra épülő,
+                        illetve varázsmondóka-szerű szerkezetének mintája valószínűleg
+                            <persName>Nietzsche</persName>
+                        <title><hi rend="italic">Im-igyen szóla Zarathustrá</hi></title>jának a
+                                <title><hi rend="italic">Másik táncdal</hi></title> című fejezete
+                        lehetett, melyben a tizenkét óraütés szerint követik egymást a kijelentések,
+                        Babits tizenhármasig ívelő, számokra rímelő kompozíciójához hasonlóan. A
+                        formai párhuzam ellenére <title><hi rend="italic">Kabala</hi></title> önálló
+                        irányba mozdul el, mivel egy önvizsgáló és önértelmező narratíva hordozójává
+                        teszi ezt a számszimbolikát, és voltaképpen egzisztenciális távlatba
+                        fordítja a misztikus hangoltságú szerkezetet. (<bibl><hi rend="smallcaps"
+                                >Rába</hi> 1981, 35–36.</bibl>)</p>
+                    <p xml:id="crit.1.p.10">Babits önállóan is közreadja a verset a <title><hi
+                                rend="italic">Recitativ</hi></title>-kötetekben, ugyanis az 1916-os
+                        első kiadásban az <title><hi rend="italic">Isten kezében</hi></title> ciklus
+                        utolsó verseként jelenik meg, a második kiadásban pedig, bár szintén utolsó
+                        versként illeszti a kötet végére a <title><hi rend="italic"
+                            >Kabalá</hi></title>t, már önálló „ciklusként”, illetve egységként
+                        szerepelteti. Az ÖV szintén különálló egységként közli, mint az R2,
+                        ugyanakkor az ÖV a vers után egy új, <title><hi rend="italic">Béke és háború
+                                közt</hi></title> című egységet, voltaképpen utólag konstruált
+                        kötetet illeszt be, melyben a <hi rend="italic"><title>Hadjárat a
+                                semmibe</title>,</hi> valamint a korábbi <title><hi rend="italic"
+                                >Recitativ</hi></title>-kötetek utolsó két ciklusa szerepel. A
+                        különböző megoldásoktól függetlenül a <title><hi rend="italic"
+                            >Kabala</hi></title> mindenképp lezárja a <title><hi rend="italic"
+                                >Recitativ</hi></title>-köteteket, s ennek kapcsán jegyzi meg
+                            <persName>Rába</persName>, hogy „[a]mikor a könyv végén a <title><hi
+                                rend="italic">Kabalá</hi></title>t, ezt a nietzschei ötletből
+                        önsorsát különböző esztétikai minőségek keserédes humorával fűszerezetten,
+                        szabad asszociációkkal kifejtő verset találjuk, akkor a végső kétségbeesés
+                        tréfás álomvásárában, ami egyszersmind a könyv végkicsengése, a játék
+                        fölszíne alatt az énen kívüli, már abszurd remény művészi csattanóját
+                        olvassuk.” (<bibl><hi rend="smallcaps">Rába</hi> 1981, 508–509.</bibl>)</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness rend="ink" style="fair-copy" xml:id="I">k1 OSZK Fond
+                        253/918/1.</witness>
+                    <witness rend="ink" style="fair-copy" xml:id="II">k2 PIM V. 950.</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                    <physDesc>
+                        <handDesc>
+                            <handNote medium="lead-pencil" xml:id="c">Ceruzával írt
+                                kiegészítés.</handNote>
+                        </handDesc>
+                    </physDesc>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1911-12-01" to="1911-12-25">1911. december; 1911. december 26.
+                    előtt</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK" xml:id="lem.1">Kabala</lem>
+                        <rdg wit="#I #II" xml:id="rdg.1"><hi rend="underline">Kabala</hi></rdg>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l rend="level_1" xml:id="l.1">Egy:</l>
+                    <l xml:id="l.2">mennyi mindent próbáltam <app xml:id="app.2">
+                            <lem wit="#KK" xml:id="lem.2">én, –</lem>
+                            <rdg wit="#I" xml:id="rdg.2">én; –</rdg>
+                            <rdg wit="#II" xml:id="rdg.3">én –</rdg>
+                        </app> de minden egyre <app xml:id="app.3">
+                            <lem wit="#KK #I" xml:id="lem.3">megy.</lem>
+                            <rdg wit="#II" xml:id="rdg.4">megy</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.3">Kettő:</l>
+                    <l xml:id="l.4">az egyből kettő sohse <app xml:id="app.4">
+                            <lem wit="#KK" xml:id="lem.4">lesz,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.5">lesz;</rdg>
+                        </app> – magányos lelke meddő.</l>
+                    <l rend="level_1" xml:id="l.5">Három:</l>
+                    <l xml:id="l.6">rossz <app xml:id="app.5">
+                            <lem wit="#KK #I" xml:id="lem.5">útra</lem>
+                            <rdg wit="#II" xml:id="rdg.6">utra</rdg>
+                        </app> visztek, életem, <app xml:id="app.6">
+                            <lem wit="#KK #I" xml:id="lem.6">szerelmem</lem>
+                            <rdg wit="#II" xml:id="rdg.7">szerelmem,</rdg>
+                        </app> és halálom!</l>
+                    <l rend="level_1" xml:id="l.7">Négy:</l>
+                    <l xml:id="l.8">négylevelű nyíl útadon, – vakon mellette mégy.</l>
+                    <l rend="level_1" xml:id="l.9">Öt:</l>
+                    <l xml:id="l.10">a sorsod <app xml:id="app.7">
+                            <lem wit="#KK #I" xml:id="lem.7">öt</lem>
+                            <rdg wit="#II" xml:id="rdg.8">ö<del><gap unit="unknown"/></del><add
+                                    type="corr">t</add></rdg>
+                        </app> kemény <app xml:id="app.8">
+                            <lem wit="#KK #I" xml:id="lem.8">pecsét: ne</lem>
+                            <rdg wit="#II" xml:id="rdg.9">pecsét, ne</rdg>
+                        </app> hidd hogy <app xml:id="app.9">
+                            <lem wit="#KK" xml:id="lem.9">feltöröd.</lem>
+                            <rdg wit="#I #II" xml:id="rdg.10">föltöröd.</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.11">Hat:</l>
+                    <l xml:id="l.12">bár építnéd mézednek a szép hatszög mézfalat!</l>
+                    <l rend="level_1" xml:id="l.13">Hét:</l>
+                    <l xml:id="l.14">de te utazni <app xml:id="app.10">
+                            <lem wit="#KK" xml:id="lem.10">kergeted</lem>
+                            <rdg wit="#I #II" xml:id="rdg.11">keresed</rdg>
+                        </app> a <app xml:id="app.11">
+                            <lem wit="#KK #II" xml:id="lem.11">Göncöl</lem>
+                            <rdg wit="#I" xml:id="rdg.12"><del><gap unit="unknown"/></del><add
+                                    type="corr">G</add>öncöl</rdg>
+                        </app> szekerét.</l>
+                    <l rend="level_1" xml:id="l.15">Nyolc:</l>
+                    <l xml:id="l.16">a nyolc a harapófogó, hogy égve fölsikolts.</l>
+                    <l rend="level_1" xml:id="l.17">Kilenc:</l>
+                    <l xml:id="l.18">kilenc <app xml:id="app.12">
+                            <lem wit="#KK #I" xml:id="lem.12">hónap,</lem>
+                            <rdg wit="#II" xml:id="rdg.13">hónap</rdg>
+                        </app> miért tevéd, hogy engem fölteremts?</l>
+                    <l rend="level_1" xml:id="l.19"><app xml:id="app.13">
+                            <lem wit="#KK" xml:id="lem.13">Tíz:</lem>
+                            <rdg wit="#I" xml:id="rdg.14">Tiz:</rdg>
+                            <rdg wit="#II" xml:id="rdg.15">Tíz</rdg>
+                        </app></l>
+                    <l xml:id="l.20">az egyhez még egy nulla kell, a léthez Léthe-víz.</l>
+                    <l rend="level_1" xml:id="l.21">Tizenhárom:</l>
+                    <l xml:id="l.22">hiszen <app xml:id="app.14">
+                            <lem wit="#KK" xml:id="lem.14">várom,</lem>
+                            <rdg wit="#I" xml:id="rdg.16">várom;</rdg>
+                            <rdg wit="#II" xml:id="rdg.17">várom!</rdg>
+                        </app></l>
+                    <l xml:id="l.23">majd jön valami semmin <app xml:id="app.15">
+                            <lem wit="#KK #II" xml:id="lem.15">út,</lem>
+                            <rdg wit="#I" xml:id="rdg.18">ut</rdg>
+                        </app> valami vizen álom.</l>
+                </lg>
+                <p xml:id="p.1"><app xml:id="app.16">
+                        <lem wit="#KK" xml:id="lem.16"/>
+                        <rdg wit="#I" xml:id="rdg.19"><handShift corresp="handNote#c"/><seg
+                                type="signature">Babits Mihály</seg><handShift corresp="handNote#c"
+                            /></rdg>
+                        <rdg wit="#II" xml:id="rdg.20"><seg type="signature">Babits
+                            Mihály</seg></rdg>
+                    </app></p>
+            </div>
+        </body>
+    </text>
+</TEI>

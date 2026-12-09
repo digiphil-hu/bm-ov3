@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">352.</title>
+                <title key="body" n="3522" type="main">[Boldog vagyok mint senki más…]</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.352-k</idno>
+                <ref target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.352-k.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat, megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Kézirat: <hi rend="bold">k</hi>
+                        <bibl>MTA Ms 4699/18.</bibl> 1 f., rektó, tintaírású fogalmazvány
+                        ceruzaírású javításokkal, aláírás nélkül, Horvát Henrik névjegyének
+                        rektóján.</p>
+                    <p xml:id="crit.1.p.3">Első megjelenés: <bibl><hi rend="italic">Az Írás</hi>
+                            (Nagyvárad) 1 (1932. aug. 28.): 3.</bibl> A lap a verset <hi
+                            rend="italic"><title>Gyöngylelet</title></hi> címmel teszi közzé.
+                            <persName>Belia György</persName> a verset <hi rend="italic"><title>Az
+                                Írás</title></hi> közlése alapján adja közre: <bibl><hi
+                                rend="smallcaps">Babits</hi> 1977, 558.</bibl></p>
+                    <p xml:id="crit.1.p.4"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.5">Alapszövegünk a <hi rend="bold">k</hi>, mivel az 1932-es
+                        közlést Babits minden bizonnyal nem ellenőrizhette. <title><hi rend="italic"
+                                >Az Írás</hi></title> egy strófába tördeli a szöveget. A kézirat
+                        szövegét betűhíven közöljük. A kéziraton végrehajtott ceruzás javítások és
+                        sorbetoldások alapján látszik, hogy Babits több változatot mérlegelt a
+                        megfogalmazás során. A módosítások iránya a konkrétabb, magyarázó soroktól a
+                        sokkal inkább metaforikus képek felé mutat, leginkább a „gyöngylelet” és a
+                        „virágnyilás” motívumok kiemelésében. A tintaírású kéziraton Babits a
+                        törléseket és beszúrásokat, valamint a mielőtt határozószó aláhúzását
+                        ceruzával hajtja végre.</p>
+                    <p xml:id="crit.1.p.6"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.7">A <title><hi rend="italic">[Boldog vagyok mint senki
+                                más…]</hi></title> keletkezését a kéziratkatalógus feltételesen
+                        (minden bizonnyal <persName>Belia György</persName> 1977-es közlése alapján)
+                        1908. október vége és 1909 vége közé teszi. <persName>Belia</persName>
+                        <hi rend="italic"><title>Az Írás</title></hi> 1932-es, <title><hi
+                                rend="italic">Gyöngylelet</hi></title> címen közzétett közlése
+                        alapján datálja szintén feltételesen a verset, ugyanis a lap a vers után
+                        illesztett jegyzetében igyekszik felvázolni a mű keletkezési hátterét.
+                                <title><hi rend="italic">Az Írás</hi></title>, a <persName>Huzella
+                            Ödön</persName> által <placeName>Nagyvárad</placeName>on alapított
+                        irodalmi folyóirat, amely 1932. augusztus 28-án megjelent első száma után
+                        mindössze még egy lapszámot ért meg, majd megszűnt, tévesen 1908-ra datálja
+                        a verset. „Mai számunkban egy rendkivül finom verset talál az olvasó: Babits
+                        Mihály, a legnagyobb élő magyar költő tollából. A »Gyöngylelet« eddig sehol
+                        sem jelent még meg, annak dacára, hogy Babits ifju korából való és 1908-ban
+                        irta, amikor <placeName>Nagyvárad</placeName>on járt és a magyar irodalomban
+                        uj korszakot jelentő »Holnapos« mozgalomban is résztvett. Ebben az időben
+                            <placeName>Nagyvárad</placeName>on tartózkodott Horváth [!] Henrik, a
+                        legnagyobb magyar műforditó, akit meleg barátság füzött
+                            <persName>Babits</persName>hoz. Horváth Henrik társaságában irta
+                                <title><hi rend="italic">Gyöngylelet</hi></title> cimü versét
+                        Babits, Horváth vizitkártyájára. Ez a névjegy azután itt maradt Nagyváradon
+                        és mostanáig senki sem tudott erről a Babits versről. Az Irás menti meg az
+                        utókor számára[.]” (<bibl>[n. n.] 1932, 4.</bibl>) Mindez tehát azt
+                        sugallja, hogy Babits 1908-ban, <placeName>Nagyvárad</placeName>on
+                        ismerkedett meg személyesen <persName>Horvát Henrik</persName>kel, hiszen a
+                        névjegyét <persName>Horvát</persName> feltehetően az első találkozás
+                        alkalmával adta át Babitsnak. Ez a feltevés azonban több okból sem tartható.
+                        Egyrészt nincs adatunk arra, hogy Babits ebben az időszakban
+                            <placeName>Nagyvárad</placeName>on járt volna, <title><hi rend="italic"
+                                >A Holnap</hi></title> antológia ügyeit például a városban tanító
+                            <persName>Juhász Gyulá</persName>val levélben intézte. Másrészt a
+                        fenmaradt levelezés egyértelműen cáfolja a korai személyes ismeretséget,
+                            <persName>Horvát Henrik</persName> ugyanis egy 1912. január 8. előtt nem
+                        sokkal kelt levelében írja Babitsnak: „Igen tisztelt Uram, nagyon
+                        örvendenék, ha alkalmam nyilna személyesen megismerkedni Önnel. Január 8-ig
+                            <placeName>Pest</placeName>en leszek, kérem sziveskedjen értesiteni
+                        (mielőbb), hogy hol és mikor találkozhatunk.” (<bibl><hi rend="smallcaps"
+                                >Babits</hi> 2003, 77.</bibl>) Tehát az első személyes találkozásra,
+                        amikor Babits megkaphatta <persName>Horvát</persName> névjegyét, 1912 előtt
+                        biztosan nem kerülhet sor. Mindebből pedig arra következtethetünk, hogy
+                        Babits magát a közlést nem hagyta jóvá, hiszen minden bizonnyal ellenőrizte
+                        volna a vershez illesztett keletkezéstörténeti írást.</p>
+                    <p xml:id="crit.1.p.8"><title><hi rend="italic">A Világ</hi></title>
+                        <title><hi rend="italic">Az Írás</hi></title> cikkének megjelenése után több
+                        mint egy évtizeddel később, 1947-ben tovább színezi a nagyváradi lapban
+                        olvasható elképzelést egy anekdotikus és dokumentumokkal nem igazolható
+                        történettel, mely szerint a vers egy <persName>Ady</persName>val közös
+                        nagyváradi éjszakán, rögtönzésként született meg, <persName>Horvát
+                            Henrik</persName> névjegyére írva: „Negyven évvel ezelőtt, 1907-ben
+                        Nagyváradon járt <persName>Babits Mihály</persName> és egyik este ő is
+                        elment <persName>Ady Endré</persName>vel és irodalmi csoportjával, a híres
+                        Pollák Bodegába,a színház mellett levő falatozóba, ahol esténként
+                            <persName>Ady</persName> híres cigánya, a <persName>Vak Gyula</persName>
+                        húzta a nótát. Ezen az éjszakán is, úgymint máskor, egymást követték viták.
+                        A forró hangulat elkapta Babitsot is. Pársoros verset akart írni, de a sok
+                        író közül egyiknél sem volt egy szelet papiros. Horváth [!] Henrik, akkor
+                        fiatal váradi tanár, – aki később <persName>Ady</persName> verseinek művészi
+                        német fordításával szerzett hírnevet, <persName>Medgyaszay Vilma</persName>
+                        férje nyújtott át egy névjegyet Babitsnak. Babits erre írta le a rögtönzött
+                        sorokat[.] […] A névjegyre írt vers hónapokig lappangott Horváth [!] Henrik
+                        zsebében, majd egy kedvelt tanítványának ajándékozta, aki 1940-ig őrizte.
+                        Ekkor a nagyváradi Ady Múzeumnak ajándékozta, ott a mai napig is őrzik. A
+                        vers kiadására eddig senki sem gondolt.” (<bibl>[n. n.] 1947, 6.</bibl>)
+                                <title><hi rend="italic">A Világ</hi></title> tehát nem tudott az
+                        1932-es közlésről.</p>
+                    <p xml:id="crit.1.p.9">A <title><hi rend="italic"
+                        >Beszélgetőfüzetek</hi></title>et közreadó <persName>Belia</persName>
+                        jegyzete szerint Babits erre a versre céloz, amikor egy 1940 őszén
+                        keletkezett beszélgetőlapon egy cím szerint meg nem nevezett költeményről
+                        beszél. Ebben a feljegyzésben Babits tisztázza, hogy a szóban forgó vers
+                        biztosan nem 1911 előtt keletkezett, és az is kiderül, hogy nem tartotta
+                        sikerültnek, ezért nem publikálta: „Esetleg leírtam
+                            <persName>Henrik</persName>nek, dehát [az] később lehetett az / 911
+                        előtt nem, mert a lányt akkor még nem ismertem / nem adtam ki, s talán ezért
+                        irtam le <persName>Henrik</persName>nek hogy lássa. / Nem tartottam jónak, s
+                        ígazam volt.” (<bibl><hi rend="smallcaps">Babits</hi> 1980, 2:122.</bibl>) A
+                        vers ihletője ez alapján feltehetően <persName>Kiss Böske</persName>.
+                        Keletkezése tehát 1911 augusztusára, illetve az év végéig terjedő időszakra
+                        tehető, amikor <persName>Babits</persName> érzelmi kapcsolatba kerül
+                        harmadfokú unokatestvérével. A vers a viszony kezdeti, majd
+                        veszteségtapasztalattá alakuló szakaszával hozható összefüggésbe, mivel a
+                        költemény rövid és epigrammaszerű formában összegzi a megélt boldogság és a
+                        már előre érzett elmúlás feszültségét. (A <persName>Kiss
+                        Böske</persName>-szerelemhez lásd a <title><hi rend="italic"
+                            >Bözsikének</hi></title> keletkezéstörténeti jegyzetét.)</p>
+                    <p xml:id="crit.1.p.10">A kapcsolattörténeti kontextus, valamint Babits 1940-es
+                        önreflexiója összességében tehát arra utal, hogy a vers 1911 augusztusa
+                        táján, illetve 1911 vége között, <persName>Kiss Böske</persName> ihletésére
+                        keletkezett, ezért semmiképp sem tekinthetjük hitelesnek a nagyváradi
+                        eredettörténetet. A költő utólag, feltehetőleg 1912 során vagy után másolja
+                        át <persName>Horvát Henrik</persName> névjegykártyájára a vers szövegét.
+                        Arról, hogy a fogalmazványt tartalmazó névjegy hogyan került <title><hi
+                                rend="italic">Az Írás</hi></title> birtokába 1932-ben, nincs
+                        információnk.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness rend="ink" style="draft" xml:id="I">k MTA Ms 4699/18.</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                    <physDesc>
+                        <handDesc>
+                            <handNote medium="lead-pencil" xml:id="c">Ceruzával írt
+                                változtatás.</handNote>
+                        </handDesc>
+                    </physDesc>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1911-08" to="1911-12">1911. augusztus és 1911 vége között</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK" xml:id="lem.1">[Boldog vagyok mint senki más…]</lem>
+                        <rdg wit="#I" xml:id="rdg.1"/>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Boldog vagyok mint senki más</l>
+                    <l xml:id="l.2">és mégis kedvem volna sírni</l>
+                    <l xml:id="l.3">mert jól tudom: <app xml:id="app.2">
+                            <lem wit="#KK" xml:id="lem.2">virágnyilás</lem>
+                            <rdg wit="#I" xml:id="rdg.2"><del>ez az a kor</del>
+                                <add hand="handNote#c" place="above" type="insert"
+                                >virágnyilás</add></rdg>
+                        </app></l>
+                    <l xml:id="l.4"><app xml:id="app.3">
+                            <lem wit="#KK" xml:id="lem.3">egyszerből a sohába nyilni</lem>
+                            <rdg wit="#I" xml:id="rdg.3"><del>melyet csak egyszer lehet bírni</del>
+                                <add hand="handNote#c" place="below" type="insert">egyszerből a
+                                    sohába nyilni</add></rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.5">mert jól tudom <app xml:id="app.4">
+                            <lem wit="#KK" xml:id="lem.4">már: gyöngylelet</lem>
+                            <rdg wit="#I" xml:id="rdg.4"><del>: most az <unclear>a
+                                    mult</unclear></del>
+                                <add hand="handNote#c" place="below" type="insert">már:
+                                    gyöngylelet</add></rdg>
+                        </app></l>
+                    <l xml:id="l.6"><app xml:id="app.5">
+                            <lem wit="#KK" xml:id="lem.5">sikos a gyöngy, sebes a bánat</lem>
+                            <rdg wit="#I" xml:id="rdg.5"><del>amely majd soha fel nem támad</del>
+                                <add hand="handNote#c" place="below" type="insert">sikos a gyöngy,
+                                    sebes a bánat</add></rdg>
+                        </app></l>
+                    <l xml:id="l.7"><app xml:id="app.6">
+                            <lem wit="#KK" xml:id="lem.6"><hi rend="italic">mielőtt</hi></lem>
+                            <rdg wit="#I" xml:id="rdg.6"><hi rend="underline">mielőtt</hi><note
+                                    type="critic" xml:id="note.1"> Az aláhúzás
+                                ceruzával.</note></rdg>
+                        </app> elvesztettelek</l>
+                    <l xml:id="l.8">ó édesem, sírok utánad</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

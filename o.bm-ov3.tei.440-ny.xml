@@ -1,0 +1,608 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">440.</title>
+                <title key="body" n="4401" type="main">Egy filozófus halálára</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.440-ny</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.440-ny.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat, nyomtatvány, megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Kézirat: <hi rend="bold">k</hi>
+                        <bibl>OSZK Fond III/1115/39.</bibl>, ceruzaírású fogalmazványrészletek
+                        aláírás nélkül, <persName>Schöpflin Aladár</persName> Babitsnak szóló
+                        levelének verzóján, ceruzás rajzokkal.</p>
+                    <p xml:id="crit.1.p.3">Nyomtatvány: <hi rend="bold">ny</hi>
+                        <bibl>PIM V. 1612.</bibl> 3 f., lapkivágat a <title><hi rend="italic"
+                                >Nyugat</hi></title> 1917. március 1-jei számából a <title><hi
+                                rend="italic">Nyugtalanság völgye</hi></title> sajtóengedélye
+                        számára, ceruzás javításokkal. Babits a <persName>Szilasi
+                        Vilmos</persName>nak szóló ajánlást itt nem törli, ám a NyV-közlésben már
+                        nem szerepel.</p>
+                    <p xml:id="crit.1.p.4">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 10,
+                            5. sz. (1917. márc. 1.): 496–498.</bibl> (Eredetileg együtt a <title><hi
+                                rend="italic">Fortissimo</hi></title> című verssel.) – További
+                        megjelenések: <bibl>NyV 19–25</bibl>; <bibl>V 272–276</bibl>; <bibl>ÖV
+                            248–250.</bibl></p>
+                    <p xml:id="crit.1.p.5"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.6">A <hi rend="bold">k</hi>-n szereplő ceruzaírású
+                        fogalmazványrészletek közül Babits mindössze egyetlen sort emel át a
+                        végleges szövegbe, a „mert az élmény percig él, de a forma minden korban
+                        áll” változatát („mert az élmény percnyit él, de a forma változatlan áll”),
+                        a másik két sor („óhh a formákból ki tudnád vetkőztetni a drága [?]”,
+                        illetve „hitvány porszem magva a drága gyöngynek a matéria”) szövegszerűen
+                        nem kerül be a kész versbe. Kéziratos forrásként csupán e
+                        fogalmazványrészletek állnak rendelkezésre, a teljes vers szövegét
+                        tartalmazó kézirat fogalmazványát vagy tisztázatát nem ismerjük.</p>
+                    <p xml:id="crit.1.p.7">A <hi rend="bold">ny</hi> mindössze néhány javítási
+                        kérést dokumentál: Babits ceruzával kér betűtörlést az 1. sorban (<hi
+                            rend="italic">csatákban</hi> → <hi rend="italic">csatákba</hi>), a 43.
+                        sorban a <hi rend="italic">valnmely</hi> sajtóhibáját javítja (<hi
+                            rend="italic">n</hi> → <hi rend="italic">a</hi>), a 106. sorban a <hi
+                            rend="italic">szörnyü</hi> nyomtatott <hi rend="italic">ű</hi>-jének az
+                        ékezetét rövidre javítja, illetve a vers végéről törli a nevét.
+                        Alapszövegünk az ÖV.</p>
+                    <p xml:id="crit.1.p.8">Javításaink:</p>
+                    <p xml:id="crit.1.p.9">Az ÖV (és a V) alcímében tévesen 1914-es évszám áll. Ezt
+                        javítottuk 1915-re.</p>
+                    <p xml:id="crit.1.p.10">33. Az <hi rend="italic">építményre</hi> nyilvánvaló
+                        sajtóhiba; az értelem, valamint a korábbi források alapján javítottuk <hi
+                            rend="italic">építménye</hi> alakra.</p>
+                    <p xml:id="crit.1.p.11">37. A sorkezdő nagy <hi rend="italic">I</hi>-re ékezetet
+                        tettünk, mert az ÖV betűkészlete nem tartalmazta ezt a betűt.</p>
+                    <p xml:id="crit.1.p.12"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.13">Az <title><hi rend="italic">Egy filozófus
+                            halálára</hi></title> című verset Babits <persName>Emil Lask</persName>
+                        (1875–1915) neokantiánus filozófus, a heidelbergi egyetem tanára emlékére
+                        írja, aki 1915. május 26-án a galíciai fronton esett el az első
+                        világháborúban. <persName>Szilasi Vilmos</persName>
+                        <placeName>Heidelberg</placeName>ben került kapcsolatba a filozófussal, és
+                        rajta keresztül Babits is megismeri gondolkodását, s feltételezhető, hogy
+                        személyes találkozásra is sor kerül (<bibl><hi rend="smallcaps">Gál</hi>
+                            1979, 34.</bibl>). A vers első ceruzaírású fogalmazványrészleteit Babits
+                            <persName>Schöpflin Aladár</persName> levelének hátoldalára jegyzi fel.
+                        A keletkezés feltehetően a halálhírt követő időszakra esik, ugyanakkor a
+                        vers csak 1917. március 1-jén jelenik meg a <hi rend="italic"
+                                ><title>Nyugat</title></hi>ban, eredetileg <title><hi rend="italic"
+                                >Carmen novum</hi></title> címmel, terjedelmes alcímmel <hi
+                            rend="italic">(<title>lyrico-philosophicum in Memoriam Aemilii Lask
+                                professoris philosophiae Heydelbergiensis. Obiit Pro Patria Anno
+                                1915. In Galicia</title>),</hi>
+                        <persName>Szilasi Vilmos</persName>nak szóló ajánlással. A költemény
+                        keletkezésében tehát egyaránt szerepet játszik <persName>Lask</persName>
+                        halála és a filozófus gondolkodásának (főként a „logisch nackt” fogalmában
+                        összegződő újkantiánus formaelvnek) <persName>Szilasi</persName>
+                        közvetítésével Babitsra gyakorolt hatása. <persName>Gál István</persName> a
+                        filozófiai tematika alapján <persName>Robert Browning</persName>
+                        költészetével is kapcsolatba hozza a művet, továbbá amellett érvel, hogy a
+                        vers <persName>Algernon Charles Swinburne</persName>
+                        <title><hi rend="italic">Last words of a seventh-rate Poet</hi></title> [Egy
+                        jelentéktelen költő utolsó szavai] és az <title><hi rend="italic">Ave atque
+                                vale</hi></title>
+                        <title><hi rend="italic">(Charles Baudelaire emlékezetére)</hi></title> című
+                        költeményeivel is párhuzamba állítható. (<bibl><hi rend="smallcaps">Gál</hi>
+                            2003, 67.</bibl>)</p>
+                    <p xml:id="crit.1.p.14">A vers <persName>Lask</persName> gondolkodásának
+                        alapfogalmait, azaz a lét és érvényesség (<hi rend="italic">Seiend</hi><hi
+                            rend="italic">–</hi><hi rend="italic">Geltend</hi>) oppozícióját, a
+                        forma időtlen rendjének, illetve az élmény múlékonyságának feszültségét
+                        építi poétikai szerkezetbe. A filozófus az Ész megszemélyesítője, akit
+                        elragad az „esztelen csaták” sodra, s a „teuton örvény” képe a német
+                        hadigépezet metaforájaként a háború mechanikus pusztítását hivatott jelölni.
+                        Az <title><hi rend="italic">Egy filozófus halálára</hi></title> „egy
+                        tragikus bukás dramaturgiailag fölépített, dialógushelyzetben, recitáló
+                        stílusban előadott története, s mert a hős filozófus, drámai összeütközését
+                        bölcseleti rendszerének és sorsának szembekerülése szüli.” (<bibl><hi
+                                rend="smallcaps">Rába</hi> 1981, 526.</bibl>)<bibl><idno
+                                type="ITIdata">Q329563</idno></bibl> A kompozíció dialektikus
+                        felépítésű, ugyanis a forma és élmény, a törvény és esetlegesség, illetve
+                        ész és „vak Fátum” ellentétei egymásra felelnek, a heidelbergi táj idillje
+                        pedig kontrasztba kerül a fronttal. A párrímes és daktilusokkal tagolt
+                        trochaikus sorok recitáló, illetve prédikációszerű hangütést teremtenek, a
+                        gyakori enjambement pedig folyamatos feszültségben tartja a gondolatmenetet.
+                                (<bibl><hi rend="smallcaps">J. Soltész</hi> 1965, 43</bibl>;
+                                <bibl><hi rend="smallcaps">Kardos</hi> 1972, 206–208.</bibl>)</p>
+                    <p xml:id="crit.1.p.15">Ahogyan <persName>Rába György</persName> rámutat, a
+                        keletkezés idején átrendeződik Babits világnézeti gondolkodása, mivel a
+                        bergsoni eredetű lételmélet felől a logikai rend és az érvényesség kérdései
+                        felé fordull a figyelme, a világháború személyes vetülete pedig, öccse,
+                            <persName>Babits István</persName> frontszolgálata és a közéleti
+                        események is megrendítik. A költemény amellett, hogy emléket állít
+                            <persName>Lask</persName>nak, az újkantiánus formaelv korlátaira is
+                        utal, s a tisztán absztrakt gondolkodás kritikája az élmény és a konkrét
+                        valóság hiányának tudatosításával párosul a versben. (<bibl><hi
+                                rend="smallcaps">Rába</hi> 1981, 525–527.</bibl>)<bibl><idno
+                                type="ITIdata">Q329563</idno></bibl> A háború irracionális erői
+                        fölötti megrendülés továbbá erkölcsi távlatba kerül a műben, hiszen a
+                        történelmi pusztítás ténye a cselekvést szabályozó normák szükségességének
+                        felismeréséhez vezet. (<bibl><hi rend="smallcaps">Szabó</hi> 1999,
+                            379.</bibl>) Babits ugyanebben az időszakban keletkezett esszéiben is
+                        megfigyelhető ez a gondolati irány, főként a <title><hi rend="italic"
+                                >Leibniz mint hazafi</hi></title> és <title><hi rend="italic">A
+                                veszedelmes világnézet</hi></title> című írásokban, melyek a rend és
+                        az értelem elvét állítják szembe a történelmi események irracionális
+                        sodrával. (<bibl><hi rend="smallcaps">Rába</hi> 1981,
+                                528.</bibl>)<bibl><idno type="ITIdata">Q329563</idno></bibl> Babits
+                        tehát az értelem történelmi vereségét érzékeli <persName>Lask</persName>
+                        tragédiájában, s a költemény mindezt a gyászének, a világnézeti számvetés,
+                        illetve a háborús pusztítást elítélő megszólalás keretében fogalmazza
+                        meg.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness xml:id="I">Nyugat (Ny)</witness>
+                    <witness xml:id="II">Nyugtalanság völgye (NyV)</witness>
+                    <witness xml:id="III">Versek (V)</witness>
+                    <witness xml:id="IV">Összes versek (ÖV)</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1915-05-26" to="1917-03-01">1915. május 26. és 1917. március 1.
+                    között</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK #II #III #IV" xml:id="lem.1">Egy filozófus halálára</lem>
+                        <rdg wit="#I" xml:id="rdg.1">Carmen novum</rdg>
+                    </app></head>
+                <head type="subtitle"><app xml:id="app.2">
+                        <lem wit="#KK #II" xml:id="lem.2"><hi rend="italic">In
+                                Memoriam</hi><milestone unit="p" xml:id="mile.1"/><hi rend="italic"
+                                >Aemilii LASK</hi><milestone unit="p" xml:id="mile.2"/><hi
+                                rend="italic">professoris philosophiae
+                                Heydelbergiensis</hi><milestone unit="p" xml:id="mile.3"/><hi
+                                rend="italic">Obiit Pro Patria Anno 1915.</hi><milestone unit="p"
+                                xml:id="mile.4"/><hi rend="italic">In Galicia.</hi></lem>
+                        <rdg wit="#I" xml:id="rdg.2">lyrico-philosophicum in Memoriam Aemilii LASK
+                            professoris philosophiae Heydelbergiensis Obiit Pro Patria Anno 1915. In
+                            Galicia.</rdg>
+                        <rdg wit="#III #IV" xml:id="rdg.3">In Memoriam Aemilii LASK professoris
+                            philosophiae Heydelbergiensis Obiit Pro Patria Anno 1914. In
+                            Galicia.</rdg>
+                    </app></head>
+                <head type="subtitle"><app xml:id="app.3">
+                        <lem wit="#KK #II #III #IV" xml:id="lem.3"/>
+                        <rdg wit="#I" xml:id="rdg.4">(Szilasi Vilmosnak.)<note type="critic"
+                                xml:id="note.1"> [ajánlás; jobbra zárva]</note></rdg>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1"><hi rend="italic">Ész!</hi> mikor esztelen <app xml:id="app.4">
+                            <lem wit="#KK #II #III #IV" xml:id="lem.4">csatákba</lem>
+                            <rdg wit="#I" xml:id="rdg.5">csatákba</rdg>
+                        </app> teuton<note type="critic" xml:id="note.2">teuton: a mai Németország
+                            és Dánia határán élt ókori germán törzs, illetve a németek gúnyos
+                            megnevezése. Itt az utóbbi értelmében áll.</note> örvény elragadt,</l>
+                    <l xml:id="l.2">vitted-é magaddal a drága heidelbergai dombokat?</l>
+                    <l xml:id="l.3">és ha a régi szók gyürűit szellemed megpörgeté,</l>
+                    <l xml:id="l.4">készen a hivásra multad óriásai jöttek-é</l>
+                    <l xml:id="l.5">vállukon kivinni a zajból? Vagy, <app xml:id="app.5">
+                            <lem wit="#KK #III #IV" xml:id="lem.5">szegény,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.6">szegény</rdg>
+                        </app> már rég előbb</l>
+                    <l xml:id="l.6">a szavak varázskövéről lesikárltad a bűverőt</l>
+                    <l xml:id="l.7">és amely évezreken által szítt magába annyi <app xml:id="app.6">
+                            <lem wit="#KK #III #IV" xml:id="lem.6">színt</lem>
+                            <rdg wit="#I #II" xml:id="rdg.7">szint</rdg>
+                        </app></l>
+                    <l xml:id="l.8">surló szellemed a szent kristályt <app xml:id="app.7">
+                            <lem wit="#KK #I #III #IV" xml:id="lem.7">színtelenre</lem>
+                            <rdg wit="#II" xml:id="rdg.8">szintelenre</rdg>
+                        </app> surolta mind?</l>
+                    <l xml:id="l.9"><app xml:id="app.8">
+                            <lem wit="#KK #III #IV" xml:id="lem.8">Ó,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.9">Ó</rdg>
+                        </app> hiszen lelkedben nem volt már a szavaknak színe más</l>
+                    <l xml:id="l.10">mint az építésznek az állvány színe, mint a rajzvonás</l>
+                    <l xml:id="l.11">színe a mérnök hálójában, – szín és élet, a létezők</l>
+                    <l xml:id="l.12">szórt pompája, a heidelbergai halmok, a zöld német mezők,</l>
+                    <l xml:id="l.13">régi nyájas vándorlások szelleme, minden drága táj,</l>
+                    <l xml:id="l.14"><app xml:id="app.9">
+                            <lem wit="#KK #III #IV" xml:id="lem.9">ó,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.10">ó</rdg>
+                        </app> az emlék, melybe minden szónak gyökere mélyre váj,</l>
+                    <l xml:id="l.15"><app xml:id="app.10">
+                            <lem wit="#KK #III #IV" xml:id="lem.10">ó,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.11">ó</rdg>
+                        </app> ez a szókra tapadt vak <app xml:id="app.11">
+                            <lem wit="#KK #III #IV" xml:id="lem.11">mult,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.12">mult</rdg>
+                        </app> mely festi folyton a friss jelent:</l>
+                    <l xml:id="l.16">néma Lét mind, néma Anyag csak, – semmit az Észnek nem
+                        jelent</l>
+                    <l xml:id="l.17"><hi rend="italic">forma</hi> nélkül – volt és nincs – s ez a
+                        percnyi lét is forma már:</l>
+                    <l xml:id="l.18">mert az élmény percnyit él, de a forma változatlan <hi
+                            rend="italic">áll:</hi></l>
+                    <l xml:id="l.19">nem a <hi rend="italic">seiend,</hi><note type="critic"
+                            xml:id="note.3">seiend (ném.): létező.</note> hanem a <hi rend="italic"
+                            >geltend,</hi><note type="critic" xml:id="note.4">geltend (ném.):
+                            érvényes, hatályos.</note> ami mindörökre <hi rend="italic"
+                            >gilt</hi><note type="critic" xml:id="note.5">gilt (ném.): helyes,
+                            érvényes.</note></l>
+                    <l xml:id="l.20">tiszta és időtlen igazság – forma – zárt és egyre <app
+                            xml:id="app.12">
+                            <lem wit="#KK #III #IV" xml:id="lem.12">nyílt</lem>
+                            <rdg wit="#I #II" xml:id="rdg.13">nyilt</rdg>
+                        </app></l>
+                    <l xml:id="l.21"><app xml:id="app.13">
+                            <lem wit="#KK #III #IV" xml:id="lem.13">új</lem>
+                            <rdg wit="#I #II" xml:id="rdg.14">uj</rdg>
+                        </app> formák felé, az Észnek játszani <app xml:id="app.14">
+                            <lem wit="#KK #III #IV" xml:id="lem.14">építősdit</lem>
+                            <rdg wit="#I #II" xml:id="rdg.15">épitősdit</rdg>
+                        </app> és</l>
+                    <l xml:id="l.22">rakni a formák formáit – <app xml:id="app.15">
+                            <lem wit="#KK #III #IV" xml:id="lem.15">míg</lem>
+                            <rdg wit="#I #II" xml:id="rdg.16">mig</rdg>
+                        </app> tisztultan a boldog <hi rend="italic">Ész</hi></l>
+                    <l xml:id="l.23">állványról állványra hágva, heidelbergai halmokon</l>
+                    <l xml:id="l.24">túl, az örök Formák honában él, és élete nem rokon</l>
+                    <l xml:id="l.25">élmények süket életével – minden élmény eszme <app
+                            xml:id="app.16">
+                            <lem wit="#KK #IV" xml:id="lem.16">lesz,</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.17">lesz</rdg>
+                        </app></l>
+                    <l xml:id="l.26">s mint a szélben jégcsapok erdőn, összecsengve levelez,</l>
+                    <l xml:id="l.27">vagy mint nagy barlangban a hangok, vagy tükrös szobában a
+                        fény</l>
+                    <l xml:id="l.28">egymásból születő sugaraknak mért szövevényeit szövén</l>
+                    <l xml:id="l.29">– és mi más a sugár, mint önnön útja és törvénye? mi más</l>
+                    <l xml:id="l.30">mint a Fények szelleme és formája? mint a rajzvonás</l>
+                    <l xml:id="l.31">tiszta szelleme: szín és élmény nemde ón és kréta mind?</l>
+                    <l xml:id="l.32">Mit nekem ón és élmény színe? Lelkem lelkebbre tekint:</l>
+                    <l xml:id="l.33">aki csak formákat <app xml:id="app.17">
+                            <lem wit="#KK #III #IV" xml:id="lem.17">épít,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.18">épit,</rdg>
+                        </app>
+                        <app xml:id="app.18">
+                            <lem wit="#KK #III" xml:id="lem.18">építménye</lem>
+                            <rdg wit="#I #II" xml:id="rdg.19">épitménye</rdg>
+                            <rdg wit="#IV" xml:id="rdg.20">építményre</rdg>
+                        </app> nem muló,</l>
+                    <l xml:id="l.34">bánja is, állványának fenyve <app xml:id="app.19">
+                            <lem wit="#KK #II #III #IV" xml:id="lem.19">milyen</lem>
+                            <rdg wit="#I" xml:id="rdg.21">millyen</rdg>
+                        </app> erdőből való!</l>
+                    <l xml:id="l.35">légi ácsként fennen él rajt (s szökken a büszke épület!) –</l>
+                    <l xml:id="l.36"><app xml:id="app.20">
+                            <lem wit="#KK #III #IV" xml:id="lem.20">– Kőműves!</lem>
+                            <rdg wit="#I #II" xml:id="rdg.22">Kőmüves!</rdg>
+                        </app> le ne nézz az <app xml:id="app.21">
+                            <lem wit="#KK #III #IV" xml:id="lem.21">útra,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.23">utra,</rdg>
+                        </app> mert lenézni szédület! –</l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.37"><app xml:id="app.22">
+                            <lem wit="#KK #IV" xml:id="lem.22">Így</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.24">Igy</rdg>
+                        </app> bolyongtál, bölcselőm, a heidelbergai halmok alján,</l>
+                    <l xml:id="l.38">s ültél mély <app xml:id="app.23">
+                            <lem wit="#KK #IV" xml:id="lem.23">tanárszobádban; s</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.25">tanárszobádban – s</rdg>
+                        </app> minden messze volt és halvány,</l>
+                    <l xml:id="l.39">halmok és szobák és emberek <app xml:id="app.24">
+                            <lem wit="#KK #IV" xml:id="lem.24">arca; és</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.26">arca – és</rdg>
+                        </app> ha néha, mondják,</l>
+                    <l xml:id="l.40">nagy Igazság-otthonodban apró tények ritka szomját</l>
+                    <l xml:id="l.41">mint az édes víz szomját a tenger útasa, mint alantabb</l>
+                    <l xml:id="l.42"><app xml:id="app.25">
+                            <lem wit="#KK #II #III #IV" xml:id="lem.25">sűrűbb</lem>
+                            <rdg wit="#I" xml:id="rdg.27">sűrübb</rdg>
+                        </app> lég szomját a légnek útasa, – érezvén ha lankadt</l>
+                    <l xml:id="l.43">kézzel este kinyitottál <app xml:id="app.26">
+                            <lem wit="#KK #II #III #IV" xml:id="lem.26">valamely</lem>
+                            <rdg wit="#I" xml:id="rdg.28">valnmely<note type="critic"
+                                    xml:id="note.6">sh</note></rdg>
+                        </app> könyvet, hol apróbb</l>
+                    <l xml:id="l.44">tények és nevek <app xml:id="app.27">
+                            <lem wit="#KK #IV" xml:id="lem.27">nyüzsögtek,</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.29">nyüzsögtek, –</rdg>
+                        </app> Baedekert,<note type="critic" xml:id="note.7">Baedecker: bédekker;
+                            Karl Baedeker (1801–1859) német könyvkiadó nevéről elterjedt
+                            útikönyv-típus; a 19. századtól a polgári utazás és a „szabványosított”
+                            világértelmezés kelléke.</note>
+                        <app xml:id="app.28">
+                            <lem wit="#KK #III #IV" xml:id="lem.28">újságot,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.30">ujságot,</rdg>
+                        </app> naplót,</l>
+                    <l xml:id="l.45">elszédültél, mintha a pallér állványáról az útra néz le</l>
+                    <l xml:id="l.46">formatelt szemével az apró foltos formátlan nyüzsgésre.</l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.47">És a vad, formátlan tények sodra egyszer lesodort!</l>
+                </lg>
+                <lg xml:id="lg.4">
+                    <l xml:id="l.48">Fények s vak szinek <app xml:id="app.29">
+                            <lem wit="#KK #IV" xml:id="lem.29">zuhantak;</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.31">zuhantak; –</rdg>
+                        </app> s mint vak napban a szende hold</l>
+                    <l xml:id="l.49">halk és kölcsönzött világa semmibe sápad hangtalan</l>
+                    <l xml:id="l.50">és hiába sejted már hogy mégis örökre fenn suhan</l>
+                    <l xml:id="l.51">láthatatlan a tiszta égen: <app xml:id="app.30">
+                            <lem wit="#KK #III #IV" xml:id="lem.30">úgy</lem>
+                            <rdg wit="#I #II" xml:id="rdg.32">ugy</rdg>
+                        </app> halálos életünk</l>
+                    <l xml:id="l.52">halhatatlanná halvasztott formaváza is égbe tünt</l>
+                    <l xml:id="l.53">földi szenvedő agyadból, nagy Törvények időtelen</l>
+                    <l xml:id="l.54">szellemegébe, <app xml:id="app.31">
+                            <lem wit="#KK #III #IV" xml:id="lem.31">melyek</lem>
+                            <rdg wit="#I #II" xml:id="rdg.33">mellyek</rdg>
+                        </app> élnek s állnak örökre, bár idelenn</l>
+                    <l xml:id="l.55">senkise sejtené is őket – és te maradtál egymagad –</l>
+                </lg>
+                <lg xml:id="lg.5">
+                    <l xml:id="l.56">Mért nem inkább vitted a drága heidelbergai dombokat?</l>
+                </lg>
+                <lg xml:id="lg.6">
+                    <l xml:id="l.57"><app xml:id="app.32">
+                            <lem wit="#KK #III #IV" xml:id="lem.32">Ó,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.34">Ó</rdg>
+                        </app> ha minden vad zavar ellen, durva szín és durva szó</l>
+                    <l xml:id="l.58"><app xml:id="app.33">
+                            <lem wit="#KK #I #III #IV" xml:id="lem.33">kínos</lem>
+                            <rdg wit="#II" xml:id="rdg.35">kinos</rdg>
+                        </app> unalma mögött, mint bűvös talizmán vagy olvasó,</l>
+                    <l xml:id="l.59">marsok örök monotóniáján túl és túl a poros polyák</l>
+                    <l xml:id="l.60">földek unalmán, túl a rémes záporok árján, sárkapolyák<note
+                            type="critic" xml:id="note.8">sárkapolya: tájnyelvi eredetű szó; sáros,
+                            pangó, bűzös vízzel teli gödör, pocsolya, mocsaras mélyedés.</note></l>
+                    <l xml:id="l.61">rothasztó vizein túl, tisztán élne benned a régi táj,</l>
+                    <l xml:id="l.62">élne nyugodt tanárszobád, amelyre rágondolni fáj,</l>
+                    <l xml:id="l.63"><hi rend="italic">elképzelni</hi> édes volna – élne talán egy
+                        drága szem,</l>
+                    <l xml:id="l.64">vagy talán csak a kis vendéglő heidelbergai kis hegyen,</l>
+                    <l xml:id="l.65">ahol oly jó volt csevegni, este, mikor lement a nap,</l>
+                    <l xml:id="l.66">Kantról és <app xml:id="app.34">
+                            <lem wit="#KK #III #IV" xml:id="lem.34">Aristotelesről…!</lem>
+                            <rdg wit="#I #II" xml:id="rdg.36">Aristotelesről.…!</rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.7">
+                    <l rend="level_5" xml:id="l.67"><app xml:id="app.35">
+                            <lem wit="#KK #III #IV" xml:id="lem.35">Ó,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.37">Ó</rdg>
+                        </app> de minden elapadt!</l>
+                    <l xml:id="l.68">s tán ha néha <app xml:id="app.36">
+                            <lem wit="#KK #III #IV" xml:id="lem.36">megkísértéd</lem>
+                            <rdg wit="#I #II" xml:id="rdg.38">megkisértéd</rdg>
+                        </app> gondolatokba öltözött</l>
+                    <l xml:id="l.69">jaj! kegyetlen gondolatokban, törmelék formák között</l>
+                    <l xml:id="l.70">rejtező emlékeid alját, tépett formák rongya közül,</l>
+                    <l xml:id="l.71">(melyekkel magad öltöztetted, büszke rá, hogy jól feszül</l>
+                    <l xml:id="l.72">forma a formára – mígnem <app xml:id="app.37">
+                            <lem wit="#KK #III #IV" xml:id="lem.37">érezéd,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.39">érezéd</rdg>
+                        </app> hogy tűn a test</l>
+                    <l xml:id="l.73">s önmagában a gazdag öltöny élni és fejlődni kezd) –</l>
+                    <l xml:id="l.74">jaj! ha néha <app xml:id="app.38">
+                            <lem wit="#KK #III #IV" xml:id="lem.38">megkísértéd</lem>
+                            <rdg wit="#I #II" xml:id="rdg.40">megkisértéd</rdg>
+                        </app> ezt a munkás, jól csavart</l>
+                    <l xml:id="l.75">gombolyagod, melyet vak Fátum összekúszált és zavart,</l>
+                    <l xml:id="l.76">visszagombolyítani – rendre hámozván a forma dús</l>
+                    <l xml:id="l.77">hócsipkéit, hogy csipkékből égjen elő az élő hús,</l>
+                    <l xml:id="l.78">szellem-igazságok vak alján a Valóság teste, a Lét,</l>
+                    <l xml:id="l.79">Tény és Lét, az utolsó öltöny, – s ezt lefejtve tűnjön eléd</l>
+                    <l xml:id="l.80">élményed maga, meztelen mint hócsipkékből egy édes akt:</l>
+                    <l xml:id="l.81"><hi rend="italic">élmény:</hi> meztelen darab élet, multad
+                        színei, <app xml:id="app.39">
+                            <lem wit="#KK #IV" xml:id="lem.39"><hi rend="italic"
+                                >logisch-nackt</hi></lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.41"><hi rend="italic">logisch
+                                    nackt</hi></rdg>
+                        </app> –</l>
+                    <l xml:id="l.82">úgy megvillant és kisiklott, mintha fognál fürge gyíkot,</l>
+                    <l xml:id="l.83">mint <app xml:id="app.40">
+                            <lem wit="#KK #II #III #IV" xml:id="lem.40">arany homok</lem>
+                            <rdg wit="#I" xml:id="rdg.42">aranyhomok</rdg>
+                        </app> kezedben, mennél jobban megszorítod,</l>
+                    <l xml:id="l.84">vagy a forrás <app xml:id="app.41">
+                            <lem wit="#KK #II #III #IV" xml:id="lem.41">könnyü</lem>
+                            <rdg wit="#I" xml:id="rdg.43">könnyű</rdg>
+                        </app> habja, annál jobban folyik <app xml:id="app.42">
+                            <lem wit="#KK #III #IV" xml:id="lem.42">széjjel</lem>
+                            <rdg wit="#I #II" xml:id="rdg.44">széllyel</rdg>
+                        </app></l>
+                    <l xml:id="l.85">ujjaid közt – <app xml:id="app.43">
+                            <lem wit="#KK #III #IV" xml:id="lem.43">vagy,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.45">vagy</rdg>
+                        </app> ha mélyebb álomból rezzenve éjjel</l>
+                    <l xml:id="l.86">emléked kerékfogát a percbe hasztalan csüggeszted,</l>
+                    <l xml:id="l.87">megragadni álmod omló <app xml:id="app.44">
+                            <lem wit="#KK #III #IV" xml:id="lem.44">szövetéből…</lem>
+                            <rdg wit="#I #II" xml:id="rdg.46">szövetéből..:</rdg>
+                        </app> tán a vesztett</l>
+                    <l xml:id="l.88">gyermekkor varázsszínét! – jaj! szín és álom eloson</l>
+                    <l xml:id="l.89">s te maradsz egy <app xml:id="app.45">
+                            <lem wit="#KK #III #IV" xml:id="lem.45">eltűnt</lem>
+                            <rdg wit="#I #II" xml:id="rdg.47">eltünt</rdg>
+                        </app> ízzel egyedül a vánkoson.</l>
+                </lg>
+                <lg xml:id="lg.8">
+                    <l xml:id="l.90"><app xml:id="app.46">
+                            <lem wit="#KK #III #IV" xml:id="lem.46">Ó,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.48">Ó</rdg>
+                        </app> de hol van a vánkosod már, tépett Ész, a Nyugalom?</l>
+                    <l xml:id="l.91">Heidelberga nyugalma hol van? – Messze, messze zúg a hon:</l>
+                    <l xml:id="l.92">őrült tények Fátuma vitt el, tépte lelked, életed,</l>
+                    <l xml:id="l.93">s gondolatoknak tépett rongya így lett lelked, életed,</l>
+                    <l xml:id="l.94">rongy, mint harci köntösöd… egy szó – rongy! egy név… egy
+                        könyvnek címe…</l>
+                    <l xml:id="l.95">cím és név… a rongyolt Formák… s egyre vész a rongyok színe
+                        –</l>
+                    <l xml:id="l.96">mígnem… – ó az utolsó percben, (mikor új színt nyert
+                        kipergett</l>
+                    <l xml:id="l.97">véredtől halovány ruhád is) nyert-e színt egy percre
+                        lelked,</l>
+                    <l xml:id="l.98">színt, még egyszer, minden rongyot messze vetve, ős <app
+                            xml:id="app.47">
+                            <lem wit="#KK #III #IV" xml:id="lem.47">szinét</lem>
+                            <rdg wit="#I #II" xml:id="rdg.49">színét</rdg>
+                        </app></l>
+                    <l xml:id="l.99">– mint haldoklók lelke, mondják, újra éli elfelejtett</l>
+                    <l xml:id="l.100">életét egy perc alatt, a gyermekkornak édenét,</l>
+                    <l xml:id="l.101">megtaláltad-e még egy percre a heidelbergai halmokat,</l>
+                    <l xml:id="l.102"><hi rend="italic">Ész,</hi> mikor esztelen halálba a vak Fátum
+                        elragadt,</l>
+                </lg>
+                <lg xml:id="lg.9">
+                    <l xml:id="l.103">míg a Formák és Törvények fenn vezették rég unott</l>
+                    <l xml:id="l.104">pályáján, tördelve önnön tükreik, e Fátumot</l>
+                    <l xml:id="l.105">léttelen is működve folyton, lélek nélkül testtelen,</l>
+                    <l xml:id="l.106">mozgatván e <app xml:id="app.48">
+                            <lem wit="#KK #II #III #IV" xml:id="lem.48">szörnyü</lem>
+                            <rdg wit="#I" xml:id="rdg.50">szörnyű</rdg>
+                        </app> világot, ész szerint, de esztelen</l>
+                    <l xml:id="l.107">változó matériábul a változatlan Tényeket,</l>
+                    <l xml:id="l.108">szővén millió lélekbül a lelketlen Történetet,</l>
+                    <l xml:id="l.109">gázolván egyenes pályán és süket lábbal és hunyott</l>
+                    <l xml:id="l.110"><app xml:id="app.49">
+                            <lem wit="#KK #IV" xml:id="lem.49">szemmel</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.51">szemmel,</rdg>
+                        </app> és egy más világból vezetvén a Fátumot.</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">411.</title>
+                <title key="body" n="4111" type="main">[Levelek, levelek, asztalomon…]</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.411-ny</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.411-ny.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 6,
+                            11. sz. (1913. jún. 1.): 859.</bibl> (Az <hi rend="italic"><title>Homme
+                                de lettres vallomása</title></hi> című prózai szöveg
+                        betétverseként.)</p>
+                    <p xml:id="crit.1.p.3"><title>Szövegkritika</title></p>
+                    <p xml:id="crit.1.p.4">A <title><hi rend="italic">Nyugat</hi></title>-közlés
+                        szövegét betűhíven közöljük.</p>
+                    <p xml:id="crit.1.p.5"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.6">A <title><hi rend="italic">[Levelek, levelek
+                                asztalomon…]</hi></title> elsőként 1913. június 1-jén jelenik meg a
+                                <title><hi rend="italic">Nyugat</hi></title>ban, mely biztos <hi
+                            rend="italic">terminus ante quem</hi> a keletkezés időpontjára nézve.
+                        Kézirata nem maradt fenn, a szöveg a <title><hi rend="italic"
+                            >Nyugat</hi></title>-beli első közlés alapján ismert. Bár a keletkezés
+                        konkrét időpontjára vonatkozóan nem áll rendelkezésre közvetlen adat, Babits
+                        nagy valószínűséggel nem sokkal a közlés előtt, 1913 folyamán írja a
+                        verset.</p>
+                    <p xml:id="crit.1.p.7">A hatsoros, egystrófás költemény Babits prózai
+                        önértelmezésének, az <title><hi rend="italic">Homme de lettres
+                                vallomása</hi></title> című írásának a betétverse. A vers a prózában
+                        megfogalmazott élethelyzet, vagyis a könyvek, levelek és személyes
+                        megkeresések túlburjánzása, valamint a válaszadás cselekvésképtelenségének a
+                        verses kivonata, mely mintegy aláhúzza és összefoglalja az elmondottakat. Az
+                            <hi rend="italic">homme de lettres</hi> kifejezés művelt embert, az
+                        irodalom emberét jelöli, akinek az olvasás, írás és szellemi tevékenység
+                        határozza meg az életét, a szövegben ugyanakkor a fogalom kissé ironikus
+                        önmeghatározássá válik, mivel a nagy műveltség, a könyvek, illetve levelek
+                        halmoz(ód)ása cselekvésképtelenséghez és elszigetelődéshez vezet. A levelek
+                        a külvilág meg- és felszólításai, „távoli hangok” és „sorsok”, melyek
+                        eljutnak ugyan az alanyhoz, ám nem válnak párbeszéddé: „Nem, nagyon régóta
+                        nem írtam semmit, semmit az irodalomról, könyvek asztalomon garmadával
+                        hányódnak, esztétika, irodalom, történet, regény, vers, mennyi van! mennyi
+                        egy? Egymást olvasni, egymást nekibiztatni, játékokból hivatást, irodalomból
+                        életet csinálni, írni egymásnak és cserélgetni, mint a bélyeggyűjtők (a
+                        közönség a nézőtér sötétében, nagy mitológiai szörnyeteg, láthatatlan) vinni
+                        a baglyokat Athénébe Athéne romjai közé (minden fülkéből már, minden
+                        hajlásból két-két tágult bagolyszem mered ki) – –” (<bibl><hi
+                                rend="smallcaps">Babits</hi> 1913, 11.</bibl>)</p>
+                    <p xml:id="crit.1.p.8">A keletkezéstörténet szempontjából a vers és a prózai
+                        rész Babits 1913-as levelezési gyakorlatával áll összefüggésben. A költő
+                        életének és közéleti-kulturális szerepének átalakulásával, ismertségének
+                        növekedésével a kapcsolatrendszere is bővül, rendszeres levélváltásai pedig
+                        megritkulnak. A fennmaradt levelek szerint ebben az időszakban gyakran
+                        késlekedik a válaszadással, idegenkedik a levélírástól, míg munkái,
+                        feladatai egyre sűrűsödnek. Gyakran sajnálkozik, amiért korábban elvállalt
+                        bizonyos feladatokat, ám azokat nem teljesítette a megbeszélt határidőre,
+                        halmozódó elfoglaltságai és egészségi problémái miatt minimalizálja a
+                        levélírást, levelei pedig többnyire rövidek, funkcionálisak, hivatalos
+                        ügyekre és üdvözlésekre korlátozódnak, s emiatt az egyes ügyekkel,
+                        eseményekkel kapcsolatos véleménye, illetve reakciói sokszor csak
+                        közvetetten, levelezőpartnerei írásaiból rekonstruálhatók, a másik fél
+                        részéről pedig visszatérően felbukkannak a sürgető, számon kérő levelek.
+                        (Lásd <bibl><hi rend="smallcaps">Babits</hi> 2007,
+                                249–250.</bibl>)<bibl><idno type="ITIdata">Q487348</idno></bibl>
+                        Például <persName>Pintér Jenő</persName>nek címzett, 1913-as levelében írja:
+                        „Nagy lelkifurdalás gyötör önnel szemben s milyen régóta már! Az igazat
+                        megvallva resteltem írni anélkül hogy a kért és reklamált kritikát ne
+                        csatoljam levelemhez, de viszont nagy torlódó munkáim s ezek között egyre
+                        fokozódó rossz idegállapotom megakadályoztak abban hogy a
+                            <persName>Kelecsényi</persName> könyvéről s annak témájáról elég
+                        alaposan gondolkozhassak.” (<bibl><hi rend="smallcaps">Babits</hi> 2007,
+                            108.</bibl>)<bibl><idno type="ITIdata">Q487348</idno></bibl> Egy másik,
+                        1913. júniusi levélben pedig így ír <persName>Osvát Ernő</persName>nek:
+                        „Bocsáss meg, hogy rossz szándék nélkül bár, megcsaltalak és könnyelmü
+                        igéretet tettem.” (<bibl><hi rend="smallcaps">Babits</hi> 2007,
+                                107.</bibl>)<bibl><idno type="ITIdata">Q487348</idno></bibl> A
+                                <title><hi rend="italic">[Levelek, levelek asztalomon…]</hi></title>
+                        tehát annak az élethelyzetnek a verses dokumentuma, melyben a művelt ember
+                        szerepe ellehetetlenül az irodalom és az emberi kapcsolatok sűrű hálójában.
+                        Hogy nem átmeneti állapotról van szó, azt <persName>Babits</persName>
+                        <title><hi rend="italic">Levél</hi></title> című, a <title><hi rend="italic"
+                                >Versenyt az esztendőkkel</hi></title> kötetben közölt verse is
+                        jelzi: „Asztalom bús szirtjén lapok, levelek, / lelkekből verődött,
+                        nyugtalan sereg / idevert madárraj, zsibog és csipog: / üzenetek, élet,
+                        levelek, lapok... // Ne várj tőlem semmit, távol jóbarát! / Ne lesd a
+                        poétát, tirannus világ! / Barlangba huzódott, sárkányokkal vív, /
+                        szökevénynek látszik, aki volt oly hív.”</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness xml:id="I">Nyugat (Ny)</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1913-01" to="1913-06-01">1913; 1913. június 1. előtt</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK" xml:id="lem.1">[Levelek, levelek, asztalomon…]</lem>
+                        <rdg wit="#I" xml:id="rdg.1"/>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Levelek, levelek, asztalomon,</l>
+                    <l xml:id="l.2">távoli hangok, sorsok, sorsok…</l>
+                    <l xml:id="l.3">engem a magam bánata nyom</l>
+                    <l xml:id="l.4">önnön lelkem kéje nem enged.</l>
+                    <l xml:id="l.5">Minden ablakot elcsuk a bánat</l>
+                    <l xml:id="l.6">minden zsalut elcsuk a kéj.</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

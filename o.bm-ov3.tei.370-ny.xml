@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">370.</title>
+                <title key="body" n="3701" type="main">Epilóg</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.370-ny</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.370-ny.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat, nyomtatvány, megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Kézirat: <hi rend="bold">k1</hi> (<title><hi
+                                rend="italic">Farsang</hi></title> címmel) <bibl>OSZK Fond
+                            253/910.</bibl> 1 f. rektó, tintaírású tisztázat aláírással, a címben
+                        ceruzajavítással; <hi rend="bold">k2</hi>
+                        <bibl>OSZK Fond 253/918/2.</bibl> 1 f. rektó, tintaírású tisztázat
+                        aláírással. A fólió bal felső sarkában lévő 11-es szám jelzi, hogy a kézirat
+                        eredetileg a <title><hi rend="italic">Szilveszter</hi></title> című novella
+                        – mely <title><hi rend="italic">Líra, kalendárium, mese, vers,
+                            kabala</hi></title> címmel jelent meg – nyomdai kéziratának 11. fóliója
+                        volt.</p>
+                    <p xml:id="crit.1.p.3">Nyomtatvány: <hi rend="bold">ny</hi>
+                        <bibl>OSZK Fond 253/918/1.</bibl> 2 f. (7 fóliós papír 6–7. fóliójának
+                        rektóján), a <title><hi rend="italic">Nyugat</hi></title> nyomdai levonata,
+                        tintaírású javításokkal. </p>
+                    <p xml:id="crit.1.p.4">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 5,
+                            1. sz. (1912. jan. 1.): 6–7.</bibl> – További megjelenések: <bibl>G1
+                            317–318</bibl>; <bibl>G2 317–318</bibl>; <bibl>TVf2 161–162</bibl>;
+                            <bibl>ÖN 130–132</bibl>.</p>
+                    <p xml:id="crit.1.p.5"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.6">Alapszövegünk az ÖN. Mivel a verset Babits nem vette fel
+                        gyűjteményes vagy összes versei közé, szövegét valószínűleg nem olyan
+                        figyelemmel gondozta, mint az ott szereplőkét. Ennek következtében a szöveg
+                        számos bizonytalanságot mutat, amit az egyes újraközlések nem tisztáztak,
+                        inkább továbbörökítettek és szaporítottak. A problémák fő forrása a
+                                <title><hi rend="italic">Nyugat</hi></title>-közlés alapjául
+                        szolgáló, következetlen központozású kézirat, valamint a <title><hi
+                                rend="italic">Nyugat</hi></title> korrektúráján – ahol a szöveg
+                        elnyerte végső formáját – eszközölt, szintén nem következetesen jelölt,
+                        illetve végrehajtott javítások. A hiányzó írásjeleket több helyütt pótoltuk,
+                        metrikai szempontból nem emendáltunk, nem állítottuk vissza a korábbi,
+                        verstanilag homogénebb állapotot. A <title><hi rend="italic"
+                            >Nyugat</hi></title>ban látható szövegváltozásokat a <hi rend="bold"
+                            >ny</hi> levonatán tollal hajtotta végre Babits. A <title><hi
+                                rend="italic">Nyugat</hi></title> nyomdai levonatán a 8. és 16. sor
+                        alatt nincs üres sor, illetve a 20. sorban Babits a <hi rend="italic"
+                            >mulatni</hi> után pontot kért, ám ezt a szedő nem vette figyelembe.</p>
+                    <p xml:id="crit.1.p.7">Javításaink:</p>
+                    <p xml:id="crit.1.p.8">2. A sor végén álló vesszőt pontra javítottuk a következő
+                        sor nagy kezdőbetűje miatt, illetve a <hi rend="bold">k2</hi> alapján, ahol
+                        a jelzett helyen nem található írásjel, mivel Babits kéziratain a sorvégi
+                        pontokat gyakran elhagyta.</p>
+                    <p xml:id="crit.1.p.9">3. A fenti indok alapján hasonlóan jártunk el.</p>
+                    <p xml:id="crit.1.p.10">20. Babits – figyelembe nem vett – korrektúrajele
+                        alapján kitettük a hiányzó pontot.</p>
+                    <p xml:id="crit.1.p.11">22. A <hi rend="bold">k1</hi> alapján kitettük a hiányzó
+                        írásjelet.</p>
+                    <p xml:id="crit.1.p.12">45. A sor végére kitettük a hiányzó vesszőt, mivel az
+                        valószínűleg azért maradt le, mert az eredeti szöveg következő sora nem
+                        kívánta meg, s a megváltoztatott sor elé pedig Babits elfelejtette
+                        kitenni.</p>
+                    <p xml:id="crit.1.p.13"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.14">Az <title><hi rend="italic">Epilóg</hi></title> 1911
+                        decemberében keletkezik, és <persName>Babits</persName>
+                        <title><hi rend="italic">Líra, kalendárium, mese, vers, kabala</hi></title>
+                        című, szilveszterre komponált prózai szövegének kéziratos együttesében kap
+                        helyet. A fennmaradt anyag szerint a költemény a tizenegy fólióból álló
+                        kézirat záródarabjaként szerepel: az utolsó fólió rektóján olvasható, míg az
+                        azt megelőző lapokon kalendáriumi jellegű prózabetétek és versszövegek
+                        követik egymást. A tinta- és ceruzaírású fogalmazványon
+                            <persName>Babits</persName> előbb a 10., majd az áthúzást követően a 11.
+                        fólión helyezi el aláírását, ami arra utal, hogy a vers végleges elrendezése
+                        a kézirat lezárásának fázisában rögzül. A címadás alakulása jól követhető: a
+                        szöveg kezdetben <title><hi rend="italic">Farsang elején</hi></title> címen
+                        szerepel, amelyet <persName>Babits</persName> ceruzás törléssel
+                            <title>Farsang</title>ra módosít, majd <title><hi rend="italic"
+                                >Epilóg</hi></title> megjelöléssel lát el, ezzel is jelezve a vers
+                        összegző funkcióját. A szövegben számos apróbb lexikai és központozási
+                        módosítás figyelhető meg, így például a nagybetűsítések egységesítése, az
+                        írásjelek pontosítása, valamint több kulcsfogalom ismételt átfogalmazása. Az
+                        „óriási rostán” át eltűnő év és a föld tétlen keringése egyfajta ciklikus
+                        világrendet rajzol ki a versben, ahol a mozgás a haladás illúzióját kelti,
+                        ám az emberi lét zárt pályára kényszerül („de fáj örök körünk unalma, / jaj,
+                        hogy e körből ki se látunk.”). Az ironikus feszültség a farsangi könnyedség
+                        és a „rabtartó” kozmikus szerkezet egymás mellé állításában rejlik, és ebben
+                        az értelemben a sátáni háló a létezés önmagába visszatérő struktúrájának
+                        metaforájaként olvasható.</p>
+                    <p xml:id="crit.1.p.15">Ahogyan <persName>Kelevéz Ágnes</persName> rámutat, a
+                        novella az <persName>Osvát</persName>-hagyaték részeként <persName>Elek
+                            Artúr</persName>hoz került, mivel a <title><hi rend="italic">Líra,
+                                kalendárium, mese, vers, kabala</hi></title> korrektúrapéldányát
+                            <persName>Osvát</persName> megőrizte. Ezen a példányon
+                            <persName>Babits</persName> saját kezű, tintás javításai láthatók. A
+                        beavatkozások túlnyomórészt az írásjelekre és az ékezetekre vonatkoznak,
+                        ugyanakkor tényleges szövegmódosítás is azonosítható. Ilyen az <title><hi
+                                rend="italic">Epilóg</hi></title> 18–20. sora, ahol
+                            <persName>Babits</persName> a nyomtatott változatot áthúzta („valami
+                        rossz, valami gúnyos / ördögnél ördögebb ördögtől / ki ránk magát mulatni
+                        bút hoz.”), és a margókra feljegyezte a véglegesnek szánt megoldást („világ
+                        vetése, nem aratni! / világ virága, nem gyümölcsre / hullik az ördögöt
+                        mulatni”). Ez az alak került a <title><hi rend="italic">Nyugat</hi></title>
+                        közlésébe, egy apró eltéréssel: <persName>Babits</persName> a korrektúrán
+                        jelezte, hogy a „mulatni” után pontot kér, a jelölés értelmezése azonban
+                        félrecsúszott, így a szedés ezt nem követte. A szedő ugyanakkor a
+                        javításokat következetesen érvényesítette, még akkor is, ha ez helyesírási
+                        hibát eredményezett, és szerkesztői beavatkozás nyoma nem mutatható ki.
+                        Ezzel párhuzamosan a szövegben olyan sajtóhiba is megmaradt, amelyet
+                            <persName>Babits</persName> nem korrigált, és később sem ellenőriztek; a
+                        12. sorban például „szornyű mágnes” szerepel. A szöveg alakulásának teljes
+                        rekonstruálása akkor lenne igazán pontos – érvel
+                            <persName>Kelevéz</persName> –, ha a szerzői korrektúra mellett az
+                        eredeti, leadott kézirat is rendelkezésre állna. Ebben az esetben az
+                        esetleges szerkesztői módosítások is azonosíthatók lennének, és
+                        kirajzolódhatna az a több lépcsős javítási és tévesztési mechanizmus, ami a
+                        közlés végső formáját létrehozza. A gyakorlatban ritkán vethető össze a
+                        kiadási folyamat mindhárom fázisa: az első autorizálás (a közlésre
+                        benyújtott, aláírt kézirat), a külső beavatkozások szakasza (szerkesztői
+                        módosítások és a szedés során keletkező eltérések), valamint a végső
+                        autorizálás (a javított levonat visszaküldése, ami a változtatások
+                        elfogadását is jelenti). A <hi rend="italic"><title>Nyugat</title>,</hi> más
+                        szerkesztőségekhez hasonlóan, csak kivételesen őrizte meg a kéziratokat, a
+                        korrektúrák pedig többnyire megsemmisültek, ami jelentősen korlátozza a
+                        textológiai rekonstrukció lehetőségeit. (<bibl><hi rend="smallcaps"
+                                >Kelevéz</hi> 1998, 29.</bibl>)</p>
+                    <p xml:id="crit.1.p.16">Az <title><hi rend="italic">Epilóg</hi></title>
+                        keletkezési idejének meghatározásához <persName>Babits</persName> levelezése
+                        ad segítséget: 1911 karácsonyán, azaz december 25-én már elkészült a novella
+                        a benne szereplő versbetétekkel együtt. A kivételt a <title><hi
+                                rend="italic">Kabala</hi></title> képezi, melyet december 26-án küld
+                        el <persName>Osvát</persName>nak. (A levelekről és a <title><hi
+                                rend="italic">Líra, kalendárium, mese, vers, kabala</hi></title>
+                        keletkezéséről lásd <title><hi rend="italic">[A naptár az év
+                            himnusza…]</hi></title> keletkezéstörténeti jegyzetét.) Mindent
+                        összevetve tehát az <title><hi rend="italic">Epilóg</hi></title> 1911
+                        decemberében, pontosabban december 25. előtt keletkezik.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness xml:id="I">Nyugat (Ny)</witness>
+                    <witness xml:id="II">A gólyakalifa 1916 (G1)</witness>
+                    <witness xml:id="III">A gólyakalifa 1920 (G2)</witness>
+                    <witness xml:id="IV">Timár Virgil fia 1931 (TVf2) </witness>
+                    <witness xml:id="V">Összes novellák (ÖN)</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1911-12-01" to="1911-12-24">1911. december; 1911. december 25.
+                    előtt</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title">Epilóg</head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Jár a szél, jár az év örökké</l>
+                    <l xml:id="l.2">tűnik mint óriási <app xml:id="app.1">
+                            <lem wit="#KK" xml:id="lem.1">rostán.</lem>
+                            <rdg wit="#I #II #III #IV #V" xml:id="rdg.1">rostán,</rdg>
+                        </app></l>
+                    <l xml:id="l.3">A múltak neve: soha <app xml:id="app.2">
+                            <lem wit="#KK" xml:id="lem.2">többé.</lem>
+                            <rdg wit="#I #II #III #IV #V" xml:id="rdg.2">többé,</rdg>
+                        </app></l>
+                    <l xml:id="l.4">A jövő neve: mindig eztán.</l>
+                    <l xml:id="l.5">Most farsang. Berta, Margit, Ágnes</l>
+                    <l xml:id="l.6">leng könnyű gázban, lenge tüllben –</l>
+                    <l xml:id="l.7">S a föld, ez óriási mágnes</l>
+                    <l xml:id="l.8">tétlen kering a langyos <app xml:id="app.3">
+                            <lem wit="#KK #IV #V" xml:id="lem.3">űrben.</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.3">ürben.</rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.9">Tétlen kering és hordja hátán</l>
+                    <l xml:id="l.10">vidám Bertát, Margitot, Ágnest,</l>
+                    <l xml:id="l.11">s lassan hálózza át a Sátán</l>
+                    <l xml:id="l.12">ezt a rabtartó <app xml:id="app.4">
+                            <lem wit="#KK #II #III #V" xml:id="lem.4">szörnyű</lem>
+                            <rdg wit="#IV" xml:id="rdg.4">szörnyü</rdg>
+                            <rdg wit="#I" xml:id="rdg.5">szornyű<note type="critic" xml:id="note.1"
+                                    >sh</note></rdg>
+                        </app> mágnest.</l>
+                    <l xml:id="l.13">Sátán hálója semmi volna,</l>
+                    <l xml:id="l.14">az ördög bácsi jó barátunk:</l>
+                    <l xml:id="l.15">de fáj örök körünk unalma,</l>
+                    <l xml:id="l.16">jaj, hogy e körből ki se látunk.</l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.17">Jaj, hogy e kör szabván örökre,</l>
+                    <l xml:id="l.18">világ vetése, nem aratni!</l>
+                    <l xml:id="l.19">világ virága, nem gyümölcsre</l>
+                    <l xml:id="l.20">hullik az ördögöt <app xml:id="app.5">
+                            <lem wit="#KK" xml:id="lem.5">mulatni.</lem>
+                            <rdg wit="#I #II #III #IV #V" xml:id="rdg.6">mulatni</rdg>
+                        </app></l>
+                    <l xml:id="l.21">Mulatni, bár kacaghatatlan</l>
+                    <l xml:id="l.22">kínunkon, mely perc néki s <app xml:id="app.6">
+                            <lem wit="#KK" xml:id="lem.6">álom;</lem>
+                            <rdg wit="#I #II #III #IV #V" xml:id="rdg.7">álom</rdg>
+                        </app></l>
+                    <l xml:id="l.23">mulatni e haladhatatlan</l>
+                    <l xml:id="l.24">szünetlen úton, <app xml:id="app.7">
+                            <lem wit="#KK #IV #V" xml:id="lem.7">szörnyü</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.8">szörnyű</rdg>
+                        </app> záron.</l>
+                </lg>
+                <lg xml:id="lg.4">
+                    <l xml:id="l.25">Ó boldogok, kik régen éltek</l>
+                    <l xml:id="l.26">és boldogok, <app xml:id="app.8">
+                            <lem wit="#KK #IV #V" xml:id="lem.8">kik rég meghaltak,</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.9">kik meghaltak,<note type="critic"
+                                    xml:id="note.2">sh</note></rdg>
+                        </app></l>
+                    <l xml:id="l.27">akik nem tudtak és reméltek,</l>
+                    <l xml:id="l.28">akik hittek s csalódva csaltak,</l>
+                    <l xml:id="l.29">akik hittek, de nem a mennynek,</l>
+                    <l xml:id="l.30">hittek a földnek, földi útnak:</l>
+                    <l xml:id="l.31">kik hitték, hogy nem körbe mennek,</l>
+                    <l xml:id="l.32">s mert egyre mennek, tova jutnak.</l>
+                </lg>
+                <lg xml:id="lg.5">
+                    <l xml:id="l.33">Boldogok ők, miként a rab, ki</l>
+                    <l xml:id="l.34">nem tudja még, hogy háza börtön,</l>
+                    <l xml:id="l.35">nem tudva, hogy itt kell maradni,</l>
+                    <l xml:id="l.36">utaztak az égbe a <app xml:id="app.9">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.9">földön.</lem>
+                            <rdg wit="#I" xml:id="rdg.10">földön<note type="critic" xml:id="note.3"
+                                    >sh</note></rdg>
+                        </app></l>
+                    <l xml:id="l.37">Volt, volt a föld az ég vasútja,</l>
+                    <l xml:id="l.38">szállván az <app xml:id="app.10">
+                            <lem wit="#KK #IV #V" xml:id="lem.10">űrbe</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.11">ürbe</rdg>
+                        </app> tova vélük,</l>
+                    <l xml:id="l.39">most csak forgó malom az útja</l>
+                    <l xml:id="l.40">s tapossuk, mint lovak a <app xml:id="app.11">
+                            <lem wit="#KK #IV #V" xml:id="lem.11">szérűt.<note type="critic"
+                                    xml:id="note.4">szérű: elsimított, döngölt terület, ahol
+                                    összegyűjtik és feldolgozzák a learatott gabonát.</note></lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.12">szérüt.</rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.6">
+                    <l xml:id="l.41">Ezen az únott régi pályán</l>
+                    <l xml:id="l.42">e csüggesztő, hitetlen hittel,</l>
+                    <l xml:id="l.43">bamba tűréssel, mint a bárány</l>
+                    <l xml:id="l.44">hányszor robotlunk még mi itt el?</l>
+                    <l xml:id="l.45">Haladva és <app xml:id="app.12">
+                            <lem wit="#KK" xml:id="lem.12">haladhatatlan,</lem>
+                            <rdg wit="#I #II #III #IV #V" xml:id="rdg.13">haladhatatlan</rdg>
+                        </app></l>
+                    <l xml:id="l.46">megállhatatlan, alhatatlan</l>
+                    <l xml:id="l.47">maradva és maradhatatlan,</l>
+                    <l xml:id="l.48">és telhetetlen, halhatatlan?</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

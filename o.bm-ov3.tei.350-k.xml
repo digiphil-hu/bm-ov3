@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">350.</title>
+                <title key="body" n="3502" type="main">Levél</title>
+                <title type="sub">(Válasz egy kedves ismeretlennek.)</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.350-k</idno>
+                <ref target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.350-k.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat, megjelenés</title></p>
+                    <p xml:id="crit.1.p.2"><hi rend="bold">k</hi> 1 f. magántulajdonban; tintaírású
+                        tisztázat aláírással.</p>
+                    <p xml:id="crit.1.p.3">Első megjelenés posztumusz: <bibl><hi rend="italic"
+                                >Irodalomismeret</hi> 13, 2. sz. (2003): 4–5.</bibl> (A Múzeum
+                        Antikvárium IX. aukciós katalógusának fakszimile-közlése alapján.)</p>
+                    <p xml:id="crit.1.p.4">A vers kéziratának felbukkanásáról elsőként 2003-ban a
+                        Múzeum Antikvárium IX. aukciós katalógusa ad hírt (125. tétel), mely
+                        közreadja a kézirat fakszimiléjét, illetve átírásban közli a szöveget. A
+                        tétel kikiáltási ára 30 000 forint volt, és a következő, X. katalógus
+                        szerint 300 000 forintért kelt el. A kézirat 2018-ban ismét előkerült a
+                        Központi Antikvárium 147. számú árverési katalógusában (47. tétel), ahol
+                        kikiáltási ára 600 000 forint volt. Jelenlegi hollétéről nincs tudomásunk,
+                        ám a Központi Antikvárium online felületén hozzáférhető a vers nagy
+                        felbontású kéziratfotója.</p>
+                    <p xml:id="crit.1.p.5"><title>Szövegkritika</title></p>
+                    <p xml:id="crit.1.p.6">A kéziraton egy javítás látható: Babits a 23. sor
+                        elejéről törli a <hi rend="italic">piros</hi> jelzőt, hogy aztán ugyanebben
+                        a sorban egy későbbi ponton használja fel („szirom, pehely, piros, fehér,”).
+                        A 18. sor utolsó szava az íráskép és a 20. sor végríme („virágot”) alapján
+                        inkább „ágot” alakban olvasható, nem pedig a normatív „ágat” formában, az
+                        efféle alakváltozat nem egyedi Babitsnál, vö. például a <title><hi
+                                rend="italic">Márciusi reggelen</hi></title> című vers soraival:
+                        „pedig a tágot / csak a világot / szeretem”. Babits két oszlopban írja a
+                        fólióra a verset, az első oszlopban az 1–5., a másodikban pedig a 6–7.
+                        versszak szerepel. A fólión néhány folt nehezíti az olvasást. A vers
+                        szövegét betűhíven közöljük.</p>
+                    <p xml:id="crit.1.p.7"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.8">A <title><hi rend="italic">Levél</hi></title> című vers
+                        keletkezéstörténete több ponton is bizonytalan, de a fennmaradt adatok,
+                        valamint filológiai összefüggések alapján viszonylag jól körüljárható. Első
+                        közlésére posztumusz, 2003-ban az <title><hi rend="italic"
+                                >Irodalomismeret</hi></title>ben kerül sor, ez tehát megmagyarázza,
+                        hogy a korábbi Babits-kiadások és bibliográfiák miért nem tartják számon a
+                        költeményt. A szöveg egyetlen ismert kézirata egy fólión maradt fenn, melyen
+                        egy helyen javítás figyelhető meg, illetve több, a szöveget érintő folt
+                        nehezíti az olvasást. A kézirat alapján Babits egységesen jegyzi le a
+                        szöveget, jelentősebb átdolgozás nem látható.</p>
+                    <p xml:id="crit.1.p.9">A vers keletkezési ideje közvetlenül nem határozható meg,
+                        azonban belső és külső utalások alapján az 1910-es évek körüli időszakhoz
+                        köthető, erre utal egyrészt a szöveg intertextuális kapcsolata az 1909-ben
+                        keletkezett <title><hi rend="italic">Szonettek</hi></title> egyik sorával
+                        („aki ismer, akit nem ismersz / talán szivedet nyitja ki” <hi rend="italic"
+                                >[<title>Levél</title>];</hi> „Ki hajdan annyi szívek kulcsa voltál,
+                        / Szonett, aranykulcs, zárd el szívemet, / erősen, hogy csak rokonom
+                        nyithassa.” <hi rend="italic">[<title>Szonettek</title>]</hi>), másrészt a
+                        Babits ekkori lírájára jellemző tematikus és motivikus háló.</p>
+                    <p xml:id="crit.1.p.10">A keletkezéstörténet szempontjából igen fontos az az
+                        1911. június 5-én kelt levél, amelyet egy „B. B.” monogrammal jelölt,
+                        ismeretlen hölgy küld Babitsnak: „Kedves Babits, most, hogy leültem írni
+                        lepett csak meg, hogy mennyire nem ismerem, azt sem tudom nem bántja-e ez a
+                        pár alkalmatlankodó szó, nem érzi-e vállveregetésnek, a mi símogatás akar
+                        lenni. Kedves Babits ha ma nem lennék ilyen pompásan egyedül, maradnék a jól
+                        nevelt kisasszony és nem merném megírni, hogy nagyon szeretem és mindig
+                        örülök, ha felfedezem a nevét s az utolsó Nyugat mindig a legkedvesebb
+                        emlékem lesz, pedig nincs benne semmi, csak a maga versei. Valami egészen
+                        más a muzsikájuk, mint a többinek. Persze, én azt &lt;,&gt; hiszem, – oh
+                        bocsásson meg, csaknem megírtam és azért biztosan összeráncolná a homlokát a
+                        tanár ur. – Nagyon jól érzi magát? Vagy többet mosolyog valaki? Erre azért
+                        gondoltam, mert az olasz emlékeit szedi elő. Ha én nagyon kedves akarok
+                        lenni – ez az egyetlen a mit igazán tudok – <placeName>Firenzé</placeName>re
+                        gondolok, s ha még nagyon jól is érzem magam mesélek is egy-egy kicsit. Volt
+                        már ott? Sehol nem lehet úgy álmodva élni. Soha senki meg nem érinti – soha
+                        hangosan nem szólnak – nevetni is furcsán, emlékezve szoktak. Most három éve
+                        pünkösd kedvéért kivilágították a Palazzo Vecchio tornyát. Mesebeli óriás
+                        királylyány mézeskalács-háza lett belőle. Én hiszem, hogy ott mese-emberek
+                        járnak. Volt már ott, elmegy oda? En úgy szeretném, ha maga
+                            <placeName>Firenzé</placeName>ről beszélne. Bocsásson meg nekem, tudom
+                        furcsa gondolkozás, hogy a mi nekem szép, neked is szép, de nekünk vannak
+                        közös kedves embereink is. Lássa, most jut eszembe, sokkal okosabb és
+                        kedvesebb lenne egy pár fehér rózsát küldeni. Meg is teszem, ha haza megyek.
+                        Otthon van három rózsafám. Milyent szeret? Fehér, piros? Mulatságos, hogy
+                        kérdezek, |: mintha: | feleletet várnék. Igaz, hogy erre kaphatok. –
+                        Köszöntöm édes Babits, köszönöm az utolsó verseit. Ha eljut
+                            <placeName>Firenzé</placeName>be maradjon fenn harangszó után a
+                        Piazzalén és várja meg a holdat. Azok a versek az enyeim lesznek. Bolond
+                        bizakodás, de nékem nagy öröm. Szerető hálás hive В. В.” (<bibl><hi
+                                rend="smallcaps">Babits</hi> 2005, 188–189.</bibl>)</p>
+                    <p xml:id="crit.1.p.11">A levél érzelmileg telített hangon szól a költőhöz,
+                        dicséri verseit, illetve arra is kitér, hogy Babits éppen „olasz emlékeit
+                        szedi elő”, ez feltehetően az <title><hi rend="italic">Egy régi szerelmes
+                                Velencében</hi></title> című versre utal, mely néhány nappal a levél
+                        kelte előtt, 1911. június 1-jén jelenik meg a <title><hi rend="italic"
+                                >Nyugat</hi></title>ban. A levélíró
+                        <placeName>Firenzé</placeName>vel kapcsolatban fogalmaz meg élményszerű,
+                        lírai leírásokat („Sehol nem lehet úgy álmodva élni”), valamint kifejezetten
+                        arra biztatja Babitsot, hogy írjon erről a városról. A <title><hi
+                                rend="italic">Levél</hi></title> című vers több ponton is úgy
+                        olvasható, mint e megszólításra adott válasz, erre utal a mű alcímében
+                        szereplő „válasz” megjelölés, továbbá számos motivikus egyezés, a firenzei
+                        torony képe, mely értelmezhető a Giotto-féle harangtoronyként (mely talán
+                        azért virágtorony, mert maga a katedrális neve Santa Maria del Fiore), a
+                        piros és fehér színek ismétlődése, illetve a rózsák említése („Milyet
+                        szeret? Fehér? Piros?”). A vers firenzei képei ugyanakkor abból a
+                        szempontból problematikusak, hogy Babits 1911 előtt bizonyíthatóan nem jár
+                            <placeName>Firenzé</placeName>ben, itáliai utazásai során 1909-ben
+                            <placeName>Rómá</placeName>ig és <placeName>Nápoly</placeName>ig jut el,
+                            <placeName>Firenze</placeName> csak későbbi, 1912-es útján szerepel az
+                        útitervben. Ez felveti annak lehetőségét, hogy a város leírása nem közvetlen
+                        élményen, hanem olvasmányokon, illetve a képzeletén alapul. A vers „Volt rég
+                        egy kedves városom” sorának értelmezése szintén többfelé mutathat, utalhat
+                        Babits szekszárdi kötődésére, ugyanakkor a firenzei kontextusban inkább egy
+                        imaginált, irodalmi élményként birtokolt városra vonatkozhat, a vers tehát
+                        részben egy képzeleti térben létrejövő dialógus lenyomatának tekinthető.</p>
+                    <p xml:id="crit.1.p.12">A levél írójának személye nem azonosítható biztosan, de
+                        elképzelhető, hogy a „B. B.” monogram <persName>Boncza Bertát</persName>
+                        (későbbi nevén <persName>Csinszkát</persName>) jelöli. Ezt a feltételezést
+                        erősíti a fennmaradt <persName>Csinszka</persName>-levelek stílusa, a rózsák
+                        említése (ugyanis fényképek alapján tudjuk, hogy <persName>Berta</persName>
+                        csucsai szülőházában több rózsabokor is állt), valamint az a biográfiai
+                        adat, hogy a lány fiatalon <placeName>Itáliá</placeName>ba utazik, ugyanis
+                        tizennégy éves korában apja egy betegség után két hónapos utókúrára
+                            <placeName>Velencé</placeName>be viszi (<bibl>[<hi rend="smallcaps"
+                                >Boncza</hi>] 1990, 120.</bibl>), s nem zárható ki, hogy ekkor
+                            <placeName>Firenzé</placeName>be is ellátogatnak. Mindezzel együtt
+                        elképzelhető, hogy a Babitsnak írt levélben emlegetett,
+                            <placeName>Firenzé</placeName>re vonatkozó emlék ebből a néhány évvel
+                        korábbi élményből ered, amennyiben a levél szerzője valóban
+                            <persName>Csinszka</persName>. Ugyanakkor a bizonyítékok nem döntőek,
+                        ezért az azonosítás hipotetikus marad, nincs továbbá adatunk arra
+                        vonatkozóan sem, hogy Babits 1911 folyamán bármiféle kapcsolatot vett volna
+                        fel <persName>Bertá</persName>val. Ismeretségük kezdete jóval későbbre
+                        tehető, első személyes találkozásukra 1916. március 26-án kerül sor,
+                        kapcsolatuk pedig csak 1919-ben mélyül el. (Lásd erről <bibl><hi
+                                rend="smallcaps">Nemeskéri</hi> (szerk.) 2004</bibl>; <bibl><hi
+                                rend="smallcaps">Szénási</hi> 2021.</bibl>)
+                            <persName>Berta</persName> 1910-től négy éven át a svájci Lutryben, a Le
+                        Marronier leánynevelő intézetben tanul, innen kezd intenzív levelezésbe,
+                        előbb a szintén <placeName>Svájc</placeName>ban tartózkodó <persName>Tabéry
+                            Gézá</persName>val, majd 1911 novemberében későbbi férjével,
+                            <persName>Ady Endré</persName>vel is. Mindez arra utal, hogy a fiatal
+                            <persName>Berta</persName> ebben az időszakban tudatosan keres irodalmi
+                        kapcsolatokat, tehát nem zárható ki, hogy Babits felé is kezdeményez
+                        megkeresést. Ez a korai kapcsolatfelvétel azonban nem folytatódik, melyet
+                        Babits magánéleti helyzete is magyarázhat, hiszen 1911 nyarán szerelmi
+                        kapcsolatba kerül harmadfokú unokatestvérével, <persName>Kiss
+                            Böské</persName>vel. (A kapcsolatról lásd a <title><hi rend="italic"
+                                >Bözsikének</hi></title> keletkezéstörténeti jegyzetét.)</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness rend="ink" style="draft" xml:id="I">Magántulajdonban.</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1911-06-05" to="1911-12">1911; 1911. június 5. után(?)</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK" xml:id="lem.1">Levél</lem>
+                        <rdg wit="#I" xml:id="rdg.1"><hi rend="doubleunderline">Levél</hi></rdg>
+                    </app></head>
+                <head type="subtitle">(Válasz egy kedves ismeretlennek.)</head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Ha megszólított valaki,</l>
+                    <l xml:id="l.2">aki ismer, akit nem ismersz:</l>
+                    <l xml:id="l.3">talán szivedet nyitja ki,</l>
+                    <l xml:id="l.4">akire gondolni nem is mersz.</l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.5">Volt rég egy kedves városom</l>
+                    <l xml:id="l.6">légbe támaszkodik a tornya</l>
+                    <l xml:id="l.7">s a felhő hogyha átoson</l>
+                    <l xml:id="l.8">olyan rajta mint egy vitorla.</l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.9">Van ott még egy virágtorony,</l>
+                    <l xml:id="l.10">piros-fehér kövekből orma,</l>
+                    <l xml:id="l.11">piros szirom, fehér szirom,</l>
+                    <l xml:id="l.12">minthogyha gyermek rakta volna.</l>
+                </lg>
+                <lg xml:id="lg.4">
+                    <l xml:id="l.13">Valóban egy nagy, friss gyerek</l>
+                    <l xml:id="l.14">rakta hajdan, a neve Giotto:<note type="critic" xml:id="note.1"
+                            >Giotto: a firenzei dómhoz tartozó harangtorony, a Campanile di Giotto
+                            (magyarul: Giotto harangtornya) Firenze történelmi városközpontjában
+                            áll, építését 1334-ben kezdték meg Giotto di Bondone tervei alapján, és
+                            mintegy huszonöt évvel később, 1359-ben fejezték be. Külső
+                            márványburkolatán a fehér és zöld alapszínek mellett a piros is
+                            hangsúlyos.</note></l>
+                    <l xml:id="l.15">piros kövek – fehér kövek –</l>
+                    <l xml:id="l.16">ó rég tudom, hogy <unclear>él</unclear>ni ott jó!</l>
+                </lg>
+                <lg xml:id="lg.5">
+                    <l xml:id="l.17">De én itt élek, bús gyerek.</l>
+                    <l xml:id="l.18">Kis levél, mint a fa az ágot</l>
+                    <l xml:id="l.19">szeleknek messze küldelek: </l>
+                    <l xml:id="l.20">mondd hogy szeretem a virágot.</l>
+                </lg>
+                <lg xml:id="lg.6">
+                    <l xml:id="l.21">Szelekkel messze menj, regélj</l>
+                    <l xml:id="l.22">az őszi fáról a tavasznak:</l>
+                    <l xml:id="l.23"><app xml:id="app.2">
+                            <lem wit="#KK" xml:id="lem.2">szirom,</lem>
+                            <rdg wit="#I" xml:id="rdg.2"><del>piros</del> szirom,</rdg>
+                        </app> pehely, piros, fehér,</l>
+                    <l xml:id="l.24">szeretem ha együtt havaznak.</l>
+                </lg>
+                <lg xml:id="lg.7">
+                    <l xml:id="l.25">Amit szeretnék, megirom:</l>
+                    <l xml:id="l.26">szeretném hogyha tarka lenne</l>
+                    <l xml:id="l.27">piros szirom, fehér szirom,</l>
+                    <l xml:id="l.28">friss gyermek tudnék lenni benne.</l>
+                </lg>
+                <p xml:id="p.1"><app xml:id="app.3">
+                        <lem wit="#KK" xml:id="lem.3"/>
+                        <rdg wit="#I" xml:id="rdg.3"><seg type="signature">Babits Mihály</seg></rdg>
+                    </app></p>
+            </div>
+        </body>
+    </text>
+</TEI>

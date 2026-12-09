@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+        <teiHeader>
+                <fileDesc>
+                        <titleStmt>
+                                <title type="num">431.</title>
+                                <title key="body" n="4312" type="main">[fonnyadt gyerek
+                                        vagyok…]</title>
+                                <author>
+                                        <persName>
+                                                <surname>Babits</surname>
+                                                <forename>Mihály</forename><idno type="ITIdata"
+                                                  >Q156</idno>
+                                        </persName>
+                                </author>
+                        </titleStmt>
+                        <editionStmt>
+                                <edition><objectName xml:lang="hu">Digitális kritikai
+                                                kiadás</objectName><objectName xml:lang="en">Digital
+                                                critical edition</objectName></edition>
+                                <respStmt>
+                                        <resp xml:lang="hu">Főszerkesztő: </resp>
+                                        <resp xml:lang="en">Editor-in-chief: </resp>
+                                        <persName>
+                                                <surname>Palkó</surname>
+                                                <forename>Gábor</forename>
+                                                <idno type="ITIdata">Q245084</idno><idno
+                                                  type="ORCID">0000-0002-4394-8577</idno>
+                                        </persName>
+                                </respStmt>
+                                <respStmt>
+                                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                                        <resp xml:lang="en">Editor: </resp>
+                                        <persName>
+                                                <surname>Major</surname>
+                                                <forename>Ágnes</forename><idno type="ITIdata"
+                                                  >Q470033</idno>
+                                                <idno type="ORCID">0000-0003-0586-0969</idno>
+                                        </persName>
+                                </respStmt>
+                                <respStmt>
+                                        <resp xml:lang="hu">TEI-specifikáció: </resp>
+                                        <resp xml:lang="en">TEI-specification: </resp>
+                                        <persName>
+                                                <surname>Fellegi</surname>
+                                                <forename>Zsófia</forename><idno type="ITIdata"
+                                                  >Q349971</idno><idno type="ORCID"
+                                                  >0000-0001-9199-1759</idno></persName>
+                                </respStmt>
+                        </editionStmt>
+                        <publicationStmt>
+                                <publisher><orgName>DigiPhil <ref type="url"
+                                                  >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                                                  Kutatóintézet<idno type="ITIdata">Q2256</idno><ref
+                                                  type="url"
+                                        >https://iti.abtk.hu</ref></orgName></publisher>
+                                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                                <date when="2026">2026</date>
+                                <availability>
+                                        <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs
+                                                4.0 International<ref type="url"
+                                                  >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                                </availability>
+                                <idno type="PID">o.bm-ov3.tei.431-k</idno>
+                                <ref
+                                        target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.431-k.xml"
+                                        type="url">A vers TEI XML átirata a DigiPhil GitHub
+                                        repozitóriumában</ref>
+                        </publicationStmt>
+                        <notesStmt>
+                                <note type="critIntro" xml:id="crit.1">
+                                        <p xml:id="crit.1.p.1"><title>Kézirat</title></p>
+                                        <p xml:id="crit.1.p.2"><hi rend="bold">k</hi>
+                                                <bibl>OSZK Fond III/1683/13.</bibl> 1 f., rektó,
+                                                bizonytalan műfajú, ceruzaírású töredék aláírás
+                                                nélkül, együtt az <title><hi rend="italic">Ernst
+                                                  Lissauernek</hi></title> című verssel, a
+                                                  <title><hi rend="italic">[mint a ketrecben az
+                                                  állat...]</hi></title> kezdetű töredékkel és egyéb
+                                                feljegyzéssel.</p>
+                                        <p xml:id="crit.1.p.3"><title>Szövegkritika</title></p>
+                                        <p xml:id="crit.1.p.4">A kézirat szövegét betűhíven
+                                                közöljük. A töredék első, <hi rend="italic"
+                                                  >fonnyadt</hi> szavának <hi rend="italic">n</hi>
+                                                betűit Babits összerántva írja le.</p>
+                                        <p xml:id="crit.1.p.5">Javításunk:</p>
+                                        <p xml:id="crit.1.p.6">2. A <hi rend="italic">megfognám</hi>
+                                                <hi rend="italic">á</hi>-jára kitettük a tollhiba
+                                                miatt hiányzó ékezetet.</p>
+                                        <p xml:id="crit.1.p.7"><title>Keletkezéstörténet</title></p>
+                                        <p xml:id="crit.1.p.8">A <title><hi rend="italic">[fonnyadt
+                                                  gyerek vagyok…]</hi></title> kezdetű, bizonytalan
+                                                műfajú töredék ceruzával írt kézirata egy
+                                                négyzetrácsos papírlap rektóján maradt fenn. A
+                                                szöveg ugyanazon a fólión található, mint az
+                                                  <title><hi rend="italic">Ernst
+                                                  Lissauernek</hi></title> című vers, a <title><hi
+                                                  rend="italic">[mint a ketrecben az
+                                                  állat…]</hi></title> kezdetű töredék, valamint
+                                                további, nem versjellegű feljegyzések.</p>
+                                        <p xml:id="crit.1.p.9">A kéziratkatalógus 1915-re teszi
+                                                töredék keletkezését, azonban a <bibl>Fond
+                                                  III/1683.</bibl> jelzet alatt fennmaradt
+                                                négyzetrácsos anyag egészére jellemző, hogy Babits
+                                                hosszabb időn át, megszakításokkal használta a
+                                                lapokat, a keletkezés ideje ezért nem minden esetben
+                                                határozható meg pusztán az íráshordozó alapján.
+                                                (Lásd erről az <hi rend="italic"><title>Ady
+                                                  Endrének</title></hi> keletkezéstörténeti
+                                                jegyzetét.) Ebben az esetben azonban a fizikai
+                                                együttállás filológiai szempontból irányadó lehet,
+                                                ugyanis az <title><hi rend="italic">Ernst
+                                                  Lissauernek</hi></title> című kéziratban maradt
+                                                vers keletkezése a történeti, illetve szöveges
+                                                összefüggések alapján 1914-re vagy 1915-re tehető,
+                                                tehát a vele azonos fólión szereplő töredék
+                                                keletkezése feltehetőleg szintén ezekhez az évekhez
+                                                köthető.</p>
+                                        <p xml:id="crit.1.p.10">A szöveg nem mutat továbbvezethető
+                                                gentikus kapcsolatot Babits későbbi költői vagy
+                                                prózai műveivel, a benne megjelenő képeket nem
+                                                használja fel más műben. Mindezek alapján a
+                                                  <title><hi rend="italic">[fonnyadt gyerek
+                                                  vagyok…]</hi></title> kezdetű töredék keletkezési
+                                                idejét 1914-re vagy 1915-re tesszük. </p>
+                                </note>
+                        </notesStmt>
+                        <sourceDesc>
+                                <listWit>
+                                        <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                                        <witness rend="lead-pencil" style="draft" xml:id="I">k OSZK
+                                                Fond III/1683/13.</witness>
+                                </listWit>
+                                <msDesc>
+                                        <msIdentifier>
+                                                <repository>ITIdata</repository>
+                                        </msIdentifier>
+                                </msDesc>
+                                <bibl>
+                                        <title level="m">Babits Mihály összes versei
+                                                1911–1915</title>
+                                        <idno type="ISBN">978-963-672-046-9</idno>
+                                        <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                                        <publisher>
+                                                <orgName>reciti</orgName>
+                                                <ref type="url">https://www.reciti.hu/</ref>
+                                        </publisher>
+                                        <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                                                <resp xml:lang="en">Editor: </resp>
+                                                <persName>
+                                                  <surname>Major</surname>
+                                                  <forename>Ágnes</forename><idno type="ITIdata"
+                                                  >Q470033</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Szerkesztő: </resp>
+                                                <resp xml:lang="en">Editor: </resp>
+                                                <persName>
+                                                  <surname>Szénási</surname>
+                                                  <forename>Zoltán</forename>
+                                                  <idno type="ITIdata">Q330772</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Lektor: </resp>
+                                                <resp xml:lang="en">Lector: </resp>
+                                                <persName>
+                                                  <surname>Buda</surname>
+                                                  <forename>Attila</forename><idno type="ITIdata"
+                                                  >Q241995</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Tördelés: </resp>
+                                                <resp xml:lang="en">Typesetting: </resp>
+                                                <persName>
+                                                  <surname>Hegedüs</surname>
+                                                  <forename>Béla</forename>
+                                                  <idno type="ITIdata">Q469952</idno>
+                                                </persName>
+                                                <persName>
+                                                  <surname>Hernády</surname>
+                                                  <forename>Judit</forename>
+                                                  <idno type="ITIdata">Q349962</idno>
+                                                </persName>
+                                                <persName>
+                                                  <surname>Szilágyi N.</surname>
+                                                  <forename>Zsuzsa</forename>
+                                                  <idno type="ITIdata">Q293250</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <date when="2026">2026</date>
+                                        <ref target="https://github.com/digiphil-hu/bm-ov3"
+                                                type="url">A digitális kritikai kiadás TEI XML
+                                                átirata a GitHub repozitóriumban</ref>
+                                        <idno type="DOI"
+                                                >https://doi.org/10.5281/zenodo.25019202</idno>
+                                </bibl>
+                        </sourceDesc>
+                </fileDesc>
+                <encodingDesc>
+                        <variantEncoding location="internal" method="parallel-segmentation"/>
+                </encodingDesc>
+                <profileDesc>
+                        <langUsage>
+                                <language ident="hu"/>
+                        </langUsage>
+                        <textClass>
+                                <keywords corresp="poem" scheme="GETTY_AAT">
+                                        <term>Vers<idno type="GETTY_AAT"
+                                                >GETTY_AAT:300026451</idno></term>
+                                </keywords>
+                        </textClass>
+                        <creation>
+                                <date from="1914" to="1915">1914–1915</date>
+                                <placeName> </placeName>
+                        </creation>
+                </profileDesc>
+        </teiHeader>
+        <text>
+                <body>
+                        <div xml:id="d.1">
+                                <head type="title"><app xml:id="app.1">
+                                                <lem wit="#KK" xml:id="lem.1">[fonnyadt gyerek
+                                                  vagyok…]</lem>
+                                                <rdg wit="#I" xml:id="rdg.1"/>
+                                        </app></head>
+                                <lg xml:id="lg.1">
+                                        <l xml:id="l.1"><app xml:id="app.2">
+                                                  <lem wit="#KK" xml:id="lem.2">fonnyadt</lem>
+                                                  <rdg wit="#I" xml:id="rdg.2">fonnyadt<note
+                                                  type="critic" xml:id="note.1"> Az <hi
+                                                  rend="italic">n</hi> betűk
+                                                  összerántva.</note></rdg>
+                                                </app> gyerek vagyok de azért</l>
+                                        <l xml:id="l.2">Ha <app xml:id="app.3">
+                                                  <lem wit="#KK" xml:id="lem.3">megfognám</lem>
+                                                  <rdg wit="#I" xml:id="rdg.3">megfognam</rdg>
+                                                </app> maga régen a földön</l>
+                                        <l xml:id="l.3">lenne, halott szaga lenne régen</l>
+                                </lg>
+                        </div>
+                </body>
+        </text>
+</TEI>

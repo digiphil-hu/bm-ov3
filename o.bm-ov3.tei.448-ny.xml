@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+        <teiHeader>
+                <fileDesc>
+                        <titleStmt>
+                                <title type="num">448.</title>
+                                <title key="body" n="4481" type="main">Pro Domo</title>
+                                <title type="sub">1915.</title>
+                                <author>
+                                        <persName>
+                                                <surname>Babits</surname>
+                                                <forename>Mihály</forename><idno type="ITIdata"
+                                                  >Q156</idno>
+                                        </persName>
+                                </author>
+                        </titleStmt>
+                        <editionStmt>
+                                <edition><objectName xml:lang="hu">Digitális kritikai
+                                                kiadás</objectName><objectName xml:lang="en">Digital
+                                                critical edition</objectName></edition>
+                                <respStmt>
+                                        <resp xml:lang="hu">Főszerkesztő: </resp>
+                                        <resp xml:lang="en">Editor-in-chief: </resp>
+                                        <persName>
+                                                <surname>Palkó</surname>
+                                                <forename>Gábor</forename>
+                                                <idno type="ITIdata">Q245084</idno><idno
+                                                  type="ORCID">0000-0002-4394-8577</idno>
+                                        </persName>
+                                </respStmt>
+                                <respStmt>
+                                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                                        <resp xml:lang="en">Editor: </resp>
+                                        <persName>
+                                                <surname>Major</surname>
+                                                <forename>Ágnes</forename><idno type="ITIdata"
+                                                  >Q470033</idno>
+                                                <idno type="ORCID">0000-0003-0586-0969</idno>
+                                        </persName>
+                                </respStmt>
+                                <respStmt>
+                                        <resp xml:lang="hu">TEI-specifikáció: </resp>
+                                        <resp xml:lang="en">TEI-specification: </resp>
+                                        <persName>
+                                                <surname>Fellegi</surname>
+                                                <forename>Zsófia</forename><idno type="ITIdata"
+                                                  >Q349971</idno><idno type="ORCID"
+                                                  >0000-0001-9199-1759</idno></persName>
+                                </respStmt>
+                        </editionStmt>
+                        <publicationStmt>
+                                <publisher><orgName>DigiPhil <ref type="url"
+                                                  >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                                                  Kutatóintézet<idno type="ITIdata">Q2256</idno><ref
+                                                  type="url"
+                                        >https://iti.abtk.hu</ref></orgName></publisher>
+                                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                                <date when="2026">2026</date>
+                                <availability>
+                                        <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs
+                                                4.0 International<ref type="url"
+                                                  >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                                </availability>
+                                <idno type="PID">o.bm-ov3.tei.448-ny</idno>
+                                <ref
+                                        target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.448-ny.xml"
+                                        type="url">A vers TEI XML átirata a DigiPhil GitHub
+                                        repozitóriumában</ref>
+                        </publicationStmt>
+                        <notesStmt>
+                                <note type="critIntro" xml:id="crit.1">
+                                        <p xml:id="crit.1.p.1"><title>Megjelenés</title></p>
+                                        <p xml:id="crit.1.p.2">Első megjelenés: <bibl><hi
+                                                  rend="italic">Nyugat</hi> 8, 22. sz. (1915. nov.
+                                                  16.): 1251.</bibl> (<title><hi rend="italic"
+                                                  >Versek, előszavakkal</hi></title> gyűjtőcím
+                                                alatt; együtt az <hi rend="italic"><title>Ady
+                                                  Endrének</title>,</hi>
+                                                <hi rend="italic"><title>A „Fiamhoz”</title>,</hi> a
+                                                  <title><hi rend="italic">Prológus</hi></title> és
+                                                a <hi rend="italic"><title>Miatyánk</title></hi>
+                                                című versekkel, ötödikként.) – További megjelenések:
+                                                  <bibl><hi rend="italic">Világ</hi>, 1915. nov.
+                                                  17., 7</bibl>; <bibl>R1 126–127</bibl>; <bibl>R2
+                                                  128–129</bibl>; <bibl>V 260</bibl>; <bibl>ÖV
+                                                  235.</bibl></p>
+                                        <p xml:id="crit.1.p.3"><title>Szövegkritika,
+                                                  szövegváltozatok</title></p>
+                                        <p xml:id="crit.1.p.4">Alapszövegünk az ÖV. A vers szövege
+                                                már a V-ben kialakul. Mindkét helyen „1916.” áll az
+                                                alcímben, amit emendálnunk kellett, mert a vers már
+                                                a <title><hi rend="italic">Nyugat</hi></title> 1915.
+                                                november 16-i számában megjelenik, <title><hi
+                                                  rend="italic">Versek, előszavakkal</hi></title>
+                                                gyűjtőcím alatt, <title><hi rend="italic">Vers,
+                                                  támadásokra</hi></title> címmel és <title><hi
+                                                  rend="italic">Pro domo – minden megjegyzés nélkül.
+                                                  Tetszés szerint kommentálható</hi></title>
+                                                alcímmel. Másnap a Vi is ezzel az alcímmel veszi át;
+                                                az R1 és az R2 sem alcímet, sem pedig évszámot nem
+                                                illeszt hozzá. A cím <hi rend="italic">Domo</hi>
+                                                szavának D-jét azért hagytuk meg, mert a Babits
+                                                életében megjelent kötetek tartalomjegyzékei is így
+                                                közlik.</p>
+                                        <p xml:id="crit.1.p.5"><title>Keletkezéstörténet</title></p>
+                                        <p xml:id="crit.1.p.6">A versnek nincs ismert kézirata.
+                                                  <persName>Szilasi Vilmos</persName> saját
+                                                  <title><hi rend="italic"
+                                                >Recitativ</hi></title>-kötetének 1916 januárjára
+                                                vonatkozó datálása (<bibl><hi rend="smallcaps"
+                                                  >Kelevéz</hi> 1994, 757.</bibl>)<bibl><idno
+                                                  type="ITIdata">Q329528</idno></bibl> téves, mivel
+                                                a vers 1915. november 16-án már nyomtatásban
+                                                megjelenik. A <hi rend="italic"><title>Pro
+                                                  Domo</title></hi> nem sokkal a közlés előtt, 1915
+                                                őszének kiélezett konfliktushelyzetében keletkezik,
+                                                méghozzá a <title><hi rend="italic">Játszottam a
+                                                  kezével</hi></title> körül kibontakozó sajtóviták
+                                                kontextusában, és erre a versszöveg is visszautal a
+                                                „kedvesem kisujja miatt!” fordulattal. A
+                                                rendelkezésre álló adatok alapján a vers megírása
+                                                tehát 1915. október 20. és november 16. közé tehető.
+                                                A kezdő dátum ahhoz a naphoz kapcsolódik, amikor
+                                                  <persName>Rákosi Jenő</persName> a <title><hi
+                                                  rend="italic">Budapesti Hírlap</hi></title>
+                                                hasábjain nyílt támadást intéz Babits ellen. A
+                                                támadás hazafiatlansággal vádolja a költőt, és
+                                                tanári alkalmasságát is kétségbe vonja, s
+                                                összekapcsolja a költemény lírai gesztusait a
+                                                háborús áldozatvállalás diskurzusával. A vádak
+                                                gyorsan továbbgyűrűznek, és kiterjedt hírlapi vitát
+                                                indítanak el, melyben csaknem félszáz cikk
+                                                foglalkozik Babits személyével és költészetével.
+                                                (Lásd ehhez a <title><hi rend="italic">Játszottam a
+                                                  kezével</hi></title> keletkezéstörténeti
+                                                jegyzetét.) A konfliktus közvetlen egzisztenciális
+                                                következményekkel jár, mivel Babits tanári állása is
+                                                veszélybe kerül, és egy időre elveszíti azt. Ebben a
+                                                nyomás alatt álló helyzetben születik meg a <hi
+                                                  rend="italic"><title>Pro Domo</title>,</hi> mely a
+                                                címével is személyes önvédelmi megszólalásra utal,
+                                                ugyanis a latin kifejezés szerint a vers saját
+                                                ügyben, saját védelmében keletkezik, Babits tehát
+                                                közvetlenül reflektál a körülötte zajló
+                                                támadásokra.</p>
+                                        <p xml:id="crit.1.p.7">A fő motívum, a bor, továbbá a
+                                                koccintás motívuma játékba hozza a közösségi rítust
+                                                és az iróniát, a „véres föld” képe pedig a háborús
+                                                háttérre utal, s a költő voltaképpen a saját
+                                                helyzetét is a történelmi pillanat részeként
+                                                értelmezi az ironikus és egyben ünnepélyes hangütésű
+                                                verssel. Első, <title><hi rend="italic"
+                                                  >Nyugat</hi></title>-beli közlésekor Babits
+                                                  <title><hi rend="italic">Versek,
+                                                  előszavakkal</hi></title> főcímmel öt költeményt
+                                                ad közre rövid szerzői kommentárokkal. A füzér
+                                                kifejezetten védekező funkciója egyértelmű, mivel
+                                                Babits ebben a formában rendezi újra korábbi és
+                                                friss verseit a támadások kontextusában. A
+                                                záródarabként szereplő <hi rend="italic"><title>Pro
+                                                  Domo</title>,</hi> mely ekkor még <title><hi
+                                                  rend="italic">Vers, támadásokra</hi></title> címen
+                                                jelenik meg, nyílt állásfoglalás a konzervatív
+                                                sajtóval szemben, s a füzér részeként közölt többi
+                                                költeménnyel ellentétben nem fűz magyarázatot a
+                                                vershez, tehát a szöveg önmagában vállalja a
+                                                megszólalás kockázatát. A megjelenés kapcsán
+                                                  <persName>Kardos Pál</persName> megjegyzi:
+                                                „bízvást mondhatjuk, hogy az egész versciklust azért
+                                                tette közzé a költő, hogy ezt a költeményt
+                                                odasorolhassa, mint legnyomatékosabbat a végére
+                                                helyezve.” (<bibl><hi rend="smallcaps">Kardos</hi>
+                                                  1972, 167.</bibl>)<bibl><idno type="ITIdata"
+                                                  >Q329524</idno></bibl> A következő napon, 1915.
+                                                november 17-én a <title><hi rend="italic"
+                                                  >Világ</hi></title> a <title><hi rend="italic"
+                                                  >Nyugat</hi></title>ból átvéve egymás mellett
+                                                közli Babits versét és <persName>Ady
+                                                  Endre</persName>
+                                                <title><hi rend="italic">Ifjú szívekben
+                                                  élek</hi></title> című, <title><hi rend="italic"
+                                                  >Vén csaholóknak küldöm</hi></title> alcímmel
+                                                ellátott költeményét, mely egyértelmű szolidaritási
+                                                gesztusként jelenik meg a kortársak számára.
+                                                  (<bibl><hi rend="smallcaps">Kardos</hi> 1972,
+                                                  168</bibl><bibl><idno type="ITIdata"
+                                                  >Q329524</idno></bibl>; <bibl><hi rend="smallcaps"
+                                                  >Róna</hi> 2014, 84.</bibl>)<bibl><idno
+                                                  type="ITIdata">Q329570</idno></bibl></p>
+                                        <p xml:id="crit.1.p.8">A vers a <title><hi rend="italic"
+                                                  >Recitativ</hi></title> kötetben az <title><hi
+                                                  rend="italic">Isten kezében</hi></title> című
+                                                ciklusba kerül, s ennek kapcsán <persName>Rába
+                                                  György</persName> megjegyzi, hogy a <title><hi
+                                                  rend="italic">Pro Domo</hi></title>
+                                                „[t]ulajdonképpen a <title><hi rend="italic"
+                                                  >Recitativ</hi></title> kötet előző, görög című
+                                                ciklusába illenék, ha úgy gondoljuk, a latin vers-
+                                                és a görög cikluscím értelme szinte azonos. Csakhogy
+                                                a görög címen összefogott, »pro domo« írt versek az
+                                                élet alanyi föltételei közt, irodalmi harcokat,
+                                                személyes megpróbáltatásokat visszhangzó alkotások,
+                                                s mivel az <title><hi rend="italic">Ady
+                                                  Endrének</hi></title> és <title><hi rend="italic"
+                                                  >A »Fiamhoz«</hi></title> is köztük van, az
+                                                egyiknek az irodalmi háborúság, a másiknak a belső
+                                                vérzés vallomása többé-kevésbé határt szab.”
+                                                  (<bibl><hi rend="smallcaps">Rába</hi> 1981,
+                                                  484.</bibl>)<bibl><idno type="ITIdata"
+                                                  >Q329563</idno></bibl> Szintén
+                                                  <persName>Rába</persName> mutat rá, hogy a
+                                                címválasztás a cicerói <hi rend="italic">pro
+                                                  domo</hi> fordulatra vezethető vissza, ugyanakkor
+                                                intertextuális viszonyba lép <persName>Arany
+                                                  János</persName>
+                                                <title><hi rend="italic">Ártatlan dac</hi></title>
+                                                című versével is. A hazára emelt pohár
+                                                  <persName>Vörösmarty Mihály</persName>
+                                                <title><hi rend="italic">Fóti dal</hi></title>át
+                                                idézi meg („És ürítsük a hazáért / E pohárt: / Egy
+                                                pohár bor a hazáért / Meg nem árt”), a kettős
+                                                jelentésre épülő, ironikusan retorikus beszédmód
+                                                pedig a korabeli politikai nyelvhasználat reflexív
+                                                újraértelmezéseként is olvasható. (<bibl><hi
+                                                  rend="smallcaps">Rába</hi> 1981,
+                                                  488.</bibl>)<bibl><idno type="ITIdata"
+                                                  >Q329563</idno></bibl> Az ilyen rejtett utalások,
+                                                „burkolt idézetek” Babits költészetének jellegzetes
+                                                sajátosságai közé tartoznak. Ezekben más szerzők
+                                                sorai vagy fordulatai köszönnek vissza, ám nem
+                                                választja el őket formai eszközökkel saját
+                                                szövegétől, sem idézőjellel, sem tipográfiai
+                                                kiemeléssel, sem az előzmény explicitté tételével
+                                                nem jelzi eredetüket, s a felidézett motívumokat
+                                                többnyire átalakítva, olykor alig módosítva építi be
+                                                a versbe úgy, hogy azok a kompozíció egészébe
+                                                illeszkedjenek. <persName>J. Soltész
+                                                  Katalin</persName> szerint Babits „azzal a
+                                                nyilvánvaló szándékkal használja föl a másik költő
+                                                gondolatát, hogy az olvasó ráismerjen. Az ilyen
+                                                reminiszcenciák a verset mintegy kétszólamúvá
+                                                teszik, két költő hangját halljuk ki egyszerre
+                                                belőle, – vagy egy másik zenei hasonlattal élve,
+                                                olyanok, amikor egyik zeneszerző a másik témájára
+                                                komponál változatot. Babits költői
+                                                reminiszcenciáiból egyszersmind szellemilelki
+                                                rokonsága, családfája is kibontakozik: a
+                                                leggyakoribbak a <persName>Vörösmarty</persName>- és
+                                                  <persName>Arany</persName>-vonatkozások.”
+                                                  (<bibl><hi rend="smallcaps">J. Soltész</hi> 1965,
+                                                  105.</bibl>)<bibl><idno type="ITIdata"
+                                                  >Q329514</idno></bibl></p>
+                                </note>
+                        </notesStmt>
+                        <sourceDesc>
+                                <listWit>
+                                        <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                                        <witness xml:id="I">Nyugat (Ny)</witness>
+                                        <witness xml:id="II">Világ (Vi)</witness>
+                                        <witness xml:id="III">Recitativ 1916 (R1)</witness>
+                                        <witness xml:id="IV">Recitativ 1920 (R2)</witness>
+                                        <witness xml:id="V">Versek (V)</witness>
+                                        <witness xml:id="VI">Összes versek (ÖV)</witness>
+                                </listWit>
+                                <msDesc>
+                                        <msIdentifier>
+                                                <repository>ITIdata</repository>
+                                        </msIdentifier>
+                                </msDesc>
+                                <bibl>
+                                        <title level="m">Babits Mihály összes versei
+                                                1911–1915</title>
+                                        <idno type="ISBN">978-963-672-046-9</idno>
+                                        <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                                        <publisher>
+                                                <orgName>reciti</orgName>
+                                                <ref type="url">https://www.reciti.hu/</ref>
+                                        </publisher>
+                                        <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                                                <resp xml:lang="en">Editor: </resp>
+                                                <persName>
+                                                  <surname>Major</surname>
+                                                  <forename>Ágnes</forename><idno type="ITIdata"
+                                                  >Q470033</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Szerkesztő: </resp>
+                                                <resp xml:lang="en">Editor: </resp>
+                                                <persName>
+                                                  <surname>Szénási</surname>
+                                                  <forename>Zoltán</forename>
+                                                  <idno type="ITIdata">Q330772</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Lektor: </resp>
+                                                <resp xml:lang="en">Lector: </resp>
+                                                <persName>
+                                                  <surname>Buda</surname>
+                                                  <forename>Attila</forename><idno type="ITIdata"
+                                                  >Q241995</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Tördelés: </resp>
+                                                <resp xml:lang="en">Typesetting: </resp>
+                                                <persName>
+                                                  <surname>Hegedüs</surname>
+                                                  <forename>Béla</forename>
+                                                  <idno type="ITIdata">Q469952</idno>
+                                                </persName>
+                                                <persName>
+                                                  <surname>Hernády</surname>
+                                                  <forename>Judit</forename>
+                                                  <idno type="ITIdata">Q349962</idno>
+                                                </persName>
+                                                <persName>
+                                                  <surname>Szilágyi N.</surname>
+                                                  <forename>Zsuzsa</forename>
+                                                  <idno type="ITIdata">Q293250</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <date when="2026">2026</date>
+                                        <ref target="https://github.com/digiphil-hu/bm-ov3"
+                                                type="url">A digitális kritikai kiadás TEI XML
+                                                átirata a GitHub repozitóriumban</ref>
+                                        <idno type="DOI"
+                                                >https://doi.org/10.5281/zenodo.25019202</idno>
+                                </bibl>
+                        </sourceDesc>
+                </fileDesc>
+                <encodingDesc>
+                        <variantEncoding location="internal" method="parallel-segmentation"/>
+                </encodingDesc>
+                <profileDesc>
+                        <langUsage>
+                                <language ident="hu"/>
+                        </langUsage>
+                        <textClass>
+                                <keywords corresp="poem" scheme="GETTY_AAT">
+                                        <term>Vers<idno type="GETTY_AAT"
+                                                >GETTY_AAT:300026451</idno></term>
+                                </keywords>
+                        </textClass>
+                        <creation>
+                                <date from="1915-10-20" to="1915-11-16">1915. október 20. és 1915.
+                                        november 16. között</date>
+                                <placeName> </placeName>
+                        </creation>
+                </profileDesc>
+        </teiHeader>
+        <text>
+                <body>
+                        <div xml:id="d.1">
+                                <head type="title"><app xml:id="app.1">
+                                                <lem wit="#KK #III #IV #V #VI" xml:id="lem.1">Pro
+                                                  Domo</lem>
+                                                <rdg wit="#I #II" xml:id="rdg.1">Vers,
+                                                  támadásokra</rdg>
+                                        </app>
+                                </head>
+                                <head type="subtitle">
+                                        <app xml:id="app.2">
+                                                <lem wit="#KK" xml:id="lem.2">1915.</lem>
+                                                <rdg wit="#I #II #III #IV" xml:id="rdg.2"/>
+                                                <rdg wit="#V #VI" xml:id="rdg.3">1916.</rdg>
+                                        </app>
+                                </head>
+                        </div>
+                        <div xml:id="d.2">
+                                <head type="subtitle"><app xml:id="app.3">
+                                                <lem wit="#KK #III #IV #V #VI" xml:id="lem.3"/>
+                                                <rdg wit="#I #II" xml:id="rdg.4">Pro domo – minden
+                                                  megjegyzés nélkül. Tetszés szerint
+                                                  kommentálható.</rdg>
+                                        </app></head>
+                                <lg xml:id="lg.1">
+                                        <l xml:id="l.1"><app xml:id="app.4">
+                                                  <lem wit="#KK #V #VI" xml:id="lem.4">Úgy</lem>
+                                                  <rdg wit="#I #II #III #IV" xml:id="rdg.5"
+                                                  >Ugy</rdg>
+                                                </app> mint a fát, ezer kicsinyek</l>
+                                        <l xml:id="l.2"><app xml:id="app.5">
+                                                  <lem wit="#KK #V #VI" xml:id="lem.5">ráznak
+                                                  és</lem>
+                                                  <rdg wit="#I #II #III #IV" xml:id="rdg.6">ráznak,
+                                                  és</rdg>
+                                                </app> már a nagy fa remeg.</l>
+                                </lg>
+                                <lg xml:id="lg.2">
+                                        <l xml:id="l.3"><app xml:id="app.6">
+                                                  <lem wit="#KK #V #VI" xml:id="lem.6">Ó,
+                                                  boldog</lem>
+                                                  <rdg wit="#I #II #III #IV" xml:id="rdg.7">Ó
+                                                  boldog</rdg>
+                                                </app> a dús fa, nem busul:</l>
+                                        <l xml:id="l.4">ha rázzák, drága gyümölcse hull.</l>
+                                </lg>
+                                <lg xml:id="lg.3">
+                                        <l xml:id="l.5">Szesznek ma meggyem drága gyümölcs:</l>
+                                        <l xml:id="l.6">Kelyhet ma, versem szent bora, tölts.</l>
+                                </lg>
+                                <lg xml:id="lg.4">
+                                        <l xml:id="l.7"><app xml:id="app.7">
+                                                  <lem wit="#KK #I #II #V #VI" xml:id="lem.7"
+                                                  >Meggybor,</lem>
+                                                  <rdg wit="#III #IV" xml:id="rdg.8">Megybor,<note
+                                                  type="critic" xml:id="note.1">sh</note></rdg>
+                                                </app> pajtások, rajta, kocints:</l>
+                                        <l xml:id="l.8">kicsit fanyar, de egyéb ma nincs.</l>
+                                </lg>
+                                <lg xml:id="lg.5">
+                                        <l xml:id="l.9">A hazára az első telt pohárt:</l>
+                                        <l xml:id="l.10">igyunk, ne szóljunk: inni <hi rend="italic"
+                                                  >nem árt.</hi></l>
+                                </lg>
+                                <lg xml:id="lg.6">
+                                        <l xml:id="l.11">Az emberekre a második,</l>
+                                        <l xml:id="l.12">hogy adjon az isten észt <app
+                                                  xml:id="app.8">
+                                                  <lem wit="#KK #V #VI" xml:id="lem.8">nekik.</lem>
+                                                  <rdg wit="#I #II #III #IV" xml:id="rdg.9"
+                                                  >nekik,<note type="critic" xml:id="note.2"
+                                                  >sh</note></rdg>
+                                                </app></l>
+                                </lg>
+                                <lg xml:id="lg.7">
+                                        <l xml:id="l.13">Most ezt is <hi rend="italic">szótlan,</hi>
+                                                harmadikat,</l>
+                                        <l xml:id="l.14">a kedvesem <hi rend="italic">kisujja</hi>
+                                                miatt!</l>
+                                </lg>
+                                <lg xml:id="lg.8">
+                                        <l xml:id="l.15">Hadd áldozom még e poharat</l>
+                                        <l xml:id="l.16">minden<app xml:id="app.9">
+                                                  <lem wit="#KK #I #III #IV #V #VI" xml:id="lem.9">
+                                                  gyönyörért</lem>
+                                                  <rdg wit="#II" xml:id="rdg.10">gyönyörért,</rdg>
+                                                </app> ami <app xml:id="app.10">
+                                                  <lem wit="#KK #I #III #IV #V #VI" xml:id="lem.10"
+                                                  >megmaradt,</lem>
+                                                  <rdg wit="#II" xml:id="rdg.11">megmaradt</rdg>
+                                                </app></l>
+                                </lg>
+                                <lg xml:id="lg.9">
+                                        <l xml:id="l.17">jóért és rosszért, ami csak ért,</l>
+                                        <l xml:id="l.18">bántalmakért és bánatokért.</l>
+                                </lg>
+                                <lg xml:id="lg.10">
+                                        <l xml:id="l.19">Fanyar nedü, vérizü, nem csoda:</l>
+                                        <l xml:id="l.20">mert véres földből <app xml:id="app.11">
+                                                  <lem wit="#KK #V #VI" xml:id="lem.11">szűrte</lem>
+                                                  <rdg wit="#I #II #III #IV" xml:id="rdg.12"
+                                                  >szürte</rdg>
+                                                </app> a <app xml:id="app.12">
+                                                  <lem wit="#KK #I #II #IV #V #VI" xml:id="lem.12"
+                                                  >fa.</lem>
+                                                  <rdg wit="#III" xml:id="rdg.13">fa<note
+                                                  type="critic" xml:id="note.3">sh</note></rdg>
+                                                </app></l>
+                                </lg>
+                        </div>
+                </body>
+        </text>
+</TEI>

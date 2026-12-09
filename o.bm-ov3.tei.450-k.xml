@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">450.</title>
+                <title key="body" n="4502" type="main">[Honnan e messze szemrehányás?…]</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.450-k</idno>
+                <ref target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.450-k.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat</title></p>
+                    <p xml:id="crit.1.p.2"><hi rend="bold">k</hi> (a kéziratkatalógusban <title><hi
+                                rend="italic">[Kié e messze szemrehányás...]</hi></title> címmel)
+                            <bibl>OSZK Fond III/1772/15.</bibl> 1 f., verzó, ceruzaírású
+                        fogalmazvány aláírás nélkül, az 1915. december 3-i <hi rend="italic"
+                                ><title>Nyugat</title></hi>-est meghívójának hátlapján.</p>
+                    <p xml:id="crit.1.p.3"><title>Szövegkritika</title></p>
+                    <p xml:id="crit.1.p.4">A kézirat szövegét betűhíven közöljük. Két esetben, az 1.
+                        és 4. sorban Babits törlés nélküli variációt ad meg („Kié” / „Honnan”;
+                        „Régi” / „Hegyi”); a főszöveg kialakításakor az utólag beszúrt szavakat
+                        választottuk.</p>
+                    <p xml:id="crit.1.p.5"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.6">A <title><hi rend="italic">[Honnan e messze
+                                szemrehányás?…]</hi></title> kezdetű vers ceruzával írt
+                        fogalmazványát Babits a Márciusi Kör 1915. december 3-i nyugatos estjére
+                        szóló nyomtatott meghívó hátoldalára jegyzi fel. A kéziratkatalógus ez
+                        alapján a verset 1915 végére datálja.</p>
+                    <p xml:id="crit.1.p.7">A Márciusi Kör az 1910-es évek közepétől működő
+                        polgári-szocialista diákegyesület, mely a radikális Galilei Körből vált ki,
+                        s mintegy ellenszervezetté, mérsékeltebb politikai mozgalommá nőtte ki
+                        magát. (<bibl><hi rend="smallcaps">Csunderlik</hi> 2022, 384.</bibl>) A
+                        főiskolásokból és egyetemistákból álló egyesület már 1914-től hívja Babitsot
+                        előadni rendezvényeire. (<bibl><hi rend="smallcaps">Babits</hi> 2008,
+                            17.</bibl>) Babits 1915. április 3-án a Király utca 65. szám alatt tart
+                        előadást a kör szervezésében (<bibl><hi rend="smallcaps">Róna</hi> 2014,
+                            45.</bibl>), tehát ekkor kapcsolatban áll a mozgalom vezető alakjával,
+                            <persName>Illés Bélá</persName>val (1895–1974) is. A háborúellenesség,
+                        illetve a társadalmi reformtörekvések mellett kiálló szervezet ebbéli
+                        tevékenységei miatt tekinthet rá Babits a közéleti szerepvállalása egyik
+                        fórumaként.</p>
+                    <p xml:id="crit.1.p.8">A meghívóhoz mellett egy táviratszöveg is fennmaradt,
+                        melyben a magyar egyetemi ifjúság a „Dunántúli-affér” alkalmával rendezett
+                        nyugatos esten kiáll a „méltatlanul megtámadott magyar modern irodalom”
+                        mellett. A Márciusi Kör nevében küldött üdvözlő üzenetet <persName>Illés
+                            Béla</persName> elnök és <persName>Lukács Kornél</persName> főtitkár
+                        jegyzi, s a szervezet Babits iránti rokonszenvét, illetve szolidaritását
+                        hangsúlyozza. (<bibl><hi rend="smallcaps">Babits</hi> 2008, 99.</bibl>) A
+                                <title><hi rend="italic">Játszottam a kezével</hi></title> című,
+                        1915-ben a <title><hi rend="italic">Nyugat</hi></title>ban megjelent vers
+                        záró sorainak antimilitarista hangsúlya váltja ki a Babits ellen irányuló
+                        sajtóbotrányt, melyre a távirat utal. A támadásokat <persName>Rákosi
+                            Jenő</persName> indítja el a <title><hi rend="italic">Budapesti
+                                Hírlap</hi></title>ban Dunántúli álnéven, majd a vita
+                        nemzetellenességi és felekezeti vádaskodássá fajul, s bár több jelentős író
+                        és kritikus nyilvánosan védelmébe veszi Babitsot, a háborús hisztéria
+                        légkörében a támadások intézményi következményekhez vezetnek, ennek
+                        eredményeként 1915 végén, december 18-án nem választják be a Petőfi
+                        Társaságba. (<bibl><hi rend="smallcaps">Róna</hi> 2014, 91</bibl>; a
+                        sajtóbotrányról részletesen lásd a <title><hi rend="italic">Játszottam a
+                                kezével</hi></title> keletkezéstörténeti jegyzetét.) A fennmaradt
+                        fogalmazvány tehát feltehetőleg az 1915 végi aktuális közéleti és
+                        sajtóeseményekre adott reflexív reakcióként értelmezhető, az „ehós szív”
+                        képe a külső vádak belsővé válását, illetve az én széttagolt, önmaga számára
+                        is nehezen hozzáférhető állapotát tematizálja, keletkezését a
+                        kéziratkatalógus datálásával összhangban 1915 decemberére tesszük.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness rend="lead-pencil" style="draft" xml:id="I">k1 OSZK Fond
+                        III/1772/15.</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date when="1915-12">1915. december</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK" xml:id="lem.1">[Honnan e messze szemrehányás?…]</lem>
+                        <rdg wit="#I" xml:id="rdg.1"/>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1"><app xml:id="app.2">
+                            <lem wit="#KK" xml:id="lem.2">Honnan</lem>
+                            <rdg wit="#I" xml:id="rdg.2"><seg type="variations"
+                                        ><unclear>Kié</unclear></seg>
+                                <seg type="variations"><add place="above" type="insert"
+                                    >Honnan</add></seg></rdg>
+                        </app> e messze szemrehányás?</l>
+                    <l xml:id="l.2">hogy visszajár egy régi jajhang</l>
+                    <l xml:id="l.3">ehós szívembe!</l>
+                    <l rend="level_4" xml:id="l.4"><app xml:id="app.3">
+                            <lem wit="#KK" xml:id="lem.3">Hegyi</lem>
+                            <rdg wit="#I" xml:id="rdg.3"><seg type="variations">Régi</seg>
+                                <seg type="variations"><add place="below" type="insert"
+                                    >Hegyi</add></seg></rdg>
+                        </app> barlang</l>
+                    <l xml:id="l.5">a szívem, annyi boltja van</l>
+                    <l xml:id="l.6">alig ismerhetem magam</l>
+                    <l xml:id="l.7">hogyan lehetne mind kitárni?</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

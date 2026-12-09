@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">441.</title>
+                <title key="body" n="4412" type="main">[Olyan a fény(?) mint a szerelem…]</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.441-k</idno>
+                <ref target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.441-k.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat</title></p>
+                    <p xml:id="crit.1.p.2"><hi rend="bold">k</hi>
+                        <bibl>OSZK Fond III/1408/10.</bibl> 2 f., 2. f. verzó, ceruzaírású, részben
+                        olvashatatlan töredék aláírás nélkül. Az 1. fólió rektóján és verzóján,
+                        valamint a 2. fólió rektóján <persName>Zsolt Béla</persName>
+                        <persName>Babits</persName>hoz írt levele.</p>
+                    <p xml:id="crit.1.p.3"><title>Szövegkritika</title></p>
+                    <p xml:id="crit.1.p.4">A kézirat szövegét betűhíven közöljük. </p>
+                    <p xml:id="crit.1.p.5"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.6">A kéziratkatalógus 1915-re teszi a részben olvashatatlan
+                        töredék keletkezését, illetve <title><hi rend="italic">[Olyan a fény(?) mint
+                                a szerelem…]</hi></title> címmel veszi fel. Az első sor harmadik
+                        szava valóban bizonytalan olvasatú. <persName>Róna Judit</persName>
+                        kronológiája a fólió rektóján olvasható levél keletkezését 1915. július 27.
+                        elé teszi, a levelet <persName>Zsolt Béla</persName>, ekkor még magyar–latin
+                        szakos egyetemi hallgató intézi Babitshoz. (<bibl><hi rend="smallcaps"
+                                >Róna</hi> 2014, 59–60.</bibl>)<bibl><idno type="ITIdata"
+                                >Q329570</idno></bibl> Írásában többek között arra kér engedélyt,
+                        hogy Babitsnak ajánlhassa készülő verseskötetét: „kérem Önt, engedje meg,
+                        hogy a könyvemet az Ön nevével bocsássam útnak, akinek versei
+                        beleriasztottak már gyerekségem unott ritmusú egyhangúságába, akinek hatása
+                        alatt lenni aktíven és passzíven élvezet és akinek esztétikai írásait a
+                        hitvallás tételeinek komolyságával és sokszor kritikátlanul fogadtam
+                        magamba.” (<bibl>OSZK Fond III/1408/10.</bibl>) A kötet a <title><hi
+                                rend="italic">Zsolt Béla verseskönyve</hi></title> címet kapja, és a
+                                <title><hi rend="italic">Corvina</hi></title>, a <title><hi
+                                rend="italic">Magyar Könyvkereskedők Egyletének
+                            Közlönye</hi></title> 1915. június 20-i számának tudósítása szerint
+                        „ujonnan megjelent”, tehát a szóban forgó levél biztosan 1915. június 20.
+                        előtt kelt. A kötetben a „Babits Mihálynak, félénk szeretettel, a
+                        szkepszissel felém nyújtott jobbkezéért” ajánlás szerepel. (<bibl><hi
+                                rend="smallcaps">Zsolt</hi> 1915, 3.</bibl>) Mindez arra utal, hogy
+                        Zsolt a kötet megjelenését közvetlenül megelőző időszakban írja a levelet,
+                        amikor a kötet összeállítása már lezárult. A fólió verzóján található
+                        töredék nyilvánvalóan a levél kézhezvétele után kerül a papírra, nem
+                        dönthető el egyértelműen ugyanakkor, hogy a feljegyzés a kötet megjelenése
+                        előtt vagy utána keletkezik-e. Valószínűbbnek tűnik azonban, hogy nem sokkal
+                        a levél megérkezése után készül, amikor a kézirat még Babits előtt van.
+                        Mivel a töredék szövege nem ad további támpontot a datáláshoz, 1915. június
+                        körülre tesszük a keletkezést.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness rend="lead-pencil" style="draft" xml:id="I">k OSZK Fond
+                        III/1408/10.</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date when="1915-06">1915. június körül</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <pb/>
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK" xml:id="lem.1">[Olyan a fény(?) mint a szerelem…]</lem>
+                        <rdg wit="#I" xml:id="rdg.1"/>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Olyan a <app xml:id="app.2">
+                            <lem wit="#KK" xml:id="lem.2"><unclear>fény</unclear></lem>
+                            <rdg wit="#I" xml:id="rdg.2"><unclear>fén<del><gap unit="unknown"
+                                        /></del><add type="corr">y</add></unclear><add type="corr"
+                                        ><gap unit="unknown"/></add></rdg>
+                        </app> mint a szerelem</l>
+                    <l xml:id="l.2">egy lassu kéj megzsibbadt mámora</l>
+                    <l xml:id="l.3">apró kinoknak éles <unclear>fogával</unclear></l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

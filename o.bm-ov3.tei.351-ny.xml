@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">351.</title>
+                <title key="body" n="3511" type="main">A költő életének pusztájáról</title>
+                <title type="sub">és arról, hogy e pusztában kedvesének teste oázis, szemei enyhe
+                    kutak, és a Reája való gondolat a Vágyak karavánjának vezetője:</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.351-ny</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.351-ny.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Első megjelenés: (<title><hi rend="italic">A szerelmes
+                                éneke reggel</hi></title> címmel) <bibl><hi rend="italic">Vasárnapi
+                                Újság</hi> 60, 5. sz. (1913. febr. 2.): 87.</bibl> – További
+                        megjelenések: <bibl>R1 46</bibl>; <bibl>R2 48</bibl>; <bibl>V
+                        193–194</bibl>; <bibl>ÖV 175.</bibl></p>
+                    <p xml:id="crit.1.p.3"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.4">Alapszövegünk az ÖV. A szöveg lényegében már az R1-ben
+                        kialakult; a V-től kezdődően csupán annyi változás figyelhető meg, hogy a
+                        főcím után elmarad a vessző. A szöveg alakulásában egyértelmű tendencia a
+                            <hi rend="italic"><title>Vasárnapi Újság</title></hi>-közlésben még
+                        meglévő áthajlások visszaszorítása. Az 5–6. sor kis- és nagy kezdőbetűinek
+                        ingadozó használata problémát okoz; itt az <hi rend="italic">ultima
+                            editio</hi> megoldását követtük. A <title><hi rend="italic">Vasárnapi
+                                Újság</hi></title> minden sort nagybetűvel kezdett, ezt nem jeleztük
+                        a szövegeltérések között.</p>
+                    <p xml:id="crit.1.p.5">Javításunk:</p>
+                    <p xml:id="crit.1.p.6">12. A <title><hi rend="italic">Vasárnapi
+                            Újság</hi></title> alapján töröltük a sorvégi, áthajlást megtörő
+                        vesszőt.</p>
+                    <p xml:id="crit.1.p.7"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.8">A vers kézirata nem ismert, Babits elsőként <title><hi
+                                rend="italic">A szerelmes éneke reggel</hi></title> címmel közli a
+                                <title><hi rend="italic">Vasárnapi Újság</hi></title> 1913. február
+                        2-i számában. A keletkezés idejére és helyére vonatkozó egyetlen adat
+                            <persName>Szilasi Vilmos</persName> saját <title><hi rend="italic"
+                                >Recitativ</hi></title>-példányának bejegyzése:
+                            „<placeName>Szekszárd</placeName> 1911. júl.” (<bibl><hi
+                                rend="smallcaps">Kelevéz</hi> 1994, 756.</bibl>)<bibl><idno
+                                type="ITIdata">Q329528</idno></bibl> A címváltozás jelentéses,
+                        ugyanis az első közlés lírai hangütésű megnevezése <hi rend="italic"
+                                >(<title>A szerelmes éneke reggel</title>)</hi> személyesebb, a
+                        későbbi végleges cím pedig metaforikusabb keretet ad a versnek, és egyben
+                        kiemeli a központi képet, a puszta és az oázis ellentétét.</p>
+                    <p xml:id="crit.1.p.9">A keletkezés tehát 1911 nyarára, Babits szekszárdi
+                        tartózkodásánsak időszakára tehető, jóllehet az első közlésre csak másfél
+                        évvel később kerül sor. Bár a költő visszaemlékezései sok esetben csalókák,
+                        a szöveg formai zártsága (szonettstruktúra), valamint a vágy–puszta–oázis
+                        allegorikus rendszere a tízes évek elejének intenzív, belső feszültségekkel
+                        terhelt szerelmi lírájához, azaz a <persName>Kiss
+                        Böske</persName>-szerelemhez kapcsolja a művet. (A <persName>Kiss
+                            Böske</persName>-szerelemről lásd a <title><hi rend="italic"
+                                >Bözsikének</hi></title> keletkezéstörténeti jegyzetét.) A szövegben
+                        kirajzolódó képek, azaz az „égő Szahara” és az oázisként megjelenő női test
+                        szintén a korszak személyes élményanyagára utalnak, ugyanakkor stilizált,
+                        allegorikus formában jelenik meg, mely Babits ekkori lírai önértelmezésének
+                        jellegzetes vonása.</p>
+                    <p xml:id="crit.1.p.10"><persName>Rába György</persName> mutat rá, hogy a
+                        hosszú, magyarázó alcím ellenére a vers nem indít el valódi lírai ciklust, a
+                        „lírai regény” felé tett kísérlet egyetlen szonettben marad, részben az
+                        augusztusi <placeName>Fogaras</placeName>ról való áthelyezés, részben a
+                        megváltozó életkörülmények miatt. A versben a sivatag–oázis allegória még a
+                        kezdeti, bontakozó érzelemről árulkodik, ám inkább eszményítő, mint
+                        tapasztalati szerelmi líra. <persName>Rába</persName> továbbá megállapítja,
+                        hogy Babits tudatos ciklusba rendezése is elválasztja a korábbi
+                            <persName>Emma</persName>-élményhez kötődő szövegektől, ugyanis a
+                                <title><hi rend="italic">Recitativ</hi></title> kötetben az
+                                <title><hi rend="italic">Intermezzo (Szekszárd)</hi></title> című
+                        egységbe sorolja a verset. A Szahara-motívum a depresszió és a
+                        kielégítetlenség képi világához kapcsolódik, hiszen már a korábbi <title><hi
+                                rend="italic">Vonaton</hi></title> című versben is a belső sivárság
+                        és kiégettség emblémájaként jelenik meg („Bús volt a róna, sivatag / s a
+                        volt oáz oly messze már / s a fáradt lélek rest teve, / ki a homokban
+                        meg-megáll.”). A <persName>Böske</persName>-szerelemhez kapcsolható
+                        versekkel, így a <hi rend="italic"><title>Július</title>,</hi> az <hi
+                            rend="italic"><title>Augusztus</title>,</hi> de részben a <hi
+                            rend="italic"><title>Játszottam a kezével</title></hi> címűekkel együtt
+                                <title><hi rend="italic">A költő életének pusztájáról</hi></title>
+                        egy rövid, intenzív, ám tartós kapcsolat nélküli érzelmi fellángolás nyomát
+                        őrzi. (<bibl><hi rend="smallcaps">Rába</hi> 1981, 379.</bibl>)<bibl><idno
+                                type="ITIdata">Q329528</idno></bibl></p>
+                    <p xml:id="crit.1.p.11">Babits költészetében számos költeményt találunk, melynek
+                        tömör címe mellett terjedelmes, mellékmondatokkal bővített, részletező alcím
+                        áll, mely mintegy előre kijelöli a költemény értelmezési horizontját: <hi
+                            rend="italic"><title>Téli dal, melyben a költő magát és társait
+                                bányászokhoz hasonlítja</title></hi>; <hi rend="italic"><title>Egy
+                                rövid vers, melyben a költő saját lelkét szólítja meg és kegyetlen
+                                dolgokat mond neki</title></hi>; <hi rend="italic"><title>Egy
+                                szomorú vers, melyben a költő azon panaszkodik, hogy nincsen
+                                barátja</title></hi>; <hi rend="italic"><title>Naiv ballada, melyben
+                                a költő elbeszéli, hogy egykor nagy sereg lányt látott, akik
+                                liliommal lelket ölni tudnak, s hogy félt tőlük és kérte őket, ne
+                                bántsák a költők lelkét, mert az a világ kincse</title></hi>; <hi
+                            rend="italic"><title>Egy dal, amilyet a franciák chansonnak
+                                neveznek</title></hi>; <hi rend="italic"><title>Szerenád, melyben a
+                                költő kedvese szépségét dicséri, és saját szomorú bujdosásait, egyéb
+                                bánatait keserüli</title></hi> stb. <persName>J. Soltész
+                            Katalin</persName> szerint Babits feltehetően azért alkalmazza
+                        előszeretettel ezt a címadási formát, mert élvezi a kettős hangolás játékát,
+                        az alcím szándékoltan naiv, olykor ügyetlenkedő tónusa és a vers gondosan
+                        kimunkált művészi formái közötti feszültséget. (<bibl><hi rend="smallcaps"
+                                >J. Soltész</hi> 1965, 336–337.</bibl>)<bibl><idno type="ITIdata"
+                                >Q329514</idno></bibl>
+                        <persName>Kelevéz Ágnes</persName> rámutat, hogy az <hi rend="italic"
+                                ><title>Egy rövid vers</title>,</hi> a <hi rend="italic"><title>Téli
+                                dal</title>,</hi> az <hi rend="italic"><title>Egy szomorú
+                                vers</title>,</hi> a <hi rend="italic"><title>Naiv
+                            ballada</title>,</hi> az <title><hi rend="italic">Egy dal</hi></title>
+                        és a <title><hi rend="italic">Szerenád</hi></title> esetében a rövid, műfajt
+                        jelölő főcím és a hosszan kibontott, mellékmondatos alcím kettőssége tudatos
+                        poétikai eljárás, melynek egyik mintája a régi magyar költészet, elsősorban
+                            <persName>Balassi</persName>, akinek alcímeihez hasonlóan Babits is
+                        harmadik személyben beszél önmagáról, és előre jelzi a vers tárgyát, érzelmi
+                        irányát, a másik fontos előkép pedig <persName>Dante</persName>
+                        <title><hi rend="italic">Vita Nuová</hi></title>ja, melyben a versekhez
+                        fűzött prózai kommentárok a belső élet történetévé szervezik a lírai
+                        anyagot. (<bibl><hi rend="smallcaps">Babits</hi> 2022,
+                                918.</bibl>)<bibl><idno type="ITIdata">Q480283</idno></bibl> Bár
+                                <title><hi rend="italic">A költő életének pusztájáról</hi></title>
+                        nem része ennek a versfüzérnek, cím- és alcímszerkezete hasonló logika
+                        szerint működik.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness xml:id="I">Vasárnapi Újság (VÚ)</witness>
+                    <witness xml:id="II">Recitativ 1916 (R1)</witness>
+                    <witness xml:id="III">Recitativ 1920 (R2)</witness>
+                    <witness xml:id="IV">Versek (V)</witness>
+                    <witness xml:id="V">Összes versek (ÖV)</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1911-07" to="1913-02-01">1911. július; 1913. febr. 2. előtt</date>
+                <placeName> Szekszárd</placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <pb/>
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK #IV #V" xml:id="lem.1">A költő életének pusztájáról</lem>
+                        <rdg wit="#I" xml:id="rdg.1">A szerelmes éneke reggel</rdg>
+                        <rdg wit="#II #III" xml:id="rdg.2">A költő életének pusztájáról,</rdg>
+                    </app></head>
+                <head type="subtitle"><app xml:id="app.2">
+                        <lem wit="#KK #III #IV #V" xml:id="lem.2"><hi rend="italic">és arról, hogy e
+                                pusztában kedvesének teste oázis, szemei enyhe kutak, és a Reája
+                                való gondolat a Vágyak karavánjának vezetője:</hi></lem>
+                        <rdg wit="#I" xml:id="rdg.3"/>
+                        <rdg wit="#II" xml:id="rdg.4">és arról, hogy e pusztában kedvesének teste
+                            oázis, szemei enyhe kutak, és a Reája való gondolat a Vágyak
+                            karavánjának vezetője:</rdg>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Ha győzve reggel álmon, lelki csöndön</l>
+                    <l xml:id="l.2">gondolatod, mint megtérő <app xml:id="app.3">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.3">barát,</lem>
+                            <rdg wit="#I" xml:id="rdg.5">barát</rdg>
+                        </app></l>
+                    <l xml:id="l.3">fölfénylik bennem: boldogan köszöntöm</l>
+                    <l xml:id="l.4">mély elmém édes Dominátorát.<note type="critic" xml:id="note.1"
+                            >Dominátor: a latin <hi rend="italic">dominator</hi> jelentése
+                            ’uralkodó’, ’parancsoló’; itt a kedvesre irányuló gondolat
+                            megszemélyesítése.</note></l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.5">Ki <app xml:id="app.4">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.4">vágyaim vezére</lem>
+                            <rdg wit="#I" xml:id="rdg.6">Vágyaim Vezére</rdg>
+                        </app> – így köszöntöm –</l>
+                    <l xml:id="l.6">vezette tikkadt <app xml:id="app.5">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.5">Vágyaim</lem>
+                            <rdg wit="#I" xml:id="rdg.7">vágyaim</rdg>
+                        </app> sorát</l>
+                    <l xml:id="l.7"><app xml:id="app.6">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.6">kútfőig,</lem>
+                            <rdg wit="#I" xml:id="rdg.8">Kutfőig,</rdg>
+                        </app> melynek <app xml:id="app.7">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.7">vízével</lem>
+                            <rdg wit="#I" xml:id="rdg.9">vizével</rdg>
+                        </app> leöntöm</l>
+                    <l xml:id="l.8">éltemet, ezt az égő <app xml:id="app.8">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.8">Szaharát!</lem>
+                            <rdg wit="#I" xml:id="rdg.10">Szaharát.</rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.9">Mert éltem csak egy égő puszta <app xml:id="app.9">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.9">láza,</lem>
+                            <rdg wit="#I" xml:id="rdg.11">láza</rdg>
+                        </app></l>
+                    <l xml:id="l.10"><app xml:id="app.10">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.10">s</lem>
+                            <rdg wit="#I" xml:id="rdg.12">És</rdg>
+                        </app> lelkes tested benne dús oáza,</l>
+                    <l xml:id="l.11">hol kettős kútra lelt a karaván.</l>
+                </lg>
+                <lg xml:id="lg.4">
+                    <l xml:id="l.12">S <app xml:id="app.11">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.11">Gondolatod,</lem>
+                            <rdg wit="#I" xml:id="rdg.13">gondolatod,</rdg>
+                        </app> hajtani hűs <app xml:id="app.12">
+                            <lem wit="#KK #I" xml:id="lem.12">vizére</lem>
+                            <rdg wit="#II #III #IV #V" xml:id="rdg.14">vizére,</rdg>
+                        </app></l>
+                    <l xml:id="l.13">lelkemnek nyáját, vágyaim <app xml:id="app.13">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.13">vezére,</lem>
+                            <rdg wit="#I" xml:id="rdg.15">vezére</rdg>
+                        </app></l>
+                    <l xml:id="l.14">mely <app xml:id="app.14">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.14">halkan kél. Mint
+                                nap</lem>
+                            <rdg wit="#I" xml:id="rdg.16">lassan kél, mint Nap</rdg>
+                        </app> a Szaharán.</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

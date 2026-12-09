@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">447.</title>
+                <title key="body" n="4472" type="main">[Gyalog maholnap száll a muzsám…]</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.447-k</idno>
+                <ref target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.447-k.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat</title></p>
+                    <p xml:id="crit.1.p.2"><hi rend="bold">k</hi>
+                        <bibl><abbr>MTA Ms 4699. 90.</abbr></bibl> A fólió rektóján ceruzaírású
+                        töredék, aláírás nélkül. A verzón a [Nem ismerek magamra...] kezdetű
+                        feljegyzés, alatta firkálások, majd a fólió alján: „a hatás –
+                            <persName>Riedl</persName>”. </p>
+                    <p xml:id="crit.1.p.3"><title>Szövegkritika</title></p>
+                    <p xml:id="crit.1.p.4">A <hi rend="bold">k</hi> ceruzaírású fogalmazvány néhány
+                        javítást tartalmaz. Babits a 8. sorban két szó sorrendjét felcseréli,
+                        viszont a szavak kezdőbetűjét nem módosítja. Ezt a főszöveg kialakítása
+                        során javítottuk.</p>
+                    <p xml:id="crit.1.p.5"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.6">A kézirat keletkezését a kéziratkatalógus 1919. április
+                        és június közé teszi, vélhetően a fólió verzójának alján olvasható
+                        feljegyzés alapján („a hatás – <persName>Riedl</persName>”), melyet <hi
+                            rend="italic"><title>Az irodalom elmélete</title></hi> címen tartott
+                        egyetemi előadás jegyzeteként azonosít. A vers azonban szoros tematikus és
+                        motivikus kapcsolatot mutat a <hi rend="italic"
+                            ><title>[Szállni!...]</title></hi> kezdetű versekkel, melyek keletkezése
+                        1915 második felére vagy 1916 elejére tehető. A <hi rend="italic"
+                                ><title>[Gyalog maholnap száll a muzsám…]</title></hi> kezdetű vers
+                        korábbi datálását erősíti az is, hogy a verzón olvasható feljegyzés is
+                        feltehetően nem az egyetemi előadáshoz készült. Az irodalom elméletében
+                        Babits valóban említi <persName>Riedl Frigyes</persName> nevét, de ott a
+                        francia irodalomtudós, <persName>Hyppolite Taine</persName> rá gyakorolt
+                        hatását emeli ki: „<persName>Riedl Frigyes</persName> egész kritikai
+                        működésén érezhetni <persName>Taine</persName> hatását.” <bibl><abbr>(<hi
+                                    rend="smallcaps">Babits</hi> 1978b, 595.)</abbr></bibl> A
+                        kétszavas jegyzetből azonban inkább az olvasható ki, hogy
+                            <persName>Riedl</persName>nek az irodalmi hatásról alkotott
+                        elképzelésére kíván Babits utalni. Ebben az értelemben említi
+                            <persName>Riedl</persName> nevét a <hi rend="italic"
+                                ><title>Nyugat</title></hi> 1915. augusztus 1-jei számában közölt
+                            <persName>Békássy Ferenc</persName>ről szóló nekrológjában. Ebben
+                        olvasható a következő megállapítás: „Ifjú költők rendesen tiltakozni szoktak
+                        az ellen, hogy ők valamely hatás alatt állnának, pedig a szellemi életnek
+                        éppolyan kevésbé van autógenezise mint a testinek, minden új irodalmi
+                        egyéniség egy nagy megtermékenyülés eredménye, s minél erősebb és minél
+                        távolibb a hatás, többnyire annál termékenyebb. <persName>Riedl
+                            Frigyes</persName> első kérdése minden új íróról: »Kinek a tanítványa?«
+                        – ami ellen persze az új írók, a rosszul megértett eredetiség modern
+                        babonáiban elfogódva kissé komikus sértettséggel kapálóznak, holott nincs
+                        természetesebb és tudományosabb kérdés, s a régi nagy írók éppolyan kevésbé
+                        szégyellték volna magukat tanítványnak vallani, mint a festők.” (<bibl><hi
+                                rend="smallcaps">Babits</hi> 1915a, 826–827.</bibl>) Hasonló
+                        gondolatokat fejt ki Babits <persName>Kassák Lajos</persName>
+                        <hi rend="italic"><title>A Tett</title></hi> című lapjáról írt és a <hi
+                            rend="italic"><title>Nyugat</title></hi> 1916. szeptember 1-jei számában
+                        közölt <hi rend="italic"><title>Ma, holnap és irodalom</title></hi> című
+                        kritikájában. Az avantgárd hagyománytagadásával szemben itt amellett érvel,
+                        hogy a legújabb irodalmi kezdeményezések sem vonhatják ki magukat a
+                        hatástörténet alól.</p>
+                    <p xml:id="crit.1.p.7">Ennek értelmében a <hi rend="italic"><title>[Gyalog
+                                maholnap száll a muzsám…]</title></hi> kezdetű versben megszólított
+                        „fiúk” a kassáki avantgárd mozgalomra utalhat. A griffek helyett struccon
+                        lovagló költőtársak gúnyos-groteszk képe adja a kritikáját az új irodalmi
+                        jelenségnek. Ez a vers is arról tanúskodik, hogy Babits pontosan érzékelte,
+                        a tízes évek közepén valami egészen új kezdődött a magyar irodalomban,
+                        melyet ő már nem képes befogadni, a fiatalokhoz képest ő már a „vén mester”.
+                        Azt nehéz lenne megállapítani, hogy kikre vonatkozhat az „Én tanítottam
+                        lépni őket!” megállapítás. A <title><hi rend="italic">Nyugat</hi></title>ban
+                        korábban is publikált már <persName>Kassák</persName>, aki aligha tekinthető
+                        a nála kevesebb mint négy évvel idősebb Babits tanítványának, az „Ügyes
+                        egy-egy mozdulat” kitétel azonban összecseng azzal, hogy <hi rend="italic"
+                                ><title>A Tett</title></hi>ről írt kritikájában Babits egyedül
+                            <persName>Kassák</persName>ot említi név szerint, akiről lényegében
+                        elismerően is nyilatkozik, viszont a kassáki mozgalom újdonságát
+                        relativizálni igyekszik. A <persName>Kassák</persName>kal egyidős
+                            <persName>György Mátyás</persName> szintén megjelent a <hi rend="italic"
+                                ><title>Nyugat</title></hi>ban, mielőtt az avantgárd mozgalomhoz
+                        csatlakozott volna, neki első kötetét is a Nyugat Kiadó adta ki
+                                    <bibl><abbr>(<hi rend="smallcaps">Kappanyos</hi> 2009,
+                                201–203.)</abbr></bibl>, közte és Babits között sem lehet azonban
+                        mester‒tanítvány viszonyt feltételezni. Valószínűbb tehát, hogy a vers
+                        általában az avantgárd mozgalomra mint a magyar irodalmi modernség újabb
+                        hullámára reflektál, s ennek összefüggésében elsőbbségének kinyilatkoztatása
+                        mellett elégikusan konstatálja saját költészetének korszerűtlenségét is. Ez
+                        a vers is bizonyítéka tehát annak, hogy azokban az években, amikor nagy
+                        háborúellenes versei születtek, Babits egy rejtett költői válságon is
+                        átesett.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness rend="lead-pencil" style="draft" xml:id="I">k MTA Ms 4699.
+                        90.</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1915-08" to="1916-09">1915 augusztusa és 1916 szeptembere között</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <pb/>
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK" xml:id="lem.1">[Gyalog maholnap száll a muzsám…]</lem>
+                        <rdg wit="#I" xml:id="rdg.1"/>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Gyalog maholnap száll a muzsám</l>
+                    <l xml:id="l.2">holott mindenki griffre<note type="critic" xml:id="note.1"><hi
+                                rend="italic">griff</hi>: oroszlántesttel és sasfejjel, illetve
+                            -szárnyakkal rendelkező mitikus lény, az erő, az éberség és a kincsek
+                            őrzésének jelképe.</note> talál</l>
+                    <l xml:id="l.3">nem röpülni (régi griffek</l>
+                    <l xml:id="l.4">röpültek – talán<app xml:id="app.2">
+                            <lem wit="#KK" xml:id="lem.2">;</lem>
+                            <rdg wit="#I" xml:id="rdg.2"><del>–</del><add type="corr">;</add></rdg>
+                        </app> ki hiszi ma?)</l>
+                    <l xml:id="l.5">Hanem lépkedni, délcegen, mint a strucc</l>
+                    <l xml:id="l.6">Ha néha elnézem – Én tanítottam</l>
+                    <l xml:id="l.7">lépni őket! – Csak rajta fiuk!</l>
+                    <l xml:id="l.8">Jó volt! <app xml:id="app.3">
+                            <lem wit="#KK" xml:id="lem.3">Ügyes egy-egy</lem>
+                            <rdg wit="#I" xml:id="rdg.3">Egy-egy <metamark function="transposition"
+                                /> ügyes</rdg>
+                        </app> mozdulat</l>
+                    <l xml:id="l.9">Én nem szállok versenyt veletek!</l>
+                    <l xml:id="l.10">Büszkélkedjetek <app xml:id="app.4">
+                            <lem wit="#KK" xml:id="lem.4">ma már</lem>
+                            <rdg wit="#I" xml:id="rdg.4"><add place="above" type="insert">ma
+                                    már</add></rdg>
+                        </app>! S feledjétek el</l>
+                    <l xml:id="l.11">vén mestert </l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

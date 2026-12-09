@@ -1,0 +1,928 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">341.</title>
+                <title key="body" n="3412" type="main">Cigánydal</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.341-k</idno>
+                <ref target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.341-k.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat, gépirat, megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Kézirat: <hi rend="bold">k1</hi>
+                        <bibl>OSZK Fond III/1969/32.</bibl> 1 f. rektó, áthúzott tintaírású
+                        fogalmazványrészlet aláírás nélkül, a 46–49. sor variánsa, a rektón még a
+                                <title><hi rend="italic">Nyári idill</hi></title>
+                        fogalmazványrészlete; <hi rend="bold">k2</hi>
+                        <bibl>OSZK Fond III/2356.</bibl>
+                        <hi rend="italic">(<title>Angyalos könyv</title>)</hi> 141. f. verzó,
+                        tintaírású fogalmazványrészlet aláírás nélkül. Az <title><hi rend="italic"
+                                >Angyalos könyv</hi></title> következő fóliója kiszakítva, a
+                        maradékán három sorkezdő „se” szó olvasható, a vers mellett <persName>Török
+                            Sophie</persName> kézírásával: „Irta 911. tavasz. Nyugat II. 364
+                        911.”</p>
+                    <p xml:id="crit.1.p.3">Gépirat: <hi rend="bold">g</hi>
+                        <bibl>OSZK Fond III/88.</bibl> 1 f. (2 fóliós papír 2. fóliójának rektóján),
+                        gépírás, a vers 50–53. sorának variánsa a <persName>Kardos
+                        Albert</persName>hez írt, keltezetlen levél szövegében.</p>
+                    <p xml:id="crit.1.p.4">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 4,
+                            17. sz. (1911. szept. 1.): 364–366.</bibl> (A <hi rend="italic"
+                                ><title>Levél Tomiból</title>,</hi> a <hi rend="italic"><title>Szent
+                                Mihály</title>,</hi> a <hi rend="italic"><title>Bolyai</title></hi>
+                        és a <hi rend="italic"><title>Spleen</title></hi> című versekkel együtt,
+                        negyedikként közli.) – További megjelenések: <bibl>R1 9–11</bibl>; <bibl>R2
+                            11–13</bibl>; <bibl>V 169–171</bibl>; <bibl>PV 325–326</bibl>; <bibl>ÖV
+                            149–150</bibl>; <bibl>VV 31–33.</bibl></p>
+                    <p xml:id="crit.1.p.5"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.6">A versnek két kézirata maradt fenn. A <hi rend="bold"
+                            >k1</hi> egy áthúzott tintaírású fogalmazványrészlet/töredék, a 46–49.
+                        sor variánsa, a fólió rektóján az 1911 nyarán született <title><hi
+                                rend="italic">Nyári idill</hi></title> fogalmazványrészlete
+                        található. Az itt leírt négy sor – feltehetően végleges helyére, egy újabb
+                        tisztázatba kerülése után – egy halványabb függőleges, egy vízszintes és két
+                        ferde vonallal áthúzva. Ékezése, vonalvezetése gondosabb a másik
+                        kéziraténál, csupán a pontok kissé elhúzottak. Az <title><hi rend="italic"
+                                >Angyalos könyv</hi></title> 141. fóliójának verzóján olvasható <hi
+                            rend="bold">k2</hi> csonka kézirat, mely eredetileg teljes volt, de a
+                        kéziratgyűjteménynek ma már egy oldala hiányzik. A vers a „mindenütt csak
+                        kék az ég” sorig tart (30. sor), a többiből csak a 44–46. sorok elején álló
+                        három tagadószó olvasható. A kézirat tintaírású fogalmazvány, s ahogy a
+                        javítások jelzik, a lejegyzés nem egy időpontban készült. A vers elején
+                        található sorok betoldásai jelölés nélkül a már leírt sorok mellett, a
+                        gerinchez közel olvashatók. Az ékezést, valamint a központozást illetően a
+                            <persName>Babits</persName>ra jellemző következetlenségek figyelhetők
+                        meg. Az első versszakban több helyen egy-egy betű ráírásos javítása látszik,
+                        illetve több helyen <hi rend="italic">k</hi> betű helyett <hi rend="italic"
+                            >K</hi>-t írt. A „tüzet” szó leírása közben kifogyott a tollból a tinta,
+                        a következő szótól kezdve a frissen bemártott tollal írt szöveg olvasható. A
+                        kézirat helyesírását a <persName>Babits</persName>-kéziratokra jellemző
+                        hibák, hiányok és következetlenségek jellemzik, amelyek elsősorban a
+                        központozásban és ritkábban az ékezésekben mutatkoznak meg. Néhol az egybe-
+                        és különírás is bizonytalan. A szerzői szándék felderítése még
+                        összehasonlítással is sokszor nehézkes. A dátum és az első megjelenés helyét
+                            <persName>Török Sophie</persName> ceruzaírásos rájegyzéssel tüntette fel
+                        a fólió bal alsó részén: „Nyugat II. 364. [1]911.” A vers 4. strófájának
+                        5–8. sora továbbá <persName>Babits</persName>
+                        <persName>Kardos Albert</persName>nek írt keltezetlen, gépírásos levelén is
+                        fennmaradt.</p>
+                    <p xml:id="crit.1.p.7">A nyomtatott szövegváltozatok közül egy szövegeltérést
+                        érdemes kiemelni: a PV súlyos sajtóhibája miatt az 59. sor („Cse’bogár,”) a
+                        végleges vers 60. sorának élére kerül, így a két sor egybeolvad. Ezt a
+                        szövegeltérések között külön nem jelöljük, mivel a sorszámozás
+                        felborulna.</p>
+                    <p xml:id="crit.1.p.8">Alapszövegünk az 1941-ben megjelent VV, melynek
+                        korrigálását <persName>Babits</persName> még elvégezhette. Szövege
+                        megegyezik az ÖV-ével, ahol a vers végleges formája kialakult. Mivel sajátos
+                        központozását a vers mindvégig megőrizte, csak olyan esetben emendáltunk,
+                        amikor sajtóhibára gyanakodtunk.</p>
+                    <p xml:id="crit.1.p.9">Javításaink:</p>
+                    <p xml:id="crit.1.p.10">23. Mivel a versben a pontosvesszők után kis
+                        kezdőbetűvel kezdődnek a szavak, a sorkezdő <hi rend="italic">S</hi>-et <hi
+                            rend="italic">s</hi>-re változtattuk.</p>
+                    <p xml:id="crit.1.p.11">71. Miután az előző sor végén egy forrás kivételével
+                        egyik szöveg sem tartalmaz írásjelet, a sorkezdő <hi rend="italic">S</hi>-et
+                            <hi rend="italic">s</hi>-re változtattuk.</p>
+                    <p xml:id="crit.1.p.12"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.13"><persName>Szilasi Vilmos</persName> saját <title><hi
+                                rend="italic">Recitativ</hi></title>-példányának bejegyzése szerint
+                        a <title><hi rend="italic">Cigánydal</hi></title> keletkezésének időpontja
+                        „[1]911. tavasz.” (<bibl><hi rend="smallcaps">Kelevéz</hi> 1994,
+                        755.</bibl>) Ennél részletesebb adatokkal is rendelkezünk
+                            <persName>Babits</persName>tól, aki <persName>Szabó Lőrinc</persName>nek
+                        tett visszaemlékezésében számol be a vers keletkezési körülményeiről:
+                            „<placeName>Fogaras</placeName>on írtam. Akkor valami módon a
+                        pisztráng-halászatot néztem. Ott volt egy ismerősömnek egy nagy pisztráng
+                        halásztelepe, Bet[h]lenben. Délután volt. A cigány-motívumot
+                            <placeName>Fogaras</placeName> melletti más helyen, a cigánytelep adta.
+                        Útközben eszembe jutott. Ez a vers szegény <persName>Kaffka
+                            Margit</persName>nak tetszett nagyon. Ő kitűnő írónk, letagadhatatlanul.
+                        Szép vers ez azért, nagyon. »Csípőn kötve« – ezt én
+                            <placeName>Szekszárd</placeName>on láttam,
+                            <placeName>Szekszárd</placeName>on [sic!]. Egy balladafordításom
+                        refrénje ez: »Jár a szél és zörg az ág«”. (<bibl><hi rend="smallcaps"
+                                >Gál</hi> 1975, 453.</bibl>) Sem a <title>Szabó Lőrinc</title>nek
+                        tett visszaemlékezést közlő <persName>Gál István</persName>, sem az azt
+                        citáló kronológia nem tér ki az idézett szakasz utolsó állítására, mely
+                        szerint <persName>Babits</persName> egy balladafordításából kölcsönözte
+                        volna a <hi rend="italic"><title>Cigánydal</title></hi> első strófájának
+                        záró sorát. A kutatás jelen állása szerint nincs információnk olyan
+                            <persName>Babits</persName> által fordított balladáról, melyben részben
+                        vagy egészben feltűnne az idézett sor. Ugyanakkor, figyelembe véve azt, hogy
+                            <persName>Babits</persName>nak a versek keletkezési körülményeire
+                        vonatkozó visszaemlékezései több esetben is csalókák, előfordulhat, hogy
+                            <persName>Babits</persName> tévesen jelölte meg a saját lírai műhelyében
+                        fogant verssor pontos helyét. Az 1906-ban keletkezett, a szerelmespárokat
+                        titokban összeadó kovács történetéről szóló <title><hi rend="italic"
+                                >Gretna-Green</hi></title> című versben – igaz, nem ismétlődő
+                        szakaszként – olvasható egy sor: „hüs az árny és zörg az ág”. A <title><hi
+                                rend="italic">Cigánydal</hi></title>hoz ugyanakkor nem csupán a
+                        részleges szövegszintű egyezés kötheti, hanem epikus vers-jellege, három
+                        strófájának páros rímelése, valamint az ütemezése is, hiszen a trocheusi
+                        lüktetésű <title><hi rend="italic">Gretna-Green</hi></title> több
+                        verssorához hasonló az ütemhangsúlyos (magyaros) ritmusú <hi rend="italic"
+                                ><title>Cigánydal</title>:</hi> „Zörg az ág és zug a szél /
+                        Cigányasszony útrakél” <hi rend="italic">(<title>Cigánydal</title>);</hi>
+                        „Kék az ég ma, zöld az ág – / Milyen messze, más világ!” <hi rend="italic"
+                                >(<title>Gretna-Green</title>).</hi> Mindez csupán feltételezés;
+                        könnyen megeshet, hogy <persName>Babits</persName> egy valóban létező,
+                        kéziratban maradt balladafordításra utal, mely lappang vagy
+                        megsemmisült.</p>
+                    <p xml:id="crit.1.p.14"><persName>Rába György</persName> szerint a vers a
+                        bergsoni ihletforrás teljes értékű felhasználása és kifejezése. A <title><hi
+                                rend="italic">Cigánydal</hi></title> „lírai mítosz”, „sorsének”,
+                        mely egy bizonyos életformáról tudósít, s az ábrázoláson túl szimbolikus
+                        jelentést is magában foglal. Ezt <persName>Rába</persName> akként fogalmazza
+                        meg, hogy „a folklorisztikus ecsettel megelevenített vándor cigányasszony az
+                        életlendületet megtestesítő látványként a korlátozatlan szabadság
+                        szimbólumává nő.” A nomád életmódra berendezkedett, rajkójával vándorló
+                        cigányasszony versbeli története a közösségről való leszakadást, a
+                        stabilitás és az állandóság elutasítását jelképezi, mely persze többféle
+                        értelmezési pozícióból is olvasható. Egyrészről a szabadság és a merev
+                        konvencióktól való elhatárolódás pozitív töltettel társul, másrészről
+                        viszont az így kialakított élethelyzet kiszolgáltatottságot,
+                        gyökértelenséget is implikál, melyre maga a vers figyelmeztet: „Ne felejtsd,
+                        hogy ágrul lettél / szederfa alatt születtél / s mint a röpke mag az ágrul,
+                        / úgy leszakadsz majd anyádrul / se apád, / se anyád, / se országod, se
+                        tanyád.” </p>
+                    <p xml:id="crit.1.p.15"><persName>Németh G. Béla</persName> szerint a <title><hi
+                                rend="italic">Cigánydal</hi></title>
+                        <persName>Babits</persName> „egyik legstilizáltabb, legzeneibb szerkezetű,
+                        leginkább epiko-lirikus zártságú verse.” (<bibl><hi rend="smallcaps"
+                                >Németh</hi> 1968, 99.</bibl>) Felhívja a figyelmet a rondóforma
+                        használatára is, mely ebben az esetben sajátos változatot alakít ki, tehát
+                        nem követi hűen az eredeti francia formát. <persName>Babits</persName>
+                        tizennégy soros szakaszok helyett tizenöt sorosokká tördeli a verset,
+                        hangzásban ugyanakkor megmarad tizennégy soros formájúnak. Zeneisége a
+                        folklór-tematika miatt a népdalok mintakövetése felől is megközelíthető. A
+                                <title><hi rend="italic">Cigánydal</hi></title> népdalszerűségét a
+                        sűrű ismétlések, illetve az ütemhangsúlyos verselés jelzik. A versszöveg
+                        hangzásában továbbá az alkalmazkodó ritmusú, új stílusú népdalokra jellemző
+                        nyújtott ritmusos olvasásnak is teret enged, tehát nem szimmetrikus,
+                        negyedes ütemű lüktetés, hanem a szótaghosszok függvényében alakuló ritmika
+                        jellemzi – a vers voltaképpen egy népdal (vagy népies műdal) szövegeként is
+                        megállná a helyét, azzal a megszorítással, hogy ez esetben nem visszatérő
+                        szerkezetű, négysoros formáról, hanem egy sajátos rondóformát és a népdalok
+                        alkalmazkodó ritmusát ötvöző megoldásról van szó.</p>
+                    <p xml:id="crit.1.p.16">Ha életrajzi keretben helyezzük el a <title><hi
+                                rend="italic">Cigánydal</hi></title>t, különösen fontos a megírás
+                        helyszíne. <persName>Babits</persName> fogarasi tartózkodását ugyanis
+                        száműzetésként élte meg (nem véletlenül írt verset <hi rend="italic"
+                                ><title>Levél Tomiból</title></hi> címmel 1909-ben, melyben
+                            <placeName>fogaras</placeName>i áthelyezését
+                            <persName>Ovidius</persName> kitoloncolásával kapcsolja össze).
+                            <placeName>Fogaras</placeName>i tanárkodása alatt magányosan, a világtól
+                        elszakítva teltek a napjai: a nagy távolság megnehezítette az irodalmi
+                        életbe való bekapcsolódást, s egyben ellehetetlenítette a folyamatos
+                        jelenlétet. A vers <hi rend="italic"><title>Nyugat</title></hi>-beli
+                        közlésének időpontja is szimbolikus jelzése egy korszak lezárultának:
+                            <persName>Babits</persName> 1911 szeptemberében már elhagyta
+                            <placeName>Fogaras</placeName>t, kilépett a „tehetségfojtogató
+                        légkörből” (<bibl>[n. n.] 1911b, 17.</bibl>), hogy ha még nem is teljes
+                        mértékben, de már sokkal inkább az irodalomnak szentelhesse magát. A
+                        szabadság eszményét hirdető <hi rend="italic"><title>Cigánydal</title></hi>
+                        ekként válhat a megírás idején még megrekedt, a külső körülmények által egy
+                        adott szituációba kényszerített, az önmaga számára ideális életvezetésben
+                        korlátozott én személyes vallomásává. A vallomásos jelleget az sem
+                        kérdőjelezi meg, hogy a vers több pontján egyenes idézettel találkozunk:
+                        ennek nem az eltávolítás vagy a kizökkentés a funkciója, a két különböző
+                        megszólalásmód hasonló alkalmazása épphogy a személyességet, a bensőséges
+                        hangulatot erősíti fel.</p>
+                    <p xml:id="crit.1.p.17"><persName>Babits</persName>
+                        <placeName>Fogaras</placeName>on a Lenkert nevű utcában lakott, itt bérelt
+                        szobát a 30. számú házban. Munkahelyére, a gimnáziumba a Cigóniának vagy
+                        Cigániának nevezett cigánytelepen keresztül is eljuthatott, erre utal a
+                            <persName>Szabó Lőrinc</persName>nek tett visszaemlékezésében.
+                            <persName>Rába György</persName> mutat rá, hogy
+                            <placeName>Fogaras</placeName>nak erre a részére érkezett a pénteki
+                        vásárnapokon sátoros cigányok egy csoportja, mely esemény és látvány szintén
+                        ihletője lehetett a versnek. (<hi rend="smallcaps">Rába</hi> 1981, 329.)
+                            <persName>Róna Judit</persName> kronológiája <persName>Rába</persName>
+                        nyomán egy világirodalmi előzményt is megjelöl: <persName>Jean
+                            Richepin</persName>
+                        <hi rend="italic"><title>Un vieux lapin</title></hi> című, egy csavargó
+                        gondtalan bolyongását tematizáló életképe is összefüggésbe hozható a
+                            <persName>Babits</persName>-verssel. A kronológia szintén
+                            <persName>Rába</persName> nyomán <hi rend="italic">Le vieux
+                        lapin</hi>ként hivatkozik a műre, s <hi rend="italic">[A vén
+                        ravasz]</hi>-ként fordítja a címet (<bibl><hi rend="smallcaps">Róna</hi>
+                            2013, 298.</bibl>), a versszöveg ismeretében azonban az <hi
+                            rend="italic">[Egy vén/öreg nyúl],</hi> még inkább az <hi rend="italic"
+                            >[Egy vén/öreg ürge]</hi> címfordítás is felvethető.
+                            <persName>Rába</persName> néhány szövegszintű párhuzamot is felmutat a
+                            <hi rend="italic"><title>Cigánydal</title></hi> és a
+                            <persName>Richepin</persName>-mű között. (<bibl><hi rend="smallcaps"
+                                >Rába</hi> 1969, 92.</bibl>)</p>
+                    <p xml:id="crit.1.p.18">A <hi rend="italic"><title>Cigánydal</title></hi>
+                        bergsoni eredetét <persName>Rába</persName> már regisztrálta. (<bibl><hi
+                                rend="smallcaps">Rába</hi> 1981, 329.</bibl>)
+                            <persName>Babits</persName> éppen <placeName>Fogaras</placeName>on
+                        ismerkedik meg <persName>Bergson</persName> filozófiájával, figyelmét
+                        egyebek mellett az irányítja felé, hogy a francia tudós elméleteit nemcsak a
+                        tudomány, hanem a kreatív alkotók: írók és művészek által is
+                        kamatoztathatónak tartja. A bergsoni szubjektív idő lírai kidolgozása számos
+                            <persName>Babits</persName>-versben érhető tetten, a legismertebb példa
+                        erre az <hi rend="italic"><title>Esti kérdés</title></hi> (ezen felül számos
+                        bergsoni ihletettségű művet említhetünk, például a <hi rend="italic"
+                                ><title>Pictor Ignotus</title></hi>t, az <hi rend="italic"
+                                ><title>Alkonyi prológus</title></hi>t vagy az <hi rend="italic"
+                                ><title>Éji dal</title></hi>t). A <hi rend="italic"
+                                ><title>Cigánydal</title></hi> bergsoni értelmezéséhez elsősorban
+                        nem <persName>Bergson</persName>, hanem sokkal inkább a
+                            <persName>Bergson</persName>t interpretáló <persName>Babits</persName>
+                        gondolataihoz érdemes fordulnunk. Ehhez épp a <hi rend="italic"
+                                ><title>Cigánydal</title></hi> megírása előtt egy évvel a <hi
+                            rend="italic"><title>Nyugat</title></hi>ban közölt cikke nyújt fogódzót:
+                        a <hi rend="italic"><title>Bergson filozófiája</title></hi> nagyívű
+                        összegzés és egyben népszerűsítő írás, mely mindazonáltal cseppet sem
+                        elfogult tárgyával szemben, sőt néhol kritikát is megfogalmaz, például
+                            <persName>Bergson</persName> percepció-elméletével kapcsolatban. A <hi
+                            rend="italic"><title>Cigánydal</title></hi> az ebben az írásban is
+                        részletesen elemzett bergsoni életlendület-fogalom <hi rend="italic">(élan
+                            vital)</hi> felől olvasható, mely a látszólag céltalanságban élő egyén
+                        célképzetére, a kilátástalanság ellenére is az életet választó, egyfajta
+                        élet-ösztönt aktivizáló magatartásformára utal. <persName>Babits</persName>
+                        szavaival az életlendület „az anyag között az anyag irányával ellentétes
+                        irányba törekszik mozogni: a szükségesség, a halál helyett, a szabadság, a
+                        teremtés felé. Ez az életlendület a teremtő fejlődés, mely az anyag között,
+                        annak ellentétes irányú mozgásával szemben csak nehezen tudja érvényesíteni
+                        a saját mozgását. De a lendület lényegében lévén folyton erősödni, mindig
+                        jobban és jobban küzd meg az akadályokkal, és jobban közeledik a szabadság
+                        felé, melyet végre az emberben elér”. (<bibl><hi rend="smallcaps"
+                                >Babits</hi> 1910a, 957.</bibl>)</p>
+                    <p xml:id="crit.1.p.19">A <hi rend="italic"><title>Cigánydal</title></hi>
+                        fokozatosan tárja fel, milyen akadályokkal kell megküzdenie a kóborló
+                        cigányasszonynak: időjárási viszontagságokkal, nagymértékű fizikai
+                        terheléssel és az élelem megszerzésének nehézségeivel. A haszonszerzés és a
+                        birtoklás ugyanakkor a szabadságra berendezkedett élethelyzet felől
+                        valójában hátránnyá válik: a legfőbb tulajdon, a föld elsősorban külső
+                        körülmények függvényében tekinthető értéknek, hiszen az időjárás
+                        kiszámíthatatlan változásainak és a kártevők pusztításának van kitéve. Ezzel
+                        szemben a független, kötöttségek és tulajdon nélküli létezés pozitív
+                        előjelet kap; a <hi rend="italic"><title>Cigánydal</title></hi>ban a hiány
+                        válik értéktelivé („Hogyha ég a nap sugára / a gazdának nagy a kára; / neked
+                        semmi, kis bolond: / mindenütt csak hűs a lomb”). Sem a vers narrátora, sem
+                        az idézetekben megszólaltatott cigányasszony nem tragikus hangvételben
+                        nyilatkozik e nomád/félnomád élethelyzetről, s az eleinte még függőségi
+                        viszonyként leírható anya–gyermek kapcsolat jövőbeni felszámolása, a
+                        szülőről való végleges leválás is természetes, a szabad és független élethez
+                        tartozó, elkerülhetetlen és szükségszerű összetevőként tűnik fel.</p>
+                    <p xml:id="crit.1.p.20"><persName>Babits</persName> a <hi rend="italic"
+                                ><title>Bergson filozófiájá</title></hi>nak szabadságról értekező
+                        szakaszában a következőket fogalmazza meg: „mennél intenzívebb életet él
+                        valaki, annál sűrűbben felszabadítja magát szokásai alól; és ilyenkor
+                        következik be az igazi szabad cselekedet, amelyet nem lehet kiszámítani. Az
+                        ember maga érzi legjobban, hogy szabadon cselekedhetik […]”. (<bibl><hi
+                                rend="smallcaps">Babits</hi> 1910a, 949.</bibl>) A szokásokra, a
+                        folyton ismétlődő és állandóságot biztosító tevékenységekre nemet mondó
+                        életmódra a <hi rend="italic"><title>Cigánydal</title></hi> a környezet
+                        folytonos változásának leírásával utal: „jó vidékek, rossz vidékek” váltják
+                        egymást a vándorlás során, előre nem kiszámítható események sora teszi
+                        intenzívvé és sűrűvé a létezést, melyekre – a versben mondottak szerint –
+                        minden esetben valamilyen alkalmi megoldás kínálkozik. E kóborló
+                        életformának nem része semmilyen rutinszerű művelet, s éppen ez a
+                        cigányasszony szabadságának záloga.</p>
+                    <p xml:id="crit.1.p.21">A <title><hi rend="italic">Cigánydal</hi></title>
+                        recepciójának van néhány, nagyobb és kevésbé nagy hatású pillanata,
+                        melyekről érdemes röviden szót ejteni. Elsőként egy 1918. április 1-jei,
+                        húsvét hétfői jótékonysági „műsoros estélyről”, melyet az Egyesült Szekszárd
+                        – Tolnamegyei Nőegylet szervezésében rendeztek a Szekszárd Szálló
+                        nagytermében. Az eseményt beharangozó cikk nagy lelkesedéssel és
+                        büszkeséggel tudatta, hogy <persName>Babits</persName>, a város szülötte, a
+                        „kiváló költő” az est „fő érdekességeként” verseinek felolvasásával vesz
+                        részt az estélyen. (<bibl>[n. n.] 1918, 2.</bibl>) A beszámoló azonban már
+                        nem volt ilyen örömteli és elragadtatott: „A műsor középpontjává tett
+                            <persName>Babits Mihály</persName> költészete […] nem tudta felolvasott
+                        szemelvényeivel abba az eszmei és érzelmi világba vinni a hangulatot, amely
+                        pedig ott rezeg minden lélek mélyén a nyugati végső mérkőzés
+                        nemzetekre-népekre tragikus napjaiban. <persName>Babits Mihály</persName> és
+                        a <hi rend="italic">nyugatosok</hi> költészete ma még alig több csak, mint
+                        fővárosi irodalmi <hi rend="italic">divat</hi> s művészi értékét bizonyára
+                        nem mi, vagy a nőegyleti estély fogja eldönteni. […] Ma nem állunk meg a
+                        bugyros pereputtyos cigányasszonynál, meg a hasonló eszmeköröket nem látjuk
+                        meg, ha még oly hüpermodern, hol darabos, hol esztergályozott műremek számba
+                        menő költői rythmusözönnel pengetik is fülünkbe.” (<bibl>[e. l.] 1918,
+                            3.</bibl>) <persName>Babits</persName> az estélyen a <title><hi
+                                rend="italic">Cigánydal</hi></title>t is felolvasta, azonban a
+                        szekszárdi közönség mást várt, mint amit kapott: a háború végnapjaiban
+                        feltehetően egyértelmű üzenetre, könnyen dekódolható háborús tematikájú
+                        versre számítottak. A vers – a fentebb kifejtett
+                            <persName>bergson</persName>i, a kilátástalanságban is célelvű létezést
+                        hirdető olvasata fényében – valójában tökéletesen illeszkedett volna ebbe az
+                        elvárásrendbe, az estélyt értékelő cikkíró azonban a „bugyros pereputtyos
+                        cigányasszony” lírai történetéből jól láthatóan épp a mögöttes tartalmat nem
+                        fedezte fel. Olyannyira nem, hogy <persName>Babits</persName> alkalomhoz nem
+                        illő versfelolvasása alapján olyan messzemenő következtetést vont le, mely a
+                        modern magyar irodalom számottevő részére vonatkoztatható: jóllehet csupán
+                        sejtetve, mégis az olvasható ki a beszámolóból, hogy a nyugatosok irodalma
+                        efemer művészkedés, mely nem állhatja ki az idő próbáját. Ha a <title><hi
+                                rend="italic">Cigánydal</hi></title>nak a költészetre tett hatását
+                        igyekszünk vizsgálni, újra <persName>Rábá</persName>t kell idéznünk, aki
+                        szerint a vers cigányasszonyának szimbolikus mítosza a magyar költői
+                        gondolkodás számára is új viszonylatokat teremtett. Rámutat, hogy a <hi
+                            rend="italic"><title>Cigánydal</title></hi>hoz hasonló felépítésű
+                        verskoncepció, azaz a többletjelentéssel rendelkező, lételméleti kérdéseket
+                        feszegető, egy hétköznapi, természeti vagy tárgyi képpel leírható jelenet
+                        lírai kidolgozása megfigyelhető például <persName>Radnóti Miklós</persName>
+                        <title><hi rend="italic">Gyökér</hi></title> (1944) vagy <persName>Rónay
+                            György</persName>
+                        <title><hi rend="italic">Bálvány</hi></title> (1941) című versében. Van
+                        azonban egy sokkal ismertebb költemény, melynek a <title><hi rend="italic"
+                                >Cigánydal</hi></title> inspirációforrása lehetett, <persName>József
+                            Attila</persName>
+                        <title><hi rend="italic">Tiszta szívvel</hi></title> című verse ugyanis
+                        számos egyezést mutat <persName>Babits</persName> művével. A <title><hi
+                                rend="italic">Tiszta szívvel</hi></title> négysoros strófáival,
+                        páros rímelésével, ütemhangsúlyos verselésével a népdalszerűség felé mutat.
+                        Ennél jóval egyértelműbb kapcsolódási pontra utal a
+                            <persName>Babits</persName>-versbeli cigányasszony gyermekének intézett
+                        figyelmeztetése: „Ne felejtsd hogy ágrul lettél / szederfa alatt születtél /
+                        s mint a röpke mag az ágrul / úgy leszakadsz majd anyádrul”. Az itt leírt
+                        függetlenség és egyben kiszolgáltatottság <persName>József Attila</persName>
+                        élettényeinek ismeretében rögtön az árvaság-élmény felé tolja az
+                        értelmezést. A versek tagadószó-halmozásos szerkesztettsége szintén
+                        rokonságot mutat: „se apád, / se anyád, / se országod, se tanyád.” <hi
+                            rend="italic">(<title>Cigánydal</title>);</hi> „Nincsen apám, se anyám,
+                        se istenem, se hazám” <hi rend="italic">(<title>Tiszta
+                            szívvel</title>).</hi>
+                        <persName>Stoll Béla</persName> továbbá felhívja a figyelmet, hogy a <hi
+                            rend="italic"><title>Le vagyok győzve</title></hi> kezdetű
+                            <persName>József Attila</persName>-vers is párhuzamba állítható a
+                                <title><hi rend="italic">Cigánydal</hi></title>lal: „Úgy leszakadtam
+                        minden más világról, / ahogyan lehull a gyümölcs az ágról” <hi rend="italic"
+                                >(<title>Le vagyok győzve</title>);</hi> „s mint a röpke mag az
+                        ágrul / úgy leszakadsz majd anyádrul” <hi rend="italic"
+                                >(<title>Cigánydal</title>).</hi> (Lásd <bibl><hi rend="smallcaps"
+                                >Stoll</hi> 1993, 61.</bibl>) <persName>Lengyel András</persName>
+                        mutat rá <title><hi rend="italic">Tiszta szívvel</hi></title>-elemzésében,
+                        hogy a <title><hi rend="italic">Cigánydal</hi></title> a bűn és szexualitás
+                        szempontja felől is inspirálhatta a <persName>József Attila</persName>-vers
+                        megszületését. A <title><hi rend="italic">Tiszta szívvel</hi></title>
+                        beszélője maga vállalja társadalmon kívüli pozícióját, zsiványságát,
+                        betyárságát, mely ekképpen azonosítható a kitaszított cigánysorssal. A
+                                <title><hi rend="italic">Cigánydal</hi></title>ban a bűn és
+                        szexualitás mindenfajta kommentár vagy értékítélet nélkül, mintegy
+                        természetes következményként jelenik meg: „Erdőn hogyha zsidót látsz, / meg
+                        se nézed, neki látsz. / „Mezőn hogyha lányra lelsz, / meg se kérded, úgy
+                        ölelsz.” A normasértés ilyen fajta jelzése a <title><hi rend="italic">Tiszta
+                                szívvel</hi></title>ben a „Hogyha nem kell senkinek, / hát az ördög
+                        veszi meg, / Tiszta szívvel betörök, / ha kell, embert is ölök” sorokban
+                        köszön vissza. (<bibl><hi rend="smallcaps">Lengyel</hi> 2020, 90.</bibl>) A
+                        tudatos átvétel mellett foglal állást <persName>Kemény Gábor</persName> is,
+                        aki a <persName>József Attila</persName>-versek szövegszintű
+                            <persName>Babits</persName>-hatásait vizsgálva rámutat: „a
+                            <persName>Babits</persName> összeállította <title><hi rend="italic">Új
+                                Anthologiá</hi></title>ban [megjelent: 1932 – M. Á.]
+                            <persName>József Attila</persName> mindössze két verssel volt
+                        képviselve, de ezek egyike a néhány évvel azelőtt sajtóvitát kavaró, sőt a
+                        költőnek az egyetemről való »eltanácsolására« is ürügyet szolgáltató
+                                <title><hi rend="italic">Tiszta szívvel</hi></title> volt.
+                            <persName>Babits</persName> tehát felfigyelt az egyezésre, és azt,
+                        vélhetően jogosan, hommage-nak minősítette.” (<bibl><hi rend="smallcaps"
+                                >Kemény</hi> 2005, 40.</bibl>) A számos hasonlóság ellenére fontos
+                        jelezni a két vers közti különbségeket is. A <hi rend="italic"><title>Tiszta
+                                szívvel</title></hi> – hatástörténetének fényében különösen –
+                        könnyen olvasható provokációként. A szabadsággal és a társadalmon kívül
+                        állással – a <title><hi rend="italic">Cigánydal</hi></title>lal szemben –
+                        itt párhuzamosan jelenik meg a zaklatott és egyben lázadó hang
+                        szemrehányása, a másokra, de elsősorban önmagára veszélyes én fenyegetése és
+                        fenyegetettsége, ahogyan az anarchizmus forradalmisága is. Bár a két versben
+                        megfogalmazódó, a konvenciókkal szembeni kritikus hozzáállás közös
+                        kapcsolódási pontjairól már ejtettünk szót, a <persName>József
+                            Attila</persName>-vers sorai sokkal provokatívabbnak hatnak, mint a
+                                <title><hi rend="italic">Cigánydal</hi></title> vonatkozó
+                        részei.</p>
+                    <p xml:id="crit.1.p.22"><persName>Babits</persName> a verset a <title><hi
+                                rend="italic">Recitativ</hi></title> kötetben a <title><hi
+                                rend="italic">Fogaras</hi></title> ciklusba illesztve közli. A
+                        költemény kéziratának <title><hi rend="italic">Angyalos
+                        könyv</hi></title>-beli elhelyezkedése (illetve a fennmaradt
+                        visszaemlékezések) alapján a <title><hi rend="italic">Cigánydal</hi></title>
+                        keletkezését 1911 tavaszára tesszük.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness rend="ink" style="draft" xml:id="I">k1 OSZK Fond III/1969/32.</witness>
+                    <witness rend="ink" style="draft" xml:id="II">k2 OSZK Fond III/2356. 141.
+                        f.</witness>
+                    <witness rend="typewriting" style="draft" xml:id="III">g OSZK Fond
+                        III/88.</witness>
+                </listWit>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1911-03" to="1911-05">1911. tavasz</date>
+                <placeName> Fogaras</placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <pb/>
+                <head type="title">
+                    <app xml:id="app.1">
+                        <lem wit="#KK" xml:id="lem.1">Cigánydal</lem>
+                        <rdg wit="#I #II #III" xml:id="rdg.1"/>
+                    </app>
+                </head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">
+                        <app xml:id="app.2">
+                            <lem wit="#KK" xml:id="lem.2">Zörg az ág és zug a szél</lem>
+                            <rdg wit="#II" xml:id="rdg.2">Zörg az ág és zug a szél,</rdg>
+                            <rdg wit="#I #III" xml:id="rdg.3"/>
+                        </app></l>
+                    <l xml:id="l.2">
+                        <app xml:id="app.3">
+                            <lem wit="#KK" xml:id="lem.3">cigányasszony útrakél</lem>
+                            <rdg wit="#II" xml:id="rdg.4">cigányasszony utra kél</rdg>
+                            <rdg wit="#I #III" xml:id="rdg.5"/>
+                        </app>
+                    </l>
+                    <l xml:id="l.3"><app xml:id="app.4">
+                            <lem wit="#KK" xml:id="lem.4">feje piros keszkenős<note type="critic"
+                                    xml:id="note.1">keszkenő: díszesen hímzett kendő.</note></lem>
+                            <rdg wit="II" xml:id="rdg.6"><add type="insert">feje piros ke<add
+                                        type="corr">s</add>zkenős</add></rdg>
+                            <rdg wit="#I #III" xml:id="rdg.7"/>
+                        </app></l>
+                    <l xml:id="l.4"><app xml:id="app.5">
+                            <lem wit="#KK" xml:id="lem.5">zsír haján</lem>
+                            <rdg wit="#II" xml:id="rdg.8"><add type="insert"><del>nyakán lóg
+                                        a</del><add place="below" type="insert">zsír haján a</add> a
+                                    rossz kenőcs</add></rdg>
+                            <rdg wit="#I #III" xml:id="rdg.9"/>
+                        </app></l>
+                    <l xml:id="l.5"><app xml:id="app.6">
+                            <lem wit="#KK" xml:id="lem.6">lepedőbe köti bugyrát</lem>
+                            <rdg wit="#II" xml:id="rdg.10">lepedőbe köti bu<del>t</del><add
+                                    type="corr">g</add>yrát</rdg>
+                            <rdg wit="#I #III" xml:id="rdg.11"/>
+                        </app></l>
+                    <l xml:id="l.6"><app xml:id="app.7">
+                            <lem wit="#KK" xml:id="lem.7">úgy viszi a pereputtyát<note type="critic"
+                                    xml:id="note.2">pereputty: család, rokonság; gyakran kissé
+                                    tréfás vagy pejoratív árnyalattal.</note></lem>
+                            <rdg wit="#II" xml:id="rdg.12"><del>míg</del><add type="corr">ugy</add>
+                                viszi a pereputtyát</rdg>
+                            <rdg wit="#I #III" xml:id="rdg.13"/>
+                        </app></l>
+                    <l xml:id="l.7"><app xml:id="app.8">
+                            <lem wit="#KK #II" xml:id="lem.8">csípőn kötve csücske kettő</lem>
+                            <rdg wit="#I #III" xml:id="rdg.14"/>
+                        </app></l>
+                    <l xml:id="l.8"><app xml:id="app.9">
+                            <lem wit="#KK" xml:id="lem.9">nyakán lóg a másik kettő.</lem>
+                            <rdg wit="#II" xml:id="rdg.15">nyakán ló<del>k</del><add type="corr"
+                                    >g</add> a másik kettő</rdg>
+                            <rdg wit="#I #III" xml:id="rdg.16"/>
+                        </app></l>
+                    <l xml:id="l.9"><app xml:id="app.10">
+                            <lem wit="#KK" xml:id="lem.10">Háti jószág, pereputty:</lem>
+                            <rdg wit="#II" xml:id="rdg.17">háti jószág, pereputty</rdg>
+                            <rdg wit="#I #III" xml:id="rdg.18"/>
+                        </app></l>
+                    <l xml:id="l.10"><app xml:id="app.11">
+                            <lem wit="#KK" xml:id="lem.11">pici rajkó,<note type="critic"
+                                    xml:id="note.3">rajkó: cigánygyermek megnevezése; népnyelvi
+                                    eredetű szó.</note> jól aludj!</lem>
+                            <rdg wit="#II" xml:id="rdg.19">pici rajkó jól aludj</rdg>
+                            <rdg wit="#I #III" xml:id="rdg.20"/>
+                        </app></l>
+                    <l xml:id="l.11"><app xml:id="app.12">
+                            <lem wit="#KK" xml:id="lem.12">Mezők jönnek, erdőségek</lem>
+                            <rdg wit="#II" xml:id="rdg.21"><del>jár mező<gap unit="unknown"/><add
+                                        type="corr">kön</add> erdővégen</del>
+                                <add type="corr">mezők jönnek, erdőségek</add><note type="critic"
+                                    xml:id="note.4">a teljes sor a versszöveg mellé
+                                írva</note></rdg>
+                            <rdg wit="#I #III" xml:id="rdg.22"/>
+                        </app></l>
+                    <l xml:id="l.12"><app xml:id="app.13">
+                            <lem wit="#KK" xml:id="lem.13">jó vidékek, rossz vidékek</lem>
+                            <rdg wit="#II" xml:id="rdg.23">jó vidéke<del>n</del><add type="corr"
+                                    >k</add>, <del>v</del><add type="corr">r</add>ossz
+                                    vidéke<del>n</del><add type="corr">k</add></rdg>
+                            <rdg wit="#I #III" xml:id="rdg.24"/>
+                        </app></l>
+                    <l xml:id="l.13"><app xml:id="app.14">
+                            <lem wit="#KK" xml:id="lem.14">szép hazák,</lem>
+                            <rdg wit="#II" xml:id="rdg.25"> szép hazá<del>n</del><add type="corr"
+                                    >k</add></rdg>
+                            <rdg wit="#I #III" xml:id="rdg.26"/>
+                        </app></l>
+                    <l xml:id="l.14"><app xml:id="app.15">
+                            <lem wit="#KK" xml:id="lem.15">zöld hazák:</lem>
+                            <rdg wit="#II" xml:id="rdg.27">zöld hazá<del>n</del><add type="corr"
+                                    >k</add></rdg>
+                            <rdg wit="#I #III" xml:id="rdg.28"/>
+                        </app></l>
+                    <l xml:id="l.15"><app xml:id="app.16">
+                            <lem wit="#KK #II" xml:id="lem.16">jár a szél és zörg az ág.</lem>
+                            <rdg wit="#I #III" xml:id="rdg.29"/>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.16"><app xml:id="app.17">
+                            <lem wit="#KK #II" xml:id="lem.17">Bús szederfa álldogál</lem>
+                            <rdg wit="#I #III" xml:id="rdg.30"/>
+                        </app></l>
+                    <l xml:id="l.17"><app xml:id="app.18">
+                            <lem wit="#KK #II" xml:id="lem.18">pici rajkó sírdogál</lem>
+                            <rdg wit="#I #III" xml:id="rdg.31"/>
+                        </app></l>
+                    <l xml:id="l.18"><app xml:id="app.19">
+                            <lem wit="#KK" xml:id="lem.19">bús szederfa naptól szárad,</lem>
+                            <rdg wit="#II" xml:id="rdg.32">bús szederfa naptól szárad</rdg>
+                            <rdg wit="#I #III" xml:id="rdg.33"/>
+                        </app></l>
+                    <l xml:id="l.19"><app xml:id="app.20">
+                            <lem wit="#KK #II" xml:id="lem.20">cigányasszony ina fárad</lem>
+                            <rdg wit="#I #III" xml:id="rdg.34"/>
+                        </app></l>
+                    <l xml:id="l.20"><app xml:id="app.21">
+                            <lem wit="#KK" xml:id="lem.21">fára köti lepedőjét</lem>
+                            <rdg wit="#II" xml:id="rdg.35">ágra köti lepedőjét</rdg>
+                            <rdg wit="#I #III" xml:id="rdg.36"/>
+                        </app>
+                    </l>
+                    <l xml:id="l.21"><app xml:id="app.22">
+                            <lem wit="#KK" xml:id="lem.22">úgy ringatja csecsemőjét.</lem>
+                            <rdg wit="#II" xml:id="rdg.37">ugy ringatja csecsemőjét</rdg>
+                            <rdg wit="#I #III" xml:id="rdg.38"/>
+                        </app></l>
+                    <l xml:id="l.22"><app xml:id="app.23">
+                            <lem wit="#KK" xml:id="lem.23">Bölcsőt tartja: bölcs a fa;</lem>
+                            <rdg wit="#II" xml:id="rdg.39">bölcsőt tartja: bölcs a fa</rdg>
+                            <rdg wit="#I #III" xml:id="rdg.40"/>
+                        </app></l>
+                    <l xml:id="l.23"><app xml:id="app.24">
+                            <lem wit="#KK" xml:id="lem.24">szedret adja: jó a fa.</lem>
+                            <rdg wit="#II" xml:id="rdg.41">szedret adja: jó a fa</rdg>
+                            <rdg wit="#I #III" xml:id="rdg.42"/>
+                        </app></l>
+                    <l xml:id="l.24"><app xml:id="app.25">
+                            <lem wit="#KK" xml:id="lem.25">Ad tüzet is száraz ág:</lem>
+                            <rdg wit="#II" xml:id="rdg.43"> ad tüzet a száraz ág</rdg>
+                            <rdg wit="#I #III" xml:id="rdg.44"/>
+                        </app></l>
+                    <l xml:id="l.25"><app xml:id="app.26">
+                            <lem wit="#KK #II" xml:id="lem.26">mindenütt csak hajt az ág</lem>
+                            <rdg wit="#I #III" xml:id="rdg.45"/>
+                        </app></l>
+                    <l xml:id="l.26"><app xml:id="app.27">
+                            <lem wit="#KK" xml:id="lem.27">hogyha tüz van: a tüz ég is</lem>
+                            <rdg wit="#II" xml:id="rdg.46"> hogyha tűz van, hát az ég <del>és</del>
+                                <add type="corr">is</add></rdg>
+                            <rdg wit="#I #III" xml:id="rdg.47"/>
+                        </app></l>
+                    <l xml:id="l.27"><app xml:id="app.28">
+                            <lem wit="#KK" xml:id="lem.28">kerül hozzá kis fazék is</lem>
+                            <rdg wit="#II" xml:id="rdg.48"> kerül <del>ho</del>
+                                <del>rá</del>
+                                <add type="corr">hozzá</add></rdg>
+                            <rdg wit="#I #III" xml:id="rdg.49"/>
+                        </app></l>
+                    <l xml:id="l.28"><app xml:id="app.29">
+                            <lem wit="#KK #II" xml:id="lem.29">kis fazék</lem>
+                            <rdg wit="#I #III" xml:id="rdg.50"/>
+                        </app></l>
+                    <l xml:id="l.29"><app xml:id="app.30">
+                            <lem wit="#KK #II" xml:id="lem.30">nagy fazék</lem>
+                            <rdg wit="#I #III" xml:id="rdg.51"/>
+                        </app></l>
+                    <l xml:id="l.30"><app xml:id="app.31">
+                            <lem wit="#KK" xml:id="lem.31">mindenütt csak jó az ég.</lem>
+                            <rdg wit="#II" xml:id="rdg.52"> mindenütt csak kék az ég</rdg>
+                            <rdg wit="#I #III" xml:id="rdg.53"/>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.31"><app xml:id="app.32">
+                            <lem wit="#KK" xml:id="lem.32">Ágra köti lepedőjét</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.54"> </rdg>
+                        </app></l>
+                    <l xml:id="l.32"><app xml:id="app.33">
+                            <lem wit="#KK" xml:id="lem.33">úgy ringatja csecsemőjét:</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.55"> </rdg>
+                        </app></l>
+                    <l xml:id="l.33"><app xml:id="app.34">
+                            <lem wit="#KK" xml:id="lem.34">„Ági jószág, pereputty</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.56"> </rdg>
+                        </app></l>
+                    <l xml:id="l.34"><app xml:id="app.35">
+                            <lem wit="#KK" xml:id="lem.35">pici rajkó, jól aludj.</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.57"> </rdg>
+                        </app></l>
+                    <l xml:id="l.35"><app xml:id="app.36">
+                            <lem wit="#KK" xml:id="lem.36">Mezők jönnek, erdőségek</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.58"> </rdg>
+                        </app></l>
+                    <l xml:id="l.36"><app xml:id="app.37">
+                            <lem wit="#KK" xml:id="lem.37">jó vidékek, rossz vidékek:</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.59"> </rdg>
+                        </app></l>
+                    <l xml:id="l.37"><app xml:id="app.38">
+                            <lem wit="#KK" xml:id="lem.38">teneked mind jó vidék;</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.60"> </rdg>
+                        </app></l>
+                    <l xml:id="l.38"><app xml:id="app.39">
+                            <lem wit="#KK" xml:id="lem.39">mindenütt csak kék az ég.</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.61"/>
+                        </app></l>
+                    <l xml:id="l.39"><app xml:id="app.40">
+                            <lem wit="#KK" xml:id="lem.40">Ne felejtsd, hogy ágrul lettél</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.62"/>
+                        </app></l>
+                    <l xml:id="l.40"><app xml:id="app.41">
+                            <lem wit="#KK" xml:id="lem.41">szederfa alatt születtél</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.63"/>
+                        </app></l>
+                    <l xml:id="l.41"><app xml:id="app.42">
+                            <lem wit="#KK" xml:id="lem.42">s mint a röpke mag az ágrul,</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.64"/>
+                        </app></l>
+                    <l xml:id="l.42"><app xml:id="app.43">
+                            <lem wit="#KK" xml:id="lem.43">úgy leszakadsz majd anyádrul</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.65"> </rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.4">
+                    <l xml:id="l.43"><app xml:id="app.44">
+                            <lem wit="#KK" xml:id="lem.44">se apád,</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.66"> </rdg>
+                        </app></l>
+                    <l xml:id="l.44"><app xml:id="app.45">
+                            <lem wit="#KK" xml:id="lem.45">se anyád,</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.67"> </rdg>
+                        </app></l>
+                    <l xml:id="l.45"><app xml:id="app.46">
+                            <lem wit="#KK" xml:id="lem.46">se országod, se tanyád.”</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.68"> </rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.5">
+                    <l xml:id="l.46"><app xml:id="app.47">
+                            <lem wit="#KK" xml:id="lem.47">Mesél neki rémeket,</lem>
+                            <rdg wit="#I" xml:id="rdg.69">Mesél neki rémeket</rdg>
+                            <rdg wit="#II #III" xml:id="rdg.70"/>
+                        </app></l>
+                    <l xml:id="l.47"><app xml:id="app.48">
+                            <lem wit="#KK #I" xml:id="lem.48">dalol neki éneket:</lem>
+                            <rdg wit="#II #III" xml:id="rdg.71"/>
+                        </app></l>
+                    <l xml:id="l.48"><app xml:id="app.49">
+                            <lem wit="#KK" xml:id="lem.49">„Ági jószág, pici lélek</lem>
+                            <rdg wit="#I" xml:id="rdg.72">Ági jószág, pereputty </rdg>
+                            <rdg wit="#II #III" xml:id="rdg.73"/>
+                        </app></l>
+                    <l xml:id="l.49"><app xml:id="app.50">
+                            <lem wit="#KK" xml:id="lem.50">milyen jó neked az élet:</lem>
+                            <rdg wit="#I" xml:id="rdg.74">pici rajkó jól aludj</rdg>
+                            <rdg wit="#II #III" xml:id="rdg.75"/>
+                        </app></l>
+                    <l xml:id="l.50"><app xml:id="app.51">
+                            <lem wit="#KK" xml:id="lem.51">hogyha jön a csunya szél,</lem>
+                            <rdg wit="#III" xml:id="rdg.76">Hogyha jön a csunya szél,</rdg>
+                            <rdg wit="#I #II" xml:id="rdg.77"/>
+                        </app></l>
+                    <l xml:id="l.51"><app xml:id="app.52">
+                            <lem wit="#KK" xml:id="lem.52">pici rajkó picit fél</lem>
+                            <rdg wit="#III" xml:id="rdg.78">pici rajkó picit fél:</rdg>
+                            <rdg wit="#I #II" xml:id="rdg.79"/>
+                        </app></l>
+                    <l xml:id="l.52"><app xml:id="app.53">
+                            <lem wit="#KK" xml:id="lem.53">ad tüzet a száraz ág:</lem>
+                            <rdg wit="#III" xml:id="rdg.80">ad tüzet a száraz ág,</rdg>
+                            <rdg wit="#I #II" xml:id="rdg.81"/>
+                        </app></l>
+                    <l xml:id="l.53"><app xml:id="app.54">
+                            <lem wit="#KK #III" xml:id="lem.54">kivárod a tavaszát.</lem>
+                            <rdg wit="#I #II" xml:id="rdg.82"/>
+                        </app></l>
+                    <l xml:id="l.54"><app xml:id="app.55">
+                            <lem wit="#KK" xml:id="lem.55">Hogyha ég a nap sugára</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.83"/>
+                        </app></l>
+                    <l xml:id="l.55"><app xml:id="app.56">
+                            <lem wit="#KK" xml:id="lem.56">a gazdának nagy a kára;</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.84"/>
+                        </app></l>
+                    <l xml:id="l.56"><app xml:id="app.57">
+                            <lem wit="#KK" xml:id="lem.57">neked semmi, kis bolond:</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.85"/>
+                        </app></l>
+                    <l xml:id="l.57"><app xml:id="app.58">
+                            <lem wit="#KK" xml:id="lem.58">mindenütt csak hűs a lomb:</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.86"/>
+                        </app></l>
+                    <l xml:id="l.58"><app xml:id="app.59">
+                            <lem wit="#KK" xml:id="lem.59">Cse’bogár,</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.87"/>
+                        </app></l>
+                    <l xml:id="l.59"><app xml:id="app.60">
+                            <lem wit="#KK" xml:id="lem.60">Cse’bogár,</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.88"/>
+                        </app></l>
+                    <l xml:id="l.60"><app xml:id="app.61">
+                            <lem wit="#KK" xml:id="lem.61">a gazdának csupa kár.”</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.89"/>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.6">
+                    <l xml:id="l.61"><app xml:id="app.62">
+                            <lem wit="#KK" xml:id="lem.62">„Mezők jönnek, erdőségek,</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.90"/>
+                        </app></l>
+                    <l xml:id="l.62"><app xml:id="app.63">
+                            <lem wit="#KK" xml:id="lem.63">jó vidékek, rossz vidékek</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.91"/>
+                        </app></l>
+                    <l xml:id="l.63"><app xml:id="app.64">
+                            <lem wit="#KK" xml:id="lem.64">teneked mind jó vidék:</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.92"/>
+                        </app></l>
+                    <l xml:id="l.64"><app xml:id="app.65">
+                            <lem wit="#KK" xml:id="lem.65">mindenütt csak kék az ég.</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.93"/>
+                        </app></l>
+                    <l xml:id="l.65"><app xml:id="app.66">
+                            <lem wit="#KK" xml:id="lem.66">Erdőn hogyha zsidót látsz,</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.94"/>
+                        </app></l>
+                    <l xml:id="l.66"><app xml:id="app.67">
+                            <lem wit="#KK" xml:id="lem.67">meg se nézed, neki látsz.</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.95"/>
+                        </app></l>
+                    <l xml:id="l.67"><app xml:id="app.68">
+                            <lem wit="#KK" xml:id="lem.68">Mezőn hogyha lányra lelsz,</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.96"/>
+                        </app></l>
+                    <l xml:id="l.68"><app xml:id="app.69">
+                            <lem wit="#KK" xml:id="lem.69">meg se kérded, úgy ölelsz.</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.97"/>
+                        </app></l>
+                    <l xml:id="l.69"><app xml:id="app.70">
+                            <lem wit="#KK" xml:id="lem.70">Nem hiába ágrul lettél</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.98"/>
+                        </app></l>
+                    <l xml:id="l.70"><app xml:id="app.71">
+                            <lem wit="#KK" xml:id="lem.71">szederfa alatt születtél</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.99"/>
+                        </app></l>
+                    <l xml:id="l.71"><app xml:id="app.72">
+                            <lem wit="#KK" xml:id="lem.72">s mint a röpke mag az ágrul,</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.100"/>
+                        </app></l>
+                    <l xml:id="l.72"><app xml:id="app.73">
+                            <lem wit="#KK" xml:id="lem.73">úgy szakadsz le majd anyádrul</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.101"/>
+                        </app></l>
+                    <l xml:id="l.73"><app xml:id="app.74">
+                            <lem wit="#KK" xml:id="lem.74">se apád,</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.102"/>
+                        </app></l>
+                    <l xml:id="l.74"><app xml:id="app.75">
+                            <lem wit="#KK" xml:id="lem.75">se anyád,</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.103"/>
+                        </app></l>
+                    <l xml:id="l.75"><app xml:id="app.76">
+                            <lem wit="#KK" xml:id="lem.76">se országod, se tanyád.”</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.104"/>
+                        </app></l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

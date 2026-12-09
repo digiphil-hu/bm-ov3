@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">403.</title>
+                <title key="body" n="4032" type="main">[Ó művész mennyit kell vesződnöd…]</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.403-k</idno>
+                <ref target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.403-k.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat</title></p>
+                    <p xml:id="crit.1.p.2"><hi rend="bold">k</hi>
+                        <bibl>OSZK Fond III/1683/7.</bibl> 1 f., verzó, ceruzaírású töredék aláírás
+                        nélkül.</p>
+                    <p xml:id="crit.1.p.3"><title>Szövegkritika</title></p>
+                    <p xml:id="crit.1.p.4">A kézirat szövegét betűhíven közöljük; a szöveg javítást,
+                        törlést, beszúrást vagy egyéb utólagos szerzői beavatkozást nem
+                        tartalmaz.</p>
+                    <p xml:id="crit.1.p.5"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.6">A verskezdeményt, valamint azokat az egybetartozó
+                        négyzetrácsos lapokat, melyek egyikén a töredék fennmaradt, a
+                        kéziratkatalógus 1915-re datálja, ám a III/1683-as fond négyzetrácsos
+                        lapjainak vizsgálata több ponton problematikussá teszi ezt az
+                        időmeghatározást. A jelzet alatt többek között versek, verskezdemények,
+                        valamint töredékek találhatók, melyek keletkezési ideje nem lehet egységes,
+                        bizonyos szövegek tematikájuk alapján egyértelműen a világháború kitörése
+                        utáni időszakhoz kapcsolódnak, ilyen például a <title><hi rend="italic"
+                                >[Száz a sereg…]</hi></title> vagy a <hi rend="italic"><title>[Majd
+                                ha vége lesz a háborúnak…]</title></hi>, más tételek esetében
+                        azonban sem tematikus, sem külső kronológiai adat nem indokolja az 1915-ös
+                        datálást.</p>
+                    <p xml:id="crit.1.p.7">A négyzetrácsos lapok egy eredetileg egybetartozó
+                        jegyzetfüzetből származnak, melyet Babits versek és prózai szövegek
+                        feljegyzésére is használt, a füzet lapjai ma két külön egységben találhatók
+                        meg az Országos Széchényi Könyvtárban, mivel Babits nem műfaj szerint
+                        vezette a feljegyzéseit, s csak később választották szét az anyagot. A
+                        lapokon többféle, egymástól eltérő arab számozás is látható, melyek
+                        feltehetően Babits saját munkafázisaihoz kapcsolódnak, elsősorban a
+                                <title><hi rend="italic">Kártyavár</hi></title> előkészítése idején.
+                        A prózai feljegyzéseket tartalmazó lapokon a <title><hi rend="italic"
+                                >Kártyavár</hi></title>hoz kapcsolódó témák, ötletek, illetve
+                        vázlatok szerepelnek, melyek Babits újpesti tanártársával, <persName>Hendel
+                            Ödön</persName>nel folytatott beszélgetéseiből származnak, s ezeket
+                        Babits Rákospalotán jegyzi fel, általában közvetlenül a beszélgetések
+                        után.</p>
+                    <p xml:id="crit.1.p.8">A prózai anyag keletkezése az 1911–1912-es tanévhez
+                        köthető, 1912 nyarával bezárólag. Az egyik lapon <persName>Dante</persName>
+                        <title><hi rend="italic">Pokol</hi></title> 24. énekének fordításrészlete,
+                        valamint a X. énekhez kapcsolódó jegyzetek olvashatók, a lap rektóján pedig
+                        Babits egy firenzei festményről készített rajza látható, a verzón pedig egy
+                        trágár olasz felirat („Qui si entra e non si paga, senza culo non si
+                        caca.”), melyet egy nyilvános mellékhelyiségben jegyezhetett fel. Ahogyan
+                            <persName>Mátyus Norbert</persName> rámutatott, ezek a feljegyzések
+                        Babits 1912-es olaszországi útja során keletkeznek, s ez lényegében kizárja
+                        az 1915-ös datálást. (<bibl>Mátyus 2015, 45.</bibl>)<bibl><idno
+                                type="ITIdata">Q500086</idno></bibl> Ugyanezen a jegyzetlapon
+                        szerepel az <title><hi rend="italic">[Ó művész mennyit kell
+                            vesződnöd…]</hi></title> is. Bár elméletileg nem zárható ki, hogy Babits
+                        évekkel később egy már használt lapra jegyzi fel a sorokat, a
+                        szövegkörnyezet alapján sokkal valószínűbb, hogy a verskezdemény az
+                        olaszországi feljegyzésekkel egy időben, 1912-ben keletkezett. A X. énekre
+                        vonatkozó jegyzet a fólió tetején, a trágár olasz szentencia pedig a fólió
+                        alján található, közöttük kap helyet az <title><hi rend="italic">[Ó művész
+                                mennyit kell vesződnöd…]</hi></title>. Ez tehát arra mutat rá, hogy
+                        Babits közel azonos időben jegyzi le a szóban forgó szövegeket, ezért 1912
+                        nyarára, Babits olaszországi tartózkodásának időszakára tesszük a töredék
+                        keletkezését.</p>
+                    <p xml:id="crit.1.p.9">Babitsnak az újpesti tanári állás megszerzésével régi
+                        vágya teljesült, mivel fogarasi tanárkodását száműzetésként élte meg, ahol
+                        magányosan, a világtól, az irodalmi élettől elszakítottan teltek napjai.
+                            <placeName>Újpest</placeName>re kerülésének az volt a következménye,
+                        hogy egyfelől kevesebb időt kellett utazással töltenie, baráti és
+                        kollegiális kapcsolatainak elsődleges fő fóruma pedig a személyes
+                        találkozások lehetősége révén már nem a levelezés volt. Költeményei az
+                        1911-es évtől kezdve mennyiségileg csökkenést mutatnak, melynek számos oka
+                        lehet. Egyfelől a készülő <persName>Dante</persName>-fordítás, melynek első
+                        része 1912 végén meg is jelenik; Babits több levele tanúskodik arról, hogy
+                        ez a munka milyen erőt próbáló feladat volt számára. S közben folyamatosan
+                        készülnek kritikái, illetve a majd 1913-ban megjelenő <title><hi
+                                rend="italic">A gólyakalifa</hi></title> is. 1912 júliusától pedig a
+                                <title><hi rend="italic">Nyugat</hi></title>nak nem csupán szerzője,
+                        hanem főmunkatársa is. <persName>Komjáthy Aladár</persName>ral,
+                            <persName>Gaál Mózes</persName>sel, <persName>Dienes
+                        Valériá</persName>ékkal, <persName>Hendel Ödön</persName>nel és másokkal
+                        való barátsága pedig egyfajta állandóságot hoz az életébe. Mindeközben,
+                        ahogy leveleiből, visszaemlékezéseiből kiderül, Babits mégsem érzi jól magát
+                            <placeName>Újpest</placeName>en. Az <title><hi rend="italic"
+                                >Örökségem</hi></title>
+                        <hi rend="italic">[Oly szomorú, hogy oly nehéz megélni…]</hi> kezdetű vers
+                        kapcsán arról beszél <persName>Szabó Lőrinc</persName>nek, hogy „[s]zegény
+                        voltam, tanár és robotnak éreztem a dolgot”. (<bibl><hi rend="smallcaps"
+                                >Gál</hi> 1975, 448.</bibl>)<bibl><idno type="ITIdata"
+                                >Q329493</idno></bibl> Babits enerváltságára utalnak
+                            <persName>Dienes Valéria</persName> 1912 júliusában írt sorai is:
+                        „Mondd, nem érzed nagyon a körülzártságot, mintha a térnek a szolgaságába
+                        adnád magad azzal, hogy csak azokkal az emberekkel érintkezhetsz, akiket a
+                        véletlen melléd sodor? A toll elég koldus eszköz, de az írás szabadságot ad
+                        és te ezt egész pontosan tudod. Mi lehet az oka, hogy nem akarsz vele élni?
+                        Unnád, hogy ennek utána nézz?” (<bibl><hi rend="smallcaps">Babits</hi>
+                            2003b, 419–420.</bibl>)<bibl><idno type="ITIdata">Q347485</idno></bibl>
+                        Babits továbbá egyik ez évi augusztusi levelében például arról ír
+                            <persName>Horvát Henrik</persName>nek, hogy néhány hónappal korábban
+                        hosszú ideig (némileg túlzóan azt írja, két hónapig) még a leveleit sem
+                        bontotta fel, hiszen „nagy munkában volt”, mellyel nagy valószínűséggel az
+                        ekkor készülő <persName>Dante</persName>-fordításra utal. (<bibl><hi
+                                rend="smallcaps">Babits</hi> 2003b, 450.</bibl>)<bibl><idno
+                                type="ITIdata">Q347485</idno></bibl> Mindezek fényében nem nehéz az
+                                <title><hi rend="italic">[Ó művész mennyit kell
+                            vesződnöd…]</hi></title> három sorát a költői működés felőli fásult és
+                        keserű reflexióként értelmezni. Levelei, visszaemlékezései is tanúskodnak
+                        róla, hogy 1912-ben Babitsot a költői/fordítói/művészi tevékenység mibenléte
+                        foglalkoztatja; megsűrűsödött teendői, munkáinak terhe, a „munka robotja”
+                        versszövegeiben is visszaköszönnek, s a főváros közelébe kerülésének
+                        körülményei ismeretében e töredék keletkezését is jó eséllyel köthetjük az
+                        1912-es évhez.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness rend="lead-pencil" style="draft" xml:id="I">k OSZK Fond
+                        III/1683/7.</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1912-07" to="1912-08-04">1912 nyár, július; augusztus 5. előtt</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <pb/>
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK" xml:id="lem.1">[Ó művész mennyit kell vesződnöd...]</lem>
+                        <rdg wit="#I" xml:id="rdg.1"/>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Ó művész mennyit kell vesződnöd</l>
+                    <l xml:id="l.2">míg drága festett angyalod</l>
+                    <l xml:id="l.3">bábák cégére<note type="critic" xml:id="note.1">cégér: üzletet
+                            vagy mesterséget jelző tábla vagy jelvény, amely egyértelműen jelzi,
+                            hogy az adott üzletben vagy műhelyben milyen kereskedelmi vagy ipari
+                            tevékenységet űznek.</note> lesz</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

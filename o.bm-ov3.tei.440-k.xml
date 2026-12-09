@@ -1,0 +1,995 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">440.</title>
+                <title key="body" n="4402" type="main">Egy filozófus halálára</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.440-k</idno>
+                <ref target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.440-k.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat, nyomtatvány, megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Kézirat: <hi rend="bold">k</hi>
+                        <bibl>OSZK Fond III/1115/39.</bibl>, ceruzaírású fogalmazványrészletek
+                        aláírás nélkül <persName>Schöpflin Aladár</persName> Babitsnak szóló
+                        levelének verzóján, ceruzás rajzokkal.</p>
+                    <p xml:id="crit.1.p.3">Nyomtatvány: <hi rend="bold">ny</hi>
+                        <bibl>PIM V. 1612.</bibl> 3 f., lapkivágat a <title><hi rend="italic"
+                                >Nyugat</hi></title> 1917. március 1-jei számából a <title><hi
+                                rend="italic">Nyugtalanság völgye</hi></title> sajtóengedélye
+                        számára, ceruzás javításokkal, áthúzott aláírással. Babits a
+                            <persName>Szilasi Vilmos</persName>nak szóló ajánlást itt nem törli, ám
+                        a NyV-közlésben már nem szerepel.</p>
+                    <p xml:id="crit.1.p.4">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 10,
+                            5. sz. (1917. márc. 1.): 496–498.</bibl> (Eredetileg együtt a <title><hi
+                                rend="italic">Fortissimo</hi></title> című verssel.) – További
+                        megjelenések: <bibl>NyV 19–25</bibl>; <bibl>V 272–276</bibl>; <bibl>ÖV
+                            248–250.</bibl></p>
+                    <p xml:id="crit.1.p.5"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.6">A <hi rend="bold">k</hi>-n szereplő ceruzaírású
+                        fogalmazványrészletek közül Babits mindössze egyetlen sort emel át a
+                        végleges szövegbe, a „mert az élmény percig él, de a forma minden korban
+                        áll” változatát („mert az élmény percnyit él, de a forma változatlan áll”),
+                        a másik két sor („óhh a formákból ki tudnád vetkőztetni a drága [?]”,
+                        illetve „hitvány porszem magva a drága gyöngynek a matéria”) szövegszerűen
+                        nem kerül be a kész versbe. Kéziratos forrásként csupán e
+                        fogalmazványrészletek állnak rendelkezésre, a teljes vers szövegét
+                        tartalmazó kézirat fogalmazványát vagy tisztázatát nem ismerjük. </p>
+                    <p xml:id="crit.1.p.7">A <hi rend="bold">ny</hi> mindössze néhány javítási
+                        kérést dokumentál: Babits ceruzával kér betűtörlést az 1. sorban (<hi
+                            rend="italic">csatákban</hi> → <hi rend="italic">csatákba</hi>), a 43.
+                        sorban a <hi rend="italic">valnmely</hi> sajtóhibáját javítja (<hi
+                            rend="italic">n</hi> → <hi rend="italic">a</hi>), a 106. sorban a <hi
+                            rend="italic">szörnyü</hi> nyomtatott <hi rend="italic">ű</hi>-jének az
+                        ékezetét rövidre javítja, illetve a vers végéről törli a nevét.
+                        Alapszövegünk az ÖV. </p>
+                    <p xml:id="crit.1.p.8">Javításaink:</p>
+                    <p xml:id="crit.1.p.9">Az ÖV (és a V) alcímében tévesen 1914-es évszám áll. Ezt
+                        javítottuk 1915-re.</p>
+                    <p xml:id="crit.1.p.10">33. Az <hi rend="italic">építményre</hi> nyilvánvaló
+                        sajtóhiba; az értelem, valamint a korábbi források alapján javítottuk <hi
+                            rend="italic">építménye</hi> alakra.</p>
+                    <p xml:id="crit.1.p.11">37. A sorkezdő nagy <hi rend="italic">I</hi>-re ékezetet
+                        tettünk, mert az ÖV betűkészlete nem tartalmazta ezt a betűt.</p>
+                    <p xml:id="crit.1.p.12"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.13">Az <title><hi rend="italic">Egy filozófus
+                            halálára</hi></title> című verset Babits <persName>Emil Lask</persName>
+                        (1875–1915) neokantiánus filozófus, a heidelbergi egyetem tanára emlékére
+                        írja, aki 1915. május 26-án a galíciai fronton esett el az első
+                        világháborúban. <persName>Szilasi Vilmos</persName>
+                        <placeName>Heidelberg</placeName>ben került kapcsolatba a filozófussal, és
+                        rajta keresztül Babits is megismeri gondolkodását, s feltételezhető, hogy
+                        személyes találkozásra is sor kerül (<bibl><hi rend="smallcaps">Gál</hi>
+                            1979, 34.</bibl>). A vers első ceruzaírású fogalmazványrészleteit Babits
+                            <persName>Schöpflin Aladár</persName> levelének hátoldalára jegyzi fel.
+                        A keletkezés feltehetően a halálhírt követő időszakra esik, ugyanakkor a
+                        vers csak 1917. március 1-jén jelenik meg a <hi rend="italic"
+                                ><title>Nyugat</title></hi>ban, eredetileg <title><hi rend="italic"
+                                >Carmen novum</hi></title> címmel, terjedelmes alcímmel <hi
+                            rend="italic">(<title>lyrico-philosophicum in Memoriam Aemilii Lask
+                                professoris philosophiae Heydelbergiensis. Obiit Pro Patria Anno
+                                1915. In Galicia</title>),</hi>
+                        <persName>Szilasi Vilmos</persName>nak szóló ajánlással. A költemény
+                        keletkezésében tehát egyaránt szerepet játszik <persName>Lask</persName>
+                        halála és a filozófus gondolkodásának (főként a „logisch nackt” fogalmában
+                        összegződő újkantiánus formaelvnek) <persName>Szilasi</persName>
+                        közvetítésével Babitsra gyakorolt hatása. <persName>Gál István</persName> a
+                        filozófiai tematika alapján <persName>Robert Browning</persName>
+                        költészetével is kapcsolatba hozza a művet, továbbá amellett érvel, hogy a
+                        vers <persName>Algernon Charles Swinburne</persName>
+                        <title><hi rend="italic">Last words of a seventh-rate Poet</hi></title> [Egy
+                        jelentéktelen költő utolsó szavai] és az <title><hi rend="italic">Ave atque
+                                vale</hi></title>
+                        <title><hi rend="italic">(Charles Baudelaire emlékezetére)</hi></title> című
+                        költeményeivel is párhuzamba állítható. (<bibl><hi rend="smallcaps">Gál</hi>
+                            2003, 67.</bibl>)</p>
+                    <p xml:id="crit.1.p.14">A vers <persName>Lask</persName> gondolkodásának
+                        alapfogalmait, azaz a lét és érvényesség (<hi rend="italic">Seiend</hi><hi
+                            rend="italic">–</hi><hi rend="italic">Geltend</hi>) oppozícióját, a
+                        forma időtlen rendjének, illetve az élmény múlékonyságának feszültségét
+                        építi poétikai szerkezetbe. A filozófus az Ész megszemélyesítője, akit
+                        elragad az „esztelen csaták” sodra, s a „teuton örvény” képe a német
+                        hadigépezet metaforájaként a háború mechanikus pusztítását hivatott jelölni.
+                        Az <title><hi rend="italic">Egy filozófus halálára</hi></title> „egy
+                        tragikus bukás dramaturgiailag fölépített, dialógushelyzetben, recitáló
+                        stílusban előadott története, s mert a hős filozófus, drámai összeütközését
+                        bölcseleti rendszerének és sorsának szembekerülése szüli.” (<bibl><hi
+                                rend="smallcaps">Rába</hi> 1981, 526.</bibl>)<bibl><idno
+                                type="ITIdata">Q329563</idno></bibl> A kompozíció dialektikus
+                        felépítésű, ugyanis a forma és élmény, a törvény és esetlegesség, illetve
+                        ész és „vak Fátum” ellentétei egymásra felelnek, a heidelbergi táj idillje
+                        pedig kontrasztba kerül a fronttal. A párrímes és daktilusokkal tagolt
+                        trochaikus sorok recitáló, illetve prédikációszerű hangütést teremtenek, a
+                        gyakori enjambement pedig folyamatos feszültségben tartja a gondolatmenetet.
+                                (<bibl><hi rend="smallcaps">J. Soltész</hi> 1965, 43</bibl>;
+                                <bibl><hi rend="smallcaps">Kardos</hi> 1972, 206–208.</bibl>)</p>
+                    <p xml:id="crit.1.p.15">Ahogyan <persName>Rába György</persName> rámutat, a
+                        keletkezés idején átrendeződik Babits világnézeti gondolkodása, mivel a
+                        bergsoni eredetű lételmélet felől a logikai rend és az érvényesség kérdései
+                        felé fordull a figyelme, a világháború személyes vetülete pedig, öccse,
+                            <persName>Babits István</persName> frontszolgálata és a közéleti
+                        események is megrendítik. A költemény amellett, hogy emléket állít
+                            <persName>Lask</persName>nak, az újkantiánus formaelv korlátaira is
+                        utal, s a tisztán absztrakt gondolkodás kritikája az élmény és a konkrét
+                        valóság hiányának tudatosításával párosul a versben. (<bibl><hi
+                                rend="smallcaps">Rába</hi> 1981, 525–527.</bibl>)<bibl><idno
+                                type="ITIdata">Q329563</idno></bibl> A háború irracionális erői
+                        fölötti megrendülés továbbá erkölcsi távlatba kerül a műben, hiszen a
+                        történelmi pusztítás ténye a cselekvést szabályozó normák szükségességének
+                        felismeréséhez vezet. (<bibl><hi rend="smallcaps">Szabó</hi> 1999,
+                            379.</bibl>) Babits ugyanebben az időszakban keletkezett esszéiben is
+                        megfigyelhető ez a gondolati irány, főként a <title><hi rend="italic"
+                                >Leibniz mint hazafi</hi></title> és <title><hi rend="italic">A
+                                veszedelmes világnézet</hi></title> című írásokban, melyek a rend és
+                        az értelem elvét állítják szembe a történelmi események irracionális
+                        sodrával. (<bibl><hi rend="smallcaps">Rába</hi> 1981,
+                                528.</bibl>)<bibl><idno type="ITIdata">Q329563</idno></bibl> Babits
+                        tehát az értelem történelmi vereségét érzékeli <persName>Lask</persName>
+                        tragédiájában, s a költemény mindezt a gyászének, a világnézeti számvetés,
+                        illetve a háborús pusztítást elítélő megszólalás keretében fogalmazza
+                        meg.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness rend="lead-pencil" style="draft" xml:id="I">k OSZK Fond
+                        III/1115/39.</witness>
+                    <witness rend="print" style="draft" xml:id="II">ny PIM V. 1612.</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                    <physDesc>
+                        <handDesc>
+                            <handNote medium="lead-pencil" xml:id="c">Ceruzával írt
+                                változtatás</handNote>
+                        </handDesc>
+                    </physDesc>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1915-05-26" to="1917-03-01">1915. május 26. és 1917. március 1.
+                    között</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK" xml:id="lem.1">Egy filozófus halálára</lem>
+                        <rdg wit="#I" xml:id="rdg.1"/>
+                        <rdg wit="#II" xml:id="rdg.2">Carmen novum</rdg>
+                    </app></head>
+                <head type="subtitle"><app xml:id="app.2">
+                        <lem wit="#KK" xml:id="lem.2"><hi rend="italic">In Memoriam</hi><milestone
+                                unit="p" xml:id="mile.1"/><hi rend="italic">Aemilii
+                                LASK</hi><milestone unit="p" xml:id="mile.2"/><hi rend="italic"
+                                >professoris philosophiae Heydelbergiensis</hi><milestone unit="p"
+                                xml:id="mile.3"/><hi rend="italic">Obiit Pro Patria Anno
+                                1915.</hi><milestone unit="p" xml:id="mile.4"/><hi rend="italic">In
+                                Galicia</hi></lem>
+                        <rdg wit="#I" xml:id="rdg.3"/>
+                        <rdg wit="#II" xml:id="rdg.4">lyrico-philosophicum<milestone unit="p"
+                                xml:id="mile.5"/>in Memoriam<milestone unit="p" xml:id="mile.6"/>
+                            Aemilii LASK<milestone unit="p" xml:id="mile.7"/>professoris
+                            philosophiae Heydelbergiensis<milestone unit="p" xml:id="mile.8"/>Obiit
+                            Pro Patria Anno 1915.<milestone unit="p" xml:id="mile.9"/>In
+                            Galicia.</rdg>
+                    </app>
+                </head>
+                <head type="subtitle"><app xml:id="app.3">
+                        <lem wit="#KK #I" xml:id="lem.3"/>
+                        <rdg wit="#II" xml:id="rdg.5">⟨Szilasi Vilmosnak.⟩<note type="critic"
+                                xml:id="note.1">[ajánlás; jobbra zárt]</note></rdg>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1"><app xml:id="app.4">
+                            <lem wit="#KK" xml:id="lem.4"><hi rend="italic">Ész!</hi> mikor esztelen
+                                csatákba teuton örvény elragadt,</lem>
+                            <rdg wit="#I" xml:id="rdg.6"/>
+                            <rdg wit="#II" xml:id="rdg.7">
+                                <hi rend="expanded">Ész!</hi> mikor esztelen csatákba<del
+                                    hand="handNote#c">n</del> teuton örvény elragadt,</rdg>
+                        </app></l>
+                    <l xml:id="l.2"><app xml:id="app.5">
+                            <lem wit="#KK #II" xml:id="lem.5">vitted-é magaddal a drága heidelbergai
+                                dombokat?</lem>
+                            <rdg wit="#I" xml:id="rdg.8"/>
+                        </app></l>
+                    <l xml:id="l.3"><app xml:id="app.6">
+                            <lem wit="#KK #II" xml:id="lem.6">és ha a régi szók gyürűit szellemed
+                                megpörgeté,</lem>
+                            <rdg wit="#I" xml:id="rdg.9"/>
+                        </app></l>
+                    <l xml:id="l.4"><app xml:id="app.7">
+                            <lem wit="#KK #II" xml:id="lem.7">készen a hivásra multad óriásai
+                                jöttek-é</lem>
+                            <rdg wit="#I" xml:id="rdg.10"/>
+                        </app></l>
+                    <l xml:id="l.5"><app xml:id="app.8">
+                            <lem wit="#KK" xml:id="lem.8">vállukon kivinni a zajból? Vagy, szegény,
+                                már rég előbb</lem>
+                            <rdg wit="#I" xml:id="rdg.11"/>
+                            <rdg wit="#II" xml:id="rdg.12">vállukon kivinni a zajból? Vagy, szegény
+                                már rég előbb</rdg>
+                        </app></l>
+                    <l xml:id="l.6"><app xml:id="app.9">
+                            <lem wit="#KK #II" xml:id="lem.9">a szavak varázskövéről lesikárltad a
+                                bűverőt</lem>
+                            <rdg wit="#I" xml:id="rdg.13"/>
+                        </app></l>
+                    <l xml:id="l.7"><app xml:id="app.10">
+                            <lem wit="#KK" xml:id="lem.10">és amely évezreken által szítt magába
+                                annyi színt</lem>
+                            <rdg wit="#I" xml:id="rdg.14"/>
+                            <rdg wit="#II" xml:id="rdg.15">és amely évezreken által szítt magába
+                                annyi szint</rdg>
+                        </app></l>
+                    <l xml:id="l.8"><app xml:id="app.11">
+                            <lem wit="#KK" xml:id="lem.11">surló szellemed a szent kristályt
+                                színtelenre surolta mind?</lem>
+                            <rdg wit="#I" xml:id="rdg.16"/>
+                            <rdg wit="#II" xml:id="rdg.17">surló szellemed a szent kristályt
+                                szintelenre surolta mind?</rdg>
+                        </app></l>
+                    <l xml:id="l.9"><app xml:id="app.12">
+                            <lem wit="#KK" xml:id="lem.12">Ó, hiszen lelkedben nem volt már a
+                                szavaknak színe más</lem>
+                            <rdg wit="#I" xml:id="rdg.18"/>
+                            <rdg wit="#II" xml:id="rdg.19">Ó hiszen lelkedben nem volt már a
+                                szavaknak színe más</rdg>
+                        </app></l>
+                    <l xml:id="l.10"><app xml:id="app.13">
+                            <lem wit="#KK #II" xml:id="lem.13">mint az építésznek az állvány színe,
+                                mint a rajzvonás</lem>
+                            <rdg wit="#I" xml:id="rdg.20"/>
+                        </app></l>
+                    <l xml:id="l.11"><app xml:id="app.14">
+                            <lem wit="#KK #II" xml:id="lem.14">színe a mérnök hálójában, – szín és
+                                élet, a létezők</lem>
+                            <rdg wit="#I" xml:id="rdg.21"/>
+                        </app></l>
+                    <l xml:id="l.12"><app xml:id="app.15">
+                            <lem wit="#KK #II" xml:id="lem.15">szórt pompája, a heidelbergai halmok,
+                                a zöld német mezők,</lem>
+                            <rdg wit="#I" xml:id="rdg.22"/>
+                        </app></l>
+                    <l xml:id="l.13"><app xml:id="app.16">
+                            <lem wit="#KK #II" xml:id="lem.16">régi nyájas vándorlások szelleme,
+                                minden drága táj,</lem>
+                            <rdg wit="#I" xml:id="rdg.23"/>
+                        </app></l>
+                    <l xml:id="l.14"><app xml:id="app.17">
+                            <lem wit="#KK" xml:id="lem.17">ó, az emlék, melybe minden szónak gyökere
+                                mélyre váj,</lem>
+                            <rdg wit="#I" xml:id="rdg.24"/>
+                            <rdg wit="#II" xml:id="rdg.25">ó az emlék, melybe minden szónak gyökere
+                                mélyre váj,</rdg>
+                        </app></l>
+                    <l xml:id="l.15"><app xml:id="app.18">
+                            <lem wit="#KK" xml:id="lem.18">ó, ez a szókra tapadt vak mult, mely
+                                festi folyton a friss jelent:</lem>
+                            <rdg wit="#I" xml:id="rdg.26"/>
+                            <rdg wit="#II" xml:id="rdg.27">ó ez a szókra tapadt vak mult mely festi
+                                folyton a friss jelent:</rdg>
+                        </app></l>
+                    <l xml:id="l.16"><app xml:id="app.19">
+                            <lem wit="#KK #II" xml:id="lem.19">néma Lét mind, néma Anyag csak, –
+                                semmit az Észnek nem jelent</lem>
+                            <rdg wit="#I" xml:id="rdg.28"/>
+                        </app></l>
+                    <l xml:id="l.17"><app xml:id="app.20">
+                            <lem wit="#KK" xml:id="lem.20"><hi rend="italic">forma</hi> nélkül –
+                                volt és nincs – s ez a percnyi lét is forma már:</lem>
+                            <rdg wit="#I" xml:id="rdg.29"/>
+                            <rdg wit="#II" xml:id="rdg.30"><hi rend="expanded">forma</hi> nélkül –
+                                volt és nincs – s ez a percnyi lét is forma már:</rdg>
+                        </app></l>
+                    <l xml:id="l.18"><app xml:id="app.21">
+                            <lem wit="#KK" xml:id="lem.21">mert az élmény percnyit él, de a forma
+                                változatlan <hi rend="italic">áll:</hi></lem>
+                            <rdg wit="#I" xml:id="rdg.31">mert az élmény percig él, de <del
+                                    type="shaded"><gap unit="unknown"/></del><add place="above"
+                                    type="insert">a forma</add>
+                                <del><gap unit="unknown"/></del>minden korban <hi rend="underline"
+                                    >áll:</hi></rdg>
+                            <rdg wit="#II" xml:id="rdg.32">mert az élmény percnyit él, de a forma
+                                változatlan <hi rend="expanded">áll</hi>:</rdg>
+                        </app></l>
+                    <l xml:id="l.19"><app xml:id="app.22">
+                            <lem wit="#KK" xml:id="lem.22">nem a <hi rend="italic">seiend,</hi>
+                                hanem a <hi rend="italic">geltend,</hi> ami mindörökre <hi
+                                    rend="italic">gilt</hi></lem>
+                            <rdg wit="#I" xml:id="rdg.33"/>
+                            <rdg wit="#II" xml:id="rdg.34">nem a <hi rend="expanded">seiend</hi>,
+                                hanem a <hi rend="expanded">geltend</hi>, ami mindörökre <hi
+                                    rend="expanded">gilt</hi></rdg>
+                        </app></l>
+                    <l xml:id="l.20"><app xml:id="app.23">
+                            <lem wit="#KK" xml:id="lem.23">tiszta és időtlen igazság – forma – zárt
+                                és egyre nyílt</lem>
+                            <rdg wit="#I" xml:id="rdg.35"/>
+                            <rdg wit="#II" xml:id="rdg.36">tiszta és időtlen igazság – forma – zárt
+                                és egyre nyilt</rdg>
+                        </app></l>
+                    <l xml:id="l.21"><app xml:id="app.24">
+                            <lem wit="#KK" xml:id="lem.24">új formák felé, az Észnek játszani
+                                építősdit és</lem>
+                            <rdg wit="#I" xml:id="rdg.37"/>
+                            <rdg wit="#II" xml:id="rdg.38">uj formák felé, az Észnek játszani
+                                épitősdit és</rdg>
+                        </app></l>
+                    <l xml:id="l.22"><app xml:id="app.25">
+                            <lem wit="#KK" xml:id="lem.25">rakni a formák formáit – míg tisztultan a
+                                boldog <hi rend="italic">Ész</hi></lem>
+                            <rdg wit="#I" xml:id="rdg.39"/>
+                            <rdg wit="#II" xml:id="rdg.40">rakni a formák formáit – mig tisztultan a
+                                boldog <hi rend="expanded">Ész</hi></rdg>
+                        </app></l>
+                    <l xml:id="l.23"><app xml:id="app.26">
+                            <lem wit="#KK #II" xml:id="lem.26">állványról állványra hágva,
+                                heidelbergai halmokon</lem>
+                            <rdg wit="#I" xml:id="rdg.41"/>
+                        </app></l>
+                    <l xml:id="l.24"><app xml:id="app.27">
+                            <lem wit="#KK #II" xml:id="lem.27">túl, az örök Formák honában él, és
+                                élete nem rokon</lem>
+                            <rdg wit="#I" xml:id="rdg.42"/>
+                        </app></l>
+                    <l xml:id="l.25"><app xml:id="app.28">
+                            <lem wit="#KK" xml:id="lem.28">élmények süket életével – minden élmény
+                                eszme lesz,</lem>
+                            <rdg wit="#I" xml:id="rdg.43"/>
+                            <rdg wit="#II" xml:id="rdg.44">élmények süket életével – minden élmény
+                                eszme lesz</rdg>
+                        </app></l>
+                    <l xml:id="l.26"><app xml:id="app.29">
+                            <lem wit="#KK #II" xml:id="lem.29">s mint a szélben jégcsapok erdőn,
+                                összecsengve levelez,</lem>
+                            <rdg wit="#I" xml:id="rdg.45"/>
+                        </app></l>
+                    <l xml:id="l.27"><app xml:id="app.30">
+                            <lem wit="#KK #II" xml:id="lem.30">vagy mint nagy barlangban a hangok,
+                                vagy tükrös szobában a fény</lem>
+                            <rdg wit="#I" xml:id="rdg.46"/>
+                        </app></l>
+                    <l xml:id="l.28"><app xml:id="app.31">
+                            <lem wit="#KK #II" xml:id="lem.31">egymásból születő sugaraknak mért
+                                szövevényeit szövén</lem>
+                            <rdg wit="#I" xml:id="rdg.47"/>
+                        </app></l>
+                    <l xml:id="l.29"><app xml:id="app.32">
+                            <lem wit="#KK #II" xml:id="lem.32">– és mi más a sugár, mint önnön útja
+                                és törvénye? mi más</lem>
+                            <rdg wit="#I" xml:id="rdg.48"/>
+                        </app></l>
+                    <l xml:id="l.30"><app xml:id="app.33">
+                            <lem wit="#KK #II" xml:id="lem.33">mint a Fények szelleme és formája?
+                                mint a rajzvonás</lem>
+                            <rdg wit="#I" xml:id="rdg.49"/>
+                        </app></l>
+                    <l xml:id="l.31"><app xml:id="app.34">
+                            <lem wit="#KK #II" xml:id="lem.34">tiszta szelleme: szín és élmény nemde
+                                ón és kréta mind?</lem>
+                            <rdg wit="#I" xml:id="rdg.50"/>
+                        </app></l>
+                    <l xml:id="l.32"><app xml:id="app.35">
+                            <lem wit="#KK #II" xml:id="lem.35">Mit nekem ón és élmény színe? Lelkem
+                                lelkebbre tekint:</lem>
+                            <rdg wit="#I" xml:id="rdg.51"/>
+                        </app></l>
+                    <l xml:id="l.33"><app xml:id="app.36">
+                            <lem wit="#KK" xml:id="lem.36">aki csak formákat épít, építménye nem
+                                muló,</lem>
+                            <rdg wit="#I" xml:id="rdg.52"/>
+                            <rdg wit="#II" xml:id="rdg.53">aki csak formákat épit, épitménye nem
+                                muló,</rdg>
+                        </app></l>
+                    <l xml:id="l.34"><app xml:id="app.37">
+                            <lem wit="#KK" xml:id="lem.37">bánja is, állványának fenyve milyen
+                                erdőből való!</lem>
+                            <rdg wit="#I" xml:id="rdg.54"/>
+                            <rdg wit="#II" xml:id="rdg.55">bánja is, állványának fenyve millyen
+                                erdőből való!</rdg>
+                        </app></l>
+                    <l xml:id="l.35"><app xml:id="app.38">
+                            <lem wit="#KK" xml:id="lem.38">légi ácsként fennen él rajt (s szökken a
+                                büszke épület!) –</lem>
+                            <rdg wit="#I" xml:id="rdg.56"/>
+                            <rdg wit="#II" xml:id="rdg.57">légi ácsként fennen él rajt ⟨s szökken a
+                                büszke épület!⟩ –</rdg>
+                        </app></l>
+                    <l xml:id="l.36"><app xml:id="app.39">
+                            <lem wit="#KK" xml:id="lem.39">– Kőműves! le ne nézz az útra, mert
+                                lenézni szédület! –</lem>
+                            <rdg wit="#I" xml:id="rdg.58"/>
+                            <rdg wit="#II" xml:id="rdg.59">Kőmüves! le ne nézz az utra, mert lenézni
+                                szédület! –</rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.37"><app xml:id="app.40">
+                            <lem wit="#KK" xml:id="lem.40">Így bolyongtál, bölcselőm, a heidelbergai
+                                halmok alján,</lem>
+                            <rdg wit="#I" xml:id="rdg.60"/>
+                            <rdg wit="#II" xml:id="rdg.61">Igy bolyongtál, bölcselőm, a heidelbergai
+                                halmok alján,</rdg>
+                        </app></l>
+                    <l xml:id="l.38"><app xml:id="app.41">
+                            <lem wit="#KK" xml:id="lem.41">s ültél mély tanárszobádban; s minden
+                                messze volt és halvány,</lem>
+                            <rdg wit="#I" xml:id="rdg.62"/>
+                            <rdg wit="#II" xml:id="rdg.63">s ültél mély tanárszobádban – s minden
+                                messze volt és halvány,</rdg>
+                        </app></l>
+                    <l xml:id="l.39"><app xml:id="app.42">
+                            <lem wit="#KK" xml:id="lem.42">halmok és szobák és emberek arca; és ha
+                                néha, mondják,</lem>
+                            <rdg wit="#I" xml:id="rdg.64"/>
+                            <rdg wit="#II" xml:id="rdg.65">halmok és szobák és emberek arca – és ha
+                                néha, mondják,</rdg>
+                        </app></l>
+                    <l xml:id="l.40"><app xml:id="app.43">
+                            <lem wit="#KK #II" xml:id="lem.43">nagy Igazság-otthonodban apró tények
+                                ritka szomját</lem>
+                            <rdg wit="#I" xml:id="rdg.66"/>
+                        </app></l>
+                    <l xml:id="l.41"><app xml:id="app.44">
+                            <lem wit="#KK #II" xml:id="lem.44">mint az édes víz szomját a tenger
+                                útasa, mint alantabb</lem>
+                            <rdg wit="#I" xml:id="rdg.67"/>
+                        </app></l>
+                    <l xml:id="l.42"><app xml:id="app.45">
+                            <lem wit="#KK" xml:id="lem.45">sűrűbb lég szomját a légnek útasa, –
+                                érezvén ha lankadt</lem>
+                            <rdg wit="#I" xml:id="rdg.68"/>
+                            <rdg wit="#II" xml:id="rdg.69">sűrübb lég szomját a légnek útasa, –
+                                érezvén ha lankadt</rdg>
+                        </app></l>
+                    <l xml:id="l.43"><app xml:id="app.46">
+                            <lem wit="#KK" xml:id="lem.46">kézzel este kinyitottál valamely könyvet,
+                                hol apróbb</lem>
+                            <rdg wit="#I" xml:id="rdg.70"/>
+                            <rdg wit="#II" xml:id="rdg.71">kézzel este kinyitottál
+                                    val<del>n</del><add hand="handNote#c" type="corr">a</add>mely
+                                könyvet, hol apróbb</rdg>
+                        </app></l>
+                    <l xml:id="l.44"><app xml:id="app.47">
+                            <lem wit="#KK" xml:id="lem.47">tények és nevek nyüzsögtek, Baedekert,
+                                újságot, naplót,</lem>
+                            <rdg wit="#I" xml:id="rdg.72"/>
+                            <rdg wit="#II" xml:id="rdg.73">tények és nevek nyüzsögtek, – Baedekert,
+                                ujságot, naplót,</rdg>
+                        </app></l>
+                    <l xml:id="l.45"><app xml:id="app.48">
+                            <lem wit="#KK #II" xml:id="lem.48">elszédültél, mintha a pallér
+                                állványáról az útra néz le</lem>
+                            <rdg wit="#I" xml:id="rdg.74"/>
+                        </app></l>
+                    <l xml:id="l.46"><app xml:id="app.49">
+                            <lem wit="#KK #II" xml:id="lem.49">formatelt szemével az apró foltos
+                                formátlan nyüzsgésre.</lem>
+                            <rdg wit="#I" xml:id="rdg.75"/>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.47"><app xml:id="app.50">
+                            <lem wit="#KK #II" xml:id="lem.50">És a vad, formátlan tények sodra
+                                egyszer lesodort!</lem>
+                            <rdg wit="#I" xml:id="rdg.76"/>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.4">
+                    <l xml:id="l.48"><app xml:id="app.51">
+                            <lem wit="#KK" xml:id="lem.51">Fények s vak szinek zuhantak; s mint vak
+                                napban a szende hold</lem>
+                            <rdg wit="#I" xml:id="rdg.77"/>
+                            <rdg wit="#II" xml:id="rdg.78">Fények s vak szinek zuhantak; – s mint
+                                vak napban a szende hold</rdg>
+                        </app></l>
+                    <l xml:id="l.49"><app xml:id="app.52">
+                            <lem wit="#KK #II" xml:id="lem.52">halk és kölcsönzött világa semmibe
+                                sápad hangtalan</lem>
+                            <rdg wit="#I" xml:id="rdg.79"/>
+                        </app></l>
+                    <l xml:id="l.50"><app xml:id="app.53">
+                            <lem wit="#KK #II" xml:id="lem.53">és hiába sejted már hogy mégis örökre
+                                fenn suhan</lem>
+                            <rdg wit="#I" xml:id="rdg.80"/>
+                        </app></l>
+                    <l xml:id="l.51"><app xml:id="app.54">
+                            <lem wit="#KK" xml:id="lem.54">láthatatlan a tiszta égen: úgy halálos
+                                életünk</lem>
+                            <rdg wit="#I" xml:id="rdg.81"/>
+                            <rdg wit="#II" xml:id="rdg.82">láthatatlan a tiszta égen: ugy halálos
+                                életünk</rdg>
+                        </app></l>
+                    <l xml:id="l.52"><app xml:id="app.55">
+                            <lem wit="#KK #II" xml:id="lem.55">halhatatlanná halvasztott formaváza
+                                is égbe tünt</lem>
+                            <rdg wit="#I" xml:id="rdg.83"/>
+                        </app></l>
+                    <l xml:id="l.53"><app xml:id="app.56">
+                            <lem wit="#KK #II" xml:id="lem.56">földi szenvedő agyadból, nagy
+                                Törvények időtelen</lem>
+                            <rdg wit="#I" xml:id="rdg.84"/>
+                        </app></l>
+                    <l xml:id="l.54"><app xml:id="app.57">
+                            <lem wit="#KK" xml:id="lem.57">szellemegébe, melyek élnek s állnak
+                                örökre, bár idelenn</lem>
+                            <rdg wit="#I" xml:id="rdg.85"/>
+                            <rdg wit="#II" xml:id="rdg.86">szellemegébe, mellyek élnek s állnak
+                                örökre, bár idelenn</rdg>
+                        </app></l>
+                    <l xml:id="l.55"><app xml:id="app.58">
+                            <lem wit="#KK #II" xml:id="lem.58">senkise sejtené is őket – és te
+                                maradtál egymagad –</lem>
+                            <rdg wit="#I" xml:id="rdg.87"/>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.5">
+                    <l xml:id="l.56"><app xml:id="app.59">
+                            <lem wit="#KK #II" xml:id="lem.59">Mért nem inkább vitted a drága
+                                heidelbergai dombokat?</lem>
+                            <rdg wit="#I" xml:id="rdg.88"/>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.6">
+                    <l xml:id="l.57"><app xml:id="app.60">
+                            <lem wit="#KK" xml:id="lem.60">Ó, ha minden vad zavar ellen, durva szín
+                                és durva szó</lem>
+                            <rdg wit="#I" xml:id="rdg.89"/>
+                            <rdg wit="#II" xml:id="rdg.90">Ó ha minden vad zavar ellen, durva szín
+                                és durva szó</rdg>
+                        </app></l>
+                    <l xml:id="l.58"><app xml:id="app.61">
+                            <lem wit="#KK #II" xml:id="lem.61">kínos unalma mögött, mint bűvös
+                                talizmán vagy olvasó,</lem>
+                            <rdg wit="#I" xml:id="rdg.91"/>
+                        </app></l>
+                    <l xml:id="l.59"><app xml:id="app.62">
+                            <lem wit="#KK #II" xml:id="lem.62">marsok örök monotóniáján túl és túl a
+                                poros polyák</lem>
+                            <rdg wit="#I" xml:id="rdg.92"/>
+                        </app></l>
+                    <l xml:id="l.60"><app xml:id="app.63">
+                            <lem wit="#KK #II" xml:id="lem.63">földek unalmán, túl a rémes záporok
+                                árján, sárkapolyák</lem>
+                            <rdg wit="#I" xml:id="rdg.93"/>
+                        </app></l>
+                    <l xml:id="l.61"><app xml:id="app.64">
+                            <lem wit="#KK #II" xml:id="lem.64">rothasztó vizein túl, tisztán élne
+                                benned a régi táj,</lem>
+                            <rdg wit="#I" xml:id="rdg.94"/>
+                        </app></l>
+                    <l xml:id="l.62"><app xml:id="app.65">
+                            <lem wit="#KK #II" xml:id="lem.65">élne nyugodt tanárszobád, amelyre
+                                rágondolni fáj,</lem>
+                            <rdg wit="#I" xml:id="rdg.95"/>
+                        </app></l>
+                    <l xml:id="l.63"><app xml:id="app.66">
+                            <lem wit="#KK" xml:id="lem.66"><hi rend="italic">elképzelni</hi> édes
+                                volna – élne talán egy drága szem,</lem>
+                            <rdg wit="#I" xml:id="rdg.96"/>
+                            <rdg wit="#II" xml:id="rdg.97"><hi rend="expanded">elképzelni</hi> édes
+                                volna – élne talán egy drága szem,</rdg>
+                        </app></l>
+                    <l xml:id="l.64"><app xml:id="app.67">
+                            <lem wit="#KK #II" xml:id="lem.67">vagy talán csak a kis vendéglő
+                                heidelbergai kis hegyen,</lem>
+                            <rdg wit="#I" xml:id="rdg.98"/>
+                        </app></l>
+                    <l xml:id="l.65"><app xml:id="app.68">
+                            <lem wit="#KK #II" xml:id="lem.68">ahol oly jó volt csevegni, este,
+                                mikor lement a nap,</lem>
+                            <rdg wit="#I" xml:id="rdg.99"/>
+                        </app></l>
+                    <l xml:id="l.66"><app xml:id="app.69">
+                            <lem wit="#KK" xml:id="lem.69">Kantról és Aristotelesről…!</lem>
+                            <rdg wit="#I" xml:id="rdg.100"/>
+                            <rdg wit="#II" xml:id="rdg.101">Kantról és Aristotelesről….!</rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.7">
+                    <l rend="level_2" xml:id="l.67"><app xml:id="app.70">
+                            <lem wit="#KK" xml:id="lem.70">Ó, de minden elapadt!</lem>
+                            <rdg wit="#I" xml:id="rdg.102"/>
+                            <rdg wit="#II" xml:id="rdg.103">Ó de minden elapadt!</rdg>
+                        </app></l>
+                    <l xml:id="l.68"><app xml:id="app.71">
+                            <lem wit="#KK" xml:id="lem.71">s tán ha néha megkísértéd gondolatokba
+                                öltözött</lem>
+                            <rdg wit="#I" xml:id="rdg.104"/>
+                            <rdg wit="#II" xml:id="rdg.105">s tán ha néha megkisértéd gondolatokba
+                                öltözött</rdg>
+                        </app></l>
+                    <l xml:id="l.69"><app xml:id="app.72">
+                            <lem wit="#KK #II" xml:id="lem.72">jaj! kegyetlen gondolatokban,
+                                törmelék formák között</lem>
+                            <rdg wit="#I" xml:id="rdg.106"/>
+                        </app></l>
+                    <l xml:id="l.70"><app xml:id="app.73">
+                            <lem wit="#KK #II" xml:id="lem.73">rejtező emlékeid alját, tépett formák
+                                rongya közül,</lem>
+                            <rdg wit="#I" xml:id="rdg.107"/>
+                        </app></l>
+                    <l xml:id="l.71"><app xml:id="app.74">
+                            <lem wit="#KK" xml:id="lem.74">(melyekkel magad öltöztetted, büszke rá,
+                                hogy jól feszül</lem>
+                            <rdg wit="#I" xml:id="rdg.108"/>
+                            <rdg wit="#II" xml:id="rdg.109">⟨melyekkel magad öltöztetted, büszke rá,
+                                hogy jól feszül</rdg>
+                        </app></l>
+                    <l xml:id="l.72"><app xml:id="app.75">
+                            <lem wit="#KK" xml:id="lem.75">forma a formára – mígnem érezéd, hogy tűn
+                                a test</lem>
+                            <rdg wit="#I" xml:id="rdg.110"/>
+                            <rdg wit="#II" xml:id="rdg.111">forma a formára – mígnem érezéd hogy tűn
+                                a test</rdg>
+                        </app></l>
+                    <l xml:id="l.73"><app xml:id="app.76">
+                            <lem wit="#KK" xml:id="lem.76">s önmagában a gazdag öltöny élni és
+                                fejlődni kezd) –</lem>
+                            <rdg wit="#I" xml:id="rdg.112"/>
+                            <rdg wit="#II" xml:id="rdg.113">s önmagában a gazdag öltöny élni és
+                                fejlődni kezd⟩ –</rdg>
+                        </app></l>
+                    <l xml:id="l.74"><app xml:id="app.77">
+                            <lem wit="#KK" xml:id="lem.77">jaj! ha néha megkísértéd ezt a munkás,
+                                jól csavart</lem>
+                            <rdg wit="#I" xml:id="rdg.114"/>
+                            <rdg wit="#II" xml:id="rdg.115">jaj! ha néha megkisértéd ezt a munkás,
+                                jól csavart</rdg>
+                        </app></l>
+                    <l xml:id="l.75"><app xml:id="app.78">
+                            <lem wit="#KK #II" xml:id="lem.78">gombolyagod, melyet vak Fátum
+                                összekúszált és zavart,</lem>
+                            <rdg wit="#I" xml:id="rdg.116"/>
+                        </app></l>
+                    <l xml:id="l.76"><app xml:id="app.79">
+                            <lem wit="#KK #II" xml:id="lem.79">visszagombolyítani – rendre hámozván
+                                a forma dús</lem>
+                            <rdg wit="#I" xml:id="rdg.117"/>
+                        </app></l>
+                    <l xml:id="l.77"><app xml:id="app.80">
+                            <lem wit="#KK #II" xml:id="lem.80">hócsipkéit, hogy csipkékből égjen elő
+                                az élő hús,</lem>
+                            <rdg wit="#I" xml:id="rdg.118"/>
+                        </app></l>
+                    <l xml:id="l.78"><app xml:id="app.81">
+                            <lem wit="#KK #II" xml:id="lem.81">szellem-igazságok vak alján a Valóság
+                                teste, a Lét,</lem>
+                            <rdg wit="#I" xml:id="rdg.119"/>
+                        </app></l>
+                    <l xml:id="l.79"><app xml:id="app.82">
+                            <lem wit="#KK #II" xml:id="lem.82">Tény és Lét, az utolsó öltöny, – s
+                                ezt lefejtve tűnjön eléd</lem>
+                            <rdg wit="#I" xml:id="rdg.120"/>
+                        </app></l>
+                    <l xml:id="l.80"><app xml:id="app.83">
+                            <lem wit="#KK #II" xml:id="lem.83">élményed maga, meztelen mint
+                                hócsipkékből egy édes akt:</lem>
+                            <rdg wit="#I" xml:id="rdg.121"/>
+                        </app></l>
+                    <l xml:id="l.81"><app xml:id="app.84">
+                            <lem wit="#KK" xml:id="lem.84"><hi rend="italic">élmény:</hi> meztelen
+                                darab élet, multad színei, <hi rend="italic">logisch-nackt</hi>
+                                –</lem>
+                            <rdg wit="#I" xml:id="rdg.122"/>
+                            <rdg wit="#II" xml:id="rdg.123"><hi rend="expanded">élmény</hi>:
+                                meztelen darab élet, multad színei, <hi rend="expanded">logisch
+                                    nackt</hi> –</rdg>
+                        </app></l>
+                    <l xml:id="l.82"><app xml:id="app.85">
+                            <lem wit="#KK #II" xml:id="lem.85">úgy megvillant és kisiklott, mintha
+                                fognál fürge gyíkot,</lem>
+                            <rdg wit="#I" xml:id="rdg.124"/>
+                        </app></l>
+                    <l xml:id="l.83"><app xml:id="app.86">
+                            <lem wit="#KK" xml:id="lem.86">mint arany homok kezedben, mennél jobban
+                                megszorítod,</lem>
+                            <rdg wit="#I" xml:id="rdg.125"/>
+                            <rdg wit="#II" xml:id="rdg.126">mint aranyhomok kezedben, mennél jobban
+                                megszorítod,</rdg>
+                        </app></l>
+                    <l xml:id="l.84"><app xml:id="app.87">
+                            <lem wit="#KK" xml:id="lem.87">vagy a forrás könnyü habja, annál jobban
+                                folyik széjjel</lem>
+                            <rdg wit="#I" xml:id="rdg.127"/>
+                            <rdg wit="#II" xml:id="rdg.128">vagy a forrás könnyű habja, annál jobban
+                                folyik széllyel</rdg>
+                        </app></l>
+                    <l xml:id="l.85"><app xml:id="app.88">
+                            <lem wit="#KK" xml:id="lem.88">ujjaid közt – vagy, ha mélyebb álomból
+                                rezzenve éjjel</lem>
+                            <rdg wit="#I" xml:id="rdg.129"/>
+                            <rdg wit="#II" xml:id="rdg.130">ujjaid közt – vagy ha mélyebb álomból
+                                rezzenve éjjel</rdg>
+                        </app></l>
+                    <l xml:id="l.86"><app xml:id="app.89">
+                            <lem wit="#KK #II" xml:id="lem.89">emléked kerékfogát a percbe hasztalan
+                                csüggeszted,</lem>
+                            <rdg wit="#I" xml:id="rdg.131"/>
+                        </app></l>
+                    <l xml:id="l.87"><app xml:id="app.90">
+                            <lem wit="#KK" xml:id="lem.90">megragadni álmod omló szövetéből… tán a
+                                vesztett</lem>
+                            <rdg wit="#I" xml:id="rdg.132"/>
+                            <rdg wit="#II" xml:id="rdg.133">megragadni álmod omló szövetéből..: tán
+                                a vesztett</rdg>
+                        </app></l>
+                    <l xml:id="l.88"><app xml:id="app.91">
+                            <lem wit="#KK #II" xml:id="lem.91">gyermekkor varázsszínét! – jaj! szín
+                                és álom eloson</lem>
+                            <rdg wit="#I" xml:id="rdg.134"/>
+                        </app></l>
+                    <l xml:id="l.89"><app xml:id="app.92">
+                            <lem wit="#KK" xml:id="lem.92">s te maradsz egy eltűnt ízzel egyedül a
+                                vánkoson.</lem>
+                            <rdg wit="#I" xml:id="rdg.135"/>
+                            <rdg wit="#II" xml:id="rdg.136">s te maradsz egy eltünt ízzel egyedül a
+                                vánkoson.</rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.8">
+                    <l xml:id="l.90"><app xml:id="app.93">
+                            <lem wit="#KK" xml:id="lem.93">Ó, de hol van a vánkosod már, tépett Ész,
+                                a Nyugalom?</lem>
+                            <rdg wit="#I" xml:id="rdg.137"/>
+                            <rdg wit="#II" xml:id="rdg.138">Ó de hol van a vánkosod már, tépett Ész,
+                                a Nyugalom?</rdg>
+                        </app></l>
+                    <l xml:id="l.91"><app xml:id="app.94">
+                            <lem wit="#KK #II" xml:id="lem.94">Heidelberga nyugalma hol van? –
+                                Messze, messze zúg a hon:</lem>
+                            <rdg wit="#I" xml:id="rdg.139"/>
+                        </app></l>
+                    <l xml:id="l.92"><app xml:id="app.95">
+                            <lem wit="#KK #II" xml:id="lem.95">őrült tények Fátuma vitt el, tépte
+                                lelked, életed,</lem>
+                            <rdg wit="#I" xml:id="rdg.140"/>
+                        </app></l>
+                    <l xml:id="l.93"><app xml:id="app.96">
+                            <lem wit="#KK #II" xml:id="lem.96">s gondolatoknak tépett rongya így
+                                lett lelked, életed,</lem>
+                            <rdg wit="#I" xml:id="rdg.141"/>
+                        </app></l>
+                    <l xml:id="l.94"><app xml:id="app.97">
+                            <lem wit="#KK #II" xml:id="lem.97">rongy, mint harci köntösöd… egy szó –
+                                rongy! egy név… egy könyvnek címe…</lem>
+                            <rdg wit="#I" xml:id="rdg.142"/>
+                        </app></l>
+                    <l xml:id="l.95"><app xml:id="app.98">
+                            <lem wit="#KK #II" xml:id="lem.98">cím és név… a rongyolt Formák… s
+                                egyre vész a rongyok színe –</lem>
+                            <rdg wit="#I" xml:id="rdg.143"/>
+                        </app></l>
+                    <l xml:id="l.96"><app xml:id="app.99">
+                            <lem wit="#KK" xml:id="lem.99">mígnem… – ó az utolsó percben, (mikor új
+                                színt nyert kipergett</lem>
+                            <rdg wit="#I" xml:id="rdg.144"/>
+                            <rdg wit="#II" xml:id="rdg.145">mígnem… – ó az utolsó percben, ⟨mikor új
+                                színt nyert kipergett</rdg>
+                        </app></l>
+                    <l xml:id="l.97"><app xml:id="app.100">
+                            <lem wit="#KK" xml:id="lem.100">véredtől halovány ruhád is) nyert-e
+                                színt egy percre lelked,</lem>
+                            <rdg wit="#I" xml:id="rdg.146"/>
+                            <rdg wit="#II" xml:id="rdg.147">véredtől halovány ruhád is⟩ nyert-e
+                                színt egy percre lelked,</rdg>
+                        </app></l>
+                    <l xml:id="l.98"><app xml:id="app.101">
+                            <lem wit="#KK" xml:id="lem.101">színt, még egyszer, minden rongyot
+                                messze vetve, ős szinét</lem>
+                            <rdg wit="#I" xml:id="rdg.148"/>
+                            <rdg wit="#II" xml:id="rdg.149">színt, még egyszer, minden rongyot
+                                messze vetve, ős színét</rdg>
+                        </app></l>
+                    <l xml:id="l.99"><app xml:id="app.102">
+                            <lem wit="#KK #II" xml:id="lem.102">– mint haldoklók lelke, mondják,
+                                újra éli elfelejtett</lem>
+                            <rdg wit="#I" xml:id="rdg.150"/>
+                        </app></l>
+                    <l xml:id="l.100"><app xml:id="app.103">
+                            <lem wit="#KK #II" xml:id="lem.103">életét egy perc alatt, a
+                                gyermekkornak édenét,</lem>
+                            <rdg wit="#I" xml:id="rdg.151"/>
+                        </app></l>
+                    <l xml:id="l.101"><app xml:id="app.104">
+                            <lem wit="#KK #II" xml:id="lem.104">megtaláltad-e még egy percre a
+                                heidelbergai halmokat,</lem>
+                            <rdg wit="#I" xml:id="rdg.152"/>
+                        </app></l>
+                    <l xml:id="l.102"><app xml:id="app.105">
+                            <lem wit="#KK" xml:id="lem.105"><hi rend="italic">Ész,</hi> mikor
+                                esztelen halálba a vak Fátum elragadt,</lem>
+                            <rdg wit="#I" xml:id="rdg.153"/>
+                            <rdg wit="#II" xml:id="rdg.154"><hi rend="expanded">Ész</hi>, mikor
+                                esztelen halálba a vak Fátum elragadt,</rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.9">
+                    <l xml:id="l.103"><app xml:id="app.106">
+                            <lem wit="#KK #II" xml:id="lem.106">míg a Formák és Törvények fenn
+                                vezették rég unott</lem>
+                            <rdg wit="#I" xml:id="rdg.155"/>
+                        </app></l>
+                    <l xml:id="l.104"><app xml:id="app.107">
+                            <lem wit="#KK #II" xml:id="lem.107">pályáján, tördelve önnön tükreik, e
+                                Fátumot</lem>
+                            <rdg wit="#I" xml:id="rdg.156"/>
+                        </app></l>
+                    <l xml:id="l.105"><app xml:id="app.108">
+                            <lem wit="#KK #II" xml:id="lem.108">léttelen is működve folyton, lélek
+                                nélkül testtelen,</lem>
+                            <rdg wit="#I" xml:id="rdg.157"/>
+                        </app></l>
+                    <l xml:id="l.106"><app xml:id="app.109">
+                            <lem wit="#KK" xml:id="lem.109">mozgatván e szörnyü világot, ész
+                                szerint, de esztelen</lem>
+                            <rdg wit="#I" xml:id="rdg.158"/>
+                            <rdg wit="#II" xml:id="rdg.159">mozgatván e szörny<del>ű</del><add
+                                    type="corr">ü</add> világot, ész szerint, de esztelen</rdg>
+                        </app></l>
+                    <l xml:id="l.107"><app xml:id="app.110">
+                            <lem wit="#KK #II" xml:id="lem.110">változó matériábul a változatlan
+                                Tényeket,</lem>
+                            <rdg wit="#I" xml:id="rdg.160"/>
+                        </app></l>
+                    <l xml:id="l.108"><app xml:id="app.111">
+                            <lem wit="#KK #II" xml:id="lem.111">szővén millió lélekbül a lelketlen
+                                Történetet,</lem>
+                            <rdg wit="#I" xml:id="rdg.161"/>
+                        </app></l>
+                    <l xml:id="l.109"><app xml:id="app.112">
+                            <lem wit="#KK #II" xml:id="lem.112">gázolván egyenes pályán és süket
+                                lábbal és hunyott</lem>
+                            <rdg wit="#I" xml:id="rdg.162"/>
+                        </app></l>
+                    <l xml:id="l.110"><app xml:id="app.113">
+                            <lem wit="#KK" xml:id="lem.113">szemmel és egy más világból vezetvén a
+                                Fátumot.</lem>
+                            <rdg wit="#I" xml:id="rdg.163"/>
+                            <rdg wit="#II" xml:id="rdg.164">szemmel, és egy más világból vezetvén a
+                                Fátumot.</rdg>
+                        </app></l>
+                </lg>
+                <p xml:id="p.1"><app xml:id="app.114">
+                        <lem wit="#KK" xml:id="lem.114"/>
+                        <rdg wit="#I" xml:id="rdg.165"/>
+                        <rdg wit="#II" xml:id="rdg.166"><seg type="signature"><del>BABITS
+                                    MIHÁLY</del><!--jobbra zárt  --></seg></rdg>
+                    </app></p>
+            </div>
+        </body>
+    </text>
+</TEI>

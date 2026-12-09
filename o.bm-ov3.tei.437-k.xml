@@ -1,0 +1,437 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">437.</title>
+                <title key="body" n="4372" type="main">Prológ</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.437-k</idno>
+                <ref target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.437-k.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Gépirat, megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Gépirat: <hi rend="bold">g</hi>
+                        <bibl>Wosinsky Mór Múzeum, Szekszárd, Babits-emlékház, Irodalmi Gyűjtemény
+                            71.6.10.</bibl> 1 f., rektó–verzó, gépirat, ceruzaírású javításokkal,
+                        aláírással.</p>
+                    <p xml:id="crit.1.p.3">Első megjelenés: <bibl><hi rend="italic">Makói
+                            Újság</hi>, 59. sz. (1915. márc. 9.): 2.</bibl> – Kötet-, illetve
+                        évkönyvbeli megjelenés posztumusz: <bibl><hi rend="smallcaps"
+                                >Vendel-Mohay</hi> 1977, 273–275.</bibl> (Sajtóhibákkal.)</p>
+                    <p xml:id="crit.1.p.4"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.5">Alapszövegünk a <hi rend="bold">g,</hi> mivel a róla vagy
+                        a másolatáról készült <hi rend="italic"><title>Makói
+                        Újság</title></hi>-szedés korrektúráját Babits valószínűleg nem
+                        ellenőrizhette, melyről a számos sajtóhiba tanúskodik. A nyomtatott
+                        megjelenésben a 28., „van gyermek és zene!” sor után nem marad ki egy üres
+                        sor. Az alkalmi költemény szerzői változat, a <title><hi rend="italic"
+                                >Prológus</hi></title> 1–74., valamint a <title><hi rend="italic"
+                                >Fiatal katona</hi></title> 24 sorának variánsát ötvözi és egészíti
+                        ki Babits a <placeName>makó</placeName>i háborús délután programja számára.
+                        A <hi rend="bold">g</hi> 57. és 93. sorában golyóstollal végzett javítások
+                        az utókortól, nem pedig Babitstól származnak, így azokat nem vettük
+                        figyelembe. A <hi rend="bold">g</hi>-n látható ceruzás javítások elsősorban
+                        helyesírási és kisebb szövegpontosító jellegűek, melyek a szöveg
+                        tisztázásának folyamatát jelzik. A 46. sorban a <hi rend="italic"
+                            >gyógyúl</hi> ige <hi rend="italic">ú</hi> betűjének ékezetét Babits
+                        ceruzával pótolja, a 63. sorban a <hi rend="italic">fiúról</hi>
+                        <hi rend="italic">ú</hi>-jának ékezetét szintén utólag, ceruzával jelöli. A
+                        62. sorban egy korábbi gépelt szövegrész („– minden emléke szent –”) fölé új
+                        szöveg („– kinek ne volna lent? –”) kerül átütéssel, ám a gondolatjeleket
+                        nem törli, az átíráskor a teljes szövegrészt törlendőnek tekintettük. A 65.
+                        sorban a „Talán az” szerkezet a korábbi „Tán édes” javításából alakul ki: a
+                        költő itt ceruzával javít. Ezeken kívül Babits azonnali betűelütéseket javít
+                        átütéssel. Babits a <hi rend="bold">g</hi> rektóján két oszlopba tördelve
+                        (1–35. sor, illetve 36–70. sor) gépeli a verset, majd a 71. sortól a verzón
+                        egy oszlopban folytatja a gépelést.</p>
+                    <p xml:id="crit.1.p.6"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.7">A <title><hi rend="italic">Prológ</hi></title> alkalmi
+                        jellegű költemény: Babits a <title><hi rend="italic">Prológus</hi></title>
+                        első 74 sorát, valamint a <title><hi rend="italic">Fiatal
+                            katona</hi></title> 24 sorát dolgozza át egy
+                        <placeName>makó</placeName>i versfelolvasás programja számára, a szöveg
+                        tehát tudatos kompozíciós montázs eredménye. A keletkezés körülményeire a
+                        családi levelezés alapján következtethetünk.</p>
+                    <p xml:id="crit.1.p.8"><persName>Babits Angyal</persName> 1915. február 5-én
+                        kelt levelében arra kéri testvérét, hogy makói barátnőjének küldjön egy
+                        verset, melyet az felolvashatna: „Ma egy régi barátnőmtől <persName>Tarnay
+                            Ilonká</persName>tól <placeName>Makó</placeName>ról kaptam levelet.
+                        Ebben arra kér hogy szerezzek neki tőled egy két verset amit ő
+                            <placeName>Makó</placeName>n a háborús délutánokon előadhatna. Szeretné
+                        ha a versek aktualisak lennének. Ezért írok Neked, talán van készletben
+                        ilyen versed, talán amit <placeName>Újpest</placeName>en adtál elő
+                            <persName>Ilonka</persName> ugy látszik a makóiaknak kedvenc
+                        szavalónője, gyakran szerepel és mint írja nagyon szeretne Tőled szavalni
+                        valamit. Már most én kérlek Téged arra, ha van ilyen aktuális versed küld el
+                        azt nekem, hogy én továbbíthassam. Ha csak egy példányban van meg a
+                        másolással ne vesződj én itthon lemásolom, s a másolatot küldöm el
+                            <persName>Ilonká</persName>nak. Részemről igen szívesen megtenném ezt
+                        neki mert nagyon kedves barátnőm volt.” (<bibl><hi rend="smallcaps"
+                                >Babits</hi> 2008, 38–39.</bibl>) <persName>Angyal</persName> itt a
+                            <persName>Kerékjártó Duci</persName> jótékonysági hangversenyére írt,
+                        1914. novemberi <title><hi rend="italic">Prológus</hi></title>ra utal. Mivel
+                        válasz nem érkezik Babitstól, <persName>Angyal</persName> február 11-én
+                        újabb levelet ír: „A múlt héten írtam Neked egy levelet, amire választ
+                        várok. Ha esetleg nem kaptad meg levelemet megírom még egyszer hogy egy
+                        alkalmi verset kértem abban, háborus délutánon való elszavalásra. Talán van
+                        neked ilyen készen, ha igen légy szíves küld el nekem, ha pedig nincs írd
+                        meg hogy ne várjak rá.” (<bibl><hi rend="smallcaps">Babits</hi> 2008,
+                            41.</bibl>) Babits továbbra sem reagál, mire február 19-én anyja ír
+                        neki. Levelében megdorgálja fiát, és kéri, mielőbb válaszoljon neki és
+                            <persName>Angyal</persName>nak: „Ismét oly rég nem tudunk rólad semit
+                        hogy bizon nagyon nem szép tőled hogy ennyire nem törődsz édes anyáddal,
+                            <persName>Angyus</persName> írt neked levelet is kártyát is, és szépen
+                        megkért a feleletért is, de hát szokásod szerint te ránk sem hederítsz”.
+                                (<bibl><hi rend="smallcaps">Babits</hi> 2008, 42.</bibl>) Babits
+                        erre már expressz választ küld, minden bizonnyal február 19-én, majd február
+                        20-án <persName>Angyal</persName> újra jelentkezik; Babits levelében
+                        nyilvánvalóan nem küldi el a kért verset, ám <persName>Angyal</persName>
+                        emlékezteti erre: „Ma kaptam meg expressedet köszönöm szépen és kérlek ha
+                        megtalálod a prológot küld el azonnal címemre.” (<bibl><hi rend="smallcaps"
+                                >Babits</hi> 2008, 44.</bibl>) Végül egy február 28-án kelt levél
+                        szerint Babits elküldi a verset <persName>Angyal</persName>nak, aki rögtön
+                        továbbítja barátnőjének a költeményt: „Nagyon köszönöm a prológot már el is
+                        küldtem <persName>Ilonká</persName>nak, persze előbb lemásoltam.” (<bibl><hi
+                                rend="smallcaps">Babits</hi> 2008, 45.</bibl>) A levelezés részletes
+                        ismertetése azért indokolt, mert világosan kirajzolja azt a sürgető
+                        helyzetet, melyben a vers megszületik. Babitsot húga és édesanyja újra és
+                        újra emlékeztetik a kért alkalmi költemény elküldésére, válaszai késnek, és
+                        csak többszöri felszólítás után reagál expressz levélben, a költő tehát
+                        időszűkében, külső nyomás alatt kénytelen megoldani a feladatot. Ahelyett,
+                        hogy teljesen új verset írna, praktikus megoldást választ, két korábbi,
+                        tematikailag is illeszkedő szöveg, a <title><hi rend="italic"
+                            >Prológus</hi></title> és a <title><hi rend="italic">Fiatal
+                            katona</hi></title> részleteiből állít össze egy harmadik, az alkalomhoz
+                        igazított kompozíciót (e versek keletkezéstörténetére a vonatkozó jegyzetek
+                        térnek ki).</p>
+                    <p xml:id="crit.1.p.9"><persName>Tarnay Ilonka</persName>, miután kézhez kapja a
+                                <title><hi rend="italic">Prológ</hi></title>ot, a <title><hi
+                                rend="italic">Makói Újság</hi></title> 1915. március 7-i tudósítása
+                        szerint el is szavalja azt egy délutánon, melynek díszvendége
+                            <persName>Herczeg Ferenc</persName>, majd a lap december 9-i száma
+                        teljes terjedelmében közli a költeményt. Mivel a
+                        <placeName>makó</placeName>i közlésre Babits tudta, illetve jóváhagyása
+                        nélkül kerül sor (ti. nem publikálási szándékkal, hanem felolvasásra küldte
+                        el a verset), a sajtóban megjelent szöveg ellenőrizetlenül kerül a
+                        nyilvánosság elé. Ez magyarázhatja, hogy amikor 1915 novemberében a
+                                <title><hi rend="italic">Nyugat</hi></title> hasábjain közreadja a
+                            <persName>Kerékjártó Duci</persName> 1914. novemberi hangversenyére írt
+                                <title><hi rend="italic">Prológus</hi></title> című verset, külön
+                        hangsúlyozza, hogy többek közt az indokolja a publikálást, hogy a vers
+                        „kéziratban elferdítve terjedt, s több vidéki koncerten e hibás alakban
+                        előadták.” Mindez arra utal, hogy Babits utólag igyekezett visszaszerezni a
+                        szöveg feletti szerzői kontrollt, és hiteles változatban közzétenni azt,
+                        ezért valószínűsíthetjük, hogy a <title><hi rend="italic"
+                            >Prológ</hi></title>
+                        <placeName>makó</placeName>i közlése közvetlen ösztönzője volt a <title><hi
+                                rend="italic">Prológus</hi></title> nyomtatott
+                        megjelentetésének.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness rend="typewriting" style="draft" xml:id="I">g Wosinsky Mór Múzeum,
+                        Szekszárd, Babits-emlékház, Irodalmi Gyűjtemény 71.6.10.</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                    <physDesc>
+                        <handDesc>
+                            <handNote medium="lead-pencil" xml:id="c">Ceruzával írt
+                                változtatás.</handNote>
+                        </handDesc>
+                    </physDesc>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date to="1915-02-27">1915. február vége, február 28. előtt</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK" xml:id="lem.1">Prológ</lem>
+                        <rdg wit="#I" xml:id="rdg.1"><hi rend="underline">PROLÓG.</hi></rdg>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Mélyen tisztelt közönség,</l>
+                    <l xml:id="l.2">ezen a bus <app xml:id="app.2">
+                            <lem wit="#KK" xml:id="lem.2">telen</lem>
+                            <rdg wit="#I" xml:id="rdg.2">te<del>e</del><add type="corr"
+                                >l</add>en</rdg>
+                        </app></l>
+                    <l xml:id="l.3">milyen versek köszöntsék</l>
+                    <l xml:id="l.4">szined ez estelen?</l>
+                    <l xml:id="l.5">Zenész, amig zenéd szól,</l>
+                    <l xml:id="l.6">figyelve, hangtalan,</l>
+                    <l xml:id="l.7">tudunk-e mint egyébkor</l>
+                    <l xml:id="l.8">élvezni gondtalan?</l>
+                    <l xml:id="l.9">Ó zongorás, ma rajta,</l>
+                    <l xml:id="l.10">verd, verd a zongorát,</l>
+                    <l xml:id="l.11">hogy át ne halljuk rajta</l>
+                    <l xml:id="l.12">a fegyverek zaját!</l>
+                    <l xml:id="l.13">S te hegedüs, te gyermek,</l>
+                    <l xml:id="l.14">a hegedüt rikasd,</l>
+                    <l xml:id="l.15">s nyujtsd bővön a kebelnek</l>
+                    <l xml:id="l.16">e rittató vigaszt,</l>
+                    <l xml:id="l.17">s a tompa dobra, mellyet</l>
+                    <l xml:id="l.18">szivünkben ver a gond,</l>
+                    <l xml:id="l.19">zenédből puha selymet</l>
+                    <l xml:id="l.20">csavarva jól bevond,</l>
+                    <l xml:id="l.21">hogy ne <app xml:id="app.3">
+                            <lem wit="#KK" xml:id="lem.3">halljuk</lem>
+                            <rdg wit="#I" xml:id="rdg.3">halljuk<del>a</del></rdg>
+                        </app> a dobszót,</l>
+                    <l xml:id="l.22">a tompa gond szavát,</l>
+                    <l xml:id="l.23">gyermekszivedből jobb szót</l>
+                    <l xml:id="l.24">bocsáss <app xml:id="app.4">
+                            <lem wit="#KK" xml:id="lem.4">szivünkön</lem>
+                            <rdg wit="#I" xml:id="rdg.4">szi<del>b</del><add type="corr"
+                                >v</add>ünkön</rdg>
+                        </app> át:</l>
+                    <l xml:id="l.25">nem tiéd igazában,</l>
+                    <l xml:id="l.26">ó harcok istene,</l>
+                    <l xml:id="l.27">e föld, mig a világon</l>
+                    <l xml:id="l.28">van gyermek és zene!</l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.29">De nem léhán felejtve,</l>
+                    <l xml:id="l.30">de nem mint bus madár,</l>
+                    <l xml:id="l.31">fejet a szárnyba rejtve,</l>
+                    <l xml:id="l.32">– a zene ez a szárny –</l>
+                    <l xml:id="l.33">de nem vakon mulatjuk</l>
+                    <l xml:id="l.34">időnket, balgatag,</l>
+                    <l xml:id="l.35">lebukva, léha hattyuk</l>
+                    <l xml:id="l.36">– s a zene a patak –:</l>
+                    <l xml:id="l.37">röpitsd, ó szárny, ragadva,</l>
+                    <l xml:id="l.38">ki tétlen csüggedett,</l>
+                    <l xml:id="l.39">s legyen viz a patakba</l>
+                    <l xml:id="l.40">locsolni a sebet.</l>
+                    <l xml:id="l.41">Ó zene, szent segitség,</l>
+                    <l xml:id="l.42">patak, mely zengve lejt,</l>
+                    <l xml:id="l.43">vizeid édesitsék</l>
+                    <l xml:id="l.44">a könnyek tengereit!</l>
+                    <l xml:id="l.45">Ó zene enyhe nedve,</l>
+                    <l xml:id="l.46">tőled <app xml:id="app.5">
+                            <lem wit="#KK" xml:id="lem.5">gyógyúl</lem>
+                            <rdg wit="#I" xml:id="rdg.5">gyógy<add type="corr">ú</add>l</rdg>
+                        </app> a hit,</l>
+                    <l xml:id="l.47">te viditod peregve</l>
+                    <l xml:id="l.48">katonák lábait,</l>
+                    <l xml:id="l.49">bezengve messze sikot,</l>
+                    <l xml:id="l.50">veszélyek mezejét,</l>
+                    <l xml:id="l.51">peregve te viditod</l>
+                    <l xml:id="l.52">unt harcok ütemét:</l>
+                    <l xml:id="l.53">nekünk is zengve mélán</l>
+                    <l xml:id="l.54">viditsad a valót:</l>
+                    <l xml:id="l.55">lásd, nem feledni léhán</l>
+                    <l xml:id="l.56">kivánunk takarót,</l>
+                    <l xml:id="l.57">hanem hogy édesednék</l>
+                    <l xml:id="l.58">a bánat, a bajok,</l>
+                    <l xml:id="l.59">és lenne kincs az emlék,</l>
+                    <l xml:id="l.60">mely szivünkben sajog</l>
+                    <l xml:id="l.61">valamely kedvesünkről</l>
+                    <l xml:id="l.62"><app xml:id="app.6">
+                            <lem wit="#KK" xml:id="lem.6">– kinek ne volna lent? –</lem>
+                            <rdg wit="#I" xml:id="rdg.6">– <del>minden emléke szent</del> – <add
+                                    place="above" type="insert"><add type="corr">– kinek ne volna
+                                        lent? –</add></add></rdg>
+                        </app></l>
+                    <l xml:id="l.63">egy fiatal <app xml:id="app.7">
+                            <lem wit="#KK" xml:id="lem.7">fiúról,</lem>
+                            <rdg wit="#I" xml:id="rdg.7">fi<add type="corr">ú</add>ról,</rdg>
+                        </app></l>
+                    <l xml:id="l.64">ki <app xml:id="app.8">
+                            <lem wit="#KK" xml:id="lem.8">értünk</lem>
+                            <rdg wit="#I" xml:id="rdg.8">ért<del>nk</del><add type="corr"
+                                >ün</add>k</rdg>
+                        </app> messze ment.</l>
+                    <l xml:id="l.65"><app xml:id="app.9">
+                            <lem wit="#KK" xml:id="lem.9">Talán az</lem>
+                            <rdg wit="#I" xml:id="rdg.9">T<del hand="c">án </del><add type="corr"
+                                    >alán</add>
+                                <del>édes</del>
+                                <add hand="handNote#c" place="above" type="insert">az</add>
+                            </rdg>
+                        </app> anyja mellett</l>
+                    <l xml:id="l.66">gyermek volt mostanig</l>
+                    <l xml:id="l.67">és most ki tudja merre</l>
+                    <l xml:id="l.68">szenved – ki tudja mit?</l>
+                    <l xml:id="l.69">A lelkünk egyre nála,</l>
+                    <l xml:id="l.70">minden emléke szent,</l>
+                    <l xml:id="l.71">s dal lesz ha hal, halála,</l>
+                    <l xml:id="l.72">ki értünk messze ment,</l>
+                    <l xml:id="l.73">dal lesz ha hal, halála,</l>
+                    <l xml:id="l.74">ki értünk messze halt</l>
+                    <l xml:id="l.75">– a lelkünk egyre nála –</l>
+                    <l xml:id="l.76">s elmondom ezt a dalt:</l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.77">Még élni sem érte az életet,</l>
+                    <l xml:id="l.78">egy bátor pillantást ha vetett,</l>
+                    <l xml:id="l.79">s az ég, a föld, mind ránevetett,</l>
+                    <l rend="level_1" xml:id="l.80">de nem lesz birtoka semmi:</l>
+                    <l xml:id="l.81">a szépség, épség, ifjui vér,</l>
+                    <l xml:id="l.82">tudás, tanulás, az isteni ér,</l>
+                    <l xml:id="l.83">nők biztató szeme, mind mit ér,</l>
+                    <l rend="level_1" xml:id="l.84">ha menni kell neki, menni?</l>
+                </lg>
+                <lg xml:id="lg.4">
+                    <l xml:id="l.85">De megy szivesen, nem alkuszik,</l>
+                    <l xml:id="l.86">anyjától könnytelen bucsuzik,</l>
+                    <l xml:id="l.87">bár lelke szeretetben uszik:</l>
+                    <l rend="level_1" xml:id="l.88">sohasem tanult gyülölni;</l>
+                    <l xml:id="l.89">s ki gyülölt minden gyülöletet,</l>
+                    <l xml:id="l.90">s minden szeretetet szeretett,</l>
+                    <l xml:id="l.91">nem élhet, aminek született,</l>
+                    <l rend="level_1" xml:id="l.92">mert ölni kell neki, ölni.</l>
+                </lg>
+                <lg xml:id="lg.5">
+                    <l xml:id="l.93">Ő nem gyürüt gyürüért cserélt:</l>
+                    <l xml:id="l.94">szivet cserélt aranyat vasért,</l>
+                    <l xml:id="l.95">oly kincse volt, ami többet ért,</l>
+                    <l rend="level_1" xml:id="l.96">mihez e föld aranya talmi:</l>
+                    <l xml:id="l.97">arany szive, arany mosolya,</l>
+                    <l xml:id="l.98">mind értünk ingyen adja oda,</l>
+                    <l xml:id="l.99">s győzünk-e, meg sem tudja soha,</l>
+                    <l rend="level_1" xml:id="l.100">mert halni kell neki, halni.</l>
+                </lg>
+                <p xml:id="p.1"><app xml:id="app.10">
+                        <lem wit="#KK" xml:id="lem.10"/>
+                        <rdg wit="#I" xml:id="rdg.10"><seg type="signature">B<del>b</del><add
+                                    type="corr">a</add>bits Mihály.</seg></rdg>
+                    </app></p>
+            </div>
+        </body>
+    </text>
+</TEI>

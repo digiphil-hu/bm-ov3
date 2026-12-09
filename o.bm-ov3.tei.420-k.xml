@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+        <teiHeader>
+                <fileDesc>
+                        <titleStmt>
+                                <title type="num">420.</title>
+                                <title key="body" n="4202" type="main">[milliók közül
+                                        egy...]</title>
+                                <author>
+                                        <persName>
+                                                <surname>Babits</surname>
+                                                <forename>Mihály</forename><idno type="ITIdata"
+                                                  >Q156</idno>
+                                        </persName>
+                                </author>
+                        </titleStmt>
+                        <editionStmt>
+                                <edition><objectName xml:lang="hu">Digitális kritikai
+                                                kiadás</objectName><objectName xml:lang="en">Digital
+                                                critical edition</objectName></edition>
+                                <respStmt>
+                                        <resp xml:lang="hu">Főszerkesztő: </resp>
+                                        <resp xml:lang="en">Editor-in-chief: </resp>
+                                        <persName>
+                                                <surname>Palkó</surname>
+                                                <forename>Gábor</forename>
+                                                <idno type="ITIdata">Q245084</idno><idno
+                                                  type="ORCID">0000-0002-4394-8577</idno>
+                                        </persName>
+                                </respStmt>
+                                <respStmt>
+                                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                                        <resp xml:lang="en">Editor: </resp>
+                                        <persName>
+                                                <surname>Major</surname>
+                                                <forename>Ágnes</forename><idno type="ITIdata"
+                                                  >Q470033</idno>
+                                                <idno type="ORCID">0000-0003-0586-0969</idno>
+                                        </persName>
+                                </respStmt>
+                                <respStmt>
+                                        <resp xml:lang="hu">TEI-specifikáció: </resp>
+                                        <resp xml:lang="en">TEI-specification: </resp>
+                                        <persName>
+                                                <surname>Fellegi</surname>
+                                                <forename>Zsófia</forename><idno type="ITIdata"
+                                                  >Q349971</idno><idno type="ORCID"
+                                                  >0000-0001-9199-1759</idno></persName>
+                                </respStmt>
+                        </editionStmt>
+                        <publicationStmt>
+                                <publisher><orgName>DigiPhil <ref type="url"
+                                                  >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                                                  Kutatóintézet<idno type="ITIdata">Q2256</idno><ref
+                                                  type="url"
+                                        >https://iti.abtk.hu</ref></orgName></publisher>
+                                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                                <date when="2026">2026</date>
+                                <availability>
+                                        <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs
+                                                4.0 International<ref type="url"
+                                                  >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                                </availability>
+                                <idno type="PID">o.bm-ov3.tei.420-k</idno>
+                                <ref
+                                        target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.420-k.xml"
+                                        type="url">A vers TEI XML átirata a DigiPhil GitHub
+                                        repozitóriumában</ref>
+                        </publicationStmt>
+                        <notesStmt>
+                                <note type="critIntro" xml:id="crit.1">
+                                        <p xml:id="crit.1.p.1"><title>Kézirat,
+                                                megjelenés</title></p>
+                                        <p xml:id="crit.1.p.2">Kézirat: <hi rend="bold">k</hi>
+                                                <bibl>OSZK Fond III/1969/109.</bibl> 1 f., rektó,
+                                                ceruzaírású fogalmazványtöredék aláírás nélkül.</p>
+                                        <p xml:id="crit.1.p.3">Első megjelenés posztumusz: <bibl><hi
+                                                  rend="italic">Új Tükör</hi> 14, 24. sz. (1977):
+                                                  21.</bibl> (<persName>Gál István</persName>
+                                                közlése, olvasati hibákkal.)</p>
+                                        <p xml:id="crit.1.p.4"><title>Szövegkritika</title></p>
+                                        <p xml:id="crit.1.p.5">A kézirat szövegét betűhíven
+                                                közöljük. A kéziraton két kisebb javítás figyelhető
+                                                meg.</p>
+                                        <p xml:id="crit.1.p.6">Javításaink:</p>
+                                        <p xml:id="crit.1.p.7">Babits a 6. és 8. sort nem kezdte
+                                                beljebb. A 2. és 4. sor alapján javítottuk. </p>
+                                        <p xml:id="crit.1.p.8"><title>Keletkezéstörténet</title></p>
+                                        <p xml:id="crit.1.p.9">A <title><hi rend="italic">[milliók
+                                                  közül egy…]</hi></title> kezdetű töredék
+                                                keletkezését a kéziratkatalógus a háború idejére
+                                                teszi: [1914–1918–1916 körül?] A keletkezés idejének
+                                                pontosabb meghatározásában döntő szerepet játszik a
+                                                  <title><hi rend="italic">Gyermekek és
+                                                  háború</hi></title> című, a <title><hi
+                                                  rend="italic">Nyugat</hi></title> 1914. augusztus
+                                                16-i számában közölt publicisztikai írással fennálló
+                                                közvetlen szövegszintű kapcsolat. (A <title><hi
+                                                  rend="italic">Gyermekek és háború</hi></title>ról
+                                                lásd a <title><hi rend="italic">Fiatal
+                                                  katona</hi></title> keletkezéstörténeti
+                                                jegyzetét.) A prózai szövegben olvasható mondat
+                                                („Milliók közül egy! Mi vagy, ember? Mennyi különb
+                                                van, élni, de halni, ha kell, útnak a
+                                                gyermekekért!”) szinte szó szerint tér vissza a
+                                                töredék első két sorában: „milliók közül egy! Mi
+                                                vagy ember? Mennyi külömb van / élni de halni ha
+                                                kell, utnak a gyermekekért”. Az egyezés lexikai,
+                                                illetve retorikai szinten is kimutatható, ugyanis a
+                                                megszólító kérdés, az antitetikus szerkezet („élni,
+                                                de halni, ha kell”), valamint a „gyermekekért”
+                                                vállalt áldozat gondolata azonos formában jelenik
+                                                meg, s ugyanilyen hasonlóság figyelhető meg az
+                                                elesettek testének metaforájában: a prózai írásban
+                                                „Ó, vajha az elesettek testei a jövő béke útját
+                                                szőnyegeznék puhára!”, a töredékben pedig „Századok
+                                                országutját szőnyegezik be lehullott / testeitek
+                                                Katonák”, mely ugyanazt a képet dolgozza át verses
+                                                formában. A datálás szempontjából további érv, hogy
+                                                a <title><hi rend="italic">Gyermekek és
+                                                  háború</hi></title> szövegébe bedolgozott
+                                                  <title><hi rend="italic">[Most tűz-aknává izzad az
+                                                  enyhe víz…]</hi></title> kezdetű vers ceruzaírású,
+                                                gyors és kapkodó vonalvezetésű fogalmazványának
+                                                írásképe feltűnő hasonlóságot mutat a <title><hi
+                                                  rend="italic">[milliók közül egy…]</hi></title>
+                                                töredék kéziratával. A <title><hi rend="italic"
+                                                  >[Most tűz-aknává izzad az enyhe
+                                                  víz…]</hi></title> kezdetű vers, melynek első
+                                                három sorát Babits felhasználja a <title><hi
+                                                  rend="italic">Gyermekek és háború</hi></title>
+                                                című írásban, bizonyíthatóan a háború kitörésének
+                                                időszakában, 1914. augusztus 16. előtt keletkezik.
+                                                Mivel a szóban forgó szövegek gondolati és képi
+                                                szinten, illetve szövegszintű párhuzamok alapján is
+                                                összetartoznak, valamint a kézirati sajátosságok is
+                                                azonos alkotói periódusra utalnak, a <title><hi
+                                                  rend="italic">[milliók közül egy…]</hi></title>
+                                                kezdetű töredék keletkezése is 1914. augusztus 16.,
+                                                tehát a <title><hi rend="italic">Gyermekek és
+                                                  háború</hi></title> első közlésének dátuma előttre
+                                                tehető. Nem valószínű, hogy Babits a prózai szöveg
+                                                megjelenését követően, utólag írta volna a
+                                                  <title><hi rend="italic">[milliók közül
+                                                  egy…]</hi></title> kezdetű töredéket, a lexikai és
+                                                retorikai azonosságok ugyanis inkább egyidejű
+                                                fogalmazásra, közös gondolati műhelyre utalnak,
+                                                mintsem későbbi önidézésre. A <title><hi
+                                                  rend="italic">Gyermekek és háború</hi></title>
+                                                retorikai csúcspontján álló mondat („Milliók közül
+                                                egy! Mi vagy, ember? Mennyi különb van, élni, de
+                                                halni, ha kell, útnak a gyermekekért!” ) már
+                                                önmagában is lírai tömörítésű, s ez arra enged
+                                                következtetni, hogy a gondolat versformában képződik
+                                                meg, és aztán kerül át a publicisztikai szövegbe</p>
+                                </note>
+                        </notesStmt>
+                        <sourceDesc>
+                                <listWit>
+                                        <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                                        <witness rend="lead-pencil" style="draft" xml:id="I">k OSZK
+                                                Fond III/1969/109.</witness>
+                                </listWit>
+                                <msDesc>
+                                        <msIdentifier>
+                                                <repository>ITIdata</repository>
+                                        </msIdentifier>
+                                </msDesc>
+                                <bibl>
+                                        <title level="m">Babits Mihály összes versei
+                                                1911–1915</title>
+                                        <idno type="ISBN">978-963-672-046-9</idno>
+                                        <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                                        <publisher>
+                                                <orgName>reciti</orgName>
+                                                <ref type="url">https://www.reciti.hu/</ref>
+                                        </publisher>
+                                        <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                                                <resp xml:lang="en">Editor: </resp>
+                                                <persName>
+                                                  <surname>Major</surname>
+                                                  <forename>Ágnes</forename><idno type="ITIdata"
+                                                  >Q470033</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Szerkesztő: </resp>
+                                                <resp xml:lang="en">Editor: </resp>
+                                                <persName>
+                                                  <surname>Szénási</surname>
+                                                  <forename>Zoltán</forename>
+                                                  <idno type="ITIdata">Q330772</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Lektor: </resp>
+                                                <resp xml:lang="en">Lector: </resp>
+                                                <persName>
+                                                  <surname>Buda</surname>
+                                                  <forename>Attila</forename><idno type="ITIdata"
+                                                  >Q241995</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Tördelés: </resp>
+                                                <resp xml:lang="en">Typesetting: </resp>
+                                                <persName>
+                                                  <surname>Hegedüs</surname>
+                                                  <forename>Béla</forename>
+                                                  <idno type="ITIdata">Q469952</idno>
+                                                </persName>
+                                                <persName>
+                                                  <surname>Hernády</surname>
+                                                  <forename>Judit</forename>
+                                                  <idno type="ITIdata">Q349962</idno>
+                                                </persName>
+                                                <persName>
+                                                  <surname>Szilágyi N.</surname>
+                                                  <forename>Zsuzsa</forename>
+                                                  <idno type="ITIdata">Q293250</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <date when="2026">2026</date>
+                                        <ref target="https://github.com/digiphil-hu/bm-ov3"
+                                                type="url">A digitális kritikai kiadás TEI XML
+                                                átirata a GitHub repozitóriumban</ref>
+                                        <idno type="DOI"
+                                                >https://doi.org/10.5281/zenodo.25019202</idno>
+                                </bibl>
+                        </sourceDesc>
+                </fileDesc>
+                <encodingDesc>
+                        <variantEncoding location="internal" method="parallel-segmentation"/>
+                </encodingDesc>
+                <profileDesc>
+                        <langUsage>
+                                <language ident="hu"/>
+                        </langUsage>
+                        <textClass>
+                                <keywords corresp="poem" scheme="GETTY_AAT">
+                                        <term>Vers<idno type="GETTY_AAT"
+                                                >GETTY_AAT:300026451</idno></term>
+                                </keywords>
+                        </textClass>
+                        <creation>
+                                <date from="1914-07-28" to="1914-08-16">1914. július 28. és 1914.
+                                        augusztus 16. között</date>
+                                <placeName> </placeName>
+                        </creation>
+                </profileDesc>
+        </teiHeader>
+        <text>
+                <body>
+                        <div xml:id="d.1">
+                                <pb/>
+                                <head type="title"><app xml:id="app.1">
+                                                <lem wit="#KK" xml:id="lem.1">[milliók közül
+                                                  egy...]</lem>
+                                                <rdg wit="#I" xml:id="rdg.1"/>
+                                        </app></head>
+                                <lg xml:id="lg.1">
+                                        <l xml:id="l.1">milliók közül egy! Mi vagy ember? Mennyi
+                                                külömb van</l>
+                                        <l rend="level_1" xml:id="l.2">élni de halni ha kell, utnak
+                                                a gyermekekért</l>
+                                </lg>
+                                <lg xml:id="lg.2">
+                                        <l xml:id="l.3">Századok országutját szőnyegezik be
+                                                lehullott</l>
+                                        <l rend="level_1" xml:id="l.4">testeite<app xml:id="app.2">
+                                                  <lem wit="#KK" xml:id="lem.2">k</lem>
+                                                  <rdg wit="#I" xml:id="rdg.2"><del><gap
+                                                  unit="unknown"/></del><add type="corr"
+                                                  >k</add></rdg>
+                                                </app> Katonák, várni a szent szekeret</l>
+                                </lg>
+                                <lg xml:id="lg.3">
+                                        <l xml:id="l.5">A jövő szekerét, a békéét, hogy puhán,
+                                                szőnyegen,</l>
+                                        <l rend="level_1" xml:id="l.6">békésen jőjjön <app
+                                                  xml:id="app.3">
+                                                  <lem wit="#KK" xml:id="lem.3"/>
+                                                  <rdg wit="#I" xml:id="rdg.3"><del type="shaded"
+                                                  >nagy</del></rdg>
+                                                </app> majd a béke</l>
+                                </lg>
+                                <lg xml:id="lg.4">
+                                        <l xml:id="l.7">Gyermekeinknek – és a szerelem, a
+                                                szerelem</l>
+                                        <l rend="level_1" xml:id="l.8">az utcán, a katonák
+                                                szerelme</l>
+                                </lg>
+                                <lg xml:id="lg.5">
+                                        <l xml:id="l.9">Az utolsó szerelem, …</l>
+                                </lg>
+                        </div>
+                </body>
+        </text>
+</TEI>

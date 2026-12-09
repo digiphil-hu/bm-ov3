@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">337.</title>
+                <title key="body" n="3372" type="main">Bözsikének</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.337-k</idno>
+                <ref target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.337-k.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat</title></p>
+                    <p xml:id="crit.1.p.2"><hi rend="bold">k1</hi>
+                        <bibl>Wosinsky Mór Múzeum, Szekszárd, Babits-emlékház, Irodalmi Gyűjtemény
+                            71.7.1.</bibl> 1 f., rektó, tintaírású tisztázat <persName>Kiss
+                            Böske</persName> emlékkönyvéből származó lapon, <title><hi rend="italic"
+                                >Bözsikének</hi></title> címmel és aláírással; <hi rend="bold"
+                            >k2</hi>
+                        <bibl>OSZK Fond III/2356.</bibl>
+                        <hi rend="italic">(<title>Angyalos könyv</title>)</hi> 236. f. verzó,
+                        ceruzaírású önidézet, cím és aláírás nélkül, <persName>Török
+                            Sophie</persName>-nak a vers, illetve a kézirat keletkezésére vonatkozó
+                        kommentárjával: „<persName>Kiss Böske</persName> emlékkönyvébe írt vers. Ezt
+                        alighanem emlékezetből kérésemre írta le, de lehet, hogy már régebben le
+                        volt írva, s így adta nekem.” Szintén <persName>Török Sophie</persName>
+                        kézírásával a <persName>Kiss Böske</persName>-szerelemhez kapcsolható versek
+                        címe: „<title>Játszottam a kezével</title>, <title>Július</title>,
+                            <title>Augusztus</title>, <title>Emlékezés</title>.”</p>
+                    <p xml:id="crit.1.p.3"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.4">Alapszövegünk a <hi rend="bold">k1</hi>, melynek szövegét
+                        betűhíven közöljük. Az utolsó sor végén nem pótoltuk a hiányzó pontot, mivel
+                        a vers alatt aláírás szerepel, és nem zárható ki, hogy Babits tudatosan
+                        hagyta nyitva a mondatot, ezzel jelezve, hogy a név még a sor értelmi és
+                        tipográfiai folytatásához tartozik. A <hi rend="bold">k2</hi> emlékezetből
+                        készült másolat-variáns; a sorvégeken Babits nem használt írásjelet.</p>
+                    <p xml:id="crit.1.p.5"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.6">A <title><hi rend="italic">Bözsikének</hi></title>
+                        <persName>Babits</persName> alkalmi, ajándékozási célú verse. Keletkezése
+                        1911. január 1-jére tehető, a szöveg <persName>Kiss Erzsébet</persName>,
+                        azaz <persName>Kiss Böske</persName> emlékkönyvébe készült. A fennmaradt
+                        kézirat egy kitépett emlékkönyvlapon szerepel, melynek verzóján <persName>F.
+                            Margit</persName>
+                        <placeName>Miklósvár</placeName>on, 1908. szeptember 6-án kelt emlékverse
+                        olvasható <persName>Kiss Böske</persName> részére, s ez a körülmény is
+                        megerősíti az emlékkönyvi kontextust. A tintaírású tisztázat
+                            <persName>Babits</persName> autográf aláírását és a dátumot is
+                        tartalmazza. A vers keletkezésére <persName>id. Babits Mihályné</persName>
+                        1911. január 12-én kelt levele is utal, melyben megemlíti, hogy
+                            <persName>Kiss Ernő</persName>, a lány apja elismerően szólt a
+                            <persName>Böské</persName>nek írt „versikéről”: „<persName>Kiss
+                            Ernő</persName> bácsi nagyon meg dicsérte a versikét mit
+                            <persName>Böské</persName>nek írtál, de a kis lány is meg a mamája is
+                        egészen el vannak ragadtatva”. (<bibl><hi rend="smallcaps">Babits</hi> 2005,
+                            126.</bibl>)</p>
+                    <p xml:id="crit.1.p.7"><persName>Kiss Böske</persName>
+                        <persName>Babits</persName> távoli rokona, anyai ágú, harmadfokú
+                        unokatestvére, azonban az 1911-es év során kapcsolatuk elmélyül. Miután
+                        Babits újpesti áthelyezésével kapcsolatos nehézségei megoldódtak, az 1911-es
+                        év nyári szünetében hazautazik <placeName>Szekszárd</placeName>ra, és ekkor
+                        kerül közelebb <persName>Kiss Böské</persName>hez. Babitsnak a lány
+                        emlékkönyvébe írt alkalmi verse ugyanakkor a keletkezés idejekor, az év
+                        januárjában is túlmutat a megszokott családi figyelmességen, hiszen más
+                        rokonok esetében nem él hasonló gesztussal. Később, 1911 tavaszán az
+                        otthonról érkező levelekben a lány neve többször is felbukkan, leginkább
+                        annak kapcsán, hogy a családjában kitört fertőző betegség miatt átmenetileg
+                        Babitsék szekszárdi házába költözik. A nyár elején, július körül, amikor
+                        Babits már biztos állással rendelkezik, a <placeName>Szekszárd</placeName>on
+                        töltött idő lehetőséget ad arra, hogy a költő és a lány egymás közelében
+                        legyenek, rövid időn belül azonban világossá válik, hogy az 1895-ben
+                        született lány nem tud mit kezdeni a nála idősebb férfi közeledésével,
+                        hiszen Babits gondolkodásmódja, szellemi érdeklődése, illetve beszédtémái
+                        idegennek hatnak számára. (<bibl><hi rend="smallcaps">Buda</hi> 2025,
+                            253–255.</bibl>) A kapcsolat alakulását a lány egészségi állapota is
+                        befolyásolta, hiszen tuberkulózisban szenvedett, és néhány évvel később,
+                        1917-ben meghalt.</p>
+                    <p xml:id="crit.1.p.8">A szerelmi csalódás és az elszalasztott lehetőség élménye
+                        Babits több későbbi versében is megjelenik, például a <title><hi
+                                rend="italic">Július</hi></title> és az <title><hi rend="italic"
+                                >Augusztus</hi></title> című költeményekben, de a <title><hi
+                                rend="italic">Játszottam a kezével</hi></title> esetében is
+                        feltételezhetjük <persName>Kiss Böske</persName> részleges ihlető szerepét.
+                        A <persName>Böske</persName>-szerelem hatása egészen egyértelmű a <title><hi
+                                rend="italic">[Pargoletta]</hi></title> című versben, melyben Babits
+                        visszautal az emlékkönyvbe írt alkalmi szövegre: „És te majd dicsekszel / a
+                        verssel amit a könyvedbe irtam / amikor még alig ismertelek.” A lány
+                        emlékének későbbi felbukkanását az <title><hi rend="italic"
+                            >Emlékezés</hi></title> című, 1917-ben írt vers is jelzi, mely
+                        feltehetően már <persName>Böske</persName> halála után született.
+                            <persName>Böske</persName> abban az 1921 januárjában, a <title><hi
+                                rend="italic">Nyugat</hi></title>ban közölt, <title><hi
+                                rend="italic">Költészet és valóság</hi></title> című, alapvetően a
+                            <persName>Boncza Bertá</persName>val való kapcsolatáról írt prózai
+                        szövegben is megjelenik, melyet Babits nem sokkal <persName>Török
+                            Sophie</persName>-val való első személyes találkozása után, de még
+                        összeköltözésük előtt ír. Itt az önvizsgáló megszólalásban a költő saját
+                        sikertelen kapcsolatait értelmezi újra: „Akkor talán egy halott lányt
+                        szerettem, és egy régi kertet láttam, nyári éjjel, az üstökös évében,
+                        júliust, augusztust, hosszú sétákat, hulló csillagok alatt. Hogy égtek a
+                        csillagok! S hogy zengtek a tücskök a fekete bársonybokrok közt! Melegen
+                        sírt vállamon a mindennapi kislány – ó, hogy égettek a könnyei! Egy finom és
+                        kényes gyermek ijedtségét tartottam karomban. »Mindennapi kislánynak«
+                        nevezte magát: – Mit találhatsz bennem? – De szép volt, úri és kényes: és
+                        úgy adta meg magát a halálnak, mint virág a sarlónak; drága, romantikus
+                        virág! Sohse lett senkié. Naiv, regényolvasó gyermek; apácaruhába
+                        öltözködött egyszer, úgy fotografáltatta le magát. Egész nap a napon hevert,
+                        orvos rendelte így, és várta a halált, mint egy vőlegényt. Szép volt. Már
+                        csak a bársonyszemére emlékszem, amely annyit sírt miattam is.” (<bibl><hi
+                                rend="smallcaps">Babits</hi> 1921, 44.</bibl>)</p>
+                    <p xml:id="crit.1.p.9">Az <title><hi rend="italic">Angyalos
+                        könyv</hi></title>ben fennmaradt kézirathoz <persName>Török
+                            Sophie</persName> fűz megjegyzést, mely szerint a vers <persName>Kiss
+                            Böske</persName> emlékkönyvébe készült, és nem zárható ki, hogy Babits
+                        később emlékezetből jegyezte le („<persName>Kiss Böske</persName>
+                        emlékkönyvébe írt vers. Ezt alighanem emlékezetből kérésemre írta le, de
+                        lehet, hogy már régebben le volt írva, s így adta nekem.”). A költemény
+                        egyszerűsége, illetve négysoros strófaszerkezete összhangban van az
+                        emlékkönyvi műfaj hagyományával, és elkülöníti Babits nagyobb igényű,
+                        reflexív vállalkozásaitól, a <title><hi rend="italic"
+                            >Bözsikének</hi></title> ezért elsősorban személyes alkalmi versként
+                        értelmezhető, és jelentősége leginkább a kapcsolattörténeti kontextusban
+                        rejlik. Bár a vers <title><hi rend="italic">Angyalos könyv</hi></title>-beli
+                        elhelyezkedése is segíthetné a datálást, a <hi rend="bold">k1</hi>-en
+                        szereplő 1911. január 1-jei dátum alapján erre a napra tesszük a <title><hi
+                                rend="italic">Bözsikének</hi></title> keletkezését.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness rend="ink" style="fair-copy" xml:id="I">k1 Wosinsky Mór Múzeum,
+                        Szekszárd, Babits-emlékház, Irodalmi Gyűjtemény 71.7.1.</witness>
+                    <witness rend="lead-pencil" style="fair-copy" xml:id="II">k2 OSZK Fond III/2356.
+                        236. f.</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date when="1911-01-01">1911. január 1.</date>
+                <placeName> Fogaras</placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <pb/>
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK #I" xml:id="lem.1">Bözsikének</lem>
+                        <rdg wit="#II" xml:id="rdg.1"/>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Sokszor az élet rémes <app xml:id="app.2">
+                            <lem wit="#KK #I" xml:id="lem.2">erdő,</lem>
+                            <rdg wit="#II" xml:id="rdg.2">erdő</rdg>
+                        </app></l>
+                    <l xml:id="l.2"><app xml:id="app.3">
+                            <lem wit="#KK #I" xml:id="lem.3">amelyben</lem>
+                            <rdg wit="#II" xml:id="rdg.3"><del><gap unit="unknown"/></del><add
+                                    type="insert">a</add>melyben</rdg>
+                        </app> fél a kis <app xml:id="app.4">
+                            <lem wit="#KK #I" xml:id="lem.4">madár:</lem>
+                            <rdg wit="#II" xml:id="rdg.4">madár</rdg>
+                        </app></l>
+                    <l xml:id="l.3"><app xml:id="app.5">
+                            <lem wit="#KK #I" xml:id="lem.5">a tied</lem>
+                            <rdg wit="#II" xml:id="rdg.5">Tied</rdg>
+                        </app>
+                        <app xml:id="app.6">
+                            <lem wit="#KK #I" xml:id="lem.6">legyen</lem>
+                            <rdg wit="#II" xml:id="rdg.6">le<del><gap unit="unknown"/></del><add
+                                    type="corr">g</add>yen</rdg>
+                        </app><app xml:id="app.7">
+                            <lem wit="#KK #I" xml:id="lem.7"> védve-rejtő</lem>
+                            <rdg wit="#II" xml:id="rdg.7">véd<del><gap unit="unknown"/></del><add
+                                    type="corr">v</add>e rejtő</rdg>
+                        </app></l>
+                    <l xml:id="l.4">virágos erdő, víg <app xml:id="app.8">
+                            <lem wit="#KK #I" xml:id="lem.8">határ.</lem>
+                            <rdg wit="#II" xml:id="rdg.8">határ</rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.5">Legyen az élet szép mint <app xml:id="app.9">
+                            <lem wit="#KK #I" xml:id="lem.9">lelked,</lem>
+                            <rdg wit="#II" xml:id="rdg.9">lelked</rdg>
+                        </app></l>
+                    <l xml:id="l.6">lelkedhez <app xml:id="app.10">
+                            <lem wit="#KK #I" xml:id="lem.10">csillogó</lem>
+                            <rdg wit="#II" xml:id="rdg.10">hasonló</rdg>
+                        </app>
+                        <app xml:id="app.11">
+                            <lem wit="#KK #I" xml:id="lem.11">keret.</lem>
+                            <rdg wit="#II" xml:id="rdg.11">keret</rdg>
+                        </app></l>
+                    <l xml:id="l.7"><app xml:id="app.12">
+                            <lem wit="#KK #I" xml:id="lem.12">Boldog leszesz,</lem>
+                            <rdg wit="#II" xml:id="rdg.12">boldog leszesz</rdg>
+                        </app> mert nem lehet más</l>
+                    <l xml:id="l.8">az akit mindenki szeret</l>
+                </lg>
+                <p xml:id="p.1"><app xml:id="app.13">
+                        <lem wit="#KK #II" xml:id="lem.13"/>
+                        <rdg wit="#I" xml:id="rdg.13">1911. január 1.</rdg>
+                    </app></p>
+                <p xml:id="p.2"><app xml:id="app.14">
+                        <lem wit="#KK #II" xml:id="lem.14"/>
+                        <rdg wit="#I" xml:id="rdg.14"><seg type="signature">Babits
+                            Mihály</seg></rdg>
+                    </app></p>
+            </div>
+        </body>
+    </text>
+</TEI>

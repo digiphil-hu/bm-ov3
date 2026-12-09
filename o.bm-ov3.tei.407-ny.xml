@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">407.</title>
+                <title key="body" n="4071" type="main">Atlantisz</title>
+                <title type="sub">Egy világ, amely lemosdotta az életet.</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.407-ny</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.407-ny.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 6,
+                            5. sz. (1913. márc. 1.): 344.</bibl> (A <title><hi rend="italic">Vakok a
+                                hídon</hi></title> című versel együtt, másodikként közli.) – További
+                        megjelenések: <bibl>R1 73–74</bibl>; <bibl>R2 75–76</bibl>; <bibl>V
+                            208–209</bibl>; <bibl>ÖV 190.</bibl></p>
+                    <p xml:id="crit.1.p.3"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.4">A vers 32. sorában szereplő <hi rend="italic">hamit</hi>
+                        alak minden nyomtatott megjelenésben így szerepel; jelentése egyértelműen az
+                            <hi rend="italic">amit</hi> névmással azonos, önálló lexikai értelemmel
+                        nem rendelkezik.</p>
+                    <p xml:id="crit.1.p.5">Alapszövegünk az ÖV.</p>
+                    <p xml:id="crit.1.p.6">Javításaink:</p>
+                    <p xml:id="crit.1.p.7">3. A szóhasználat alapján pótoltuk a <hi rend="italic"
+                            >víz</hi> hosszú <hi rend="italic">í</hi>-jét.</p>
+                    <p xml:id="crit.1.p.8">15. Ugyanígy javítottuk az <hi rend="italic">Íme</hi>
+                        <hi rend="italic">Í</hi>-jét.</p>
+                    <p xml:id="crit.1.p.9">17. A sor végén pótoltuk a hiányzó pontot.</p>
+                    <p xml:id="crit.1.p.10"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.11">Az <title><hi rend="italic">Atlantisz</hi></title>
+                        keletkezését Babits elmondása alapján <placeName>Budapest</placeName>hez és
+                        1912-höz kötthetjük: <persName>Szilasi Vilmos</persName> saját <title><hi
+                                rend="italic">Recitativ</hi></title>-példányának bejegyzése szerint
+                        a keletkezés helye és ideje „Budapest, 1912”. (<bibl><hi rend="smallcaps"
+                                >Kelevéz</hi> 1994, 757.</bibl>)<bibl><idno type="ITIdata"
+                                >Q329528</idno></bibl> A versnek nem maradt fenn kézirata.</p>
+                    <p xml:id="crit.1.p.12">Az <title><hi rend="italic">Atlantisz</hi></title>
+                        elsüllyedt várost megidéző motívumai nem előzmény nélkül jelennek meg Babits
+                        költészetében, hiszen feltűnnek a <persName>Kosztolányi Dezső</persName>nek
+                        1904. november 17-én írt levelében: „De mit nekem szigetek? mikor én az
+                        elsűlyedt városról álmodom; a fürdő világról, amelyet a víz, az én vizem,
+                        tisztára mosott.” (<bibl><hi rend="smallcaps">Babits</hi> 1998, 129.</bibl>)
+                        Miként Róna Judit rámutat, a vers motívumkészlete arra is utalhat, hogy
+                        Babits ismerte <persName>Heinrich Heine</persName>
+                        <title><hi rend="italic">Atlantis</hi></title> című versét. (<bibl><hi
+                                rend="smallcaps">Róna</hi> 2013, 560.</bibl>)</p>
+                    <p xml:id="crit.1.p.13">A lehetséges előzmények vizsgálata több irányba vezet,
+                        és <persName>Rába György</persName> hívja fel a figyelmet arra, hogy ez
+                        valójában óvatosságra int az egyes hatások kijelölésével kapcsolatban, mivel
+                        a források sokfélesége egy tágabb műveltségi és motívumtörténeti mezőt
+                        valószínűsít. Ebbe a körbe tartozik <title><hi rend="italic">A fehér
+                                kövön</hi></title> (<title><hi rend="italic">Sur la pierre
+                                blanche</hi></title>), melyben <persName>Anatole France</persName>
+                        egy Atlantisz névvel jelölt eszményi térbe vonja össze az utópikus
+                        gondolkodás különböző változatait, és egy jövőbe vetett, önmegvalósító világ
+                        modelljeként értelmezi <persName>Sébastien Mercier</persName>, valamint
+                            <persName>William Morris</persName> elképzeléseit. Babits egy 1905.
+                        október 31-én kelt levelében utal e regény olvasására (<bibl>Babits 1998,
+                            178.</bibl>), mindebből azonban legfeljebb a gondolati keret jelölhető
+                        ki, mely egyfajta képzeletbeli térként nevezi meg Atlantiszt, de közvetlen
+                        szövegszerű egyezés vagy hatás nem mutatható ki. Az Atlantisz-toposz Babits
+                        műveltségi horizontján más összefüggésekben is jelen van, például
+                            <persName>Novalis</persName>
+                        <title><hi rend="italic">Heinrich von Ofterdingen</hi></title>jének
+                        mitikus-poétikus világában. A lehetséges párhuzamok közül motívumtörténeti
+                        szempontból mégis hangsúlyosabb kapcsolat rajzolódik ki <persName>Edgar
+                            Allan Poe</persName>
+                        <title><hi rend="italic">Város a tengerben</hi></title> és Babits verse
+                        között. Mindkét szöveg egy tenger alatti várost jelenít meg, a versek között
+                        felfedezhető egyezések azonban nem fedik el a lényeges eltéréseket, mivel a
+                        képek szerveződése és szerepe eltérő poétikai logikát követ. (<bibl>Rába
+                            1981, 397.</bibl>)<bibl><idno type="ITIdata">Q329528</idno></bibl>
+                        <persName>Gál István</persName> szerint a versben
+                            <persName>Browning</persName> és <persName>Swinburne</persName> hatása
+                        is felfedezhető. (<bibl>Gál 2003, 67.</bibl>) A mitikus alapréteg a platóni
+                        Atlantisz-történet kulturális toposzához is kapcsolódik, mely Babits korában
+                        a civilizációk eltűnésének, illetve a történelmi rend megszakadásának
+                        allegóriájaként volt jelen a műveltségben. Ehhez társul a 19. századi
+                        tudományosfantasztikus irodalom vizuális képalkotása is, a képeket emellett
+                        a szimbolista-dekadens rom-esztétika is meghatározza, ugyanis az elsüllyedt
+                        város csendes és mozdulatlan tér, ahol a kultúra maradványai (a márvány, az
+                        arany, a szobrok) elveszítik funkciójukat, s egyszerű látvánnyá, vagyis
+                        jelentés nélküli anyaggá válnak. A mitikus és rom-esztétikai elemekhez a
+                        természettudományos diskurzus nyelvi és szemléleti hatása is társul, ugyanis
+                        a tengerek élővilágának részletező, szinte enciklopédikus leírása, valamint
+                        az élő és élettelen határának az elbizonytalanítása a modern tudás
+                        esztétizálását jelzi. A vers záróképe, azaz Aphrodité Anadüomené megidézése
+                        pedig a képzőművészeti hagyomány formanyelvét vonja be a szövegbe, mely arra
+                        mutat rá, hogy a szépség és a forma túléli a pusztulást, az ember jelenléte
+                        azonban ideiglenesnek bizonyul. Az Atlantisz tehát feltehetően Babits 1912
+                        körüli szellemi érdeklődésének a metszéspontjában születik meg, hiszen a
+                        klasszikus műveltség, a modern technikai látásmód, a szimbolista poétika,
+                        valamint a természettudományos világkép által létrehozott térben a vers
+                        mitikus formában tematizálja a modern ember kultúrtörténeti, illetve
+                        egzisztenciális bizonytalanságát. <persName>Kardos Pál</persName> szerint a
+                        vers formai bravúrja a daktilikus-anapesztikus sorok hullámzó ritmusában a
+                        tenger nyugtalanságának a megidézése, s mindeközben Atlantisz elsüllyedt
+                        világa az antik szépség, illetve a pusztulás kettősségében jelenik meg. A
+                        záró megszólalásban ugyanakkor a versbeszélő elfordul ettől a „szép, de
+                        halott” klasszikus világtól, mely egyúttal Babitsnak a tér- és időbeli
+                        messzeségek esztétikájától való eltávolodását is jelzi. (<bibl><hi
+                                rend="smallcaps">Kardos</hi> 1972, 136.</bibl>)</p>
+                    <p xml:id="crit.1.p.14">A költemény Babits életművén belül több irányban is
+                        kapcsolódik más versekhez. Tematikusan és szemléletileg azokkal a
+                        költeményekkel van rokonságban, melyekben a világ az emberi érzékelés
+                        középpontjától független, autonóm rendként tűnik fel, s ebből a szempontból
+                        összefüggésbe hozható a <title><hi rend="italic">Vakok a hídon</hi></title>
+                        és az <title><hi rend="italic">Isten kezében</hi></title> című versekkel,
+                        melyekben az ember kiszolgáltatottsága, illetve a külső erők túlhatalma
+                        kerül előtérbe. Az <title><hi rend="italic">Atlantisz</hi></title> azokhoz a
+                        Babits-versekhez is kapcsolódik, melyekben a beszélő leíró tekintettel
+                        fordul a zárt tér vagy a látvány felé. A <title><hi rend="italic"
+                                >Merceriá</hi></title>ban a kirakat, az <title><hi rend="italic"
+                                >Őszi harangozó</hi></title>ban a természet ciklikus rendje, az
+                                <title><hi rend="italic">Atlantisz</hi></title>ban pedig a víz
+                        alatti romváros lesz az a szemléleti keret, melyben csupán megfigyelőként
+                        van jelen a beszélő, s ezekben a szövegekben a mozgás, illetve
+                        mozdulatlanság ellentéte, valamint az idő személytelen kezelése a közös
+                        vonás. <title><hi rend="italic">A sziget nem elég magas</hi></title> című, a
+                                <title><hi rend="italic">Sziget és tenger</hi></title> kötetben
+                        közölt versben Atlantisz konkrétan megnevezett helyként, a jelen
+                        perspektívájából, illetve történelmi-etikai távlatban tűnik fel, a sziget
+                        ugyanis ideiglenes menedék, mely már most érzi a pusztulás előjeleit, és
+                        csak emlékként maradhat fenn egy majdani, jobb Atlantisz alapjaként: „Az
+                        emlék fennmarad, állván / tűnt szigetünk tetején, mint kincses zátony a
+                        süllyedt / Atlantisz vizein, s tán száz ily zátonyon épül / majd az uj és
+                        szebb Atlantisz. Hiszem ezt. De az arcom mégse / vidám. Ne okolj! A vidámság
+                        ünnepet illet, / lombokat és madarat s kivirágzott kertet. Az Ember / ünnepe
+                        távol még. Ki pihenhet célja előtt? S hány / megfeszülés kell még a jövő
+                        Atlantiszig!”</p>
+                    <p xml:id="crit.1.p.15">Az <title><hi rend="italic">Atlantisz</hi></title> 1913.
+                        március 1-jén, a <title><hi rend="italic">Nyugat</hi></title>ban jelenik meg
+                        először, együtt a már említett <title><hi rend="italic">Vakok a
+                            hídon</hi></title> című verssel, és a közös közlés értelmezési keretet
+                        is jelölhet. A versek más képiséggel, ám mégis azonos szemléleti pozícióból
+                        szólal meg, mivel mindkettő az emberi tájékozódás korlátozottságát, illetve
+                        a világ emberközpontú értelmezésének megingását ábrázolja. A <title><hi
+                                rend="italic">Vakok a hídon</hi></title> ezt egy jelenidejű
+                        szituációban ragadja meg, az <title><hi rend="italic">Atlantisz</hi></title>
+                        pedig mitikus távlatba helyezve mutatja fel egy elnémult civilizáció
+                        képében. Az <title><hi rend="italic">Atlantisz</hi></title> továbbá a
+                                <title><hi rend="italic">Vakok a hídon</hi></title>hoz hasonlóan
+                        képversként is értelmezhető, ugyanis a különböző hosszúságú sorokból álló
+                        versszöveg törött oszlopot formáz (<bibl><hi rend="smallcaps">Bakonyi</hi>
+                            2002, 46.</bibl>), elfordítva pedig maga a víz alatti város képe is
+                        kirajzolódik.</p>
+                    <p xml:id="crit.1.p.16">Babits az <title><hi rend="italic"
+                            >Atlantisz</hi></title>t a <title><hi rend="italic"
+                            >Recitativ</hi></title> kötetben a <title><hi rend="italic">Képek és
+                                jelenések</hi></title> című ciklusba sorolja.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness xml:id="I">Nyugat (Ny)</witness>
+                    <witness xml:id="II">Recitativ 1916 (R1)</witness>
+                    <witness xml:id="III">Recitativ 1920 (R2)</witness>
+                    <witness xml:id="IV">Versek (V)</witness>
+                    <witness xml:id="V">Összes versek (ÖV)</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1912" to="1913-02-28">1912; 1913. március 1. előtt</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK #V" xml:id="lem.1">Atlantisz</lem>
+                        <rdg wit="#I #II #III #IV" xml:id="rdg.1">Atlantisz, egy világ, amely
+                            lemosdotta az életet</rdg>
+                    </app></head>
+                <head type="subtitle"><app xml:id="app.2">
+                        <lem wit="#KK #V" xml:id="lem.2"><hi rend="italic">Egy világ, amely
+                                lemosdotta az életet.</hi></lem>
+                        <rdg wit="#I #II #III #IV" xml:id="rdg.2"/>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Búvár leszek én, kaucsukból<note type="critic" xml:id="note.1"
+                            >kaucsuk: trópusi növények tejszerű nedve, a természetes gumi
+                            alapanyaga.</note> gyártva ruhám, süvegem</l>
+                    <l xml:id="l.2">úgy nézek a két kaucsukba szegett karikás üvegen</l>
+                    <l xml:id="l.3">bukdosva botor léptekkel a sűrü nehéz <app xml:id="app.3">
+                            <lem wit="#KK #I #II" xml:id="lem.3">víz</lem>
+                            <rdg wit="#III #IV #V" xml:id="rdg.3">viz</rdg>
+                        </app> alatt</l>
+                    <l xml:id="l.4">és nézem a hajladozó suhanó <app xml:id="app.4">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.4">sima</lem>
+                            <rdg wit="#I" xml:id="rdg.4">síma</rdg>
+                        </app> kúsza halat</l>
+                    <l xml:id="l.5">a kicsit, a <app xml:id="app.5">
+                            <lem wit="#KK #IV #V" xml:id="lem.5">fürgét</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.5">fürgét,</rdg>
+                        </app> s a nagy halat, a kicsi néma vadászát</l>
+                    <l xml:id="l.6"><app xml:id="app.6">
+                            <lem wit="#KK #IV #V" xml:id="lem.6">virágszerü</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.6">virágszerű</rdg>
+                        </app> állatok <app xml:id="app.7">
+                            <lem wit="#KK #IV #V" xml:id="lem.7">áloméletü</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.7">áloméletű</rdg>
+                        </app> nyíladozását</l>
+                    <l xml:id="l.7">a piros koráll eleven hegyeit, virágszigetét</l>
+                    <l xml:id="l.8">a rettenetes <app xml:id="app.8">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.8">fejlábu<note type="critic"
+                                    xml:id="note.2">fejlábu: a fejlábúak a puhatestűek egyik
+                                    legfejlettebb csoportja, elnevezésük a száj körül elhelyezkedő
+                                    karokra utal.</note></lem>
+                            <rdg wit="#I" xml:id="rdg.8">fejlábú</rdg>
+                        </app> polyp Medúza-tekintetét<note type="critic" xml:id="note.3"
+                            >Medúza-tekintetét: a görög mitológiában Medúza kígyókból álló hajú
+                            szörnyalak, akinek pillantása kővé dermeszti az embereket.</note></l>
+                    <l xml:id="l.9">száz szép halavány színt kéken a víz remegő üvegén át</l>
+                    <l xml:id="l.10">és látok egy <app xml:id="app.9">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.9">elsüllyedt</lem>
+                            <rdg wit="#I" xml:id="rdg.9">elsülyedt</rdg>
+                        </app> várost, félig leomolva, némát,</l>
+                    <l xml:id="l.11">egy holt mesevárost kéken a víz remegő üvegén <app
+                            xml:id="app.10">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.10">át.</lem>
+                            <rdg wit="#I" xml:id="rdg.10">át</rdg>
+                        </app></l>
+                    <l xml:id="l.12">Hintázik a habban <app xml:id="app.11">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.11">nagy</lem>
+                            <rdg wit="#I" xml:id="rdg.11">nagv<note type="critic" xml:id="note.4"
+                                    >sh</note></rdg>
+                        </app> fala – mind csupa márvány.</l>
+                    <l xml:id="l.13">Csikosra, sikosra moházva bekente a vízi szivárvány.</l>
+                    <l xml:id="l.14">Hab rongyaivá rezgése miatt szétpikkelyeződik a színe</l>
+                    <l xml:id="l.15">kikorhadt rég minden <app xml:id="app.12">
+                            <lem wit="#KK #IV #V" xml:id="lem.12">kapuja.</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.12">kapuja</rdg>
+                        </app> – Belépek egy helyen. <app xml:id="app.13">
+                            <lem wit="#KK #II" xml:id="lem.13">Íme.</lem>
+                            <rdg wit="#I #IV #V" xml:id="rdg.13">Ime.</rdg>
+                            <rdg wit="#III" xml:id="rdg.14">Íme,</rdg>
+                        </app></l>
+                    <l xml:id="l.16">Egy nagy terem – babylóniai. Még szobrok, oszlopok állnak</l>
+                    <l xml:id="l.17">és függönyöknek aranyrudai (holt kincs a gyenge <app
+                            xml:id="app.14">
+                            <lem wit="#KK" xml:id="lem.14">buvárnak).</lem>
+                            <rdg wit="#I" xml:id="rdg.15">búvárnak)</rdg>
+                            <rdg wit="#II #III #IV #V" xml:id="rdg.16">buvárnak)<note type="critic"
+                                    xml:id="note.5">sh</note></rdg>
+                        </app></l>
+                    <l xml:id="l.18">Márvány, meg arany, meg <app xml:id="app.15">
+                            <lem wit="#KK #V" xml:id="lem.15">drágakövek</lem>
+                            <rdg wit="#I #II #III #IV" xml:id="rdg.17">drágakövek –</rdg>
+                        </app> (vagy élő vízi virágok?)</l>
+                    <l xml:id="l.19">de <app xml:id="app.16">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.16">bibort</lem>
+                            <rdg wit="#I" xml:id="rdg.18">bíbort</rdg>
+                        </app> s ami volt más drága szövet, a víz sava rég <app xml:id="app.17">
+                            <lem wit="#KK #IV #V" xml:id="lem.17">kirágott.</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.19">kirágott</rdg>
+                        </app></l>
+                    <l xml:id="l.20">Még aranyváza a trónnak áll, de már faülése kikorhadt.</l>
+                    <l xml:id="l.21">Csönd van, csak az ablakokon suhan be néma komor had</l>
+                    <l xml:id="l.22">mint nagy madarak, tányérhalak, az oszlopok erdejében</l>
+                    <l xml:id="l.23">olajos lomhán keringenek, szobrot kikerülve szépen.</l>
+                    <l xml:id="l.24">S a szobor mögött lámpám besütöm a sötétlő néma zugolyba:<note
+                            type="critic" xml:id="note.6">zugoly: elzárt, szűk sarok vagy
+                            rejtekhely.</note></l>
+                    <l xml:id="l.25">porló halom emberi csont van ott, ahová a víz sodorta.</l>
+                    <l xml:id="l.26">Halott világ! Csak a víz eleven és szerte rezgeti selymét</l>
+                    <l xml:id="l.27">ruházva a halott köveket s a csontok kriptai <app
+                            xml:id="app.18">
+                            <lem wit="#KK #IV #V" xml:id="lem.18">termét.</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.20">termét</rdg>
+                        </app></l>
+                    <l xml:id="l.28">Másutt a halál magára veszi a föld süket öltönyét</l>
+                    <l xml:id="l.29">itt áttetsző üngben<note type="critic" xml:id="note.7">üng:
+                            tájszó; hosszú, bő szabású ing.</note> mulatoz, követve a víz <app
+                            xml:id="app.19">
+                            <lem wit="#KK #IV #V" xml:id="lem.19">ütemét.</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.21">ütemét</rdg>
+                        </app></l>
+                    <l xml:id="l.30">Játszik selyem kék fodraival és táncol ős ütemére</l>
+                    <l xml:id="l.31">szerpentin táncosnő<note type="critic" xml:id="note.8"
+                            >szerpentin táncosnő: a 19. század végén kialakult szerpentintáncra
+                            utal; Loïe Fuller nevéhez köthető táncforma, melyben a táncosnő lebegő,
+                            hullámzó anyagú ruhában mozog.</note> gyanánt az óceáni zenére.</l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.32">Azután lámpám a szoborra sütöm: hamit kinézhetek abból</l>
+                    <l xml:id="l.33">egy Aphrodité Anadüomené,<note type="critic" xml:id="note.9"
+                            >Aphrodité Anadüomené: a görög mitológia szerelem és szépség-istennője,
+                            Aphrodité tengeri születését ábrázoló mitológiai és művészeti típus, a
+                            szépség és érzékiség ikonikus megjelenítése.</note> amint kikel éppen a
+                            <app xml:id="app.20">
+                            <lem wit="#KK #IV #V" xml:id="lem.20">habból.</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.22">habból</rdg>
+                        </app></l>
+                    <l xml:id="l.34">Azóta hej megint lemerült s nem látja ember a pőrét</l>
+                    <l xml:id="l.35">halak dörlőznek combjai közt és víz simogatja a bőrét</l>
+                    <l xml:id="l.36">nedves haját fősülgeti még mint rég a régi mesében</l>
+                    <l xml:id="l.37">s örökre fördik meztelenül a zord <app xml:id="app.21">
+                            <lem wit="#KK #V" xml:id="lem.21">Óceán</lem>
+                            <rdg wit="#I #II #III #IV" xml:id="rdg.23">Oceán</rdg>
+                        </app> vizében.</l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.38">Csak én vagyok itt, aki emberi még, és lelke se, teste se
+                        márvány,</l>
+                    <l xml:id="l.39">nehéz a víz és nincs levegő: bukdosva fulladok <app
+                            xml:id="app.22">
+                            <lem wit="#KK #IV #V" xml:id="lem.22">árván.</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.24">árván</rdg>
+                        </app></l>
+                    <l xml:id="l.40">Csak nem szakadt el a gumicső? vagy a láncnak csigavonója?</l>
+                    <l xml:id="l.41">Hé emberek! ne hagyjatok itt! fel! a levegőre! hajóra!</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,598 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+        <teiHeader>
+                <fileDesc>
+                        <titleStmt>
+                                <title type="num">421.</title>
+                                <title key="body" n="4211" type="main">Fiatal katona</title>
+                                <author>
+                                        <persName>
+                                                <surname>Babits</surname>
+                                                <forename>Mihály</forename><idno type="ITIdata"
+                                                  >Q156</idno>
+                                        </persName>
+                                </author>
+                        </titleStmt>
+                        <editionStmt>
+                                <edition><objectName xml:lang="hu">Digitális kritikai
+                                                kiadás</objectName><objectName xml:lang="en">Digital
+                                                critical edition</objectName></edition>
+                                <respStmt>
+                                        <resp xml:lang="hu">Főszerkesztő: </resp>
+                                        <resp xml:lang="en">Editor-in-chief: </resp>
+                                        <persName>
+                                                <surname>Palkó</surname>
+                                                <forename>Gábor</forename>
+                                                <idno type="ITIdata">Q245084</idno><idno
+                                                  type="ORCID">0000-0002-4394-8577</idno>
+                                        </persName>
+                                </respStmt>
+                                <respStmt>
+                                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                                        <resp xml:lang="en">Editor: </resp>
+                                        <persName>
+                                                <surname>Major</surname>
+                                                <forename>Ágnes</forename><idno type="ITIdata"
+                                                  >Q470033</idno>
+                                                <idno type="ORCID">0000-0003-0586-0969</idno>
+                                        </persName>
+                                </respStmt>
+                                <respStmt>
+                                        <resp xml:lang="hu">TEI-specifikáció: </resp>
+                                        <resp xml:lang="en">TEI-specification: </resp>
+                                        <persName>
+                                                <surname>Fellegi</surname>
+                                                <forename>Zsófia</forename><idno type="ITIdata"
+                                                  >Q349971</idno><idno type="ORCID"
+                                                  >0000-0001-9199-1759</idno></persName>
+                                </respStmt>
+                        </editionStmt>
+                        <publicationStmt>
+                                <publisher><orgName>DigiPhil <ref type="url"
+                                                  >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                                                  Kutatóintézet<idno type="ITIdata">Q2256</idno><ref
+                                                  type="url"
+                                        >https://iti.abtk.hu</ref></orgName></publisher>
+                                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                                <date when="2026">2026</date>
+                                <availability>
+                                        <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs
+                                                4.0 International<ref type="url"
+                                                  >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                                </availability>
+                                <idno type="PID">o.bm-ov3.tei.421-ny</idno>
+                                <ref
+                                        target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.421-ny.xml"
+                                        type="url">A vers TEI XML átirata a DigiPhil GitHub
+                                        repozitóriumában</ref>
+                        </publicationStmt>
+                        <notesStmt>
+                                <note type="critIntro" xml:id="crit.1">
+                                        <p xml:id="crit.1.p.1"><title>Gépirat,
+                                                megjelenés</title></p>
+                                        <p xml:id="crit.1.p.2">Gépirat: <hi rend="bold">g</hi> a
+                                                  <title><hi rend="italic">Prológ</hi></title>
+                                                <placeName>Makó</placeName>ra küldött változatának
+                                                szövegébe építve, <bibl>Wosinsky Mór Múzeum,
+                                                  Szekszárd, Babits-emlékház, Irodalmi Gyűjtemény,
+                                                  71.6.10.</bibl> 2. f. rektó, gépirat,
+                                                aláírással.</p>
+                                        <p xml:id="crit.1.p.3">Első megjelenés: <bibl><hi
+                                                  rend="italic">Nyugat</hi> 7, 20. sz. (1914. okt.
+                                                  16.): 347.</bibl> (A <title><hi rend="italic"
+                                                  >Magamról</hi></title> című verssel együtt,
+                                                másodikként közli.) – További megjelenések: –
+                                                  <bibl><hi rend="italic">Makói Újság</hi>, 59. sz.
+                                                  (1915. márc. 9.): 3</bibl>; <bibl>Élj 43</bibl>;
+                                                  <bibl>HáA 44</bibl>; <bibl>R1 105</bibl>;
+                                                  <bibl><hi rend="italic">Pesti Napló</hi>, 1917.
+                                                  jan. 30., 14</bibl>; <bibl>Ktár 296–297</bibl> (a
+                                                vers első 16 sora); <bibl>Szem 29</bibl>; <bibl>R2
+                                                  107</bibl>; <bibl>V 245</bibl>; <bibl>ÖV
+                                                  218</bibl>.</p>
+                                        <p xml:id="crit.1.p.4"><title>Szövegkritika,
+                                                  szövegváltozatok</title></p>
+                                        <p xml:id="crit.1.p.5">Alapszövegünk az ÖV. Ezzel azonos a V
+                                                szövege, a korábbi közlések esetében a szerző
+                                                valószínűleg nem látott korrektúrát, s a
+                                                szövegváltozatok nem tőle, hanem a szerkesztőktől
+                                                vagy a nyomdászoktól származnak. A <hi rend="bold"
+                                                  >g</hi> nem a vers eredeti gépirata, hanem a
+                                                  <persName>Babits Angyal</persName> által barátnője
+                                                – a <title><hi rend="italic">Makói
+                                                  Újság</hi></title> szerint <persName>Tarnay
+                                                  Ilonka</persName> – számára, annak
+                                                  <placeName>makó</placeName>i előadására kért
+                                                  <title><hi rend="italic">Prológ</hi></title> első
+                                                gépirata, mely 1915 februárjának második felében,
+                                                vagy márciusának első napjaiban készülhetett. A
+                                                fennmaradt gépiraton Babits a <title><hi
+                                                  rend="italic">Prológus</hi></title> 1–74. sorát,
+                                                valamint a <title><hi rend="italic">Fiatal
+                                                  katona</hi></title> 24 sorát dolgozza át, a szöveg
+                                                tehát tudatos kompozíciós montázs eredménye. Jelen
+                                                vers esetében csak a <title><hi rend="italic">Fiatal
+                                                  katona</hi></title> sorainak variánsait, azaz az
+                                                utolsó 24 sort közöljük előszövegként. A <hi
+                                                  rend="bold">g</hi> 93. sorában – amely a
+                                                  <title><hi rend="italic">Fiatal
+                                                  katona</hi></title> 17. sora – található
+                                                golyóstollas javítás (a kettőspont pontosvesszővé
+                                                módosítása) nem Babitstól, hanem az utókortól
+                                                származik, ezért nem vettük figyelembe. A Ktár a
+                                                vers első tizenhat sorát közli. Az Élj minden sort
+                                                nagybetűvel kezdett, a Ktár pedig nem kezdte beljebb
+                                                a negyedik sorokat. Ezeket a szövegeltérések
+                                                regiszterébe nem vettük fel.</p>
+                                        <p xml:id="crit.1.p.6"><title>Keletkezéstörténet</title></p>
+                                        <p xml:id="crit.1.p.7">A <title><hi rend="italic">Fiatal
+                                                  katona</hi></title>
+                                                <persName>Szilasi Vilmos</persName> saját <title><hi
+                                                  rend="italic">Recitativ</hi></title>-példányának
+                                                feljegyzése szerint 1914 augusztusában keletkezik
+                                                  (<bibl><hi rend="smallcaps">Kelevéz</hi> 1994,
+                                                  757.</bibl>) az első, emberi áldozatokról szóló
+                                                hadijelentések hatására, és csaknem egy időben
+                                                születik a <title><hi rend="italic">Gyermekek és
+                                                  háború</hi></title> című írással, tehát a költő
+                                                legkorábbi háborús versei közé tartozik. Az 1914
+                                                novemberében keletkezett <title><hi rend="italic"
+                                                  >Prológus</hi></title> nem autográf gépiratán a
+                                                záró tizenhat sor helyén a <title><hi rend="italic"
+                                                  >Fiatal katona</hi></title> szövege szerepel, mely
+                                                arra utalhat, hogy Babits a háború első hónapjaiban
+                                                még egymással szoros összefüggésben, részben egymást
+                                                helyettesítő megszólalásokként kezelte háborús
+                                                tárgyú szövegeit. (A kompilációról lásd a <title><hi
+                                                  rend="italic">Prológus</hi></title>
+                                                keletkezéstörténeti jegyzetét.)</p>
+                                        <p xml:id="crit.1.p.8">A vers a fiatal ember szeretetre és
+                                                emberi kapcsolatokra rendelt létének tragikus
+                                                ellentmondását állítja a középpontba, a katona
+                                                erkölcsi tisztaságával ugyanis épp az ellenkezőjére
+                                                kényszerül annak, melyre természete rendeltetné.
+                                                  <persName>Rába György</persName> szerint a
+                                                  <title><hi rend="italic">Fiatal
+                                                  katona</hi></title>
+                                                <persName>Babits</persName> legkorábbi háborús
+                                                verseként részvétből és döbbenetből születik,
+                                                formailag zárt, s ismétléses szerkezetével a
+                                                kényszer logikáját hangsúlyozza, szóhasználata és a
+                                                zenei-ritmikai megoldásai miatt pedig közel kerül a
+                                                háborús retorikához, de határozottan buzdító vagy
+                                                elutasító állásfoglalást még nem fogalmaz meg.
+                                                  (<bibl>Rába 1981, 450.</bibl>) A vers keletkezése
+                                                idején Babits gondolkodása a háborúról átmeneti
+                                                állapotban van, ám ez az átmenet nem feltétlenül
+                                                lelkesedésként, hanem megfigyelői, regisztráló
+                                                magatartásként írható le. Bár a<title><hi
+                                                  rend="italic"> Gyermekek és háború</hi></title>
+                                                című, ugyanebben az időben keletkezett írása a
+                                                háború lelkes fogadtatásának dokumentumaként is
+                                                értelmezhető, a szöveg inkább Babits
+                                                idegenségérzésére és bizonytalanságára mutat rá. A
+                                                  <title><hi rend="italic">Nyugat</hi></title> 1914.
+                                                augusztus 16.– szeptember 1-jei összevont számában
+                                                megjelent esszé kívülálló pozícióból regisztrálja
+                                                azt a világot, melyben „az anyák sírnak”, a
+                                                tömegeket „lelkes döbbenet” ragadja magával, s
+                                                melyben az „idegen halál” közelsége és a jövő
+                                                reménye egyszerre van jelen. Ebben az összefüggésben
+                                                hangzik el: „Ó, vajha az elesettek testei a jövő
+                                                béke útját szőnyegeznék puhára! De legalább változik
+                                                a világ: jobb?! rosszabb?! Kell a más! Kell már
+                                                erőnknek, lelkünknek, szemeinknek! Kell, másképp nem
+                                                volna! Jaj, most, te puha ember, gyenge ölni, gyáva
+                                                halni! Most érezze méltóságát, aki férfiú!
+                                                Veszélyből, halálból ki akarna asszonnyá menekülni?”
+                                                  (<bibl><hi rend="smallcaps">Babits</hi> 1914,
+                                                  260.</bibl>) Ez a megszólalás kétségbeesett
+                                                reményt fejez ki, hogy ha minden korábbi egyéni,
+                                                illetve társadalmi törekvés kudarcot vallott, talán
+                                                éppen a háború hozhat el valamilyen kikerülhetetlen
+                                                változást. A szövegben továbbá hangsúlyos szerepet
+                                                kap a gyermekek (nem feltétlenül életkorhoz kötött,
+                                                inkább tapasztalatlan) félelem nélküli lelkesedése,
+                                                mely éles kontrasztként világít rá a háború
+                                                ösztönös, „ősi”, illetve „állati” természetére,
+                                                valamint arra, hogy a felnőtt férfitársadalom
+                                                jelentős része védtelenül áll a propaganda és a
+                                                plakátok világával szemben. Babits gondolkodásában
+                                                ekkor is jelen van az a kettősség, mely egy
+                                                idealizált, művelt és reformkori magyarságkép
+                                                kivetítéséből és a kortárs népnemzeti-konzervatív
+                                                kultúrafelfogással szembeni kritikai
+                                                távolságtartásból fakad.</p>
+                                        <p xml:id="crit.1.p.9"><persName>Szilasi Vilmos</persName>
+                                                visszaemlékezése szerint a háború lelkileg később is
+                                                rendkívüli módon megviseli a költőt: „Volt, hogy
+                                                délután a Körúton fékezhetetlen indulat fogta el, és
+                                                kiáltva figyelmeztette az embereket a rémségekre,
+                                                melyek köröttük lejátszódnak. Bátrabb és megrázóbb
+                                                harcos a békéért mint ő, nem volt akkor. Nagyszerű
+                                                versei, – egyedüliek azokban az években, főleg már a
+                                                háború első napjaiban, közismertek és remélem
+                                                közbámultak ma is. […] Nem tudott egy percig sem
+                                                másra gondolni, mint a háború iszonyára, s arra,
+                                                hogy minden erőfeszítés ellene hiába […].”
+                                                  (<bibl><hi rend="smallcaps">Babits</hi>–<hi
+                                                  rend="smallcaps">Szilasi</hi> 1979, 22</bibl>).
+                                                Ezt később <persName>Babits</persName> maga is
+                                                megerősíti <title><hi rend="italic">A veszedelmes
+                                                  világnézet</hi></title> című, 1918-ban megjelent
+                                                esszéjében, ahol a mindent átható, kényszeres
+                                                háborús tapasztalatról számol be: „Vannak napok,
+                                                hetek, amikor visszaesem a háború monomániájába. Nem
+                                                tudom megszokni. Nem tudok egyébre gondolni. Minden
+                                                jelentéktelen esemény, minden szó, minden arc,
+                                                minden kis atoma az életnek az egész szörnyűséget
+                                                tükrözi elém. Minden kis életatom fertőzve van már
+                                                az egész szörnyűséggel.” (<bibl><hi rend="smallcaps"
+                                                  >Babits</hi> 1918, 1.</bibl>) Néhány hónappal a
+                                                háború kitörése után Babits álláspontja végleg a
+                                                pacifizmus felé fordul, és ebből a perspektívából a
+                                                  <title><hi rend="italic">Fiatal
+                                                  katona</hi></title> olyan korai dokumentumként
+                                                olvasható, melyben már világosan kirajzolódik a
+                                                háború abszurditása, a végleges elutasítás nyelve
+                                                ugyanakkor még nem teljesen alakul ki.</p>
+                                        <p xml:id="crit.1.p.10">A költő a verset a <title><hi
+                                                  rend="italic">Recitativ</hi></title> kötet
+                                                  <title><hi rend="italic">Isten
+                                                  kezében</hi></title> című, jórészt háborús
+                                                tematikájú ciklusába illeszti.</p>
+                                </note>
+                        </notesStmt>
+                        <sourceDesc>
+                                <listWit>
+                                        <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                                        <witness xml:id="I">Nyugat (Ny)</witness>
+                                        <witness xml:id="II">Makói Újság (MaÚ)</witness>
+                                        <witness xml:id="III">Éljen (Élj)</witness>
+                                        <witness xml:id="IV">Háborús antológia (HáA)</witness>
+                                        <witness xml:id="V">Recitativ 1916 (R1)</witness>
+                                        <witness xml:id="VI">Pesti Napló (PN)</witness>
+                                        <witness xml:id="VII">Kincstár (Ktár)</witness>
+                                        <witness xml:id="VIII">Szemelvények a magyar forradalmi és
+                                                szociális költészetből (Szem)</witness>
+                                        <witness xml:id="IX">Recitativ 1920 (R2)</witness>
+                                        <witness xml:id="X">Versek (V)</witness>
+                                        <witness xml:id="XI">Összes versek (ÖV)</witness>
+                                </listWit>
+                                <msDesc>
+                                        <msIdentifier>
+                                                <repository>ITIdata</repository>
+                                        </msIdentifier>
+                                </msDesc>
+                                <bibl>
+                                        <title level="m">Babits Mihály összes versei
+                                                1911–1915</title>
+                                        <idno type="ISBN">978-963-672-046-9</idno>
+                                        <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                                        <publisher>
+                                                <orgName>reciti</orgName>
+                                                <ref type="url">https://www.reciti.hu/</ref>
+                                        </publisher>
+                                        <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                                                <resp xml:lang="en">Editor: </resp>
+                                                <persName>
+                                                  <surname>Major</surname>
+                                                  <forename>Ágnes</forename><idno type="ITIdata"
+                                                  >Q470033</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Szerkesztő: </resp>
+                                                <resp xml:lang="en">Editor: </resp>
+                                                <persName>
+                                                  <surname>Szénási</surname>
+                                                  <forename>Zoltán</forename>
+                                                  <idno type="ITIdata">Q330772</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Lektor: </resp>
+                                                <resp xml:lang="en">Lector: </resp>
+                                                <persName>
+                                                  <surname>Buda</surname>
+                                                  <forename>Attila</forename><idno type="ITIdata"
+                                                  >Q241995</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <respStmt>
+                                                <resp xml:lang="hu">Tördelés: </resp>
+                                                <resp xml:lang="en">Typesetting: </resp>
+                                                <persName>
+                                                  <surname>Hegedüs</surname>
+                                                  <forename>Béla</forename>
+                                                  <idno type="ITIdata">Q469952</idno>
+                                                </persName>
+                                                <persName>
+                                                  <surname>Hernády</surname>
+                                                  <forename>Judit</forename>
+                                                  <idno type="ITIdata">Q349962</idno>
+                                                </persName>
+                                                <persName>
+                                                  <surname>Szilágyi N.</surname>
+                                                  <forename>Zsuzsa</forename>
+                                                  <idno type="ITIdata">Q293250</idno>
+                                                </persName>
+                                        </respStmt>
+                                        <date when="2026">2026</date>
+                                        <ref target="https://github.com/digiphil-hu/bm-ov3"
+                                                type="url">A digitális kritikai kiadás TEI XML
+                                                átirata a GitHub repozitóriumban</ref>
+                                        <idno type="DOI"
+                                                >https://doi.org/10.5281/zenodo.25019202</idno>
+                                </bibl>
+                        </sourceDesc>
+                </fileDesc>
+                <encodingDesc>
+                        <variantEncoding location="internal" method="parallel-segmentation"/>
+                </encodingDesc>
+                <profileDesc>
+                        <langUsage>
+                                <language ident="hu"/>
+                        </langUsage>
+                        <textClass>
+                                <keywords corresp="poem" scheme="GETTY_AAT">
+                                        <term>Vers<idno type="GETTY_AAT"
+                                                >GETTY_AAT:300026451</idno></term>
+                                </keywords>
+                        </textClass>
+                        <creation>
+                                <date when="1914-08">1914. augusztus</date>
+                                <placeName> </placeName>
+                        </creation>
+                </profileDesc>
+        </teiHeader>
+        <text>
+                <body>
+                        <div xml:id="d.1">
+                                <head type="title">Fiatal katona</head>
+                                <lg xml:id="lg.1">
+                                        <l xml:id="l.1">Még élni sem érte az <app xml:id="app.1">
+                                                  <lem
+                                                  wit="#KK #I #II #III #IV #V #VI #VIII #IX #X #XI"
+                                                  xml:id="lem.1">életet,</lem>
+                                                  <rdg wit="#VII" xml:id="rdg.1">életet</rdg>
+                                                </app></l>
+                                        <l xml:id="l.2">egy bátor pillantást ha <app xml:id="app.2">
+                                                  <lem
+                                                  wit="#KK #I #III #IV #V #VI #VII #VIII #IX #X #XI"
+                                                  xml:id="lem.2">vetett</lem>
+                                                  <rdg wit="#II" xml:id="rdg.2">vetett,</rdg>
+                                                </app></l>
+                                        <l xml:id="l.3">s az ég, a föld mind <app xml:id="app.3">
+                                                  <lem wit="#KK #V #IX #X #XI" xml:id="lem.3"
+                                                  >ránevetett –</lem>
+                                                  <rdg wit="#II" xml:id="rdg.3">ránevetett,</rdg>
+                                                  <rdg wit="#I #III #IV #VII" xml:id="rdg.4"
+                                                  >Ránevetett, –</rdg>
+                                                  <rdg wit="#VI" xml:id="rdg.5">ránevetett ,–</rdg>
+                                                  <rdg wit="#VIII" xml:id="rdg.6">rá nevetett</rdg>
+                                                </app></l>
+                                        <l rend="level_1" xml:id="l.4">de nem lesz birtoka
+                                                semmi:</l>
+                                        <l xml:id="l.5">a szépség, <app xml:id="app.4">
+                                                  <lem
+                                                  wit="#KK #II #III #IV #V #VI #VII #VIII #IX #X #XI"
+                                                  xml:id="lem.4">épség,</lem>
+                                                  <rdg wit="#I" xml:id="rdg.7">épƨég,<note
+                                                  type="critic" xml:id="note.1">sh</note></rdg>
+                                                </app>
+                                                <app xml:id="app.5">
+                                                  <lem wit="#KK #I #X #XI" xml:id="lem.5"
+                                                  >ifjui</lem>
+                                                  <rdg wit="#II #VI" xml:id="rdg.8">ifju</rdg>
+                                                  <rdg wit="#III #IV #V #VII #VIII #IX"
+                                                  xml:id="rdg.9">ifjúi</rdg>
+                                                </app> vér,</l>
+                                        <l xml:id="l.6">tudás, tanulás, az isteni ér,</l>
+                                        <l xml:id="l.7">nők biztató <app xml:id="app.6">
+                                                  <lem wit="#KK #I #III #IV #V #VI #VIII #IX #X #XI"
+                                                  xml:id="lem.6">szeme – mind</lem>
+                                                  <rdg wit="#II" xml:id="rdg.10">szeme mind</rdg>
+                                                  <rdg wit="#VII" xml:id="rdg.11">szeme mond<note
+                                                  type="critic" xml:id="note.2">sh</note></rdg>
+                                                </app> mit <app xml:id="app.7">
+                                                  <lem wit="#KK #V #VII #IX #X #XI" xml:id="lem.7"
+                                                  >ér</lem>
+                                                  <rdg wit="#I #II #III #IV #VI #VIII"
+                                                  xml:id="rdg.12">ér,</rdg>
+                                                </app></l>
+                                        <l rend="level_1" xml:id="l.8">ha menni kell neki, <app
+                                                  xml:id="app.8">
+                                                  <lem
+                                                  wit="#KK #I #III #IV #V #VI #VII #VIII #IX #X #XI"
+                                                  xml:id="lem.8">menni?</lem>
+                                                  <rdg wit="#II" xml:id="rdg.13">menni:<note
+                                                  type="critic" xml:id="note.3">sh</note></rdg>
+                                                </app></l>
+                                </lg>
+                                <lg xml:id="lg.2">
+                                        <l xml:id="l.9">De megy <app xml:id="app.9">
+                                                  <lem wit="#KK #II #III #VI #VII #X #XI"
+                                                  xml:id="lem.9">szivesen,</lem>
+                                                  <rdg wit="#I #IV #V #VIII #IX" xml:id="rdg.14"
+                                                  >szívesen,</rdg>
+                                                </app> nem alkuszik,</l>
+                                        <l xml:id="l.10">anyjától <app xml:id="app.10">
+                                                  <lem wit="#KK #I #II #V #VIII #IX #X #XI"
+                                                  xml:id="lem.10">könytelen</lem>
+                                                  <rdg wit="#III #IV #VI #VII" xml:id="rdg.15"
+                                                  >könnytelen</rdg>
+                                                </app>
+                                                <app xml:id="app.11">
+                                                  <lem wit="#KK #I #II #IV #V #VI #IX #X #XI"
+                                                  xml:id="lem.11">bucsuzik,</lem>
+                                                  <rdg wit="#III #VII #VIII" xml:id="rdg.16"
+                                                  >búcsúzik</rdg>
+                                                </app></l>
+                                        <l xml:id="l.11">bár lelke szeretetben <app xml:id="app.12">
+                                                  <lem wit="#KK #I #II #IV #V #VI #IX #X #XI"
+                                                  xml:id="lem.12">uszik:</lem>
+                                                  <rdg wit="#III" xml:id="rdg.17">úszik;</rdg>
+                                                  <rdg wit="#VII #VIII" xml:id="rdg.18">úszik:</rdg>
+                                                </app></l>
+                                        <l rend="level_1" xml:id="l.12">sohasem <app xml:id="app.13">
+                                                  <lem
+                                                  wit="#KK #I #II #IV #V #VI #VII #VIII #IX #X #XI"
+                                                  xml:id="lem.13">tanult</lem>
+                                                  <rdg wit="#III" xml:id="rdg.19">tanúlt</rdg>
+                                                </app>
+                                                <app xml:id="app.14">
+                                                  <lem wit="#KK #I #III #IV #V #VI #VII #IX #X #XI"
+                                                  xml:id="lem.14">gyülölni.</lem>
+                                                  <rdg wit="#II" xml:id="rdg.20">gyülölni;</rdg>
+                                                  <rdg wit="#VIII" xml:id="rdg.21">gyűlölni.</rdg>
+                                                </app></l>
+                                        <l xml:id="l.13"><app xml:id="app.15">
+                                                  <lem
+                                                  wit="#KK #I #III #IV #V #VI #VII #VIII #IX #X #XI"
+                                                  xml:id="lem.15">S</lem>
+                                                  <rdg wit="#II" xml:id="rdg.22">s</rdg>
+                                                </app>
+                                                <app xml:id="app.16">
+                                                  <lem wit="#KK #I #II #III #IV #V #VIII #IX #X #XI"
+                                                  xml:id="lem.16">ki</lem>
+                                                  <rdg wit="#VI #VII" xml:id="rdg.23">aki<note
+                                                  type="critic" xml:id="note.4">sh</note></rdg>
+                                                </app>
+                                                <app xml:id="app.17">
+                                                  <lem wit="#KK #I #IV #V #VIII #IX #X #XI"
+                                                  xml:id="lem.17">gyűlölt</lem>
+                                                  <rdg wit="#III #VI #VII" xml:id="rdg.24"
+                                                  >gyülölt</rdg>
+                                                  <rdg wit="#II" xml:id="rdg.25">gyülőlt<note
+                                                  type="critic" xml:id="note.5">sh</note></rdg>
+                                                </app> minden <app xml:id="app.18">
+                                                  <lem wit="#KK #VII #VIII #X #XI" xml:id="lem.18"
+                                                  >gyűlöletet,</lem>
+                                                  <rdg wit="#I #IV #V #IX" xml:id="rdg.26"
+                                                  >gyülöletet,</rdg>
+                                                  <rdg wit="#II #III" xml:id="rdg.27"
+                                                  >gyülöletet</rdg>
+                                                  <rdg wit="#VI" xml:id="rdg.28">gyülöletet.</rdg>
+                                                </app></l>
+                                        <l xml:id="l.14"><app xml:id="app.19">
+                                                  <lem wit="#KK #I #II #IV #V #VII #VIII #IX #X #XI"
+                                                  xml:id="lem.19">s</lem>
+                                                  <rdg wit="#III" xml:id="rdg.29">És<note
+                                                  type="critic" xml:id="note.6">sh</note></rdg>
+                                                  <rdg wit="#VI" xml:id="rdg.30">S</rdg>
+                                                </app> minden szeretetet <app xml:id="app.20">
+                                                  <lem wit="#KK #I #II #IV #V #VII #VIII #IX #X #XI"
+                                                  xml:id="lem.20">szeretett,</lem>
+                                                  <rdg wit="#III" xml:id="rdg.31">szeretett</rdg>
+                                                  <rdg wit="#VI" xml:id="rdg.32">szeretett.</rdg>
+                                                </app></l>
+                                        <l xml:id="l.15"><app xml:id="app.21">
+                                                  <lem wit="#KK #I #IV #V #VII #VIII #IX #X #XI"
+                                                  xml:id="lem.21">nem élhet, aminek</lem>
+                                                  <rdg wit="#II" xml:id="rdg.33">nem élhet
+                                                  aminek<note type="critic" xml:id="note.7"
+                                                  >sh</note></rdg>
+                                                  <rdg wit="#VI" xml:id="rdg.34">Nem élhet,
+                                                  aminek</rdg>
+                                                  <rdg wit="#III" xml:id="rdg.35">nem élhet, a
+                                                  minek</rdg>
+                                                </app> született,</l>
+                                        <l rend="level_1" xml:id="l.16">mert ölni kell neki,
+                                                ölni.</l>
+                                </lg>
+                                <lg xml:id="lg.3">
+                                        <l xml:id="l.17">Ő nem <app xml:id="app.22">
+                                                  <lem wit="#KK #II #III #V #VI #VII #IX #X #XI"
+                                                  xml:id="lem.22">gyürüt gyürüért</lem>
+                                                  <rdg wit="#I" xml:id="rdg.36">gyüɹüt gyürüért<note
+                                                  type="critic" xml:id="note.8">sh</note></rdg>
+                                                  <rdg wit="#IV #VIII" xml:id="rdg.37">gyűrűt
+                                                  gyűrűért</rdg>
+                                                </app>
+                                                <app xml:id="app.23">
+                                                  <lem
+                                                  wit="#KK #I #III #IV #V #VI #VII #VIII #IX #X #XI"
+                                                  xml:id="lem.23">cserélt,</lem>
+                                                  <rdg wit="#II" xml:id="rdg.38">cserélt:</rdg>
+                                                </app></l>
+                                        <l xml:id="l.18"><app xml:id="app.24">
+                                                  <lem wit="#KK #I #II #III #V #VI #VII #IX #X #XI"
+                                                  xml:id="lem.24">szivet</lem>
+                                                  <rdg wit="#IV #VIII" xml:id="rdg.39">szívet</rdg>
+                                                </app>
+                                                <app xml:id="app.25">
+                                                  <lem wit="#KK #I #V #VII #IX #X #XI"
+                                                  xml:id="lem.25">cserélt aranyat</lem>
+                                                  <rdg wit="#II #IV #VI" xml:id="rdg.40">cserélt,
+                                                  aranyat</rdg>
+                                                  <rdg wit="#III" xml:id="rdg.41">cserélt;
+                                                  aranyat</rdg>
+                                                  <rdg wit="#VIII" xml:id="rdg.42">cserélt:
+                                                  aranyat</rdg>
+                                                </app> vasért,</l>
+                                        <l xml:id="l.19">oly kincse volt, <app xml:id="app.26">
+                                                  <lem
+                                                  wit="#KK #I #II #IV #V #VI #VII #VIII #IX #X #XI"
+                                                  xml:id="lem.26">ami</lem>
+                                                  <rdg wit="#III" xml:id="rdg.43">a mi</rdg>
+                                                </app> többet <app xml:id="app.27">
+                                                  <lem
+                                                  wit="#KK #I #III #IV #V #VI #VII #VIII #IX #X #XI"
+                                                  xml:id="lem.27">ért,</lem>
+                                                  <rdg wit="#II" xml:id="rdg.44">ért</rdg>
+                                                </app></l>
+                                        <l rend="level_1" xml:id="l.20">mihez <app xml:id="app.28">
+                                                  <lem wit="#KK #I #II #IV #V #VII #IX #X #XI"
+                                                  xml:id="lem.28">e föld</lem>
+                                                  <rdg wit="#III #VI #VIII" xml:id="rdg.45">a
+                                                  föld</rdg>
+                                                </app> aranya talmi:</l>
+                                        <l xml:id="l.21">arany <app xml:id="app.29">
+                                                  <lem wit="#KK #I #II #III #V #VI #VII #IX #X #XI"
+                                                  xml:id="lem.29">szive,</lem>
+                                                  <rdg wit="#IV #VIII" xml:id="rdg.46">szíve,</rdg>
+                                                </app> arany <app xml:id="app.30">
+                                                  <lem
+                                                  wit="#KK #I #III #IV #V #VI #VII #VIII #IX #X #XI"
+                                                  xml:id="lem.30">mosolya –</lem>
+                                                  <rdg wit="#II" xml:id="rdg.47">mosolya,</rdg>
+                                                </app></l>
+                                        <l xml:id="l.22">mind értünk ingyen adja <app
+                                                  xml:id="app.31">
+                                                  <lem wit="#KK #I #II #IV #V #VII #VIII #IX #X #XI"
+                                                  xml:id="lem.31">oda,</lem>
+                                                  <rdg wit="#III" xml:id="rdg.48">oda –</rdg>
+                                                  <rdg wit="#VI" xml:id="rdg.49">oda.</rdg>
+                                                </app></l>
+                                        <l xml:id="l.23"><app xml:id="app.32">
+                                                  <lem
+                                                  wit="#KK #I #III #IV #V #VII #VIII #IX #X #XI"
+                                                  xml:id="lem.32">s győzünk-e,</lem>
+                                                  <rdg wit="#VI" xml:id="rdg.50">S győzünk-e,</rdg>
+                                                  <rdg wit="#II" xml:id="rdg.51">s győzünk e,<note
+                                                  type="critic" xml:id="note.9">sh</note></rdg>
+                                                </app> meg <app xml:id="app.33">
+                                                  <lem
+                                                  wit="#KK #I #II #IV #V #VI #VII #VIII #IX #X #XI"
+                                                  xml:id="lem.33">sem</lem>
+                                                  <rdg wit="#III" xml:id="rdg.52">nem</rdg>
+                                                </app> tudja soha,</l>
+                                        <l rend="level_1" xml:id="l.24">mert halni kell <app
+                                                  xml:id="app.34">
+                                                  <lem
+                                                  wit="#KK #I #III #IV #V #VI #VII #VIII #X #XI"
+                                                  xml:id="lem.34">neki, halni.</lem>
+                                                  <rdg wit="#IX" xml:id="rdg.53">neki halni.<note
+                                                  type="critic" xml:id="note.10">sh</note></rdg>
+                                                  <rdg wit="#II" xml:id="rdg.54">neki, halni<note
+                                                  type="critic" xml:id="note.11">sh</note></rdg>
+                                                </app></l>
+                                </lg>
+                        </div>
+                </body>
+        </text>
+</TEI>

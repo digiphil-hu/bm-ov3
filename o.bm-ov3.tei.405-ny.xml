@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">405.</title>
+                <title key="body" n="4051" type="main">Nyugalmas téli kép</title>
+                <title type="sub">Életem margójáról.</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.405-ny</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.405-ny.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 6,
+                            9. sz. (1913. máj. 1.): 662.</bibl> (Az <title><hi rend="italic"
+                                >Illusztrációk mindenféle könyvekhez</hi></title> ötödik verseként.)
+                        – További megjelenések: <bibl>R1 83</bibl>; <bibl>R2 85</bibl>; <bibl>V
+                            216</bibl>; <bibl>ÖV 196.</bibl></p>
+                    <p xml:id="crit.1.p.3">Babits a <hi rend="italic"><title>Nyugat</title></hi>
+                        hasábjain <title><hi rend="italic">Illusztrációk mindenféle
+                            könyvekhez</hi></title> címmel egy hét darabból álló versfüzért közöl,
+                        amely különböző időszakokban keletkezett költeményeket egyesít. A végleges
+                        szövegközlésben, az ÖV-ben a ciklus darabjai többnyire új címet kapnak. A
+                        füzér a következő versekből áll (zárójelben megadjuk a korábbi címeket is):
+                            <hi rend="italic">1. [<title>Álom</title>] <title>Világhistória</title>;
+                            2. [<title>Egy kép, csak egy pillanatra</title>]
+                                <title>Detektívregény</title>; 3. [<title>Régi magyar
+                            arckép</title>] <title>Régi magyar irodalom</title>; 4. [<title>Modern
+                                festmény. B. M. modorában</title>] <title>Modern vázlat. B. M.
+                                verskötetéhez</title>; 5. [<title>Nyugalmas téli kép</title>]
+                                <title> Nyugalmas téli kép. Életem margójáról</title>; 6.
+                                <title>Ligeti részlet</title>; 7. <title>Utolsó
+                        kép</title>.</hi></p>
+                    <p xml:id="crit.1.p.4"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.5">Alapszövegünk az ÖV. Ezzel azonos a V szövege, azonban
+                        alcímet még nem tartalmaz.</p>
+                    <p xml:id="crit.1.p.6"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.7">A versnek nem áll rendelkezésre ismert kézirata. A
+                                <title><hi rend="italic">Nyugalmas téli kép</hi></title>, az
+                                <title><hi rend="italic">Illusztrációk mindenféle
+                            könyvekhez</hi></title> ciklus ötödik darabja keletkezését
+                            <persName>Szilasi Vilmos</persName> saját <title><hi rend="italic"
+                                >Recitativ</hi></title>-példányának bejegyzése 1912-re, a
+                            <placeName>Tisztviselőtelep</placeName>hez köti. (<bibl><hi
+                                rend="smallcaps">Kelevéz</hi> 1994, 757.</bibl>) Babits később
+                            <persName>Szabó Lőrinc</persName>nek elmondott ihlettörténeti
+                        vallomásában megerősíti az időpontot és helyszínt, s a vers életrajzi
+                        alapját hangsúlyozza: „Házamnak fekete vaskapuja volt, de nem rácsos, hanem
+                        olyan nagy kerti ajtó – Szabóky utca 54. szám. A kertben galambok voltak,
+                        minden pontosan úgy, ahogy ott le van írva. A kislány tényleg ott lakott, a
+                        nagy kutyával; talán még mindig ott van. Még megjegyzem, hogy ezt a két
+                        sort: »Ha a várost tengernek mondjátok, ez egy békés, árnyas kis sziget«…
+                        kissé <persName>Petőfi</persName>-esnek találtam. (»Ha a föld Isten kalapja,
+                        úgy hazánk bokréta rajta«).” (<bibl><hi rend="smallcaps">Gál</hi> 1975,
+                            446–447.</bibl>) Babits szerint tehát a vers leíró részei pontosan
+                        megfelelnek a látott valóságnak. A
+                        <placeName>Tisztviselőtelep</placeName>hez kötődő élmények más verseiben is
+                        felbukkannak. Babits <persName>Szilasi</persName>nak <title><hi
+                                rend="italic">A csengetyűsfiú</hi></title> keletkezésére
+                        visszaemlékezve a telepi reggelek derűjét idézi fel, s ezzel összefüggésben
+                        megkülönbözteti a <title><hi rend="italic">Nyugalmas téli kép</hi></title>
+                        hangulati időpontját is, melyet délutáni élményhez köt, szemben <title><hi
+                                rend="italic">A csengetyűsfiú</hi></title> reggeli atmoszférájával:
+                        „Szép derűs reggelek emléke, amikor mentem a
+                            <placeName>Tisztviselőtelep</placeName>en az iskolába. A nyugalmas téli
+                        kép emóciója is, ez reggel, az [a <title><hi rend="italic">Nyugalmas téli
+                                kép</hi></title>] délután.” (<bibl><hi rend="smallcaps">Kelevéz</hi>
+                            1994, 757.</bibl>)</p>
+                    <p xml:id="crit.1.p.8">A keletkezés idejének pontosításához a költő
+                            <placeName>Tisztviselőtelep</placeName>re költözésének dátuma nyújt
+                        segítséget. <persName>Babits</persName>
+                        <placeName>budapest</placeName>i elhelyezkedését barátai és családtagjai
+                        több irányból is igyekeztek előmozdítani, <persName>Polányi
+                        Cecil</persName>, <persName>Hatvany Lajos</persName> és
+                            <persName>Ignotus</persName> egyaránt közbenjártak, <persName>Dienes
+                            Pál</persName> révén pedig kapcsolatba került <persName>Gaál
+                            Mózes</persName>sel, a <placeName>tisztviselőtelep</placeName>i
+                        gimnázium igazgatójával. A tervek szerint az 1912/1913-as tanévben már a X.
+                        kerületi Tisztviselőtelepi Állami Főgimnáziumban kezdett volna tanítani, ám
+                        egy óbudai átszervezés átmenetileg keresztülhúzta ezt, mivel két oda
+                        vezényelt tanár elfoglalta a helyet, néhány hónap elteltével azonban
+                        visszahelyezték őket korábbi iskolájukba, és a megnövekedett tanulólétszám
+                        miatt Babits végül <persName>Kovalik Antal</persName>lal együtt mégis
+                        megkapta az állást. A munkahelyváltás lakáscserét is kikényszerített, hiszen
+                        rákospalotai lakása túl messze esett az iskolától, ezért
+                            <persName>Dienes</persName>ék és <persName>Gaál</persName>ék
+                        segítségével a Szabóky utcában (mai nevén Bíró Lajos utca), az 54. szám
+                        alatt bérelt két szobát a <persName>Haász</persName> családnál, egy
+                        földszintes, négyablakos házban, melyet maga Babits is nyugalmas,
+                        kisvárosias közegként jellemzett. Babits november 16-án, egy szombati napon,
+                        az újpesti Vigadóban tartja meg ünnepi összejövetelét, s ezután rögtön, még
+                        ezen a napon átköltözik a <placeName>Tisztviselőtelep</placeName>re, ahol
+                        1916 májusáig él. A <placeName>Tisztviselőtelep</placeName> ebben az időben
+                            <placeName>Budapest</placeName> egyetlen előre megtervezett, családi
+                        házas városrésze, az Orczy-kert és a Népliget között helyezkedik el, az
+                        akkori Orczy út, Üllői út, Könyves Kálmán körút és Vajda Péter utca között.
+                                (<bibl><hi rend="smallcaps">Babits</hi> 2007, 232, 235</bibl>;
+                                <bibl><hi rend="smallcaps">Róna</hi> 2013, 533</bibl>; Babits
+                        tisztviselőtelepi éveinek dokumentumgyűjteményét lásd <bibl><hi
+                                rend="smallcaps">Babits</hi> 1991.</bibl>) A vers keletkezése tehát
+                        biztosan 1912. november 16. utánra tehető. Mivel a versszöveg kifejezetten
+                        téli látványt mutat be, ugyanakkor nem áll rendelkezésre adat arról, hogy az
+                        adott évben mikor vált ténylegesen télivé az időjárás, a keletkezés
+                        időpontjaként a 1912. november 16. és december 31. közötti intervallumot
+                        adjuk meg.</p>
+                    <p xml:id="crit.1.p.9">A <hi rend="italic"><title>Nyugalmas téli
+                            kép</title>,</hi> címéhez híven, „önkioltó belefeledkezés a
+                            <placeName>Tisztviselőtelep</placeName> zavartalan békéjébe”, ám az
+                                <title><hi rend="italic">Életem margójáról</hi></title> mottó arra
+                        utal, hogy a vers voltaképpen egy kivételes állapot dokumentuma, s ennek
+                        megfelelően az idillikus hang nem tartós lelki pozíciót, hanem még 1912-ben
+                        is csupán ritkán felvillanó, átmeneti pillanatot jelent
+                            <persName>Babits</persName> számára. (<bibl><hi rend="smallcaps"
+                                >Rába</hi> 1981, 393.</bibl>)</p>
+                    <p xml:id="crit.1.p.10">A költő a <title><hi rend="italic"
+                            >Recitativ</hi></title> kötet <title><hi rend="italic">Képek és
+                                jelenések</hi></title> ciklusának <title><hi rend="italic"
+                                >Illusztrációk</hi></title> című alegységébe veszi fel a verset, a
+                                <title><hi rend="italic">Nyugat</hi></title>-megjelenés sorrendjét
+                        követve ötödikként.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness xml:id="I">Nyugat (Ny)</witness>
+                    <witness xml:id="II">Recitativ 1916 (R1)</witness>
+                    <witness xml:id="III">Recitativ 1920 (R2)</witness>
+                    <witness xml:id="IV">Versek (V)</witness>
+                    <witness xml:id="V">Összes versek (ÖV)</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1912-11-16" to="1912-12-30">1912. november 16. után – 1912. december 31.
+                    előtt</date>
+                <placeName> Budapest, Tisztviselőtelep</placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title"> Nyugalmas téli kép</head>
+                <head type="subtitle"><app xml:id="app.1">
+                        <lem wit="#KK #V" xml:id="lem.1"><hi rend="italic">Életem
+                            margójáról.</hi></lem>
+                        <rdg wit="#I #II #III #IV" xml:id="rdg.1"/>
+                    </app></head>
+                <head type="subtitle"><app xml:id="app.2">
+                        <lem wit="#KK" xml:id="lem.2"><hi rend="italic">[Illusztrációk mindenféle
+                                könyvekhez, 5.]</hi></lem>
+                        <rdg wit="#I #II #III #IV #V" xml:id="rdg.2"/>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Olyan csöndes előkelő utcák,</l>
+                    <l xml:id="l.2">annyi kedves, nemes villaház:</l>
+                    <l xml:id="l.3">itt a hintót még paripák húzzák</l>
+                    <l xml:id="l.4">itt a pénzes nyugalom tanyáz</l>
+                    <l xml:id="l.5">itt az úri elvonult családok</l>
+                    <l xml:id="l.6">bubusgatják gyermekeiket</l>
+                    <l xml:id="l.7">ha a várost tengernek mondjátok</l>
+                    <l xml:id="l.8">ez egy békés árnyas kis sziget.</l>
+                    <l xml:id="l.9">Tél van most. A hófehér falombok</l>
+                    <l xml:id="l.10"><app xml:id="app.3">
+                            <lem wit="#KK #III #IV #V" xml:id="lem.3">ciframintás</lem>
+                            <rdg wit="#I #II" xml:id="rdg.3">cifra mintás</rdg>
+                        </app> stukkatur<note type="critic" xml:id="note.1">stukkatur: belső fal-
+                            vagy mennyezetfelületeket díszítő gipszvakolat.</note> plafon</l>
+                    <l xml:id="l.11">udvarokban hófehér galambok</l>
+                    <l xml:id="l.12">ugrálnak a hófehér havon.</l>
+                    <l xml:id="l.13">Vaskapukon zuzmarával mintáz</l>
+                    <l xml:id="l.14">a finom fagy – efemér<note type="critic" xml:id="note.2"
+                            >efemér: rövid életű, gyorsan elmúló; átmeneti jellegű.</note>
+                        <app xml:id="app.4">
+                            <lem wit="#KK #III #IV #V" xml:id="lem.4">relíf<note type="critic"
+                                    xml:id="note.3">relíf: relief, dombormű; síkból kiemelkedő
+                                    plasztikus ábrázolás.</note></lem>
+                            <rdg wit="#I #II" xml:id="rdg.4">relif</rdg>
+                        </app></l>
+                    <l xml:id="l.15">fenn az égen pelyhes dunnán hintáz</l>
+                    <l xml:id="l.16">egy <app xml:id="app.5">
+                            <lem wit="#KK #I #II #IV #V" xml:id="lem.5">fehérbundájú</lem>
+                            <rdg wit="#III" xml:id="rdg.5">fehérbundáju</rdg>
+                        </app> friss, <app xml:id="app.6">
+                            <lem wit="#KK #I #II #IV #V" xml:id="lem.6">naiv</lem>
+                            <rdg wit="#III" xml:id="rdg.6">naív</rdg>
+                        </app></l>
+                    <l xml:id="l.17">tizenkétesztendős gyermekangyal</l>
+                    <l xml:id="l.18">dunna közül néha lekacsint</l>
+                    <l xml:id="l.19">(szeme huncut, félig <app xml:id="app.7">
+                            <lem wit="#KK #IV #V" xml:id="lem.7">húnyt</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.7">hunyt</rdg>
+                        </app> és kancsal)</l>
+                    <l xml:id="l.20">s a csöppke kis leánynak leint</l>
+                    <l xml:id="l.21">kit az utcán, kapu előtt, gondos</l>
+                    <l xml:id="l.22">melegen felöltöztetve lát</l>
+                    <l xml:id="l.23"><app xml:id="app.8">
+                            <lem wit="#KK #IV #V" xml:id="lem.8">zsinoron</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.8">zsinóron</rdg>
+                        </app> vezetni egy bozontos</l>
+                    <l xml:id="l.24"><app xml:id="app.9">
+                            <lem wit="#KK #IV #V" xml:id="lem.9">hosszúszőrü</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.9">hosszúszőrű</rdg>
+                        </app> nagy fehér kutyát.</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

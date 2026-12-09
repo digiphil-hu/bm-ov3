@@ -1,0 +1,510 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">368.</title>
+                <title key="body" n="3681" type="main">[Új esztendő beköszön...]</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.368-ny</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.368-ny.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat, nyomtatvány, megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Kézirat: <hi rend="bold">k1</hi> (a kéziratkatalógusban
+                        k2) <bibl>OSZK Fond III/2356.</bibl>
+                        <hi rend="italic"><title>(Angyalos könyv)</title></hi> 197. f. rektó,
+                        ceruzaírású fogalmazványrészlet aláírás nélkül, a második versszak első négy
+                        sorának változata; <hi rend="bold">k2</hi> (a kéziratkatalógusban k1)
+                            <bibl>MTA Ms 10.506/35.</bibl>, cerzaírású fogalmazványrészlet aláírás
+                        nélkül Babits névjegyének rektóján és verzóján, a vers 5–8. és 9–16. sorának
+                        változata, együtt a <title><hi rend="italic">[Hová lett lelkem régi
+                                tisztasága...]</hi></title> töredékkel; <hi rend="bold">k3</hi>
+                        <bibl>OSZK Fond 253/918/2.</bibl> 4 f. (11 fóliós papír 3–6. fóliójának
+                        rektóján), tintaírású fogalmazvány ceruzaírású javításokkal, a <title><hi
+                                rend="italic">Szilveszteri novella</hi></title> – mely <title><hi
+                                rend="italic">Líra, kalendárium, mese, vers, kabala</hi></title>
+                        címmel jelent meg – nyomdai kéziratában. Aláírás a 11. fólió alján: Babits
+                        Mihály.</p>
+                    <p xml:id="crit.1.p.3">Nyomtatvány: <hi rend="bold">ny</hi>
+                        <bibl>OSZK Fond 253/918/1.</bibl> 4 f. (7 fóliós papír 2–5. fóliójának
+                        rektóján), a <title><hi rend="italic">Nyugat</hi></title> nyomdai levonata,
+                        tintaírású javításokkal. Aláírás a 7. fólió alján ceruzával: Babits
+                        Mihály.</p>
+                    <p xml:id="crit.1.p.4">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 5,
+                            1. sz. (1912. jan. 1.): 2–4.</bibl> – További megjelenések: <bibl>G1
+                            309–312</bibl>; <bibl>G2 309–312</bibl>; <bibl><hi rend="italic">Tolnai
+                                Világlapja</hi> 29, 51–52. sz. (1929. dec. 25.): 34</bibl> (a vers
+                        12. szakasza); <bibl>TVf2 155–158</bibl>; <bibl>ÖN 125–128</bibl>.</p>
+                    <p xml:id="crit.1.p.5"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.6">Alapszövegünk az ÖN. A <hi rend="bold">k1</hi> és a <hi
+                            rend="bold">k2</hi> néhány soros töredékek csupán, valószínűleg a vers
+                        ötletét rögzítő első sorok. A <hi rend="bold">k3</hi> az eredetileg
+                                <title><hi rend="italic">Szilveszteri novella</hi></title> című
+                        elbeszélés tintaírású kéziratfogalmazványa, utólagos ceruzajavításokkal,
+                        amely egyben a <title><hi rend="italic">Nyugat</hi></title> nyomdai kézirata
+                        is. Magán viseli a Babits-versfogalmazványok tipikus következetlenségeit, a
+                        központozás, valamint a kis- és nagybetűhasználat bizonytalanságait. A
+                        szöveg a kézirat leadásakor még nem érlelődött ki teljesen, ezért a <hi
+                            rend="bold">ny</hi> – a <title><hi rend="italic">Nyugat</hi></title>
+                        korrektúralevonata – számos korrekciót, illetve jelentős átdolgozást jelez.
+                        A <hi rend="bold">ny</hi>-ra a végrehajtandó javításokat és módosításokat a
+                        költő fekete tintával vezette rá a megfelelő korrektúrajelekkel. A <hi
+                            rend="bold">k3</hi>-ban az ünnepek neve piros tintával van beírva – az
+                        első két strófa kivételével, ahol előbb fekete tintával írta Babits, majd
+                        pirossal újraírta –, ahogyan a 4., 7., 10., 12. és 13. szakasz sorszáma is.
+                        (A <title><hi rend="italic">Nyugat</hi></title>ban ugyanígy jelent meg; a
+                            <hi rend="bold">ny</hi>-ben félkövér, az ÖN-ben és a TV2-ben kurzív a
+                        kiemelés, a G1-ben és a G2-ben nincs kiemelve – ezt a szövegeltérések között
+                        külön nem jeleztük.) A 13. versszak sorszáma a <title><hi rend="italic"
+                                >Nyugat</hi></title>ban nem az első sor, hanem a Szilveszter nevet
+                        tartalmazó negyedik sor előtt áll. A vers végleges szövege a <hi rend="bold"
+                            >ny</hi>-on kért és végrehajtott javításokkal alakult ki. A kézirat
+                        hiányos központozását a <title><hi rend="italic">Nyugat</hi></title> szedője
+                        igyekezett pótolni, következetlenség azonban így is maradt. Emendálást a
+                        nyilvánvaló sajtóhibák, a központozás, a kis- és nagybetűhasználat
+                        egységesítése, illetve a feltehetően nyomdatechnikai okok miatt
+                        megváltoztatott szöveg helyreállítása érdekében végeztünk. Nem állítottuk
+                        vissza a 37. sor <hi rend="italic">Ej jaj</hi> alakját, jóllehet a <hi
+                            rend="bold">k3,</hi> a <hi rend="bold">ny</hi> és a <title><hi
+                                rend="italic">Nyugat</hi></title> is ezt az alakot tartalmazza. Nem
+                        egyértelmű ugyanis, hogy banalizálás történt. A <hi rend="italic">j</hi>
+                        származhat tollhibából is, amit a <hi rend="bold">ny</hi> és a <title><hi
+                                rend="italic">Nyugat</hi></title> átvett, s Babits nem javított. Az
+                        is lehetséges, hogy ugyan a szöveg banalizálódott a szedők keze nyomán, ám
+                        Babits szándékosan nem javított, hogy az ötödik sorok refrénjellegét az
+                        azonos alak ismétlődésével hangsúlyozza. A vers utolsó négy sora ugyanezen
+                        novella másik betétversének változata. (Lásd a <title><hi rend="italic"
+                                >[Klepetusán...]</hi></title> című verset.)</p>
+                    <p xml:id="crit.1.p.7">Javításaink:</p>
+                    <p xml:id="crit.1.p.8">5. Az azonos szerkezetű sorok alapján a sor végére
+                        vesszőt tettünk.</p>
+                    <p xml:id="crit.1.p.9">10. Az előzmények alapján a sor végére vesszőt
+                        tettünk.</p>
+                    <p xml:id="crit.1.p.10">62. A sorvégi kettőspont sajtóhiba miatt maradhatott le,
+                        visszaállítottuk.</p>
+                    <p xml:id="crit.1.p.11">63. A <hi rend="italic">Minden</hi>
+                        <hi rend="italic">M</hi>-jét a kettőspont után <hi rend="italic">m</hi>-re
+                        változtattuk.</p>
+                    <p xml:id="crit.1.p.12">69. A sor végére az előzmények alapján kitettük a
+                        vesszőt.</p>
+                    <p xml:id="crit.1.p.13">82. A sorvégi sajtóhibából származó pont helyébe vesszőt
+                        írtunk.</p>
+                    <p xml:id="crit.1.p.14">99. A kettőspont után a sorkezdő nagybetűt kisbetűre
+                        javítottuk.</p>
+                    <p xml:id="crit.1.p.15"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.16">Az év liturgikus rendjét végigkövető és tizenhárom
+                        számozott szakaszból álló vers 1911 decemberében keletkezik, és Babits a
+                                <title><hi rend="italic">Szilveszteri novella</hi></title> prózai
+                        keretébe helyezi, mely nyomtatásban <title><hi rend="italic">Líra,
+                                kalendárium, mese, vers, kabala</hi></title> címmel (<bibl><hi
+                                rend="smallcaps">Babits</hi> 2010.</bibl>) lát napvilágot a
+                                <title><hi rend="italic">Nyugat</hi></title> 1912. január 1-jei
+                        számában. A kéziratos anyag több darabból áll, fennmarad a második strófa
+                        korai változata, illetve részletek Babits névjegyének rektó–verzóján, majd a
+                        novella nyomdai kéziratában egy tintaírású, ceruzával javított fogalmazvány,
+                        továbbá a <title><hi rend="italic">Nyugat</hi></title> korrektúrája is.
+                        Mindez a szöveg fokozatos kimunkálását, illetve prózai kontextusba
+                        illesztését dokumentálja.</p>
+                    <p xml:id="crit.1.p.17">A ritmizált és dalformára épülő kompozíciójú vers a
+                        prózai bevezetés programját valósítja meg, mely az évet ünneptől ünnepig
+                        tartó utazásként értelmezi, és az emberiség „nagy lírájaként” felfogott
+                        ünnepkör élményét kínálja az olvasónak, a liturgikus állomások (Vízkereszt,
+                        Gyümölcsoltó, Nagypéntek, Húsvét, Pünkösd, Mindenszentek, Karácsony) a
+                        keresztény időszemlélet ciklikus rendjében követik egymást. A záró strófa
+                        „Klepetusán – ő az év – / minden gomb egy nap” képe a novella látomásos
+                        jelenetéhez kapcsolódik, melyben az elbeszélő hosszú, sűrűn gombolt csuhában
+                        pillantja meg az öreg Szilvesztert. A gombok az év napjainak allegóriáivá
+                        válnak, és a vers a prózai keretben felvázolt „örök esztendő” metaforikus
+                        megélését teljesíti ki ritmikus, refrénszerű formában. Az utolsó négy sor
+                        variánsa alkotja a szintén a novellában szereplő <title><hi rend="italic"
+                                >[Klepetusán…]</hi></title> kezdetű négysoros szövegét.</p>
+                    <p xml:id="crit.1.p.18">A vers megírásának ideje a <title><hi rend="italic"
+                                >Líra, kalendárium, mese, vers, kabala</hi></title>
+                        keletkezéstörténetével együttesen ragadható meg. A kompozíció időrendjének
+                        rekonstruálásában döntő szerepe van Babits levelezésének, a levelekből
+                        ugyanis az derül ki, hogy 1911. december 25-én a szilveszteri összeállítás
+                        már teljes egészében elkészült. Egyetlen szöveg maradt ekkor még kívül a
+                        lezárt egészen, a <hi rend="italic"><title>Kabala</title>,</hi> melyet
+                        Babits másnap, december 26-án küld el <persName>Osvát Ernő</persName>nek.
+                        (Részletesen lásd <title><hi rend="italic">[A naptár az év
+                            himnusza…]</hi></title> keletkezéstörténeti jegyzetét.) Ebből
+                        következik, hogy az <title><hi rend="italic">[Új esztendő
+                            beköszön…]</hi></title> a kompozíció egyik betétdarabjaként legkésőbb
+                        1911. december 25-ét megelőzően megszületett. A vers keletkezése tehát 1911
+                        decemberére, a karácsony előtti időszakra tehető.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness xml:id="I">Nyugat (Ny)</witness>
+                    <witness xml:id="II">A gólyakalifa (G1)</witness>
+                    <witness xml:id="III">A gólyakalifa (G2)</witness>
+                    <witness xml:id="IV">Tolnai Világlapja (TVl)</witness>
+                    <witness xml:id="V">Timár Virgil fia (TVf2)</witness>
+                    <witness xml:id="VI">Összes novellák (ÖN)</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1911-12-01" to="1911-12-25">1911. december; 1911. december 25.
+                    előtt</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK" xml:id="lem.1">[Új esztendő beköszön...]</lem>
+                        <rdg wit="#I #II #III #IV #V #VI" xml:id="rdg.1"/>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">1. <hi rend="italic">Új esztendő</hi> beköszön</l>
+                    <l xml:id="l.2">régi könyvben új lap</l>
+                    <l xml:id="l.3">új topán a küszöbön</l>
+                    <l xml:id="l.4">ég küszöbén új nap.</l>
+                    <l rend="level_1" xml:id="l.5">Ej haj dús az <app xml:id="app.2">
+                            <lem wit="#KK #IV" xml:id="lem.2">év,</lem>
+                            <rdg wit="#I #II #III #V #VI" xml:id="rdg.2">év</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.6">minden jót <app xml:id="app.3">
+                            <lem wit="#KK #II #III #IV #V #VI" xml:id="lem.3">igér,</lem>
+                            <rdg wit="#I" xml:id="rdg.3">ígér,</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.7">minden napja cél és</l>
+                    <l rend="level_1" xml:id="l.8">minden éje kéj.</l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.9">2. <hi rend="italic">Vízkereszt:</hi> a világ vár</l>
+                    <l xml:id="l.10">csillag ég az <app xml:id="app.4">
+                            <lem wit="#KK #I #II #III #IV" xml:id="lem.4">égen,</lem>
+                            <rdg wit="#V #VI" xml:id="rdg.4">égen</rdg>
+                        </app></l>
+                    <l xml:id="l.11">Gáspár, Menyhért, Boldizsár</l>
+                    <l xml:id="l.12">jönnek a tevéken.</l>
+                    <l rend="level_1" xml:id="l.13">Ej haj szép az év,</l>
+                    <l rend="level_1" xml:id="l.14">minden napja szép,</l>
+                    <l rend="level_1" xml:id="l.15">minden éj egy álom,</l>
+                    <l rend="level_1" xml:id="l.16">minden nap egy kép.</l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.17">3. <hi rend="italic">Gyümölcsoltó:</hi><note type="critic"
+                            xml:id="note.1">Gyümölcsoltó: a Gyümölcsoltó Boldogasszony népi
+                            elnevezése, a katolikus egyház március 25-én tartott ünnepe, az angyali
+                            üdvözlet és Jézus fogantatásának napja.</note> boldogan</l>
+                    <l xml:id="l.18">angyal kél a szélben,</l>
+                    <l xml:id="l.19">a Megváltó megfogan</l>
+                    <l xml:id="l.20">tiszta szűz méhében.</l>
+                    <l rend="level_1" xml:id="l.21">Ej haj mély az év,</l>
+                    <l rend="level_1" xml:id="l.22">minden napja mély,</l>
+                    <l rend="level_1" xml:id="l.23">születés a nappal,</l>
+                    <l rend="level_1" xml:id="l.24">foganás az éj.</l>
+                </lg>
+                <lg xml:id="lg.4">
+                    <l xml:id="l.25">4. Kelj vasárnap <hi rend="italic">Palmárum</hi><note
+                            type="critic" xml:id="note.2">Palmárum: virágvasárnap, a húsvétot
+                            megelőző vasárnap, Jézus jeruzsálemi bevonulásának
+                        emléknapja.</note></l>
+                    <l xml:id="l.26">bujj elő, zöld zsenge:</l>
+                    <l xml:id="l.27">Krisztus urunk szamáron</l>
+                    <l xml:id="l.28">megy Jeruzsálembe.</l>
+                    <l rend="level_1" xml:id="l.29">Ej haj nyől az év</l>
+                    <l rend="level_1" xml:id="l.30">bársony barkaként:</l>
+                    <l rend="level_1" xml:id="l.31">barka síma, bársony</l>
+                    <l rend="level_1" xml:id="l.32">macska talpaként.</l>
+                </lg>
+                <lg xml:id="lg.5">
+                    <l xml:id="l.33">5. <hi rend="italic">Nagypénteken</hi> délután</l>
+                    <l xml:id="l.34">szél nyög a kereszten,</l>
+                    <l xml:id="l.35">fenn a bús Kálvárián<note type="critic" xml:id="note.3"
+                            >Kálvária: Krisztus kereszthalálának helyszíne, átvitt értelemben a
+                            szenvedés útjának jelképe.</note></l>
+                    <l xml:id="l.36">meghal a bús Isten.</l>
+                    <l rend="level_1" xml:id="l.37">Ej <app xml:id="app.5">
+                            <lem wit="#KK #II #III #IV #V #VI" xml:id="lem.5">haj</lem>
+                            <rdg wit="#I" xml:id="rdg.5">jaj</rdg>
+                        </app> bús az év,</l>
+                    <l rend="level_1" xml:id="l.38">minden napja bús,</l>
+                    <l rend="level_1" xml:id="l.39">nappala borús és</l>
+                    <l rend="level_1" xml:id="l.40">éje háborús.</l>
+                </lg>
+                <lg xml:id="lg.6">
+                    <l xml:id="l.41">6. <hi rend="italic">Husvét</hi> reggel felragyog</l>
+                    <l xml:id="l.42">alleluja szólal,</l>
+                    <l xml:id="l.43">Sírból Krisztus kilobog</l>
+                    <l xml:id="l.44">piros lobogóval.<note type="critic" xml:id="note.4">piros
+                            lobogó: a feltámadt Krisztus győzelmi zászlójára utal, mely a keresztény
+                            ikonográfiában a halál fölötti győzelmet jelképezi.</note></l>
+                    <l rend="level_1" xml:id="l.45">Ej haj, halál ellen</l>
+                    <l rend="level_1" xml:id="l.46"><app xml:id="app.6">
+                            <lem wit="#KK #IV #V #VI" xml:id="lem.6">balzsamír</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.6">balzsamir</rdg>
+                        </app> az év,</l>
+                    <l rend="level_1" xml:id="l.47">mert a nap feltámadás</l>
+                    <l rend="level_1" xml:id="l.48">és az éj csak rév.</l>
+                </lg>
+                <lg xml:id="lg.7">
+                    <l xml:id="l.49">7. Piros <hi rend="italic">Pünköst</hi> mosolyával</l>
+                    <l xml:id="l.50">piros rózsa éled:</l>
+                    <l xml:id="l.51">tüzes nyelvek záporával</l>
+                    <l xml:id="l.52">harmatoz a lélek.</l>
+                    <l rend="level_1" xml:id="l.53">Ej haj, lélekév!</l>
+                    <l rend="level_1" xml:id="l.54">meghal, mégis él:</l>
+                    <l rend="level_1" xml:id="l.55"><app xml:id="app.7">
+                            <lem wit="#KK #II #III #IV #V #VI" xml:id="lem.7">az</lem>
+                            <rdg wit="#I" xml:id="rdg.7">Az</rdg>
+                        </app> eleven napnak</l>
+                    <l rend="level_1" xml:id="l.56">szelleme az <app xml:id="app.8">
+                            <lem wit="#KK #II #III #IV #V #VI" xml:id="lem.8">éj.</lem>
+                            <rdg wit="#I" xml:id="rdg.8">éj<note type="critic" xml:id="note.5"
+                                    >sh</note></rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.8">
+                    <l xml:id="l.57">8. <app xml:id="app.9">
+                            <lem wit="#KK #II #III #IV #V #VI" xml:id="lem.9"><hi rend="italic"
+                                    >Péter és Pál:</hi> Damaskus,<note type="critic" xml:id="note.6"
+                                    >Damaskus: Damaszkusz latin neve, a bibliai történet helyszíne,
+                                    ahol Saul egy látomás következtében megtér.</note></lem>
+                            <rdg wit="#I" xml:id="rdg.9">Péter és Pál; Damaskus;</rdg>
+                        </app></l>
+                    <l xml:id="l.58">Fény kel az útporbul:</l>
+                    <l xml:id="l.59">Paulussá Saulus<note type="critic" xml:id="note.7">Paulussá
+                            Saulus: utalás Saulra, aki damaszkuszi élménye után tér meg, és a
+                            keresztény hagyományban Pál (Paulus) apostol néven válik
+                            ismertté.</note></l>
+                    <l xml:id="l.60">lováról lefordúl.</l>
+                    <l rend="level_1" xml:id="l.61">Ej haj csodaév</l>
+                    <l rend="level_1" xml:id="l.62">fordul és <app xml:id="app.10">
+                            <lem wit="#KK #I #II #III" xml:id="lem.10">cserél:</lem>
+                            <rdg wit="#V #VI" xml:id="rdg.10">cserél<note type="critic"
+                                    xml:id="note.8">sh</note></rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.63"><app xml:id="app.11">
+                            <lem wit="#KK" xml:id="lem.11">minden</lem>
+                            <rdg wit="#I #II #III #V #VI" xml:id="rdg.11">Minden</rdg>
+                        </app> éjből nap lesz,</l>
+                    <l rend="level_1" xml:id="l.64">minden napból éj.</l>
+                </lg>
+                <lg xml:id="lg.9">
+                    <l xml:id="l.65">9. <hi rend="italic">Szent István</hi> a vánkoson</l>
+                    <l xml:id="l.66">nyújtja koronáját,</l>
+                    <l xml:id="l.67">Magyarország köszönti</l>
+                    <l xml:id="l.68">régi patrónáját.<note type="critic" xml:id="note.9">patróna:
+                            védőszent, oltalmazóként tisztelt szent alak.</note></l>
+                    <l rend="level_1" xml:id="l.69">Ej haj örök <app xml:id="app.12">
+                            <lem wit="#KK #I #II #III" xml:id="lem.12">év,</lem>
+                            <rdg wit="#V #VI" xml:id="rdg.12">év</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.70">örök reménység,</l>
+                    <l rend="level_1" xml:id="l.71">ahol a föld nem segít,</l>
+                    <l rend="level_1" xml:id="l.72">megsegít az ég.</l>
+                </lg>
+                <lg xml:id="lg.10">
+                    <l xml:id="l.73">10. Névnap: <hi rend="italic">Mária neve</hi></l>
+                    <l xml:id="l.74">zengi át a tengert,</l>
+                    <l xml:id="l.75">kit az Isten eleve</l>
+                    <l xml:id="l.76">anyja gyanánt szentelt.</l>
+                    <l rend="level_1" xml:id="l.77">Ej haj gyöngy a <app xml:id="app.13">
+                            <lem wit="#KK #V #VI" xml:id="lem.13">nap.</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.13">nap,<note type="critic"
+                                    xml:id="note.10">sh</note></rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.78">Gyöngyfüzér az év:</l>
+                    <l rend="level_1" xml:id="l.79">minden nap egy névnap,</l>
+                    <l rend="level_1" xml:id="l.80">minden gyöngy egy név.</l>
+                </lg>
+                <lg xml:id="lg.11">
+                    <l xml:id="l.81">11. <hi rend="italic">Mindenszentek:</hi> hideg ősz</l>
+                    <l xml:id="l.82">bolyg a szellem <app xml:id="app.14">
+                            <lem wit="#KK #I #II" xml:id="lem.14">fázva,</lem>
+                            <rdg wit="#III #V #VI" xml:id="rdg.14">fázva.<note type="critic"
+                                    xml:id="note.11">sh</note></rdg>
+                        </app></l>
+                    <l xml:id="l.83">fázó népség temetőz</l>
+                    <l xml:id="l.84">sírokon gyertyázva.</l>
+                    <l rend="level_1" xml:id="l.85">Jaj az év temető,</l>
+                    <l rend="level_1" xml:id="l.86">mindennap egy holt,</l>
+                    <l rend="level_1" xml:id="l.87">minden napra minden éj</l>
+                    <l rend="level_1" xml:id="l.88">ráírja, hogy: Volt.</l>
+                </lg>
+                <lg xml:id="lg.12">
+                    <l xml:id="l.89">12. Fenyőillat: <hi rend="italic">Karácsony</hi></l>
+                    <l xml:id="l.90">Betlehem és jászol:</l>
+                    <l xml:id="l.91">fügén élsz és kalácson,</l>
+                    <l xml:id="l.92">de a szíved <app xml:id="app.15">
+                            <lem wit="#KK #I #IV" xml:id="lem.15">gyászol.</lem>
+                            <rdg wit="#II #III #V #VI" xml:id="rdg.15">gyászol,</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.93">Szép az év, szép a nap,</l>
+                    <l rend="level_1" xml:id="l.94">de a szíved oly bús:</l>
+                    <l rend="level_1" xml:id="l.95"><app xml:id="app.16">
+                            <lem wit="#KK #I #II #III #IV" xml:id="lem.16">volt</lem>
+                            <rdg wit="#V #VI" xml:id="rdg.16">Volt</rdg>
+                        </app> egy gazdag <app xml:id="app.17">
+                            <lem wit="#KK #I #II #III #V #VI" xml:id="lem.17">kis gyerek,</lem>
+                            <rdg wit="#IV" xml:id="rdg.17">kisgyerek,</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.96">aki most vén <app xml:id="app.18">
+                            <lem wit="#KK #I #II #III #V #VI" xml:id="lem.18">koldús.</lem>
+                            <rdg wit="#IV" xml:id="rdg.18">koldus…</rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.13">
+                    <l xml:id="l.97"><app xml:id="app.19">
+                            <lem wit="#KK #II #III #IV #V #VI" xml:id="lem.19">13. Tizenkettő:</lem>
+                            <rdg wit="#I" xml:id="rdg.19">Tizenkettő:</rdg>
+                        </app> tik, tak, tik…</l>
+                    <l xml:id="l.98">Évet év most veszt el:</l>
+                    <l xml:id="l.99"><app xml:id="app.20">
+                            <lem wit="#KK" xml:id="lem.20">versbe</lem>
+                            <rdg wit="#I #II #III #V #VI" xml:id="rdg.20">Versbe</rdg>
+                        </app> tizenharmadik</l>
+                    <l xml:id="l.100"><app xml:id="app.21">
+                            <lem wit="#KK #II #III #IV #V #VI" xml:id="lem.21">az</lem>
+                            <rdg wit="#I" xml:id="rdg.21">13. az</rdg>
+                        </app> öreg <hi rend="italic">Szilveszter.</hi></l>
+                    <l rend="level_1" xml:id="l.101">Klepetusán<note type="critic" xml:id="note.12"
+                            >klepetus: bő szabású, galléros köpenyféle.</note> – ő az év –</l>
+                    <l rend="level_1" xml:id="l.102">minden gomb egy nap:</l>
+                    <l rend="level_1" xml:id="l.103">gimbeli-gombolja</l>
+                    <l rend="level_1" xml:id="l.104">s <app xml:id="app.22">
+                            <lem wit="#KK #V #VI" xml:id="lem.22">megint</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.22">megin</rdg>
+                        </app> belekap.</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

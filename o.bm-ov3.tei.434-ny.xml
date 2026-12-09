@@ -1,0 +1,385 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">434.</title>
+                <title key="body" n="4341" type="main">Kép egy falusi csárdában</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.434-ny</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.434-ny.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 7,
+                            22. sz. (1914. nov. 16.): 460.</bibl> (A <hi rend="italic"><title>Keserű
+                                órán [1906]</title></hi> és az <title><hi rend="italic"
+                            >Ünnep</hi></title> című versekkel együtt, harmadikként közli.) –
+                        További megjelenések: <bibl>R1 109–111</bibl>; <bibl>R2 111–113</bibl>;
+                            <bibl>V 247–249</bibl>; <bibl>ÖV 221–222</bibl>.</p>
+                    <p xml:id="crit.1.p.3"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.4">Alapszövegünk a V, mivel kevesebb sajtóhibát tartalmaz,
+                        mint az ÖV, egyébként szövegük megegyezik. Emendálást csupán a sajtóhiba
+                        javításával végeztünk.</p>
+                    <p xml:id="crit.1.p.5">Javításunk:</p>
+                    <p xml:id="crit.1.p.6">35. A sor végéről elhagytuk a fölösleges írásjelet.</p>
+                    <p xml:id="crit.1.p.7"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.8"><persName>Szilasi Vilmos</persName>
+                        <title><hi rend="italic">Recitativ</hi></title>-példányának bejegyzése
+                        szerint a vers <placeName>Budapest</placeName>en keletkezik, a datálás
+                        megjelölése: „914. nov. / Bpest”. (<bibl><hi rend="smallcaps">Kelevéz</hi>
+                            1994, 757.</bibl>) Elsőként a <title><hi rend="italic"
+                            >Nyugat</hi></title> 1914. november 16-i számában jelenik meg, kézirata
+                        nem maradt fenn, a szöveg első közlésének adatai alapján tehát ez az időpont
+                        tekinthető mérvadónak.</p>
+                    <p xml:id="crit.1.p.9">A keletkezés ideje fontos a költemény világháborús
+                        szemlélete szempontjából, ugyanis Babits ekkor már a háborús lelkesedés
+                        gyors kifulladását, s a nemzeti pátosz kiüresedését érzékeli. A vers
+                        történeti-kulturális távlatból tekint a magyar történelem visszatérő
+                        mintázataira, és egyetlen, jelentéktelennek tűnő tárgy, egy falusi csárda
+                        falán függő kép segítségével teszi mérlegre a nemzeti emlékezet működését,
+                        és allegorikusan jeleníti meg a magyar múlt nagy alakjait és eszméit. A
+                        porlepte kép közepén klasszicizáló oltár áll, rajta a gyászoló Hungária,
+                        mellette <persName>Kossuth Lajos</persName> és <persName>Petőfi
+                            Sándor</persName> figurája. A kép ikonográfiája tehát a 19. századi
+                        nemzeti romantika pátoszát idézi, szabadságharccal, mártíriummal,
+                        zsarnokellenességgel és emelkedett hevülettel, Babits azonban azt
+                        hangsúlyozza, hogy mindez ponyva, azaz elhasználódott, tömegesen gyártott és
+                        jelentését vesztett látvány, mely már nem képes közösségi energiát
+                        mozgósítani. A vers középpontjában az ismétlődés tragikus mechanizmusa áll,
+                        ugyanis ami „láz” és „szent ügy” volt, mára „frázissá” és „lanyha holt
+                        emlékké” válik, a történelem azonban újraindul, „új év jön és fakad új láz”,
+                        az idő „harcokat ujráz”, és új nemzedékek lépnek a régiek helyére, a falusi
+                        csárda falára új kép kerül majd, melyet idővel ugyanúgy belep a por. A
+                        nemzeti szenvedély tehát ciklikusan újratermelődik, s az egyéni sorsok („ó
+                        mennyi fiatal pusztul!”) feloldódnak a történelmi automatizmusban. Arról,
+                        hogy Babits pontosan mely kép láttán írhatta a verset, nincs információnk.
+                        Elképzelhető, hogy valóban létező képről van szó, de a vers egyfajta fiktív
+                        ekphrasziszként is működhet.</p>
+                    <p xml:id="crit.1.p.10">A <title><hi rend="italic">Kép egy falusi
+                            csárdában</hi></title> azt tematizálja, hogyan válik a nemzeti múlt
+                        ikonográfiája ismét mozgósító eszközzé, ezáltal a 19. századi
+                        szabadságeszmény kifáradására és az első világháború ideológiai
+                        előkészítésére is reflektál. Ebből a szempontból sem elhanyagolható tény,
+                        hogy a költemény a <title><hi rend="italic">Nyugat</hi></title>ban a
+                                <title><hi rend="italic">Keserű órán (1906)</hi></title> [<title><hi
+                                rend="italic">Régi vers egy fiatal költő
+                        keserűségeiből</hi></title>] és az <title><hi rend="italic"
+                            >Ünnep</hi></title> című versekkel együtt jelenik meg. <persName>Kelevéz
+                            Ágnes</persName> is idézi az előbbi mű keletkezéstörténete kapcsán
+                            <persName>Szilasi Vilmos</persName> visszaemlékezését Babitsnak a háború
+                        első időszakában átélt zaklatottságáról és kétségbeeséséről „Volt, hogy
+                        délután a Körúton fékezhetetlen indulat fogta el, és kiáltva figyelmeztette
+                        az embereket a rémségekre, melyek köröttük lejátszódnak. Bátrabb és
+                        megrázóbb harcos a békéért mint ő, nem volt akkor. Nagyszerű versei, –
+                        egyedüliek azokban az években, főleg már a háború első napjaiban,
+                        közismertek és remélem közbámultak ma is. […] Nem tudott egy percig sem
+                        másra gondolni, mint a háború iszonyára, s arra, hogy minden erőfeszítés
+                        ellene hiába […].” (<bibl><hi rend="smallcaps">Babits–Szilasi</hi> 1979,
+                            22.</bibl>; idézi <bibl><hi rend="smallcaps">Babits</hi> 2022,
+                            272.</bibl>) <persName>Szilasi</persName> értelmezésében Babits már
+                        ekkor „harcos”, ám <persName>Rába György</persName> arra hívja fel a
+                        figyelmet, hogy a <title><hi rend="italic">Kép egy falusi
+                            csárdában</hi></title> arról tanúskodik, Babits ekkor még nem a későbbi,
+                        nyíltan háborúellenes költő hangján szól. A vers szemléletét – érvel
+                            <persName>Rába</persName> – inkább az egymással feszültségben álló
+                        nézőpontok váltakozása határozza meg: a pátosz és az irónia folyamatos
+                        egymásba játszása, valamint a ritmus és a rím hangsúlyos szerepe nem annyira
+                        kijelentéseket közöl, mint inkább relativizálja azokat. A kompozíció
+                        lezárása, más Babits-versekhez hasonlóan, nyitva hagyja annak kérdését,
+                        milyen egyénen túli erők formálják a jelentést és az események irányát. Ez a
+                        megszólalásmód a fiatal Babits költői habitusára jellemző, akit ebben az
+                        időszakban elsősorban a megismerés folyamata, illetve intenzitása
+                        foglalkoztat, nem pedig egy előre adott állásfoglalás rögzítése, a vers
+                        erőteljesen ritmizált, daljellegű hangja pedig voltaképpen ennek a
+                        személyiségformáló lírai attitűdnek a kifejeződése. (<bibl><hi
+                                rend="smallcaps">Rába</hi> 1981, 468.</bibl>) </p>
+                    <p xml:id="crit.1.p.11"><persName>J. Soltész Katalin</persName> arra hívja fel a
+                        figyelmet a vers ritmikai megoldásai kapcsán, hogy Babits költészetében
+                        meglehetősen ritka a háromtagú, ún. gyors ütemtípus (<bibl><hi
+                                rend="smallcaps">J. Soltész</hi> 1965, 39.</bibl>), vagyis az olyan
+                        ütem, mely három szótagból áll, rendszerint egy hangsúlyos és két
+                        hangsúlytalan szótag ritmusával („Csárdába falakon / olykor / láthatsz, ha
+                        falukon / bolygol,”).</p>
+                    <p xml:id="crit.1.p.12">Babits a verset a <title><hi rend="italic"
+                                >Recitativ</hi></title> kötet <title><hi rend="italic">Isten
+                                kezében</hi></title> ciklusába illesztve közli.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness xml:id="I">Nyugat (Ny)</witness>
+                    <witness xml:id="II">Recitativ 1916 (R1)</witness>
+                    <witness xml:id="III">Recitativ 1920 (R2)</witness>
+                    <witness xml:id="IV">Versek (V)</witness>
+                    <witness xml:id="V">Összes versek (ÖV)</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1914-11-01" to="1914-11-15">1914. november; 1914. november 16.
+                    előtt</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title">Kép egy falusi csárdában </head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Csárdába falakon</l>
+                    <l xml:id="l.2">olykor</l>
+                    <l xml:id="l.3">láthatsz, ha falukon</l>
+                    <l xml:id="l.4"><app xml:id="app.1">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.1">bolygol,</lem>
+                            <rdg wit="#I" xml:id="rdg.1">bolygol.<note type="critic" xml:id="note.1"
+                                    >sh</note></rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.5">s únt szemed elmereng</l>
+                    <l xml:id="l.6">bor közt,</l>
+                    <l xml:id="l.7">ily képet, mely dereng</l>
+                    <l xml:id="l.8">por közt,</l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.9">por között, <app xml:id="app.2">
+                            <lem wit="#KK #I #II #IV #V" xml:id="lem.2">mely</lem>
+                            <rdg wit="#III" xml:id="rdg.2">meIy<note type="critic" xml:id="note.2"
+                                    >sh</note></rdg>
+                        </app> keni</l>
+                    <l xml:id="l.10">jócskán,</l>
+                    <l xml:id="l.11">ily képet csüggeni</l>
+                    <l xml:id="l.12">ócskán:</l>
+                </lg>
+                <lg xml:id="lg.4">
+                    <l xml:id="l.13">Közepin klasszikus</l>
+                    <l xml:id="l.14">bolt áll,</l>
+                    <l xml:id="l.15">bolt alatt koszorus</l>
+                    <l xml:id="l.16">oltár,</l>
+                </lg>
+                <lg xml:id="lg.5">
+                    <l xml:id="l.17">oltáron glória</l>
+                    <l xml:id="l.18">fény ül,</l>
+                    <l xml:id="l.19">bús allegória</l>
+                    <l xml:id="l.20">széllyül,</l>
+                </lg>
+                <lg xml:id="lg.6">
+                    <l xml:id="l.21">magas Hungária</l>
+                    <l xml:id="l.22">gyászban,</l>
+                    <l xml:id="l.23">Kossuth, igaz fia</l>
+                    <l xml:id="l.24">lázban,</l>
+                </lg>
+                <lg xml:id="lg.7">
+                    <l xml:id="l.25">Petőfi önerét</l>
+                    <l xml:id="l.26">mártja,</l>
+                    <l xml:id="l.27"><app xml:id="app.3">
+                            <lem wit="#KK #IV #V" xml:id="lem.3">ujjal</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.3">újjal</rdg>
+                        </app> a hon nevét</l>
+                    <l xml:id="l.28">áldja,</l>
+                </lg>
+                <lg xml:id="lg.8">
+                    <l xml:id="l.29">– mily erő, mennyi láng,</l>
+                    <l xml:id="l.30">jellem</l>
+                    <l xml:id="l.31">zsarnok Ausztriánk</l>
+                    <l xml:id="l.32">ellen –</l>
+                </lg>
+                <lg xml:id="lg.9">
+                    <l xml:id="l.33">Fenn: lebegő <app xml:id="app.4">
+                            <lem wit="#KK #I #II #III #IV" xml:id="lem.4">ölyű,<note type="critic"
+                                    xml:id="note.3">ölyű: ragadozó madár az ölyvek csoportjából; a
+                                    szó az <hi rend="italic">ölyv</hi> régies alakja.</note></lem>
+                            <rdg wit="#V" xml:id="rdg.4">ölyű<note type="critic" xml:id="note.4"
+                                    >sh</note></rdg>
+                        </app></l>
+                    <l xml:id="l.34">bús ág,</l>
+                    <l xml:id="l.35">nagy térdű, bő <app xml:id="app.5">
+                            <lem wit="#KK #I #II" xml:id="lem.5">ölű</lem>
+                            <rdg wit="#III #IV #V" xml:id="rdg.5">ölű,<note type="critic"
+                                    xml:id="note.5">sh</note></rdg>
+                        </app></l>
+                    <l xml:id="l.36">múzsák. –</l>
+                </lg>
+                <lg xml:id="lg.10">
+                    <l xml:id="l.37">Csitt, mindez ponyva ma,</l>
+                    <l xml:id="l.38">dalnok!</l>
+                    <l xml:id="l.39">jó bajtárs lett ama</l>
+                    <l xml:id="l.40">zsarnok.</l>
+                </lg>
+                <lg xml:id="lg.11">
+                    <l xml:id="l.41">Múl az év, múlik a</l>
+                    <l xml:id="l.42">láz is,</l>
+                    <l xml:id="l.43">szent ügyük már csupa</l>
+                    <l xml:id="l.44">frázis.</l>
+                </lg>
+                <lg xml:id="lg.12">
+                    <l xml:id="l.45">S mi harcok anyja volt</l>
+                    <l xml:id="l.46">nemrég,</l>
+                    <l xml:id="l.47">ma csak egy lanyha holt</l>
+                    <l xml:id="l.48">emlék.</l>
+                </lg>
+                <lg xml:id="lg.13">
+                    <l xml:id="l.49"><app xml:id="app.6">
+                            <lem wit="#KK #IV #V" xml:id="lem.6">Új</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.6">Uj</rdg>
+                        </app> év jön és fakad</l>
+                    <l xml:id="l.50">új láz,</l>
+                    <l xml:id="l.51">az idő harcokat</l>
+                    <l xml:id="l.52">ujráz.</l>
+                </lg>
+                <lg xml:id="lg.14">
+                    <l xml:id="l.53">Ádázabb viadal</l>
+                    <l xml:id="l.54">buzdul,</l>
+                    <l xml:id="l.55"><app xml:id="app.7">
+                            <lem wit="#KK #IV #V" xml:id="lem.7">ó, mennyi</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.7">ó mennyi</rdg>
+                        </app> fiatal</l>
+                    <l xml:id="l.56">pusztul!</l>
+                </lg>
+                <lg xml:id="lg.15">
+                    <l xml:id="l.57">Raj jön a tavalyi</l>
+                    <l xml:id="l.58">rajra,</l>
+                    <l xml:id="l.59">új kép a falusi</l>
+                    <l xml:id="l.60">falra.</l>
+                </lg>
+                <lg xml:id="lg.16">
+                    <l xml:id="l.61">Azt is majd por keni</l>
+                    <l xml:id="l.62">jócskán</l>
+                    <l xml:id="l.63">s búsan fog csüggeni</l>
+                    <l xml:id="l.64">ócskán.</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

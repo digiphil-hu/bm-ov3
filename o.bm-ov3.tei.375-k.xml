@@ -1,0 +1,634 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">375.</title>
+                <title key="body" n="3752" type="main">Századvégi költő éneke</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.375-k</idno>
+                <ref target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.375-k.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat, megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Kézirat: <hi rend="bold">k</hi>
+                        <bibl>OSZK Fond III/1728/5.</bibl> 3 f., rektó, tintaírású fogalmazvány,
+                        ceruzaírású javításokkal, aláírással.</p>
+                    <p xml:id="crit.1.p.3">Első megjelenés posztumusz: <bibl><hi rend="smallcaps"
+                                >Gál</hi> 1980, 9–11.</bibl></p>
+                    <p xml:id="crit.1.p.4"><title>Szövegkritika</title></p>
+                    <p xml:id="crit.1.p.5">A kézirat szövegét betűhíven közöljük. A <hi rend="bold"
+                            >k</hi>-n túlnyomórészt apró betűjavítások és helyesírási pontosítások
+                        figyelhetők meg, ezek mellett néhány lexikai csere és beszúrás is előfordul,
+                        utóbbiak közül kiemelhetők a ceruzával írt variánsok (pl. a 42. sorban a <hi
+                            rend="italic">szálljon</hi> fölé írt <hi rend="italic">guruljon</hi>),
+                        valamint az utólagos tollal és ceruzával írt betoldások (pl. a 45. sorban
+                            <hi rend="italic">barna,</hi> illetve a 86. sorban <hi rend="italic"
+                            >szkurrák és paraziták</hi>), melyek arról árulkodnak, hogy Babits a
+                        fogalmazás után is kisebb stiláris pontosításokkal alakította tovább a
+                        szöveget. A <hi rend="italic">szálljon</hi> fölé írt <hi rend="italic"
+                            >guruljon</hi> ige esetében Babits törlés nélküli variációként jegyzi be
+                        a módosítást, és mivel ez az utólagos javítás, a főszövegben az utóbbi
+                        alakot közöljük.</p>
+                    <p xml:id="crit.1.p.6"><persName>Gál István</persName> megtartja a kézirat
+                        bekezdéses tagolását, az elválasztásokat viszont mellőzi a szöveg
+                        közlésekor, tehát nem őrzi meg teljes egészében a kézirat tipográfiai
+                        látványát. <persName>Melczer Tibor</persName> ezzel szemben követi a kézirat
+                        elrendezését, és az elválasztásokat is megtartja, amikor közreadja a verset.
+                                (<bibl><hi rend="smallcaps">Babits</hi> 1985, 5–9.</bibl>) A
+                        kritikai kiadásban az utóbbi megoldást követtük. Mivel nem dönthető el
+                        egyértelműen, hogy Babits milyen formában szánta volna közlésre a szöveget,
+                        indokoltnak tűnt a kézirat tipográfiai sajátosságainak minél teljesebb
+                        megőrzése.</p>
+                    <p xml:id="crit.1.p.7"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.8">A <title><hi rend="italic">Századvégi költő
+                            éneke</hi></title> nyomtatásban Babits életében nem jelenik meg,
+                        egyetlen ismert kézirata egy három fólióra terjedő, tintaírású fogalmazvány,
+                        melyet a költő ceruzával több helyen javít. A javítások lexikális és
+                        stiláris pontosításokra, valamint mitológiai, illetve történeti nevek
+                        helyesbítését mutatják, a szöveg szerkezete egyébként egységes és lezárt
+                        kompozíciót mutat. </p>
+                    <p xml:id="crit.1.p.9">A hét, számozott egységre tagolt, retorikus felépítésű
+                        költemény verstani értelemben a szabadvers és a prózavers határán
+                        helyezkedik el. A kéziratkatalógus bizonytalanul 1911 vége és 1912 januárja
+                        közé teszi a keletkezés idejét. A mű terjedelme, formája, illetve a költői
+                        szerepfelfogást önironikusan felszámoló zárlata magyarázhatja, hogy Babits
+                        nem közli sem folyóiratban, sem pedig kötetben.</p>
+                    <p xml:id="crit.1.p.10">A <title><hi rend="italic">Századvégi költő
+                            éneké</hi></title>t elsőként az <title><hi rend="italic">Új
+                            Írás</hi></title>ban, 1980-ban a <title><hi rend="italic">Dialektikai
+                                regény</hi></title> című párbeszédes esszével együtt közlő
+                            <persName>Gál István</persName> a keletkezés kapcsán Babitsnak a
+                                <title><hi rend="italic">Líra, kalendárium, mese, vers,
+                            kabalá</hi></title>ban tett önéletrajzi utalását idézi, melyben a költő
+                        az 1900. évi szilveszterhez kapcsolja egy „új <title><hi rend="italic"
+                                >Carmen Saeculare</hi></title>” megírásának tervét: „Keletkezése
+                        időpontjához legközelebb áll talán az az utalása a századforduló
+                        szilveszterének éjjelére, amely »<title>Líra, kalendárium, mese, vers,
+                            kabala</title>« című, versekkel tarkított korai Nyugat-esszéjében jelent
+                        meg először. Ebben többek között ezt írja: »Azon az emlékezetes Szilveszter
+                        éjen… ami csak egyszer történt eddig és száz évig megint nem fog történni –
+                        egyszóval azon az éjjelen, mikor ez a század született. Én akkor gimnazista
+                        voltam és biztos benne, hogy nagy ember leszek és arról ábrándoztam, hogy
+                        megírom az új <title>Carmen Saecularé</title>t,
+                            <persName>Horatius</persName> módjára, de modernül, egész mély, forró és
+                        friss filozófiámat beleöntve egy hatalmas énekbe, mely egyszerre ismertté
+                        tegye csúf nevemet egész <placeName>Magyarország</placeName>ban…« Valóban
+                        elkészült-e ez a hatalmasnak tervezett költemény akkoriban, vagy még évekig
+                        magában hordozta és érlelte alapeszméjét, egyelőre nem állapítható meg, mert
+                        eddig sehol sem találtunk <persName>Babits</persName> írásaiban erről
+                        említést. Ihletforrásaira, sugalmazóira vonatkozóan sem lehet semmit sem
+                        megállapítani mindaddig, amíg diákköri olvasmányainak kinyomozása során
+                        fogódzóra nem akadunk. Mostani sejtésem szerint a pécsi gimnazista korában
+                        vele együtt lakó és rá sok ösztönző hatást gyakorló unokabátyjának, a
+                        tragikus sorsú <persName>Buday Dezső</persName>nek iratai között bukkanunk
+                        esetleg nyomra. Formáját tekintve pedig fiatal korában kedves amerikai
+                        költőjére, <persName>Walt Whitman</persName>re lehet gyanakodni.” (<bibl><hi
+                                rend="smallcaps">Gál</hi> 1980, 12.</bibl>)</p>
+                    <p xml:id="crit.1.p.11">A verset 1985-ben <persName>Melczer Tibor</persName> is
+                        közli az <title><hi rend="italic">Aki a kékes égbe néz</hi></title> című
+                        kötet élén. <persName>Melczer</persName> szerint a mű a címe ellenére
+                        biztosan nem Babits gimnazista korában keletkezett, hanem jóval később, 1912
+                        körül. Úgy véli, Babits később, már érettebb költőként valójában a
+                                <title><hi rend="italic">Líra, kalendárium, mese, vers,
+                            kabalá</hi></title>ban leírt fiatalkori tervet valósította meg a
+                                <title><hi rend="italic">Századvégi költő éneké</hi></title>ben,
+                        mely a korai ambíciók utólagos, ironikus, illetve részben heroikus
+                        újrafogalmazásának tekinthető. A vers prózavers jellegű kompozíció, melynek
+                        műfaji és stiláris előzményei több irányból is eredeztethetők. Hazai
+                        hagyományként <persName>Melczer</persName> a magyar költészet
+                        prózaverskísérleteire (például <persName>Vajda Péter</persName>re, illetve
+                            <persName>Weöres Sándor</persName>
+                        <title><hi rend="italic">Veréb-antológiá</hi></title>jára) utal, tágabb
+                        értelemben pedig a középkori költészettől át <persName>Novalis</persName>ig
+                        terjedő európai hatásokat is számításba veszi. A vers történelmi, illetve
+                        mitológiai képrendszere <persName>Melczer</persName> szerint azt az érzetet
+                        kelti, mintha egy sokat olvasó, a klasszikus műveltség anyagát
+                        szenvedélyesen gyűjtő, érettségire készülő diák tudásvilága szólalna meg
+                        benne, ugyanakkor az érettebb költő már ironikus távolsággal tekint erre a
+                        szerepre. Babits végül az <title><hi rend="italic">Isten
+                            kezében</hi></title> és az <title><hi rend="italic">Isten fogai
+                                közt</hi></title> című művekben valósítja meg a formai
+                        kísérletezést. (<bibl><hi rend="smallcaps">Babits</hi> 1985,
+                        113–114.</bibl>) A <title><hi rend="italic">Századvégi költő
+                            éneke</hi></title> poétikai kidolgozottsága, retorikailag szervezett,
+                        illetve tagolt kompozíciója, valamint a költői szerep hadvezéri
+                        metaforájának fokozatos, majd pedig ironikus önfelszámolása valóban inkább
+                        az érettebb Babits 1910 utáni alkotói magatartására jellemző. A zárlatban
+                        megjelenő testi és idegi kimerültség motívuma („nem lehetek hadvezér mert
+                        beteg vagyok és minden árt az idegeimnek”) szintén olyasfajta tapasztalatra
+                        mutat, mely Babits pályájának későbbi időszakához, tehát egészen biztosan
+                        nem a címben jelzett időponthoz köthető. Mindezek alapján a verscímben
+                        olvasható „századvégi” perspektíva minden bizonnyal visszatekintő pozícióra
+                        utal.</p>
+                    <p xml:id="crit.1.p.12">Egy további körülmény is segítheti a datálást, ugyanis a
+                                <title><hi rend="italic">Görög róka</hi></title> rögtönzés címe,
+                        illetve a szövegben szereplő hajó-kép („Kötélcsomók a / hajón”) laza
+                        szövegszintű egyezésként megjelenik a <title><hi rend="italic">Századvégi
+                                költő éneke</hi></title> 66–67. sorában („Jer hajóiddal, fürge
+                        feniciai; görög róka, kerüld a Szcillákat.”). A kéziratkatalógus az 1910-es
+                        évekre teszi a <title><hi rend="italic">Görög róka</hi></title>
+                        keletkezését, s ez valóban valószínűsíthető <persName>György
+                            Mátyás</persName> és Babits kapcsolatának alakulása alapján, ugyanis a
+                        töredék <persName>György Mátyás</persName> névjegyének verzóján maradt fenn.
+                            <persName>György Mátyás</persName> versei 1910-től jelennek meg a <hi
+                            rend="italic">Nyugat</hi>ban, utoljára 1913-ban publikál a lapban, tehát
+                        Babits és <persName>György</persName> személyes ismeretségének kezdete
+                        (amikor is átadhatja Babitsnak a névjegyet) a tízes évek elejére tehető.
+                            <persName>György</persName>re ebben az időszakban figyel fel
+                            <persName>Kassák Lajos</persName> (részben <persName>Osvát
+                            Ernő</persName> közvetítésével), ami pályájának fontos fordulópontja, s
+                        1913-ban jelenik meg első kötete, a <title><hi rend="italic"
+                            >Ligeia</hi></title> a <hi rend="italic">Nyugat</hi> kiadásában, melyről
+                            <persName>Tóth Árpád</persName> ír kritikát, ezt követően pedig
+                        rendszeres szerzőjévé válik <persName>Kassák</persName> avantgárd
+                        folyóiratainak, <hi rend="italic">A Tett</hi>nek és a <hi rend="italic"
+                            >Má</hi>nak. Mivel a <hi rend="italic"><title>Görög róka</title></hi>
+                        keletkezése feltehetően az 1910-es évek elejére tehető, a szövegek közötti
+                        intertextuális kapcsolat azt is valószínűvé teszi, hogy a <title><hi
+                                rend="italic">Századvégi költő éneke</hi></title> is ebben az
+                        időszakban keletkezhetett. A kritikai kiadásban tehát elfogadjuk a
+                        kéziratkatalógus 1911 vége és 1912 eleje közti datálását, azzal kiegészítve,
+                        hogy a vers az 1910-es évek elején születhetett meg.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness rend="ink" style="draft" xml:id="I">k OSZK Fond III/1728/5.</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                    <physDesc>
+                        <handDesc>
+                            <handNote medium="lead-pencil" xml:id="c">Ceruzával írt
+                                változtatás.</handNote>
+                        </handDesc>
+                    </physDesc>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1910" to="1912-02">1910-es évek eleje; 1911 vége–1912 eleje</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <pb/>
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK" xml:id="lem.1">Századvégi költő éneke</lem>
+                        <rdg wit="#I" xml:id="rdg.1"><hi rend="doubleunderline">Századvégi költő
+                                éneke.</hi></rdg>
+                    </app></head>
+                <p xml:id="p.1">1.</p>
+                <lg xml:id="lg.1">
+                    <l rend="level_1" xml:id="l.1">A kályha zeng, a szoba csöndes, enyhén süt a</l>
+                    <l xml:id="l.2">lámpa, hallgat a könyvsor, méláznak a képek…</l>
+                    <l xml:id="l.3">most… most…</l>
+                    <l rend="level_1" xml:id="l.4">Mostan van a szellemek órája, és a szellemek</l>
+                    <l xml:id="l.5">agyamban sorakoznak, néma hadsereg, némán</l>
+                    <l xml:id="l.6">verik a dobot, indulóra.</l>
+                    <l rend="level_1" xml:id="l.7">Mostan van az ihlet órája, a várt óra, a vá-</l>
+                    <l xml:id="l.8">lasztott óra, a találkozás órája, az isteni <app xml:id="app.2">
+                            <lem wit="#KK" xml:id="lem.2">légyott.</lem>
+                            <rdg wit="#I" xml:id="rdg.2"><del>,</del><add type="corr"
+                                >l</add>égyott</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.9">Előre! Az ér ver, a szív dobog, a kéj
+                        közeleg.</l>
+                    <l rend="level_1" xml:id="l.10">Itt a fogantatás perce. A perc, melyben elfér
+                        a</l>
+                    <l xml:id="l.11">világtörténet; s itt a szoba, melyben elfér a mindenség.</l>
+                    <l rend="level_1" xml:id="l.12">Népes magány, holt élet, álló idő, mozgó
+                        tér.</l>
+                    <l rend="level_1" xml:id="l.13">Vendégül látom a távolt és közelt, a
+                        halottakat</l>
+                    <l xml:id="l.14">és meg nem születetteket.</l>
+                    <l rend="level_1" xml:id="l.15">S itt az ajándék perce, a <app xml:id="app.3">
+                            <lem wit="#KK" xml:id="lem.3">végrendelet</lem>
+                            <rdg wit="#I" xml:id="rdg.3"><del>a</del><add type="corr"
+                                >v</add>égrendelet</rdg>
+                        </app> perce,</l>
+                    <l xml:id="l.16">a termés perce, a szó perce, a cselekedet perce.</l>
+                    <l rend="level_1" xml:id="l.17">Előre! <app xml:id="app.4">
+                            <lem wit="#KK" xml:id="lem.4">A</lem>
+                            <rdg wit="#I" xml:id="rdg.4"><del>a</del><add type="corr">A</add></rdg>
+                        </app> kályha zeng, a szoba zsibong, énekel</l>
+                    <l xml:id="l.18">a lámpa, ujjong a könyvsor, ugrálnak a képek, dobog</l>
+                    <l xml:id="l.19">a dob, indul a hadsereg.</l>
+                </lg>
+                <p xml:id="p.2">2.</p>
+                <lg xml:id="lg.2">
+                    <l rend="level_1" xml:id="l.20">S vajjon mindig csak vegyek és sohase adjak,</l>
+                    <l xml:id="l.21">és legyek <app xml:id="app.5">
+                            <lem wit="#KK" xml:id="lem.5">mint</lem>
+                            <rdg wit="#I" xml:id="rdg.5">min<del>d</del><add type="corr"
+                                >t</add></rdg>
+                        </app> a tenger, melybe ömlenek minden</l>
+                    <l xml:id="l.22"><app xml:id="app.6">
+                            <lem wit="#KK" xml:id="lem.6">folyamok</lem>
+                            <rdg wit="#I" xml:id="rdg.6">foly<del><gap unit="unknown"/></del><add
+                                    type="corr">am</add>ok</rdg>
+                        </app> és égő velőm mint a mély pokol, amely-</l>
+                    <l xml:id="l.23">ből nincsen visszatérés?</l>
+                    <l rend="level_1" xml:id="l.24">Mint a kemence, mint a tömlöc, mint az</l>
+                    <l xml:id="l.25">elásott kincs, töretlen dió, gyümölcstelen fa, meddő</l>
+                    <l xml:id="l.26">asszony?</l>
+                    <l rend="level_1" xml:id="l.27">Legyek mint a pártában maradt lány, mint</l>
+                    <l xml:id="l.28">a fukarok kincse, mint a felvágatlan könyv, mint</l>
+                    <l xml:id="l.29">a néma ember, vagy akit eltemettek elevenen?</l>
+                    <l rend="level_1" xml:id="l.30">Akit eltemettek elevenen, és hiába kiált és
+                        hi-</l>
+                    <l xml:id="l.31">ába döng és hiába rug és hiában él és nem él?</l>
+                    <l rend="level_1" xml:id="l.32">És legyek mint más ember, mint az utolsó</l>
+                    <l xml:id="l.33">ember, mint aki ember és nem ember?</l>
+                    <l rend="level_1" xml:id="l.34">S vajjon nem vagyok-e milliók ura, és nem</l>
+                    <l xml:id="l.35">vagyok-e hadvezér, kit milliók követnek és nem</l>
+                    <l xml:id="l.36">enyém-e mind az a hadsereg, mellyel hajdanta</l>
+                    <l xml:id="l.37">győztek, s mind az a birodalom, melyet hajdanta</l>
+                    <l xml:id="l.38">meghóditottak?</l>
+                    <l rend="level_1" xml:id="l.39">Nem vagyok-e gazdag és nem lehetek-e bőkezű?</l>
+                    <l rend="level_1" xml:id="l.40">Előre! Dobogj szivem dobja, áradj erem ára,</l>
+                    <l xml:id="l.41">eredj elmém serege!</l>
+                    <l rend="level_1" xml:id="l.42">Lobbanjon a lámpa, <app xml:id="app.7">
+                            <lem wit="#KK" xml:id="lem.7">guruljon</lem>
+                            <rdg wit="#I" xml:id="rdg.7"><seg type="variations">szálljon</seg>
+                                <seg type="variations"><add hand="handNote#c" place="above"
+                                        type="insert">guruljon</add></seg></rdg>
+                        </app> be szobámba a nagy</l>
+                    <l xml:id="l.43">idők kereke.</l>
+                </lg>
+                <p xml:id="p.3">3.</p>
+                <lg xml:id="lg.3">
+                    <l rend="level_1" xml:id="l.44">Tram..... tram......</l>
+                    <l rend="level_1" xml:id="l.45">Előre <app xml:id="app.8">
+                            <lem wit="#KK" xml:id="lem.8">barna</lem>
+                            <rdg wit="#I" xml:id="rdg.8"><add place="above" type="insert"
+                                    >barna</add></rdg>
+                        </app> óriások, kiket első <app xml:id="app.9">
+                            <lem wit="#KK" xml:id="lem.9">buja</lem>
+                            <rdg wit="#I" xml:id="rdg.9"><del><gap unit="unknown"/></del><add
+                                    type="corr">buja</add></rdg>
+                        </app> kedvében fogant</l>
+                    <l xml:id="l.46">a földanya, gigászok és angyalok szeretői, tornyok és</l>
+                    <l xml:id="l.47">titánok, egetvivó zsiványok, ismerlek benneteket, ne-</l>
+                    <l xml:id="l.48">kem nem vagytok idegenek.</l>
+                    <l rend="level_1" xml:id="l.49">Látom a sötét tagokat, a borzas szőröket; egy
+                        orosz-</l>
+                    <l xml:id="l.50">lán egész bundáját öveteken, gyökeres szálfenyvet ke-</l>
+                    <l xml:id="l.51">zetekben, földeket vállatokon, s rengeteg arcotokon</l>
+                    <l xml:id="l.52">fényes izzadság özönös csöppjeit.</l>
+                    <l rend="level_1" xml:id="l.53">Szolgáim vagytok: előre!</l>
+                    <l rend="level_1" xml:id="l.54">Rázzátok le a vizözön utolsó csöppjeit barna</l>
+                    <l xml:id="l.55">bőrötökről, nyissátok fel nagy <app xml:id="app.10">
+                            <lem wit="#KK" xml:id="lem.10">cyklopsszemetek<note type="critic"
+                                    xml:id="note.1">cyklopsszemetek: a küklópsz a görög mitológia
+                                    egyszemű óriása, melynek hatalmas, kerek szeme a homlokán
+                                    helyezkedik el. A legismertebb küklópsz a Homérosz
+                                    Odüsszeiájában szereplő Polüphémosz, Poszeidón tengeristen
+                                    fia.</note></lem>
+                            <rdg wit="#I" xml:id="rdg.10">cy<del>c</del><add type="corr"
+                                >k</add>lopsszemetek</rdg>
+                        </app>!</l>
+                    <l rend="level_1" xml:id="l.56">Lám, Daphnis és Chloé<note type="critic"
+                            xml:id="note.2">Daphnis és Chloé: az ókori görög pásztorregény, Longos
+                            Daphnis és Chloé című művének szereplői, az ártatlan, idilli pásztori
+                            szerelem alakjai, a későbbi európai bukolikus irodalom és képzőművészet
+                            visszatérő figurái.</note> a füben játszanak,</l>
+                    <l xml:id="l.57">Doris<note type="critic" xml:id="note.3">Doris: a görög
+                            mitológiában tengeri nimfa neve, illetve a bukolikus költészetben
+                            gyakran előforduló női pásztornév, a versben az idilli, pásztori világ
+                            jellegzetes alakjára tett utalás.</note> és Amaryllis<note type="critic"
+                            xml:id="note.4">Amaryllis: a pásztori költészet (főként Theokritosz és
+                            Vergilius eklogái) visszatérő nőalakja, a bukolikus hagyományban a
+                            természetes szépség és az idilli szerelem jelölője.</note> egymáshoz
+                        hajlanak; tiporjátok</l>
+                    <l xml:id="l.58">el őket; előre!</l>
+                </lg>
+                <p xml:id="p.4">4.</p>
+                <lg xml:id="lg.4">
+                    <l rend="level_1" xml:id="l.59">Kelj ki gulyáidból, <app xml:id="app.11">
+                            <lem wit="#KK" xml:id="lem.11"/>
+                            <rdg wit="#I" xml:id="rdg.11"><del>balzsamos Fáráó</del></rdg>
+                        </app> Egyip-</l>
+                    <l xml:id="l.60">tom fia, balzsamos Fáráó, bontsd le a képlepelt,</l>
+                    <l xml:id="l.61">mely avult testedet borítja.</l>
+                    <l rend="level_1" xml:id="l.62">Fel, rabszolgák, barmok és zsidók;
+                        jósoljatok</l>
+                    <l xml:id="l.63">a háborura, égnéző mágusok.</l>
+                    <l rend="level_1" xml:id="l.64">Fényes az ég, tisztúlt a rengeteg, árad a</l>
+                    <l xml:id="l.65">Nílus, árnyat vet a szfinksz.</l>
+                    <l rend="level_1" xml:id="l.66">Jer hajóiddal, fürge <app xml:id="app.12">
+                            <lem wit="#KK" xml:id="lem.12">feniciai</lem>
+                            <rdg wit="#I" xml:id="rdg.12">fenic<del><gap unit="unknown"/></del><add
+                                    type="corr">iai</add></rdg>
+                        </app>; görög</l>
+                    <l xml:id="l.67">róka, kerüld a Szcillákat.<note type="critic" xml:id="note.5"
+                            >Szcilla: Szkülla a görög mitológiában hatfejű tengeri szörnyeteg. Egy
+                            sziklán lakik egy keskeny tengerszorosnál, s a közel haladó hajókról
+                            elragadja a matrózokat. A mítosz szerint a szoros másik oldalán
+                            Kharübdisz örvénye található, ezért a hajósoknak két halálos veszély
+                            között kell áthaladniuk. Többes számban a különféle veszélyeket,
+                            fenyegető akadályokat jelöli.</note></l>
+                    <l rend="level_1" xml:id="l.68">Mind az enyémek vagytok.</l>
+                    <l rend="level_1" xml:id="l.69">Enyém vagy Xerxes,<note type="critic"
+                            xml:id="note.6">Xerxes: Xerxész (i. e. 519 – i. e. 465) perzsa
+                            nagykirály a görög–perzsa háborúk idején.</note> fodros szakálloddal,
+                        sok</l>
+                    <l xml:id="l.70">őrzött kincseddel, tengernyi népeddel: verd a hida-</l>
+                    <l xml:id="l.71">kat, nekem vered! Enyém vagy Miltiades;<note type="critic"
+                            xml:id="note.7">Miltiades: Miltiadész (i. e. 555/550 – i. e. 489) athéni
+                            hadvezér, a marathóni győzelem irányítója, a görög katonai ellenállás
+                            alakja.</note> Periklesz<note type="critic" xml:id="note.8">Perikles:
+                            Periklész (i. e. 495 – i. e. 429) Athén vezető államférfija a klasszikus
+                            korban.</note></l>
+                    <l xml:id="l.72">nekem építetsz; <app xml:id="app.13">
+                            <lem wit="#KK" xml:id="lem.13"/>
+                            <rdg wit="#I" xml:id="rdg.13"><del>és Laisz is</del></rdg>
+                        </app> Aspasia<note type="critic" xml:id="note.9">Aspasia: (i. e. 480 – i.
+                            e. 400) Periklész köréhez tartozó, művelt nő. Az ókori források az
+                            athéni szellemi élet befolyásos szereplőjeként említik.</note> enyém!
+                            Phidiász<note type="critic" xml:id="note.10">Phidiász: Pheidiász (i. e.
+                            500 – i. e. 430 körül) a klasszikus görög szobrászat kiemelkedő mestere,
+                            az Akropolisz építkezéseinek irányítója, illetve a Parthenón
+                            díszítésének alkotója.</note></l>
+                    <l xml:id="l.73">nekem faragsz; Demoszthenész,<note type="critic"
+                            xml:id="note.11">Demoszthenész: Démoszthenész (i. e. 384 – i. e. 322)
+                            athéni szónok és politikus, beszédei az ókori retorika
+                            csúcsteljesítményei közé tartoznak.</note> kardnál élesebb</l>
+                    <l xml:id="l.74">nyelveddel, nekem beszélsz. Arisztophanesz<note type="critic"
+                            xml:id="note.12">Arisztophanesz: Arisztophanész (i. e. 450 k.– i. e.
+                            386) athéni komédiaköltő, szatirikus társadalomkritikák szerzője.</note>
+                        tréfáit</l>
+                    <l xml:id="l.75">én élvezem, Aiszkhylosz<note type="critic" xml:id="note.13"
+                            >Aiszkhylosz: Aiszkhülosz (i. e. 525 – i. e. 456) athéni tragédiaköltő,
+                            a görög dráma egyik megalapozója.</note>
+                        <app xml:id="app.14">
+                            <lem wit="#KK" xml:id="lem.14">kit</lem>
+                            <rdg wit="#I" xml:id="rdg.14"><del><gap unit="unknown"/></del><add
+                                    type="corr">k</add>it</rdg>
+                        </app> emel, mint engem? Én</l>
+                    <l xml:id="l.76">aratom, amit Isten vetett.</l>
+                </lg>
+                <p xml:id="p.5">5.</p>
+                <lg xml:id="lg.5">
+                    <l rend="level_1" xml:id="l.77">De <app xml:id="app.15">
+                            <lem wit="#KK" xml:id="lem.15">csitt</lem>
+                            <rdg wit="#I" xml:id="rdg.15">csi<del><gap unit="unknown"/></del><add
+                                    type="corr">tt</add></rdg>
+                        </app>, messze nyugatról, Heszperiából<note type="critic" xml:id="note.14"
+                            >Heszperia (gör.): a görög hagyományban Itália megnevezése, jelentése:
+                            „nyugati föld”, „nyugati ország”.</note></l>
+                    <l xml:id="l.78">komor férfiak jőnek; <app xml:id="app.16">
+                            <lem wit="#KK" xml:id="lem.16">s</lem>
+                            <rdg wit="#I" xml:id="rdg.16"><del><gap unit="unknown"/></del><add
+                                    type="corr">s</add></rdg>
+                        </app>kikelt a trójai mag. Pik-</l>
+                    <l xml:id="l.79">kelyes loricával<note type="critic" xml:id="note.15">lorica
+                            (lat.): az ókori hadviselésben használt mellvért, itt a katonai fegyelem
+                            és fegyverzet jelölője.</note> szembesedik a meztelen térd</l>
+                    <l xml:id="l.80">és áttetsző köldök. <app xml:id="app.17">
+                            <lem wit="#KK" xml:id="lem.17"/>
+                            <rdg wit="#I" xml:id="rdg.17"><del>S nyugaton, az ormot</del></rdg>
+                        </app> S vala-</l>
+                    <l xml:id="l.81">hol, az oroszlántalpu <app xml:id="app.18">
+                            <lem wit="#KK" xml:id="lem.18">városban</lem>
+                            <rdg wit="#I" xml:id="rdg.18">város<del><gap unit="unknown"/></del><add
+                                    type="corr">b</add>an</rdg>
+                        </app>, a Városban, a</l>
+                    <l xml:id="l.82">legmagasabb helyen, ahonnan Hercules oszlopá-<note
+                            type="critic" xml:id="note.16">Hercules oszlopa: Hercules, azaz
+                            Héraklész görög mitológiai alak, nagyerejű hős, Zeusz fia, anyja a
+                            halandó Alkméné. Zeusz felesége, Héra bosszút esküdött a fiú ellen:
+                            megbabonázta, hogy saját kezével végezzen gyermekeivel. Ezután
+                            Héraklészt – gyilkos lévén – száműzték otthonából, majd Mükéné
+                            királyának szolgálatába állva kiállt tizenkét próbatételt, hogy tisztára
+                            mossa a nevét és megszerezze a halhatatlanságot. A „Hercules oszlopa(i)”
+                            a görög mitológiában a világ nyugati határát jelölő pont; földrajzi
+                            értelemben a Gibraltári-szoros megnevezése.</note></l>
+                    <l xml:id="l.83">ig látni: éhes tömeg ordít és királyok ülnek ta-</l>
+                    <l xml:id="l.84">nácsokat.</l>
+                    <l rend="level_1" xml:id="l.85">Jertek szónokok és hadvezérek<app
+                            xml:id="app.19">
+                            <lem wit="#KK" xml:id="lem.19"/>
+                            <rdg wit="#I" xml:id="rdg.19"><add hand="handNote#c" place="above"
+                                    type="insert"><del>s</del></add></rdg>
+                        </app>, jertek ruszti-</l>
+                    <l xml:id="l.86">kusok és fajtalanok, <app xml:id="app.20">
+                            <lem wit="#KK" xml:id="lem.20">szkurrák<note type="critic"
+                                    xml:id="note.17">szkurra: a <hi rend="italic">scurra</hi> (lat.)
+                                    az ókori Rómában hivatásos társasági nevettető, a szatirikus,
+                                    alantas szórakoztatás alakja.</note> és paraziták</lem>
+                            <rdg wit="#I" xml:id="rdg.20"><add hand="handNote#c" place="above"
+                                    type="insert">szkurrák és paraziták</add></rdg>
+                        </app> hadseregemből ki nem ma-</l>
+                    <l xml:id="l.87">radhattok. Előre, <app xml:id="app.21">
+                            <lem wit="#KK" xml:id="lem.21">vexillumok<note type="critic"
+                                    xml:id="note.18">vexillum (lat.): római katonai zászló, a
+                                    hadsereg egységeit jelölő jelvény.</note></lem>
+                            <rdg wit="#I" xml:id="rdg.21">vexill<del><gap unit="unknown"/></del><add
+                                    type="corr">u</add>mok</rdg>
+                        </app>, signumok<note type="critic" xml:id="note.19">signum (lat.): díszes
+                            hadijelvény, az egyes katonai alakulatok azonosítója.</note> és
+                        sasok,</l>
+                    <l xml:id="l.88">húzzatok braccát,<note type="critic" xml:id="note.20">bracca
+                            (lat.): az ókori északi és provinciális népeknél viselt nadrágfajta, a
+                            római kultúrától idegen viselet jelölője.</note> kemény cisalpin<note
+                            type="critic" xml:id="note.21">cisalpin (lat.): az Alpok innenső oldalán
+                            élő.</note> legények,</l>
+                    <l xml:id="l.89">jertek északra hű fiai a <app xml:id="app.22">
+                            <lem wit="#KK" xml:id="lem.22">farkasanyának</lem>
+                            <rdg wit="#I" xml:id="rdg.22">farkasanyána<del><gap unit="unknown"
+                                    /></del><add type="corr">k</add></rdg>
+                        </app>, hagy-</l>
+                    <l xml:id="l.90">játok a romlott epigrammagyárost és a vánkosai-</l>
+                    <l xml:id="l.91">ba fuldokló császárt.</l>
+                </lg>
+                <p xml:id="p.6">6.</p>
+                <lg xml:id="lg.6">
+                    <l rend="level_1" xml:id="l.92">Szőke fiai a ködnek és messze hegyeknek,</l>
+                    <l xml:id="l.93">üdvözöllek. Legjobb katonáim vagytok, csontos-</l>
+                    <l xml:id="l.94">arcu fickók és valóban sok hálával tartozom nek-</l>
+                    <l xml:id="l.95">tek. De tiszteljétek a züllött rajongókat, akiknek</l>
+                    <l xml:id="l.96">örökébe léptek, s ne feledkezzetek meg az utolsó is-</l>
+                    <l xml:id="l.97">tenről, aki karjára vette a nyomorultakat.</l>
+                    <l rend="level_1" xml:id="l.98">Eljön az idő, amikor <app xml:id="app.23">
+                            <lem wit="#KK" xml:id="lem.23">ti</lem>
+                            <rdg wit="#I" xml:id="rdg.23"><del><gap unit="unknown"/></del><add
+                                    type="corr">t</add>i</rdg>
+                        </app> is ilyen züllött</l>
+                    <l xml:id="l.99">rajongók lesztek, keresitek, kétségbeesve a régit és az</l>
+                    <l xml:id="l.100">ujat, beszéltek latinul és volapükül.<note type="critic"
+                            xml:id="note.22">volapükül: a <hi rend="italic">volapük</hi> a Johann
+                            Martin Steyer (1831–1912) által kidolgozott mesterséges nemzetközi
+                            nyelv, a versben az egységes kommunikáció utópisztikus kísérleteire
+                            utal.</note> Eljön az idő,</l>
+                    <l xml:id="l.101">mikor ezer látcső, megannyi bábeli torony,<note type="critic"
+                            xml:id="note.23">bábeli torony: az ószövetségi Bibliában szereplő város
+                            épülete, melynek építése közben Isten parancsára az emberek nyelve
+                            összezavarodott, ezért képtelenek voltak megérteni egymást.</note>
+                        mered</l>
+                    <l xml:id="l.102">az égre; s jőnek vitézek kereszt jele helyett a vakoló</l>
+                    <l xml:id="l.103">kanál jelével<note type="critic" xml:id="note.24">a vakoló
+                            kanál jelével: a vakoló kanál a szabadkőművesség egyik jelképe, mely itt
+                            a keresztény jelképrendszert felváltó világi-humanista eszmékre
+                            utal.</note> is. Eljön az idő – – – – – –</l>
+                    <l xml:id="l.104">– – – – – – – – – – – –</l>
+                </lg>
+                <p xml:id="p.7">7.</p>
+                <lg xml:id="lg.7">
+                    <l rend="level_1" xml:id="l.105">Meguntam.</l>
+                    <l rend="level_1" xml:id="l.106">Ó de kicsi mindez; de kevés és kicsi az én</l>
+                    <l xml:id="l.107">hadseregem. És ki ellen menjek és van-e <app xml:id="app.24">
+                            <lem wit="#KK" xml:id="lem.24">akire</lem>
+                            <rdg wit="#I" xml:id="rdg.24"><del><gap unit="unknown"/></del><add
+                                    type="corr">ak</add>ire</rdg>
+                        </app> érde-</l>
+                    <l xml:id="l.108">mes harcba menni? És győzök-e vagy legalább bu-</l>
+                    <l xml:id="l.109">kom-e?</l>
+                    <l rend="level_1" xml:id="l.110">És nem jobb-e aludni?</l>
+                    <l rend="level_1" xml:id="l.111">Kályha, szoba, lámpa, könyvek, képek alsza-</l>
+                    <l xml:id="l.112">nak. Boldog aki alszik.</l>
+                    <l rend="level_1" xml:id="l.113">Boldogok a lelki szegények mert ők bírják</l>
+                    <l xml:id="l.114">az álmot.</l>
+                    <l rend="level_1" xml:id="l.115">Én is alszom már: vessétek meg az ágyot; én</l>
+                    <l xml:id="l.116">nem lehetek hadvezér mert beteg vagyok és min-</l>
+                    <l xml:id="l.117">den árt az idegeimnek.</l>
+                    <l rend="level_1" xml:id="l.118">Majd más… talán más…</l>
+                </lg>
+                <p xml:id="p.8"><app xml:id="app.25">
+                        <lem wit="#KK" xml:id="lem.25"/>
+                        <rdg wit="#I" xml:id="rdg.25"><seg type="signature">Babits
+                            Mihály</seg><!--jobbra zárt  --></rdg>
+                    </app></p>
+            </div>
+        </body>
+    </text>
+</TEI>

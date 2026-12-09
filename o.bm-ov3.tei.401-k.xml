@@ -1,0 +1,459 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">401.</title>
+                <title key="body" n="4012" type="main">Május huszonhárom Rákospalotán</title>
+                <title type="sub">1912</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.401-k</idno>
+                <ref target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.401-k.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat, megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Kézirat: <hi rend="bold">k</hi>
+                        <bibl>PIM V. 949.</bibl> 2 f.; 1. f. rektó–2. f. rektó, tintaírású tisztázat
+                        aláírással, rajta ceruzaírással utasítás a nyomda számára: „Borgis kétszer
+                        ritka!”</p>
+                    <p xml:id="crit.1.p.3">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 5,
+                            11. sz. (1912. jún. 1.): 913–914.</bibl> – További megjelenések:
+                                <bibl><hi rend="italic">Népszava</hi>, 1912. jún. 2., 9.</bibl> (A
+                            <hi rend="italic">Nyugat</hi> szövegének átvétele, szövegromlással.);
+                            <bibl>R1 100–101</bibl>; <bibl>SzMFSzK 28–29</bibl>; <bibl>R2
+                            102–103</bibl>; <bibl>Hé 84–85</bibl>; <bibl>V 240–241</bibl>; <bibl>ÖV
+                            216–217.</bibl></p>
+                    <p xml:id="crit.1.p.4"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.5">A fennmaradt tisztázaton látható javítások kisebb betű-
+                        és írásjelkorrekciókat, valamint szóalakok pontosítását dokumentálják.</p>
+                    <p xml:id="crit.1.p.6">Alapszövegünk az ÖV. Ezzel azonos a V szövege. A 22. sor
+                        végének és a 23. elejének átalakításában szerzői beavatkozást gyanítunk. A
+                        39. sor nyilvánvaló sajtóhibáját javítottuk. A SzMFSzK szövegeltéréseit
+                        részint sajtóhibák, részint a szerkesztői önkény idézhette elő.</p>
+                    <p xml:id="crit.1.p.7">Javításaink:</p>
+                    <p xml:id="crit.1.p.8">39. A <hi rend="italic">Másnak</hi> utáni pontosvesszőt
+                        kettőspontra javítottuk a korábbi források alapján.</p>
+                    <p xml:id="crit.1.p.9"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.10"><persName>Szilasi Vilmos</persName> kötetének bejegyzése
+                        szerint a <title><hi rend="italic">Május huszonhárom
+                            Rákospalotán</hi></title> keletkezése: „1912”. (<bibl><hi
+                                rend="smallcaps">Kelevéz</hi> 1994, 757.</bibl>) A kéziratkatalógus
+                        a <persName>Reichard Piroska</persName> hagyatékából <persName>Juhász
+                            Jenőné</persName> tulajdonába, majd 1961-ben a Petőfi Irodalmi Múzeumba
+                        került verskéziratot 1912. májusra datálja, a kronológia pedig a vers
+                        keletkezésének dátumaként a 1912. május 23. utáni időintervallumot adja meg.
+                        Mivel az első nyomtatott megjelenés a <title><hi rend="italic"
+                            >Nyugat</hi></title> 1912. június 1-jei száma, ezért a keletkezés
+                        időpontjának meghatározására az 1912. május 23. és 1912. június 1. közötti
+                        intervallumot tartjuk a legpontosabbnak.</p>
+                    <p xml:id="crit.1.p.11">A vers közvetlen háttere az 1912. május 23-i nagyszabású
+                        budapesti munkástüntetés, melyre az utókor „vérvörös csütörtökként”
+                        hivatkozik. A hadsereg igencsak erőszakos fellépése egyértelműen átalakítja
+                        a kortársak önértelmezését, a történtek pedig a közéleti és kulturális
+                        diskurzus középpontjába kerülnek, és sürgető megszólalási kényszert
+                        teremtenek az irodalmi alkotók számára. A tüntetést az ellenzékben működő
+                        Szociáldemokrata Pártnak az ország munkásságát megszólító felhívása indítja
+                        el. A szociáldemokrata mozgalom már az 1870-es évektől kezdve jelen van
+                            <placeName>Magyarország</placeName>on, és a századfordulóra kiterjedt
+                        szervezeti hálózatot alakít ki, a párt céljai között szerepel a politikai
+                        jogok kiterjesztése, a munkakörülmények javítása és a társadalmi
+                        egyenlőtlenségek csökkentése. A munkásság körében fontos szerephez jut az
+                        önszerveződés, a segélyezés, valamint az önképzés intézményrendszere. A
+                        századfordulótól városonként munkásotthonok és szakszervezeti székházak
+                        létesülnek, melyek kulturális, illetve közéleti központként működnek, s
+                        ezekben könyvtárak, énekkarok, illetve színjátszó csoportok kapnak helyet,
+                        valamint tanfolyamokat és vitákat is szerveznek, emellett a munkásmozgalom
+                        szakmai és politikai kérdésekkel egyaránt foglalkozó sajtóval is
+                        rendelkezik. Az önálló pártjuk 1890-ben alakul meg, és innentől parlamenti
+                        érdekérvényesítésre törekszenek, a legfontosabb politikai követelésük pedig
+                        az általános és titkos, a nőkre is kiterjedő választójog, mely törekvést a
+                        polgári demokraták és a radikális irányzatok is támogatják. A választási
+                        rendszer ekkor rendkívül elavult, ugyanis az 1848-as törvényi keretek
+                        határozzák meg azt, a szavazati jogot vagyoni és adócenzushoz kötik, mely a
+                        társadalom igencsak jelentős részét kizárja a politikai részvételből. Ennek
+                        a helyzetnek az a nyilvánvaló következménye, hogy a nők és a vagyontalanok
+                        jogfosztottsága válik a demokratikus gondolkodás egyik legégetőbb
+                        problémájává, ráadásul további politikai feszültségeket eredményez, hogy
+                        1912 májusában a parlamentben <persName>Tisza István</persName>t választják
+                        meg házelnökké. <persName>Tisza</persName> az ellenzéki felszólalásokat
+                        korlátozó obstrukciós szabályozással próbálja megszilárdítani a kormány
+                        mozgásterét, a viták önkényes mederbe terelése ugyanakkor ellehetetleníti a
+                        választójogi reform érdemi tárgyalását, a Szociáldemokrata Párt ezért
+                        meghozza azt a döntést, miszerint minderre tömeges politikai fellépéssel
+                        kell reagálni. A szervezett munkásság erejét jól mutatja, hogy országszerte
+                        több város is csatlakozik a budapesti megmozdulásokhoz. A fővárosban május
+                        23-án leginkább külvárosi munkásokból álló százezres tömeg gyűlik össze, a
+                        demonstrálókat rendőrök veszik körül, és megkísérelik feltartóztatni őket, a
+                        tömeg azonban nem oszlik szét, és továbbra is az általános választójogot,
+                        valamint <persName>Tisza</persName> távozását követeli. <persName>Lukács
+                            László</persName> miniszterelnök <persName>Tisza</persName>
+                        egyetértésével tízezer fős katonai erőt vezényel ki a tüntetők ellen, a
+                        Parlament felé haladó menet során a hadsereg vezetői tűzparancsot adnak, a
+                        katonák géppuskával lőnek a tömegbe, mely példátlan brutalitásnak számított,
+                        s az összecsapások során öt civil és egy rendőr veszíti életét, és száznál
+                        is többen megsebesülnek. A Szociáldemokrata Párt végül visszavonulásra
+                        szólítja fel a demonstrálókat, ám addigra a helyzet már kicsúszik az
+                        irányítás alól. A tüntetés nem hoz közvetlen politikai eredményt, sőt, az
+                        1913- ban elfogadott törvények tovább szűkítik a demokratikus jogokat, s az
+                        általános és titkos, a nőkre is kiterjedő választójogot végül csak az
+                        1918-as Károlyi-kormány vezeti be. (Az események részletes összefoglalását
+                        lásd <bibl><hi rend="smallcaps">Lévai</hi> 2020.</bibl>)</p>
+                    <p xml:id="crit.1.p.12">Babits az események idején
+                            <placeName>Rákospalotá</placeName>n tartózkodik, s tervei szerint a
+                        hosszabb külföldi útra induló <persName>Dienes Pál</persName>lal találkozott
+                        volna <placeName>Budapest</placeName>en, ám a tüntetés napján a közlekedés
+                        megbénul, a villamosforgalom leáll, így nem tud a fővárosba utazni. Erről
+                            <persName>Osvát Ernő</persName>nek írt, (napra pontosan nem datált)
+                        levelében is beszámol: „A híres csütörtökön villanyosom nem közlekedett és
+                        nem tudtam <placeName>Pest</placeName>re bemenni […]. Ahelyett hogy
+                        felkerestem volna, írtam hirtelen egy verset az Ön számára, hirtelen el is
+                        küldöm – jó-e rossz-e nem tudom”. (<bibl><hi rend="smallcaps">Babits</hi>
+                            2003b, 138.</bibl>) <persName>Osvát</persName> pozitívan nyilatkozik a
+                        költeményről, s egyben gyorsan reagál az aktuális eseményekre, hiszen a
+                                <title><hi rend="italic">Nyugat</hi></title> nem sokkal a tüntetés
+                        után, a június 1-jei lapszámban közzé is teszi a verset. A vers sajátos
+                        perspektívája abból adódik, hogy a versbeszélő a külváros nyugalmából
+                        szemléli a fővárosban zajló eseményeket. <placeName>Rákospalota</placeName>
+                        csendje szembekerül a pesti utcák erőszakos történéseivel, ám ez a nyugalom
+                        cseppet sem idilli, ugyanis mindez lehetőséget ad a társadalomban
+                        érzékelhető feszültségek végiggondolására. Ezt a vers nyelvi szerkezetében
+                        is érzékelhetjük, ugyanis az alliterációk elkülönítik a vidéki térhez
+                        kapcsolódó „cs” hangsort, valamint a városi eseményekhez társított „r”
+                        hangzást: „Nádas eresznek alatta topázszemü tengericső csügg. / Hószinü fal,
+                        kék árny. Csend, csak a fecske csicserg”, illetve „Visztek-e még ma odáig,
+                        ahol most csörren az ablak, / hol most csorran a vér, forran a forradalom?”
+                        A költemény zárlatában megszülető felismerés szerint a forradalom
+                        elkerülhetetlen és szükségszerű történelmi folyamat, ez azonban az azonnali
+                        cselekvés nyelve helyett szemlélődő, reflexív módon fogalmazódik meg, mely a
+                        későbbi recepció egyik vitapontjává vált. <persName>Király István</persName>
+                        értelmezése szerint Babits kívülálló pozíciója megkülönbözteti őt
+                            <persName>Ady Endre</persName> történetileg „felülálló”, forradalmi
+                        látásmódjától, <persName>Rába György</persName> pedig később részletesen
+                        vitatja ezt az álláspontot, s Babits reflexív magatartásának politikai
+                        súlyát hangsúlyozza. (<bibl><hi rend="smallcaps">Király</hi> 1972</bibl>;
+                                <bibl><hi rend="smallcaps">Rába</hi> 1981, 404.</bibl>)</p>
+                    <p xml:id="crit.1.p.13"><persName>Rába</persName> szerint a <title><hi
+                                rend="italic">Május huszonhárom Rákospalotán</hi></title> műfajilag
+                            <hi rend="italic">nenia,</hi> vagyis antik eredetű gyászdal, a
+                        disztichon az elégia, illetve a közösségi gyászének versformája, melyet a
+                        magyar irodalomban például <persName>Kisfaludy Károly</persName>
+                        <title><hi rend="italic">Mohács</hi></title>a is történelmi-közösségi sirató
+                        funkcióban használ. Babits ennek a hagyománynak a folytatójaként alkalmazza
+                        a disztichont a munkástüntetés halottainak megsiratására, ezáltal egy
+                        aktuális, történelmi esemény emlékezetének szolgálatába állítja a klasszikus
+                        gyászdalt. (<bibl><hi rend="smallcaps">Rába</hi> 1981, 404.</bibl>)</p>
+                    <p xml:id="crit.1.p.14">Elsőként a <title><hi rend="italic">Nyugat</hi></title>
+                        1912. június 1-jei számában közlik a verset, másnap pedig, Babits engedélye
+                        nélkül, a <title><hi rend="italic">Népszava</hi></title> is átveszi, ami a
+                        költő és a lap közti korábbi feszültségek fényében igencsak figyelemre
+                        méltó. Babits a <hi rend="italic"><title>Nyugat</title></hi> következő
+                        számában Önkommentár című írásában elutasítja a vers politikai
+                        kisajátítását, a költemény közéleti érvényességét azonban fenntartja: „ha a
+                        magamén kívül még valakinek az érzelmeit is kifejezni akarta, az nem egy
+                        párt volt, hanem az egész <placeName>Magyarország</placeName>, ahol ma már
+                        nincs ember, aki ne érezné, hogy rettenetesen összebonyolódott
+                        hazugságainkban megmaradni lehetetlen, azért közeledünk az őszinteséghez,
+                        aminek a neve felülről államcsíny, alulról forradalom. […] Én hű katonája
+                        akarok lenni a jövendő <placeName>Magyarország</placeName>nak, melynek
+                        igazságtalanságok, előítéletek és hazugságok helyett őszinteség, szeretet és
+                        szabadság lesz az alapja. Gyáva nem vagyok, ha új állapotot kívánni
+                        forradalom, forradalmár vagyok. De semmi közöm pártokhoz, s kivált ahhoz a
+                        párthoz, mely mikor saját felelősségére közös akciót nem mer csinálni,
+                        egyéni felelősség harcába uszítja a szegény, végletekig felizgatott népet.”
+                                (<bibl><hi rend="smallcaps">Babits</hi> 1912, 1074.</bibl>) Az
+                        események több, a <title><hi rend="italic">Nyugat</hi></title> köréhez
+                        tartozó szerzőt is reflexióra késztetnek, a már említett
+                            <persName>Ady</persName> két költeményében (a <title><hi rend="italic"
+                                >Rohanunk a forradalomba</hi></title> és a <title><hi rend="italic"
+                                >Rengj csak, Föld</hi></title> című versekben) utal a tüntetésre, a
+                        vérvörös csütörtök emellett <persName>Kaffka Margit</persName>
+                        <title><hi rend="italic">Állomások</hi></title> című regényében, valamint
+                            <persName>Kosztolányi Dezső</persName>
+                        <title><hi rend="italic">Emlék 1912. május 23-ról</hi></title> című
+                        tárcájában is megjelenik.</p>
+                    <p xml:id="crit.1.p.15">Babits a <title><hi rend="italic">Recitativ</hi></title>
+                        kötetben az alkalmi verseket közlő <title><hi rend="italic">Οίκεία καί
+                                καίρια</hi></title> című ciklusba illeszti a költeményt.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness rend="ink" style="fair-copy" xml:id="I">k PIM V. 949.</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1912-05-23" to="1912-06-01">1912. május 23. és 1912. június 1.
+                    között</date>
+                <placeName> Rákospalota</placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title">
+                    <app xml:id="app.1">
+                        <lem wit="#KK" xml:id="lem.1">Május huszonhárom Rákospalotán</lem>
+                        <rdg wit="#I" xml:id="rdg.1"><hi rend="doubleunderline">Május huszonhárom
+                                Rákospalotán</hi></rdg>
+                    </app></head>
+                <head type="subtitle"><app xml:id="app.2">
+                        <lem wit="#KK" xml:id="lem.2">1912.</lem>
+                        <rdg wit="#I" xml:id="rdg.2"/>
+                    </app></head>
+                <p xml:id="p.1"><app xml:id="app.3">
+                        <lem wit="#KK" xml:id="lem.3">1.</lem>
+                        <rdg wit="#I" xml:id="rdg.3">1</rdg>
+                    </app></p>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Pest utcái között rohanó nép, puskalövések,</l>
+                    <l rend="level_1" xml:id="l.2">rendőr, tört üvegek, népszava, forradalom.</l>
+                    <l xml:id="l.3">Én egyedül tehetetlenül itt számlálom a percet</l>
+                    <l rend="level_1" xml:id="l.4">nincs hír, nincs <app xml:id="app.4">
+                            <lem wit="#KK" xml:id="lem.4">újság,</lem>
+                            <rdg wit="#I" xml:id="rdg.4">ujság,</rdg>
+                        </app> villanyosom megakadt.</l>
+                    <l xml:id="l.5">Néma falun lakom én, hol még az ebek sem ugatnak,</l>
+                    <l rend="level_1" xml:id="l.6">nem bőgnek tehenek, még a malac se visít.</l>
+                    <l xml:id="l.7">Nádas <app xml:id="app.5">
+                            <lem wit="#KK" xml:id="lem.5">eresznek</lem>
+                            <rdg wit="#I" xml:id="rdg.5">e<del><gap unit="unknown"/></del><add
+                                    type="corr"><gap unit="unknown"/>r</add>esznek</rdg>
+                        </app> alatta topázszemü tengericső<note type="critic" xml:id="note.1"
+                            >tengericső: kukoricacső; a tengeri (eredetileg tengeri búza) elnevezés
+                            arra utal, hogy a növény a tengeren túlról, Amerikából jutott el
+                            Európába.</note> csügg.</l>
+                    <l rend="level_1" xml:id="l.8">Hószinü fal, kék árny. Csend, csak a fecske
+                        csicserg.</l>
+                    <l xml:id="l.9">Csak ha a villanyos átrohan itt (és mint a tehén bőg)</l>
+                    <l rend="level_1" xml:id="l.10">sejteni a város szörnyeteges <app xml:id="app.6">
+                            <lem wit="#KK" xml:id="lem.6">közelét.</lem>
+                            <rdg wit="#I" xml:id="rdg.6">közelét</rdg>
+                        </app></l>
+                    <l xml:id="l.11">Ám most alszik a táj: egy döglött villanyos állong.</l>
+                    <l rend="level_1" xml:id="l.12">Ó bús villanyosom! bús ez a néma világ!</l>
+                    <l xml:id="l.13">Bús e méla falún az üres sínekre merengni.</l>
+                    <l rend="level_1" xml:id="l.14">Ó jövevény sínek, visztek-e még ma tovább?</l>
+                    <l xml:id="l.15">Visztek-e még ma <app xml:id="app.7">
+                            <lem wit="#KK" xml:id="lem.7">odáig,</lem>
+                            <rdg wit="#I" xml:id="rdg.7">odáig</rdg>
+                        </app> ahol most csörren az ablak,</l>
+                    <l rend="level_1" xml:id="l.16">hol most csorran a vér, forran a forradalom?</l>
+                    <l xml:id="l.17">hol zajgó tömegen most úr a néma Petőfi</l>
+                    <l rend="level_1" xml:id="l.18">s sarkra az Eszme kiáll isteni ríma gyanánt;</l>
+                    <l xml:id="l.19">hol tán míg irom <app xml:id="app.8">
+                            <lem wit="#KK" xml:id="lem.8">ezt,</lem>
+                            <rdg wit="#I" xml:id="rdg.8">ezt</rdg>
+                        </app> Magyarország nagy betegágyán</l>
+                    <l rend="level_1" xml:id="l.20">vér és kínok közt <app xml:id="app.9">
+                            <lem wit="#KK" xml:id="lem.9">megszületett</lem>
+                            <rdg wit="#I" xml:id="rdg.9">meg<del><gap unit="unknown"/></del><add
+                                    type="corr">s</add>zületett</rdg>
+                        </app> a <app xml:id="app.10">
+                            <lem wit="#KK" xml:id="lem.10">Jövő.</lem>
+                            <rdg wit="#I" xml:id="rdg.10"><del>j</del><add type="corr"
+                                >J</add>övő</rdg>
+                        </app></l>
+                </lg>
+                <p xml:id="p.2">2.</p>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.21">Ó te Jövő, aki jössz és senkise <app xml:id="app.11">
+                            <lem wit="#KK" xml:id="lem.11">sejti,</lem>
+                            <rdg wit="#I" xml:id="rdg.11">sejti</rdg>
+                        </app> hogy itt vagy;</l>
+                    <l rend="level_1" xml:id="l.22">jössz és senkise lát; jössz sürü fátyol <app
+                            xml:id="app.12">
+                            <lem wit="#KK" xml:id="lem.12">alatt,</lem>
+                            <rdg wit="#I" xml:id="rdg.12">alatt.</rdg>
+                        </app></l>
+                    <l xml:id="l.23"><app xml:id="app.13">
+                            <lem wit="#KK" xml:id="lem.13">mit</lem>
+                            <rdg wit="#I" xml:id="rdg.13">Mit</rdg>
+                        </app> hoztál, idegen? mit, mit <app xml:id="app.14">
+                            <lem wit="#KK" xml:id="lem.14">viszel el?</lem>
+                            <rdg wit="#I" xml:id="rdg.14">viszel-el?</rdg>
+                        </app> van-e célod</l>
+                    <l rend="level_1" xml:id="l.24">vagy boros emberként ingatod útaidat?</l>
+                    <l xml:id="l.25"><app xml:id="app.15">
+                            <lem wit="#KK" xml:id="lem.15">Ah,</lem>
+                            <rdg wit="#I" xml:id="rdg.15">Ah</rdg>
+                        </app> boros is vagy már ezer őrült eszme borától.</l>
+                    <l rend="level_1" xml:id="l.26">Álmodsz s kóros vágy szennyezi álmod <app
+                            xml:id="app.16">
+                            <lem wit="#KK" xml:id="lem.16">izét!</lem>
+                            <rdg wit="#I" xml:id="rdg.16">izét.</rdg>
+                        </app></l>
+                    <l xml:id="l.27">Álom vagy magad: a mult álma, ki halni szeretne,</l>
+                    <l rend="level_1" xml:id="l.28">s <app xml:id="app.17">
+                            <lem wit="#KK" xml:id="lem.17">sír,</lem>
+                            <rdg wit="#I" xml:id="rdg.17">sir</rdg>
+                        </app> hogy mindene fáj s nem lehet így betegen.</l>
+                    <l xml:id="l.29">Jöjjön az elhazugult életre halálos igazság,</l>
+                    <l rend="level_1" xml:id="l.30">lesben az utcákon álljon a kósza halál:</l>
+                    <l xml:id="l.31">minden mindegy <app xml:id="app.18">
+                            <lem wit="#KK" xml:id="lem.18">már!</lem>
+                            <rdg wit="#I" xml:id="rdg.18">már<del>?</del><add type="corr"
+                                >!</add></rdg>
+                        </app> zúgjon fel a tengerek alja!</l>
+                    <l rend="level_1" xml:id="l.32">hányódjon fel a <app xml:id="app.19">
+                            <lem wit="#KK" xml:id="lem.19">geny!</lem>
+                            <rdg wit="#I" xml:id="rdg.19">genny!</rdg>
+                        </app> jöjjön a forradalom!</l>
+                    <l xml:id="l.33">Jöjjön a barbárság! jöjjön legalább az <app xml:id="app.20">
+                            <lem wit="#KK" xml:id="lem.20">igazság,</lem>
+                            <rdg wit="#I" xml:id="rdg.20">igazság</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.34">annyi hazugság és elmulatások után!</l>
+                    <l xml:id="l.35">Jöjjön a lázálom, mely minden bűnt kibeszél majd:</l>
+                    <l rend="level_1" xml:id="l.36">egynek mondja: „Jogok gyáva barátja,
+                        remegj!”</l>
+                    <l xml:id="l.37">Másnak: „Ajkaidon kopott szó lett a <app xml:id="app.21">
+                            <lem wit="#KK" xml:id="lem.21">szabadság!</lem>
+                            <rdg wit="#I" xml:id="rdg.21">szabad<del>g</del><add type="corr"
+                                >s</add>ág!</rdg>
+                        </app></l>
+                    <l rend="level_1" xml:id="l.38">s szíved zsarnok volt, öklöd rossz
+                        kalapács.”</l>
+                    <l xml:id="l.39">Másnak: „Álnokul és önzőn fogtál kezet: íme</l>
+                    <l rend="level_1" xml:id="l.40">véres lett a kezed: moshatod a kezedet!”</l>
+                    <l xml:id="l.41">Mindnek: „Félre vakult csökevény, s ti koholt ideálok!</l>
+                    <l rend="level_1" xml:id="l.42">Nem játék a világ! Látni, teremteni kell.”</l>
+                </lg>
+                <p xml:id="p.3"><app xml:id="app.22">
+                        <lem wit="#KK" xml:id="lem.22"/>
+                        <rdg wit="#I" xml:id="rdg.22"><seg type="signature">Babits
+                            Mihály</seg></rdg>
+                    </app></p>
+            </div>
+        </body>
+    </text>
+</TEI>

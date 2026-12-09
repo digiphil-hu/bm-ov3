@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">376.</title>
+                <title key="body" n="3761" type="main">Modern vázlat</title>
+                <title type="sub">B. M. verskötetéhez.</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.376-ny</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.376-ny.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat, megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Kézirat: <hi rend="bold">k1</hi>
+                        <bibl>OSZK Analekta 292/6.</bibl> 1 f. (4 fóliós papír – amelyen
+                            <persName>Alfred Tennyson</persName>
+                        <title><hi rend="italic">A lótuszevők</hi></title> című versének Babits
+                        általi fordítása található – 4. fóliójának verzóján), ceruzaírású
+                        fogalmazványrészlet, a vers első tizenkét sora, cím és aláírás nélkül; <hi
+                            rend="bold">k2</hi>
+                        <bibl>OSZK Fond III/2356.</bibl>
+                        <hi rend="italic">(<title>Angyalos könyv</title>)</hi> 198. f. rektó,
+                        tintaírású fogalmazvány, ceruzaírású címmel és kiegészítésekkel, aláírás
+                        nélkül. A cím alatt, jobbra a vers első sorának ritmusképlete ceruzával: — —
+                        | ∪ ∪ — | — — | — A fólión <persName>Török Sophie</persName> utólagos,
+                        ceruzás rájegyzése az első megjelenés helyéről: „Illusztrációk mindenféle
+                        könyvekhez / 913. Nyugat / I. 660.”</p>
+                    <p xml:id="crit.1.p.3">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 6,
+                            9. sz. (1913. máj. 1.): 661–662.</bibl> (Az <title><hi rend="italic"
+                                >Illusztrációk mindenféle könyvekhez</hi></title> negyedik
+                        verseként, <title><hi rend="italic">Modern festmény</hi></title> címmel.) –
+                        További megjelenések: <bibl>R1 82</bibl>; <bibl>R2 84</bibl>; <bibl>V
+                            215–216</bibl>; <bibl>ÖV 195–196.</bibl></p>
+                    <p xml:id="crit.1.p.4">Babits a <hi rend="italic"><title>Nyugat</title></hi>
+                        hasábjain <title><hi rend="italic">Illusztrációk mindenféle
+                            könyvekhez</hi></title> címmel egy hét darabból álló versfüzért közöl,
+                        amely különböző időszakokban keletkezett költeményeket egyesít. A végleges
+                        szövegközlésben, az ÖV-ben a ciklus darabjai többnyire új címet kapnak. A
+                        füzér a következő versekből áll (zárójelben megadjuk a korábbi címeket is):
+                            <hi rend="italic">1. [<title>Álom</title>] <title>Világhistória</title>;
+                            2. [<title>Egy kép, csak egy pillanatra</title>]
+                                <title>Detektívregény</title>; 3. [<title>Régi magyar
+                            arckép</title>] <title>Régi magyar irodalom</title>; 4. [<title>Modern
+                                festmény. B. M. modorában</title>] <title>Modern vázlat. B. M.
+                                verskötetéhez</title>; 5. [<title>Nyugalmas téli kép</title>]
+                                <title> Nyugalmas téli kép. Életem margójáról</title>; 6.
+                                <title>Ligeti részlet</title>; 7. <title>Utolsó
+                        kép</title>.</hi></p>
+                    <p xml:id="crit.1.p.5"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.6">Alapszövegünk az ÖV. A V szövege – a cím és az alcím
+                        kivételével – ezzel megegyezik. Az R1-ben a 11. sorban sajtóhiba látható: az
+                        „amelynek teste lélek” helyett „amelynek a teste lélek” szerepel; a
+                            <persName>Szilasi</persName>-példányban, illetve az összes fellelhető
+                        dedikált kötetben Babits a felesleges névelőt ceruzával kihúzza.</p>
+                    <p xml:id="crit.1.p.7"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.8"><persName>Szilasi Vilmos</persName>
+                        <title><hi rend="italic">Recitativ</hi></title>-példányának bejegyzése
+                        alapján a vers keletkezési helye és ideje
+                            „<placeName>Rákospalota</placeName> 1911–12”. (<bibl><hi
+                                rend="smallcaps">Kelevéz</hi> 1994, 757.</bibl>)</p>
+                    <p xml:id="crit.1.p.9"><persName>Rába György</persName> szerint a <title><hi
+                                rend="italic">Modern vázlat</hi></title> ironikus önpastiche. A vers
+                        alcíme (<hi rend="italic">B. M. verskötetéhez,</hi> korábban <hi
+                            rend="italic">B. M. modorában</hi>) önreflexív szándékot jelez, melyben
+                        a költő kifordítja korábbi képeit és szólamait, az önszemlélet élessége, az
+                        ismétlések retorikája és a képek önkiüresítő logikája tehát a költői szerep
+                        kritikájaként is olvasható. A költemény ugyanakkor nem csak paródia, ugyanis
+                        válságélmény is meghúzódik az önpastiche mögött, ez pedig ironikussá és
+                        egyben komoly megszólalássá is teszi a verset. (<bibl><hi rend="smallcaps"
+                                >Rába</hi> 1981, 393.</bibl>) <persName>Gál István</persName>
+                        szerint a mű, többek között az <hi rend="italic"><title>Esti
+                            kérdés</title>,</hi> a <hi rend="italic"><title>Pictor
+                            Ignotus</title>,</hi> az <title><hi rend="italic">Anyám nagybátyja, régi
+                                pap…</hi></title> és a <title><hi rend="italic"
+                            >Recitativ</hi></title> címűekkel együtt, „velejében
+                            <persName>Swinburne</persName>-i poéma”. (<bibl><hi rend="smallcaps"
+                                >Gál</hi> 2003, 67.</bibl>)</p>
+                    <p xml:id="crit.1.p.10">A <hi rend="bold">k1</hi> fogalmazvány töredékes, cím és
+                        alcím nélkül maradt fenn, és a vers első tizenkét sorát tartalmazza. Ez a
+                        változat még műhelyállapotot jelez, a sorok több helyen bizonytalanok és
+                        javításra szorulnak, a képek szerkezete még nem teljes. A <hi rend="bold"
+                            >k2</hi>-n már a szöveg egésze olvasható, címmel együtt, és ceruzás
+                        kiegészítéseket, illetve javításokat tartalmaz. Külön figyelmet érdemelnek
+                        azok a részek, ahol Babits teljes sorokat javít: a „melynek levegő a víze”
+                        helyére kerülő „folyóvize léghabáram”, valamint az „álom a kalásza dísze”
+                        lecserélése az „amelynek élete álom” sorra sokkal inkább elvontabb irányba
+                        mozdítja el a képrendszert. Az „ölük neve: börtön” helyett az „ölük neve:
+                        mindig” szerepel a végleges szövegben, mely stiláris, valamint szemléleti
+                        változást is jelez, ugyanis a rabságot aktivizáló metafora helyét egy
+                        feloldhatatlan állapotra utaló fogalom veszi át.</p>
+                    <p xml:id="crit.1.p.11">Bár a publikálásra csak a <title><hi rend="italic"
+                                >Nyugat</hi></title> 1913. május 1-jei számában kerül sor, a
+                                <title><hi rend="italic">Modern vázlat</hi></title> keletkezése a
+                            <hi rend="bold">k2</hi>
+                        <title><hi rend="italic">Angyalos könyv</hi></title>-beli elhelyezkedése
+                        alapján (összhangban Babits visszaemlékezésével és a kéziratkatalógus
+                        datálásával) 1911 vége és 1912 tavasza közé tehető. A verset a <title><hi
+                                rend="italic">Képek és jelenések</hi></title> ciklusba illesztve
+                        veszi fel a <title><hi rend="italic">Recitativ</hi></title> kötetbe, a
+                                <title><hi rend="italic">Nyugat</hi></title>-megjelenés alapján az
+                                <title><hi rend="italic">Illusztrációk</hi></title> című alegységbe.
+                        Itt az <hi rend="italic"><title>Álom</title>,</hi> az <hi rend="italic"
+                                ><title>Egy kép, csak egy pillanatra</title>,</hi> a <hi
+                            rend="italic"><title>Régi magyar arckép</title>,</hi> a <hi
+                            rend="italic"><title>Nyugalmas téli kép</title>,</hi> a <title><hi
+                                rend="italic">Ligeti részlet</hi></title> és az <title><hi
+                                rend="italic">Utolsó kép</hi></title> mellett negyedikként közli. A
+                        verscím <title><hi rend="italic">Modern festmény</hi></title> alakban
+                        szerepel a V-közléssel bezárólag; az ÖV-ben azonban már a <title><hi
+                                rend="italic">Modern vázlat</hi></title> cím olvasható.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness xml:id="I">Nyugat (Ny)</witness>
+                    <witness xml:id="II">Recitativ 1916 (R1)</witness>
+                    <witness xml:id="III">Recitativ 1920 (R2)</witness>
+                    <witness xml:id="IV">Versek (V)</witness>
+                    <witness xml:id="V">Összes versek (ÖV)</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1911-12" to="1912-05">1911 vége és 1912 tavasza között</date>
+                <placeName> Rákospalota</placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK #V" xml:id="lem.1">Modern vázlat</lem>
+                        <rdg wit="#I #II #III #IV" xml:id="rdg.1">Modern festmény</rdg>
+                    </app></head>
+                <head type="subtitle"><app xml:id="app.2">
+                        <lem wit="#KK #V" xml:id="lem.2"><hi rend="italic">B. M.
+                            verskötetéhez.</hi></lem>
+                        <rdg wit="#I #II #III #IV" xml:id="rdg.2">B. M. modorában</rdg>
+                    </app></head>
+                <head type="subtitle"><app xml:id="app.3">
+                        <lem wit="#KK" xml:id="lem.3"><hi rend="italic">[Illusztrációk mindenféle
+                                könyvekhez, 4.]</hi></lem>
+                        <rdg wit="#I #II #III #IV #V" xml:id="rdg.3"/>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Egy furcsa vidéken bolygok</l>
+                    <l xml:id="l.2">és lengetem árva sarlóm</l>
+                    <l xml:id="l.3">hol minden epedve boldog</l>
+                    <l xml:id="l.4">s nagy nők hevernek a tarlón.</l>
+                    <l xml:id="l.5">Ezek a nők nem is élnek,</l>
+                    <l xml:id="l.6">e madarak sohse szállnak,</l>
+                    <l xml:id="l.7">e szél csak szele a szélnek,</l>
+                    <l xml:id="l.8">ez árny csak árnya az árnynak.</l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.9">Egy furcsa vidéken élek,</l>
+                    <l xml:id="l.10">amelynek a hold a napja,</l>
+                    <l xml:id="l.11"><app xml:id="app.4">
+                            <lem wit="#KK #I #III #IV #V" xml:id="lem.4">amelynek teste</lem>
+                            <rdg wit="#II" xml:id="rdg.4">amelynek a teste<note type="critic"
+                                    xml:id="note.1">sh</note></rdg>
+                        </app> a lélek</l>
+                    <l xml:id="l.12">és lege a semmi habja.</l>
+                    <l xml:id="l.13">Folyóvize léghabáram,</l>
+                    <l xml:id="l.14">puha földje álompárna,</l>
+                    <l xml:id="l.15">amelynek élete álom,</l>
+                    <l xml:id="l.16">s maga a halál az álma.</l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.17">Ezen a furcsa vidéken</l>
+                    <l xml:id="l.18">csöndnek hívják a szerelmet</l>
+                    <l xml:id="l.19">felhők hevernek az égen</l>
+                    <l xml:id="l.20">a mezőn nők, nők hevernek,</l>
+                    <l xml:id="l.21">lelked puha csókkal hintik</l>
+                    <l xml:id="l.22"><app xml:id="app.5">
+                            <lem wit="#KK #I #II #IV #V" xml:id="lem.5">testedbe</lem>
+                            <rdg wit="#III" xml:id="rdg.5">estedbe<note type="critic"
+                                    xml:id="note.2">sh</note></rdg>
+                        </app> halkan omolnak,</l>
+                    <l xml:id="l.23">mély, mély ölük neve: mindig,</l>
+                    <l xml:id="l.24">sötét ajkuk neve: holnap.</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

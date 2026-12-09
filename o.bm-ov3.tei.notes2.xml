@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title key="supplement" n="2" type="main">Köszönetnyilvánítás</title>
+                <author>
+                    <surname>Major</surname>
+                    <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.notes2</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.notes2.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title">Köszönetnyilvánítás</head>
+                <p xml:id="p.1">E kötet létrejötte számos kutató és több intézmény együttműködésének
+                    köszönhető. Az 1911 és 1915 között keletkezett Babits-versek kritikai kiadásán a
+                    2010-es évek elejéig – még a korábbi közlési terv keretében –
+                        <persName>Jankovics József</persName> dolgozott; az általa előkészített
+                    anyag fontos kiindulópontot jelentett a kötet sajtó alá rendezésekor. A kutatás
+                    és az anyaggyűjtés során több intézmény munkatársai segítették a munkát: hálával
+                    tartozom az Országos Széchényi Könyvtár, az MTA Könyvtár és Információs Központ,
+                    a Petőfi Irodalmi Múzeum, valamint a Wosinsky Mór Múzeum munkatársainak, akik
+                    készséges segítségükkel nagyban megkönnyítették a források feltárását. Külön
+                    köszönöm <persName>Lovas Csillá</persName>nak, a Wosinsky Mór Múzeum
+                    főmuzeológusának, hogy rendelkezésemre bocsátotta a <persName>Kelemen
+                        József</persName> nagyprépostról készült festmény műtárgyfotóját.</p>
+                <p xml:id="p.2">Köszönettel tartozom a Babits Kutatócsoport tagjainak
+                        (<persName>Bucsics Katalin</persName>nak, <persName>Mátyus
+                        Norbert</persName>nek, <persName>Széchenyi Ágnes</persName>nek és
+                        <persName>Visy Beatrix</persName>nak), valamint a DigiPhil munkatársainak
+                        (<persName>Bobák Barbará</persName>nak, <persName>Dobás Katá</persName>nak,
+                        <persName>Fellegi Zsófiá</persName>nak, <persName>Hernády
+                    Judit</persName>nak, <persName>Nemes-Jakab Évá</persName>nak és <persName>Palkó
+                        Gábor</persName>nak), akik az új közlési koncepció kialakításában és a
+                    filológiai, illetve digitális módszerek összehangolásában működtek közre. Külön
+                    köszönöm a kötet tördelőjének, <persName>Hernády Judit</persName>nak a munkáját.
+                    Hálával tartozom <persName>Kelevéz Ágnes</persName>nek a versek kritikai
+                    kiadásának második, az elmúlt évtizedek Babits-kutatásait összegző, minden
+                    értelemben grandiózus kötetéért, mely fontos szakmai igazodási pontot és
+                    folyamatos inspirációt jelentett a munka során. Köszönöm <persName>Káli
+                        Anita</persName> felülmúlhatatlan segítségét a TEI XML kódolásban, valamint
+                        <persName>Szénási Zoltán</persName>, a kutatócsoport vezetője és e kötet
+                    éles szemű szerkesztője fontos tartalmi és formai észrevételeit, illetve
+                    végtelen türelmét.</p>
+                <p xml:id="p.3">Végül külön köszönet illeti <persName>Buda Attilá</persName>t, aki
+                    lektorként nemcsak értékes szakmai tanácsaival segítette a sajtó alá rendezést,
+                    hanem azzal az őszinte bizalommal és bátorítással is, mely nélkül e kötet aligha
+                    készülhetett volna el.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

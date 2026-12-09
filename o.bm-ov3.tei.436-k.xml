@@ -1,0 +1,649 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">436.</title>
+                <title key="body" n="4362" type="main">Miatyánk</title>
+                <title type="sub">1914.</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.436-k</idno>
+                <ref target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.436-k.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Gép- és kézirat, megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Gép- és kézirat: <hi rend="bold">g+k</hi> 1 f. verzó,
+                        gépírású változatok, ceruza- és tintaírású javításokkal, kiegészítésekkel,
+                            <persName>Komjáthy Géza</persName> (<placeName>Marl,</placeName>
+                        <placeName>Németország</placeName>) tulajdonában. Fotókópiája: <bibl>PIM V.
+                            5456/7/2.</bibl> A gépirat indigós másolat, az első, 42 soros változat
+                        fölött gépírással: „(Protestáns)”, a vers alatt aláírás géppel, majd alatta
+                        szintén gépírással: „Katholischer Text (Ende)”, amit a 35. sorral kezdődő
+                        változat követ gépírással. A sorok előtt ceruzával ötsoronként számok
+                        állnak, azonban a számozást Babits a 25. sornál elrontotta, 30-at írt
+                        helyette, majd javította ugyan, de a mellé írt négysornyi többletet nem
+                        vette figyelembe. A 25–30. sorok mellett a jobb margón, × jellel jelölve,
+                        „fehlende 2 Verse” [hiányzó két verssor] megjegyzés alatt áll e sorok
+                        végleges változata, ceruzaírással. A fólió jobb alsó sarkában ceruzaírással
+                        a <hi rend="italic">vétetteknek</hi> és a <hi rend="italic">vétkezőknek</hi>
+                        ritmikai próbálgatása található.</p>
+                    <p xml:id="crit.1.p.3">A Krisztina Antikvárium (<placeName>Budapest</placeName>,
+                        Roham utca 7.) 9. árverésének (2002. május 11.,
+                            <placeName>Budapest</placeName>, Múzeum u. 17.) aukciós kiadványa
+                        szerint árverésre bocsátották a <title><hi rend="italic"
+                            >Miatyánk</hi></title> teljes autográf, tintaírású aláírt tisztázatát. A
+                        katalógus egy kisméretű fekete-fehér fotót is közöl a kéziratról, mely
+                        alapján azonban valószínűsíthető, hogy a kézirat nem Babits, hanem
+                            <persName>Komjáthy Aladár</persName> kézírásával készült. A tétel
+                        kikiáltási ára 120 000 forint volt. A kézirat nyomára a Krisztina
+                        Antikvárium 2006. október 15-i árverésének katalógusában lehetett ismét
+                        rábukkanni. A tétel kikiáltási ára 18 000 forint volt, és végül 24 000
+                        forintért kelt el. A katalógusban ekkor már az szerepel, hogy több szakértő
+                        egybehangzó véleménye szerint csak a cím és az aláírás származik Babits
+                        kezétől; a kézirat többi része valószínűleg <persName>Komjáthy</persName>
+                        kézírása. Véleményünk szerint az aláírás sem Babitsé.</p>
+                    <p xml:id="crit.1.p.4">Első megjelenés: <bibl><hi rend="italic">Iskolai
+                                Ünnepeink</hi> (Marosvásárhely) 36 (1915, első félév):
+                            369–370.</bibl> – További megjelenések: <bibl><hi rend="italic"
+                                >Nyugat</hi> 8, 22. sz. (1915. nov. 16.): 1249–1250.</bibl>
+                                (<title><hi rend="italic">Versek, előszavakkal</hi></title>
+                        gyűjtőcím alatt, együtt az <hi rend="italic"><title>Ady
+                            Endrének</title>,</hi>
+                        <hi rend="italic"><title>A „Fiamhoz”</title>,</hi> a <title><hi
+                                rend="italic">Prológus</hi></title> és a <title><hi rend="italic"
+                                >Pro Domo</hi></title> [ekkor még <title><hi rend="italic">Vers,
+                                támadásokra</hi></title>] című versekkel, negyedikként); <bibl><hi
+                                rend="italic">Bácsmegyei Napló</hi>, 1915. dec. 25., 4</bibl>;
+                            <bibl>HVK 1916. 13–14</bibl>; <bibl>R1 118–119</bibl>; <bibl>R2
+                            120–121</bibl>; <bibl>MKö 1928. 201–202</bibl>; <bibl>V 254–255</bibl>;
+                            <bibl>ÖV 228–229.</bibl></p>
+                    <p xml:id="crit.1.p.5"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.6">Alapszövegünk az ÖV, mellyel megegyezik a V szövege, ahol
+                        a vers elnyerte végső formáját. Az alcímben említett bécsi műlapnak nem
+                        sikerült nyomára bukkanni, de a gépirat valószínűsíti létezését, esetleg
+                        protestáns és katolikus változatban egyaránt. A protestáns változathoz az IÜ
+                        áll legközelebb, ám a kézirat egy más központozású példánya lehetett a
+                        nyomdai szedőpéldány. A HVK minden versének minden sorát nagy kezdőbetűvel
+                        indította, így ezt a versét is, ezért mint a szerzői szándéktól független
+                        megoldást nem vettük figyelembe a szövegeltérések regisztrálásakor. A BáN az
+                        egész költeményt kurzívval szedte, a 25. sor kezdőbetűjén kívül, amit mint
+                        sajtóhibát figyelmen kívül hagytunk. Az 1914-es évszám az első közlésekkor
+                        még a címhez tartozott, s az R1-től kezdve vált kisebb fokozatból szedett
+                        alcímmé, amely mögött nem állt írásjel; az 1928-as MKö azonban ismét a
+                        címben közölte. Emendálást, noha arra a <hi rend="bold">g+k</hi> némi
+                        lehetőséget nyújtott volna, nem végeztünk, mivel a szöveghagyomány
+                        alapszövegünket kanonizálta.</p>
+                    <p xml:id="crit.1.p.7"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.8"><persName>Szilasi Vilmos</persName> saját <hi
+                            rend="italic"><title>Recitativ</title></hi>-példányának bejegyzése
+                        szerint a <title><hi rend="italic">Miatyánk</hi></title> keletkezése: „1914.
+                        ősz. / Bpest”. (<bibl><hi rend="smallcaps">Kelevéz</hi> 1994, 757.</bibl>) A
+                        költemény egy bécsi műintézet, a könyvkiadással és könyvnyomtatással
+                        foglalkozó Literarisches Institut Kosmos megbízására készül. Babits egy
+                        műlaphoz ír költői parafrázist a <title><hi rend="italic"
+                            >Miatyánk</hi></title> imádságára, egy hasonló német kiadvány párjaként.
+                        A <title><hi rend="italic">Nyugat</hi></title>ban szereplő „adott ötlet
+                        szerint” kitétel arra utal, hogy kifejezetten ilyen jellegű, a bibliai
+                        szöveget átköltő vers megírására kérik fel. Nem zárható ki, hogy a megbízás
+                        közvetítésében <persName>Szilágyi Géza</persName> játszik szerepet.
+                                (<bibl><hi rend="smallcaps">Róna</hi> 2013, 698.</bibl>)</p>
+                    <p xml:id="crit.1.p.9">A vers a világháború első hónapjainak kontextusában
+                        születik, és a harcok közepette Istenhez forduló világ könyörgését
+                        fogalmazza meg. A költeményt tartalmazó műlapot elsősorban vidéken
+                        terjesztik, ezért a vers nehezen hozzáférhetővé válik, s Babits később maga
+                        is erre hivatkozik, amikor 1915 novemberében a <title><hi rend="italic"
+                                >Nyugat</hi></title>ban közreadja a szöveget, és a cím utáni
+                        előszóban hozzáfűzi: „Egy bécsi műintézet megbízásából, egy műlaphoz, adott
+                        ötlet szerint készítettem, egy hasonló német kiadvány párja gyanánt.
+                        Minthogy a műlapot inkább csak vidéken terjesztették, számosan levélben
+                        értesítettek, hogy a költeményt nem tudják megszerezni. Ez jogosítja itteni
+                        közzétételét.”</p>
+                    <p xml:id="crit.1.p.10">A műlap elnevezés a német <hi rend="italic"
+                            >Kunstblatt,</hi> a műintézeté pedig a <hi rend="italic"
+                            >Kunstanstalt</hi> szó tükörfordításából ered. Az ilyen háborús
+                        emléklapok általában művészi kivitelben készülnek: egy grafika vagy
+                        kalligrafikus formában nyomtatott rövid szöveg kíséri őket, s az
+                        értékesítésükből befolyó összeget a sebesült katonák, valamint a frontra
+                        vonultak otthon maradt családtagjainak támogatására fordítják (<bibl><hi
+                                rend="smallcaps">Jelenits</hi> 2009, 698</bibl>). Babits megbízására
+                        e kiadvány keretében kerül sor, s a <title><hi rend="italic"
+                            >Miatyánk</hi></title> protestáns, illetve katolikus szövegét követve
+                        két változatban kell megírnia a költeményt. A versben a költő a háborús
+                        tapasztalatokkal kapcsolja össze a hagyományos imaszöveg parafrázisát.</p>
+                    <p xml:id="crit.1.p.11">A vers végleges, protestáns változata 46 sorból áll,
+                        ezek közül tizenöt sor a <persName>Károli Gáspár</persName>-féle
+                        bibliafordítás imaszövegének közel szó szerinti átvétele (Mt 6,9–13). A
+                        katolikus változat 47 soros, a két szöveg az első 39 sorig azonos, majd a
+                        zárlatuk különválik. A <hi rend="italic"><title>Nyugat</title></hi>ban
+                        közölt változat, illetve az ismert nyomtatott megjelenések a protestáns
+                        befejezést őrzik meg, a katolikus változat pedig ettől eltérő lezárással
+                        egészíti ki a szöveget. A zárlatválasztás kapcsán <persName>Rába
+                            György</persName> megjegyzi, hogy „[a] hosszabb, református változatot
+                        elsősorban […] a befejezés miatt választotta saját vallása kanonikus
+                        szövegével szemben <persName>Babits</persName>. A református változat
+                        ugyanis, Erazmus tekintélye nyomán, azzal az apokrif szöveggel bővebb,
+                        melyre a világnézeti kiálláshoz szüksége volt. <hi rend="italic">Mert tiéd
+                            az ország, a hatalom és a dicsőség:</hi> ez <persName>Babits</persName>
+                        versében csak úgy értelmezhető, a földinél már csupán nagyobb úr
+                        gondoskodhat az országról: Isten.” (<bibl><hi rend="smallcaps">Rába</hi>
+                            1981, 463.</bibl>) Mindkét rétegben többes szám első személyű a
+                        megszólalás, ez pedig voltaképpen a szenvedő emberiség közös hangját
+                        szólaltatja meg, továbbá egyetemes kérdéssé emeli a történelmi helyzetet. Az
+                        ima béke-retorikájának, valamint a háború tényének ellentmondásosságát a
+                        vers ritmikai megoldásai is megerősítik, ugyanis a ritmusváltások és a
+                        szimultán metrumok érezhetően fokozzák a költemény drámaiságát, vagyis
+                        hangzásban is felhívják a figyelmet a szöveg belső vitájára.</p>
+                    <p xml:id="crit.1.p.12">Rába szerint a <hi rend="italic"
+                            ><title>Miatyánk</title></hi> költői parafrázisának egyik irodalmi
+                        előzménye <persName>Maurice Rostand</persName>
+                        <title><hi rend="italic">Prière d’un matin bleu</hi></title> című verse,
+                        mely bukolikus képekkel váltogatja a bibliai ima szövegét (<bibl><hi
+                                rend="smallcaps">Rába</hi> 1981, 465.</bibl>), a kompozíció
+                        szerkezeti mintája ugyanakkor a <title><hi rend="italic"
+                            >Purgatórium</hi></title> XI. énekéhez is kapcsolódik, melyben a
+                        purgatóriumi lelkek kórusszerű megszólalásban mondják el a <title><hi
+                                rend="italic">Miatyánk</hi></title>ot (<bibl><hi rend="smallcaps">J.
+                                Soltész</hi> 1965, 104</bibl>). Ez az előzmény a közösség általi
+                        megszólalásban, illetve a bűntudattól szenvedők könyörgésében ismerhető fel,
+                        ugyanis <persName>Dante</persName> a megtisztulás útját járó és szenvedő
+                        lelkek fohászaként fogalmazza meg az imát, ez pedig példaként állhat Babits
+                        előtt, hogy miképpen írható át az ősi imaszöveg még inkább személyes és
+                        vívódó könyörgéssé. <persName>Jelenits István</persName> a
+                            <persName>Dante</persName>-hatás egyértelmű, szövegszintű bizonyítékára
+                        hívja fel a figyelmet. <persName>Dante</persName> a <title><hi rend="italic"
+                                >Purgatórium</hi></title> XI. énekének harmadik tercinájában a
+                                <title><hi rend="italic">Miatyánk</hi></title> második kérését
+                        idézi, ám azt sajátos módon kiegészíti a béke motívumával: a hagyományos <hi
+                            rend="italic">Venga il tuo regno</hi> helyett a <hi rend="italic">Venga
+                            ver’ noi la pace del tuo regno</hi> formulát használja. Babits
+                        fordításában ez így hangzik „Jöjjön el a Te országod, a Béke.” (<bibl><hi
+                                rend="smallcaps">Jelenits</hi> 2009, 117.</bibl>)</p>
+                    <p xml:id="crit.1.p.13">Szintén <persName>Jelenits</persName> világít rá arra,
+                        hogy a vers keletkezésének hátterében a családi vallásos kultúra is fontos
+                        szerepet játszhat. Babits szekszárdi szülőházában négy imakönyvet őriznek, s
+                        ezekben a hagyományos imádságok között a <title><hi rend="italic"
+                                >Miatyánk</hi></title> különféle parafrázisai is megtalálhatók. A
+                        113-as leltári számú kötet, az <title><hi rend="italic">Imák és
+                                elmélkedések</hi></title>
+                        <persName>Bossuet</persName>
+                        <hi rend="italic"><title>Miatyánk</title></hi>-parafrázisát tartalmazza. A
+                        kötet Babits édesanyjáé volt, és feltételezhető, hogy a költő az <title><hi
+                                rend="italic">Örökségem</hi></title> című versében említett „régi
+                        imakönyv” is erre utal. A <title><hi rend="italic">Szent hangzatok: Imák
+                                keresztény katolikusok számára</hi></title> című imakönyv szintén
+                        fontos forrás lehet, az imakönyv német eredetije is ismert, és két
+                                <title><hi rend="italic">Miatyánk</hi></title>-parafrázist
+                        tartalmaz: egy verses és egy prózai feldolgozást. Ezek a családi
+                        használatban lévő imakönyvek tehát azt jelezhetik, hogy a <title><hi
+                                rend="italic">Miatyánk</hi></title> parafrázisának hagyománya Babits
+                        számára már gyermekkorában is ismerős lehetett. (<bibl><hi rend="smallcaps"
+                                >Jelenits</hi> 2009, 117–118.</bibl>)</p>
+                    <p xml:id="crit.1.p.14">A fennmaradt gépirat munkapéldány-jellegű, ugyanis
+                        Babits ceruza- és tintaírású javításai, betoldásai, illetve ritmikai
+                        próbálgatásai figyelhetők meg a szövegen. A költő ceruzával ötsoronként
+                        számozza a sorokat, azonban a számozás a 25. sor körül (a kiegészítések
+                        miatt) elcsúszik. A 25–30. soroknál a jobb margón × jellel megjelölt
+                        betoldás szerepel („fehlende 2 Verse” megjegyzéssel), mely mellett a sorok
+                        végleges változata olvasható ceruzaírással. A fólió alsó részén a
+                        „vétetteknek” és „vétkezőknek” alakok ritmikai próbálgatása látható, mely a
+                        megfelelő szóalak keresését dokumentálja. A gépirat végén „Katholischer Text
+                        (Ende)” megjegyzéssel egy rövidebb, részben eltérő változat is olvasható,
+                        tehát a versnek a megrendeléshez igazodó felekezeti változatát is
+                        kialakítja.</p>
+                    <p xml:id="crit.1.p.15">Valójában Babits véglegesnek gondolta a gépiratot, a
+                        ceruzaírású javításokat külső kérés miatt írja rá, az × jelű betoldást a
+                        kézirat margójára jegyzi fel, miután a kiadást előkészítő Literarisches
+                        Institut Kosmos erre kifejezetten felkéri. A szerkesztők német nyelvű, 1914.
+                        november 25-én kelt levelében a következő észrevétel olvasható: „Megkaptuk
+                        versei kéziratát, és a következő észrevételeket szeretnénk tenni: a
+                        rendelkezésünkre álló információk szerint, melyeket a magyar nyelv ismerete
+                        hiányában nem tudunk ellenőrizni, Ön a <title>Miatyánk</title> két
+                        verssorának beillesztéséről egyáltalán nem vett tudomást. A szöveget a
+                        mellékletben találja. [A melléklet tartalma ismeretlen.] Azokról a sorokról
+                        van szó, melyek a németben következőképp hangoznak: »És bocsásd meg
+                        vétkeinket, miképpen mi is megbocsátunk az ellenünk vétkezőknek« Ezeknek
+                        mindenképp be kell kerülniük. Kézirata szerint a protestáns szöveg 42, a
+                        katolikus 43 soros. A német versben azonban a protestáns 40, a katolikus 38
+                        soros. A két kimaradt sor beillesztésével és a hozzájuk jövő köztes sorokkal
+                        a terjedelem még jobban megnövekszik. Ez számunkra nem megfelelő, mert a
+                        vers ezáltal nagyobb terjedelmű lesz, és a rendelkezésünkre álló hely adott
+                        volta miatt kisebb betűkkel kell nyomtatnunk. Bele kell azonban abba
+                        törődnünk, hogy nem egyezik bele a rövidítésbe. Arra kérjük, hogy a
+                        katolikus szöveget vagy rövidítse meg, vagy toldja meg egy sorral. A mondat
+                        ugyanis ellentmondásos lesz, ezért szükséges, hogy a vers páros számú sorból
+                        álljon. Kérjük, hogy ezeket a változtatásokat lehetőség szerint minél
+                        hamarább eszközölje. Noha feltételezzük, hogy van levonata a kéziratról, a
+                        mellékletben elküldünk Önnek egy általunk készítettet.” (<bibl><hi
+                                rend="smallcaps">Babits</hi> 2008, 18–19, 271–272.</bibl>) Babits
+                        tehát a levélben olvasható kérés alapján illeszti be a következő részt: „ha
+                        bűn, hogy lábunk / ma vérbe csuszik meg: értük az / bocsásd meg a mi
+                        bűneinket, / miképen mi is megbocsátunk / ellenünk vétetteknek: a gaz /
+                        tied, büntetni: mienk csak az / hogy védelmezzük a mieinket”. Mivel a
+                        fennmaradt gépiraton erre vonatkozó javítás nem található, nem ismert, hogy
+                        Babits a katolikus változat esetében végül a rövidítés vagy az egy sorral
+                        való bővítés megoldását választotta-e. A levél keltezése egybeesik azzal az
+                        időponttal, melyet Babits <persName>Szilasi Vilmos</persName>nak a vers
+                        keletkezésére vonatkozóan megjelöl. E két adat összhangja alapján 1914
+                        őszére tesszük a <title><hi rend="italic">Miatyánk</hi></title>
+                        keletkezését, mivel a levél szerint Babits a műintézet kérésére ekkor még
+                        módosítja a szöveget, és a hiányzó sorokat utólag, ceruzával illeszti a
+                        gépirathoz, a vers végleges formája csak a levél elküldését követő napokban
+                        alakul ki. Ennek alapján a költemény véglegesítését az 1914. november 25.
+                        utáni időszakra datáljuk.</p>
+                    <p xml:id="crit.1.p.16">Babits a verset a <title><hi rend="italic"
+                                >Recitativ</hi></title> kötetben az <title><hi rend="italic">Isten
+                                kezében</hi></title> című ciklusba illesztve közli.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness rend="typewriting" style="draft" xml:id="I">g+k PIM V.
+                        5456/7/2.</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                    <physDesc>
+                        <handDesc>
+                            <handNote medium="lead-pencil" xml:id="c">Ceruzával írt
+                                változtatás.</handNote>
+                            <handNote medium="ink" xml:id="t">Tintával írt változtatás.</handNote>
+                        </handDesc>
+                    </physDesc>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1914-11-25" to="1914-11-30">1914. ősz; 1914. november 25. után</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK" xml:id="lem.1">Miatyánk</lem>
+                        <rdg wit="#I" xml:id="rdg.1">Miatyánk.1914.</rdg>
+                    </app></head>
+                <head type="subtitle"><app xml:id="app.2">
+                        <lem wit="#KK" xml:id="lem.2">1914.</lem>
+                        <rdg wit="#I" xml:id="rdg.2"/>
+                    </app></head>
+                <head type="subtitle"><app xml:id="app.3">
+                        <lem wit="#KK" xml:id="lem.3"><hi rend="italic">(Egy bécsi műintézet által
+                                kiadott műlaphoz készült.)</hi></lem>
+                        <rdg wit="#I" xml:id="rdg.3"/>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1"><app xml:id="app.4">
+                            <lem wit="#KK" xml:id="lem.4">Miatyánk ki vagy a mennyekben,</lem>
+                            <rdg wit="#I" xml:id="rdg.4"><hi rend="underline">Miatyánk ki vagy a
+                                    mennyekben</hi></rdg>
+                        </app></l>
+                    <l xml:id="l.2">harcokban, <app xml:id="app.5">
+                            <lem wit="#KK" xml:id="lem.5">bűnökben,</lem>
+                            <rdg wit="#I" xml:id="rdg.5">bünökben,</rdg>
+                        </app> szennyekben,</l>
+                    <l xml:id="l.3">rád tekint árva világod:</l>
+                    <l xml:id="l.4"><app xml:id="app.6">
+                            <lem wit="#KK" xml:id="lem.6">a te neved megszenteltessék,</lem>
+                            <rdg wit="#I" xml:id="rdg.6"><hi rend="underline">a Te neved
+                                    megszenteltessék,</hi></rdg>
+                        </app></l>
+                    <l xml:id="l.5">a <app xml:id="app.7">
+                            <lem wit="#KK" xml:id="lem.7">te</lem>
+                            <rdg wit="#I" xml:id="rdg.7">Te</rdg>
+                        </app> legszebb neved: Békesség!</l>
+                    <l xml:id="l.6"><app xml:id="app.8">
+                            <lem wit="#KK" xml:id="lem.8">Jöjjön el a te országod.</lem>
+                            <rdg wit="#I" xml:id="rdg.8"><hi rend="underline">Jöjjön el a Te
+                                    országod!</hi></rdg>
+                        </app></l>
+                    <l xml:id="l.7">Véres a földünk, háboru <app xml:id="app.9">
+                            <lem wit="#KK" xml:id="lem.9">van,</lem>
+                            <rdg wit="#I" xml:id="rdg.9">van</rdg>
+                        </app></l>
+                    <l xml:id="l.8">kezed sujtását sejtjük, <app xml:id="app.10">
+                            <lem wit="#KK" xml:id="lem.10">uram,</lem>
+                            <rdg wit="#I" xml:id="rdg.10">Uram!</rdg>
+                        </app></l>
+                    <l xml:id="l.9">s mondjuk, de nyögve, <app xml:id="app.11">
+                            <lem wit="#KK" xml:id="lem.11">szomoruan,</lem>
+                            <rdg wit="#I" xml:id="rdg.11">szomoruan</rdg>
+                        </app></l>
+                    <l xml:id="l.10">– add, hogy mondhassuk könnyebben –:</l>
+                    <l xml:id="l.11"><app xml:id="app.12">
+                            <lem wit="#KK" xml:id="lem.12">Legyen meg a te akaratod!</lem>
+                            <rdg wit="#I" xml:id="rdg.12"><hi rend="underline">Legyen meg a Te
+                                    akaratod,</hi></rdg>
+                        </app></l>
+                    <l xml:id="l.12"><app xml:id="app.13">
+                            <lem wit="#KK" xml:id="lem.13">– mint</lem>
+                            <rdg wit="#I" xml:id="rdg.13">mint</rdg>
+                        </app> angyalok mondják mennyekben.</l>
+                    <l xml:id="l.13"><app xml:id="app.14">
+                            <lem wit="#KK" xml:id="lem.14">Előtted uram,</lem>
+                            <rdg wit="#I" xml:id="rdg.14">Előtted, Uram,</rdg>
+                        </app> a hon <app xml:id="app.15">
+                            <lem wit="#KK" xml:id="lem.15">java,</lem>
+                            <rdg wit="#I" xml:id="rdg.15">java</rdg>
+                        </app></l>
+                    <l xml:id="l.14">s hulljon a lomb, csak éljen a <app xml:id="app.16">
+                            <lem wit="#KK" xml:id="lem.16">fa:</lem>
+                            <rdg wit="#I" xml:id="rdg.16">fa –</rdg>
+                        </app></l>
+                    <l xml:id="l.15">de vajjon a legkisebb lombot</l>
+                    <l xml:id="l.16">nem őrzi-e atyai gondod?</l>
+                    <l xml:id="l.17">nem leng-e az utolsó fürtön <app xml:id="app.17">
+                            <lem wit="#KK" xml:id="lem.17">is,</lem>
+                            <rdg wit="#I" xml:id="rdg.17">is</rdg>
+                        </app></l>
+                    <l xml:id="l.18"><app xml:id="app.18">
+                            <lem wit="#KK" xml:id="lem.18">áldva</lem>
+                            <rdg wit="#I" xml:id="rdg.18">áldva,</rdg>
+                        </app>
+                        <app xml:id="app.19">
+                            <lem wit="#KK" xml:id="lem.19">miképpen mennyekben,</lem>
+                            <rdg wit="#I" xml:id="rdg.19"><hi rend="underline">miképen
+                                    mennyekben,</hi></rdg>
+                        </app></l>
+                    <l xml:id="l.19"><app xml:id="app.20">
+                            <lem wit="#KK" xml:id="lem.20">azonképpen itt a földön is?</lem>
+                            <rdg wit="#I" xml:id="rdg.20"><hi rend="underline">azonképen itt a
+                                    földön is?</hi></rdg>
+                        </app></l>
+                    <l xml:id="l.20">Megráztál, nem lehet <app xml:id="app.21">
+                            <lem wit="#KK" xml:id="lem.21">szörnyebben,</lem>
+                            <rdg wit="#I" xml:id="rdg.21">szörnyebben:</rdg>
+                        </app></l>
+                    <l xml:id="l.21">már most ami fánkon megmaradt</l>
+                    <l xml:id="l.22">őrizd meg őszig a <app xml:id="app.22">
+                            <lem wit="#KK" xml:id="lem.22">bús galyat:</lem>
+                            <rdg wit="#I" xml:id="rdg.22">lombokat</rdg>
+                        </app></l>
+                    <l xml:id="l.23"><app xml:id="app.23">
+                            <lem wit="#KK" xml:id="lem.23">mindennapi kenyerünket add</lem>
+                            <rdg wit="#I" xml:id="rdg.23"><hi rend="underline">mindennapi
+                                    kenyerünket add</hi></rdg>
+                        </app></l>
+                    <l xml:id="l.24"><app xml:id="app.24">
+                            <lem wit="#KK" xml:id="lem.24">meg nekünk ma,</lem>
+                            <rdg wit="#I" xml:id="rdg.24"><hi rend="underline">meg nékünk
+                                ma</hi></rdg>
+                        </app> és gyermekeinket</l>
+                    <l xml:id="l.25">növeld békére <app xml:id="app.25">
+                            <lem wit="#KK" xml:id="lem.25">: ha bűn, hogy a lábunk</lem>
+                            <rdg wit="#I" xml:id="rdg.25"><del>amint igaz</del>
+                                <add hand="handNote#c" type="insert">ha bűn hogy lábunk</add></rdg>
+                        </app></l>
+                    <l xml:id="l.26"><app xml:id="app.26">
+                            <lem wit="#KK" xml:id="lem.26">ma vérbe csuszik meg: értük az!</lem>
+                            <rdg wit="#I" xml:id="rdg.26"><del>hogy senkisem ellenünk, csak
+                                    az,</del>
+                                <add hand="handNote#c" type="insert">ma vérben csuszik meg: értük
+                                        az<unclear>!</unclear></add></rdg>
+                        </app></l>
+                    <l xml:id="l.27"><app xml:id="app.27">
+                            <lem wit="#KK" xml:id="lem.27">Bocsásd meg a mi bűneinket,</lem>
+                            <rdg wit="#I" xml:id="rdg.27"><del>aki minket bánt, aki maga <add
+                                        hand="handNote#t" type="insert">g</add>az</del>
+                                <add type="insert"><hi rend="underline">bocsásd meg <del><gap
+                                                unit="unknown"/></del><add type="corr">a mi</add>
+                                        bűneinket</hi></add></rdg>
+                        </app></l>
+                    <l xml:id="l.28"><app xml:id="app.28">
+                            <lem wit="#KK" xml:id="lem.28">miképpen mi is megbocsátunk</lem>
+                            <rdg wit="#I" xml:id="rdg.28"><add hand="handNote#c" type="insert"><hi
+                                        rend="underline">miképen mi is megbocsátunk</hi></add></rdg>
+                        </app></l>
+                    <l xml:id="l.29"><app xml:id="app.29">
+                            <lem wit="#KK" xml:id="lem.29">ellenünk vétetteknek: a gaz</lem>
+                            <rdg wit="#I" xml:id="rdg.29"><add hand="handNote#c" type="insert"><hi
+                                        rend="underline">ellenünk vétetteknek</hi>: a
+                                gaz</add></rdg>
+                        </app></l>
+                    <l xml:id="l.30"><app xml:id="app.30">
+                            <lem wit="#KK" xml:id="lem.30">tied, büntetni: mienk csak az,</lem>
+                            <rdg wit="#I" xml:id="rdg.30"><add hand="handNote#c" type="insert">tied
+                                    büntetni; mienk csak az</add></rdg>
+                        </app></l>
+                    <l xml:id="l.31"><app xml:id="app.31">
+                            <lem wit="#KK" xml:id="lem.31">hogy védelmezzük a mieinket!</lem>
+                            <rdg wit="#I" xml:id="rdg.31"><add hand="handNote#c" type="insert">hogy
+                                    védelmezzük a mieinket</add></rdg>
+                        </app></l>
+                    <l xml:id="l.32"><app xml:id="app.32">
+                            <lem wit="#KK" xml:id="lem.32">És ne vigy a kísértetbe minket,</lem>
+                            <rdg wit="#I" xml:id="rdg.32"><hi rend="underline">És ne vigy a
+                                    kisértetbe minket</hi></rdg>
+                        </app></l>
+                    <l xml:id="l.33">hogy ártatlanságunk tudatát,</l>
+                    <l xml:id="l.34">mint drága páncélos inget</l>
+                    <l xml:id="l.35">őrizzük <app xml:id="app.33">
+                            <lem wit="#KK" xml:id="lem.33">meg</lem>
+                            <rdg wit="#I" xml:id="rdg.33">meg,</rdg>
+                        </app> bár véresen,</l>
+                    <l xml:id="l.36">hogy át ne hasadjon sohasem.</l>
+                    <l xml:id="l.37"><app xml:id="app.34">
+                            <lem wit="#KK" xml:id="lem.34">Jaj,</lem>
+                            <rdg wit="#I" xml:id="rdg.34">Jaj</rdg>
+                        </app> aki ellenünk mozdul:</l>
+                    <l xml:id="l.38"><app xml:id="app.35">
+                            <lem wit="#KK" xml:id="lem.35">megvívunk,</lem>
+                            <rdg wit="#I" xml:id="rdg.35">megvivunk,</rdg>
+                        </app> készen, bármi csatát,</l>
+                    <l xml:id="l.39"><app xml:id="app.36">
+                            <lem wit="#KK" xml:id="lem.36">de szabadíts meg a gonosztul,</lem>
+                            <rdg wit="#I" xml:id="rdg.36"><hi rend="underline">de szabadits meg a
+                                    gonosztul.</hi></rdg>
+                        </app>
+                    </l>
+                    <l xml:id="l.40"><app xml:id="app.37">
+                            <lem wit="#KK" xml:id="lem.37">mert tiéd az ország</lem>
+                            <rdg wit="#I" xml:id="rdg.37"><hi rend="underline">Mert Tied az
+                                    ország,</hi></rdg>
+                        </app></l>
+                    <l xml:id="l.41"><app xml:id="app.38">
+                            <lem wit="#KK" xml:id="lem.38">kezedbe tette le sorsát,</lem>
+                            <rdg wit="#I" xml:id="rdg.38">kezedbe tette le sorsát,</rdg>
+                        </app></l>
+                    <l xml:id="l.42">s <app xml:id="app.39">
+                            <lem wit="#KK" xml:id="lem.39">te vagy a legnagyobb erősség:</lem>
+                            <rdg wit="#I" xml:id="rdg.39">Te vagy a legnagyobb erősség:</rdg>
+                        </app></l>
+                    <l xml:id="l.43"><app xml:id="app.40">
+                            <lem wit="#KK" xml:id="lem.40">ki neveden buzdul,</lem>
+                            <rdg wit="#I" xml:id="rdg.40">ki neveden buzdul,</rdg>
+                        </app></l>
+                    <l xml:id="l.44"><app xml:id="app.41">
+                            <lem wit="#KK" xml:id="lem.41">bármennyit küzd és vérez,</lem>
+                            <rdg wit="#I" xml:id="rdg.41">bármennyit küzd és vérez,</rdg>
+                        </app></l>
+                    <l xml:id="l.45"><app xml:id="app.42">
+                            <lem wit="#KK" xml:id="lem.42">előbb vagy utóbb övé lesz</lem>
+                            <rdg wit="#I" xml:id="rdg.42">előbb vagy utóbb övé lesz</rdg>
+                        </app></l>
+                    <l xml:id="l.46"><app xml:id="app.43">
+                            <lem wit="#KK" xml:id="lem.43">a hatalom és a dicsőség!</lem>
+                            <rdg wit="#I" xml:id="rdg.43"><hi rend="underline">a hatalom és a
+                                    dicsőség!</hi></rdg>
+                        </app></l>
+                </lg>
+                <p xml:id="p.1"><app xml:id="app.44">
+                        <lem wit="#KK" xml:id="lem.44"/>
+                        <rdg wit="#I" xml:id="rdg.44"><seg type="signature">Babits
+                            Mihály</seg></rdg>
+                    </app></p>
+                <div type="fragment" xml:id="d.2">
+                    <lg xml:id="lg.3">
+                        <l xml:id="l.56"><app xml:id="app.54">
+                                <lem wit="#KK" xml:id="lem.54"/>
+                                <rdg wit="#I" xml:id="rdg.54"><hi rend="underline">de szabadits meg
+                                        a gonosztul</hi>,</rdg>
+                            </app></l>
+                        <l xml:id="l.57"><app xml:id="app.55">
+                                <lem wit="#KK" xml:id="lem.55"/>
+                                <rdg wit="#I" xml:id="rdg.55">hogy a lelkünk méltó légyen</rdg>
+                            </app></l>
+                        <l xml:id="l.58"><app xml:id="app.56">
+                                <lem wit="#KK" xml:id="lem.56"/>
+                                <rdg wit="#I" xml:id="rdg.56"><del>és meg ne öljön a szégyen</del>
+                                    <add hand="handNote#c" type="insert">hogy ne legyünk bünnel
+                                        szennyesek</add></rdg>
+                            </app></l>
+                        <l xml:id="l.59"><app xml:id="app.57">
+                                <lem wit="#KK" xml:id="lem.57"/>
+                                <rdg wit="#I" xml:id="rdg.57">ha eljön a Te országod</rdg>
+                            </app></l>
+                        <l xml:id="l.60"><app xml:id="app.58">
+                                <lem wit="#KK" xml:id="lem.58"/>
+                                <rdg wit="#I" xml:id="rdg.58">megszenteltetik a Te neved</rdg>
+                            </app></l>
+                        <l xml:id="l.61"><app xml:id="app.59">
+                                <lem wit="#KK" xml:id="lem.59"/>
+                                <rdg wit="#I" xml:id="rdg.59">és megpihen fáradt világod,</rdg>
+                            </app></l>
+                        <l xml:id="l.62"><app xml:id="app.60">
+                                <lem wit="#KK" xml:id="lem.60"/>
+                                <rdg wit="#I" xml:id="rdg.60">amely ma oly égve tisztul</rdg>
+                            </app></l>
+                        <l xml:id="l.63"><app xml:id="app.61">
+                                <lem wit="#KK" xml:id="lem.61"/>
+                                <rdg wit="#I" xml:id="rdg.61">harcokban, bünökben,
+                                    szennyekben,</rdg>
+                            </app></l>
+                        <l xml:id="l.64"><app xml:id="app.62">
+                                <lem wit="#KK" xml:id="lem.62"/>
+                                <rdg wit="#I" xml:id="rdg.62">Miatyánk, ki vagy a mennyekben!</rdg>
+                            </app></l>
+                    </lg>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

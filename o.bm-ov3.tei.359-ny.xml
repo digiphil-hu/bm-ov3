@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">359.</title>
+                <title key="body" n="3591" type="main">Ligeti részlet</title>
+                <title type="sub">[Illusztrációk mindenféle könyvekhez, 6.]</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.359-ny</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.359-ny.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 6,
+                            9. sz. (1913. máj. 1.): 662–663.</bibl> (Az <title><hi rend="italic"
+                                >Illusztrációk mindenféle könyvekhez</hi></title> hatodik
+                        verseként.) – További megjelenések: <bibl>R1 84</bibl>; <bibl>R2 86</bibl>;
+                            <bibl>V 216–217</bibl>; <bibl>ÖV 196–197.</bibl></p>
+                    <p xml:id="crit.1.p.3">Babits a <hi rend="italic"><title>Nyugat</title></hi>
+                        hasábjain <title><hi rend="italic">Illusztrációk mindenféle
+                            könyvekhez</hi></title> címmel egy hét darabból álló versfüzért közöl,
+                        amely különböző időszakokban keletkezett költeményeket egyesít. A végleges
+                        szövegközlésben, az ÖV-ben a ciklus darabjai többnyire új címet kapnak. A
+                        füzér a következő versekből áll (zárójelben megadjuk a korábbi címeket is):
+                            <hi rend="italic"><title>1. [Álom]</title>
+                            <title>Világhistória</title>; 2. <title>[Egy kép, csak egy
+                                pillanatra]</title>
+                            <title>Detektívregény</title>; 3. <title>[Régi magyar arckép]</title>
+                            <title>Régi magyar irodalom</title>; 4.<title> [Modern festmény. B. M.
+                                modorában]</title>
+                            <title>Modern vázlat. B. M. verskötetéhez</title>; 5. [<title>Nyugalmas
+                                téli kép]</title>
+                            <title> Nyugalmas téli kép. Életem margójáról</title>; 6. <title>Ligeti
+                                részlet</title>; 7. <title>Utolsó kép</title>.</hi></p>
+                    <p xml:id="crit.1.p.4"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.5">Alapszövegünk az ÖV. Ez a szöveg az R2-től változatlan.
+                        Emendálást egy esetben, csupán az egységesítés érdekében végeztünk: a 3. sor
+                        végéről a 9. és a 15. sor analógiájára elhagytuk az írásjelet.</p>
+                    <p xml:id="crit.1.p.6"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.7">A versnek nincs ismert kézirata. <persName>Szilasi
+                            Vilmos</persName>
+                        <title><hi rend="italic">Recitativ</hi></title>-példányának bejegyzése
+                        szerint a <title><hi rend="italic">Ligeti részlet</hi></title> 1911-ben,
+                            <placeName>Budapest</placeName>en keletkezik. (<bibl><hi
+                                rend="smallcaps">Kelevéz</hi> 1994, 757.</bibl>) Babits később
+                            <persName>Szabó Lőrinc</persName>nek pontosítja a keletkezés
+                        körülményeit, ugyanis a költemény az újpesti villamos irányába tett séták
+                        egyikén alakul: „Amikor ezt írtam, akkoriban jöttem
+                            <placeName>Újpest</placeName>re, ott laktam az Aréna-úton a
+                        nagybátyámnál s az újpesti villamos felé sétálva menet közben csináltam. A
+                        megálló a Lehel-utcában van, tehát messze kellett menni. Hogy csavargók
+                        voltak-e, nem emlékszem. De szoktak ott ácsorogni elegen! Kocsik azonban
+                        tényleg voltak ott.” (<bibl><hi rend="smallcaps">Gál</hi> 1975, 445.</bibl>)
+                        Babits tehát mielőtt 1911 szeptemberében
+                        <placeName>Rákospalotá</placeName>ra költözne, ideiglenesen nagybátyjánál,
+                            <persName>Kelemen Imré</persName>nél lakik az Aréna (ma Dózsa György)
+                        úton, ahol egykor egyetemistaként is albérletben élt. Ezt az átmeneti
+                        időszakot arra használja fel, hogy <placeName>Szekszárd</placeName>ról
+                        elkérje és elhozassa a bútorait, mivel ez az első alkalom életében, amikor
+                        önállóan rendezheti be lakóterét. Több utalás is fennmaradt a családi
+                        levelezésben, melyek a költözés és a berendezkedés részleteire világítanak
+                        rá. (Például <bibl><hi rend="smallcaps">Babits</hi> 2003b, 23, 27</bibl>;
+                        lásd továbbá <bibl><hi rend="smallcaps">Buda</hi> 2007a, 54–55.</bibl>)</p>
+                    <p xml:id="crit.1.p.8">A <title><hi rend="italic">Ligeti részlet</hi></title>
+                        párbeszédes formában mutatja meg a társadalom peremére szorult alakokat, és
+                        miként <persName>Rába György</persName> rámutat, a megszólalás hátterében
+                        Babits akkori lelkiállapota, az újpesti tanári kinevezés bizonytalansága és
+                        az őt ért sajtótámadások miatt kialakult személyes sérelmek is
+                        felismerhetők. (<bibl><hi rend="smallcaps">Rába</hi> 1981, 391.</bibl>)
+                        Babitsot korábbi fogarasi tanárkodása alatt egyre inkább foglalkoztatta a
+                        fővárosba (vagy annak közelébe) kerülés lehetősége, melynek érdekében
+                        kérvényt is benyújtott a minisztériumhoz. Ennek, illetve a <title><hi
+                                rend="italic">Nyugat</hi></title> szerkesztőségének közbenjárása
+                        eredményeképp 1911-ben az újpesti Magyar Királyi Állami Főgimnáziumban
+                        helyezkedett el mint gimnáziumi tanár. Babits ekkori országos ismertségét
+                        egyértelműen jelzi, hogy több időszaki kiadvány is kommentálta
+                        áthelyezésének tényét; országos és helyi lapok is hírt adtak róla. Azonban
+                        nem minden újpesti fórum lelkesedéssel számolt be a költő-tanár
+                        munkahelyváltásáról, az <title><hi rend="italic">Újpesti
+                            Figyelő</hi></title> például meglehetősen gunyoros hangú cikkben
+                        tárgyalta az eseményt: „A kultúra eddig csak kerülgette
+                            <placeName>Újpest</placeName>et, de most már csőstől hullott ránk. […]
+                        Babits Mihály, a nagy modern, aki a lichthofról szebb verset ír álmában,
+                        mint <persName>Petőfi</persName> ébren a nagy magyar Alföldről, Babits
+                        Mihály <placeName>Újpest</placeName>re kerül. […] Lesz végre egy költőnk is,
+                        aki a szent költészet sugaraival aranyozza be száraz klímánkat.” (<bibl>[n.
+                            n.] 1911a, 2.</bibl>) Mindez azonban csupán súlytalan élc a <title><hi
+                                rend="italic">Világ</hi></title> és a <title><hi rend="italic"
+                                >Népszava</hi></title> cikkeihez képest. Bár a <title><hi
+                                rend="italic">Világ</hi></title>ban közölt <title><hi rend="italic"
+                                >Újpest is megér egy misét</hi></title> című írás elismeri Babits
+                        költői erényeit, azzal vádolja a karrierjét egyengető költőt, hogy az
+                        áthelyezés kicsikarása és <persName>Barkóczy Sándor</persName> miniszteri
+                        tanácsos figyelmének felkeltése érdekében belépett a Mária-kongregációba.
+                            (<bibl>[n. n.] 1911b, 13.</bibl>) Ugyanezzel, a „harcias reakció
+                        csapatában” való szervezkedéssel gyanúsítja Babitsot a <title><hi
+                                rend="italic">Népszava</hi></title> hasábjain <persName>Bresztovszky
+                            Ernő</persName>, a korábban megsértett egyetemi társ, akinek verseiről a
+                            <persName>Négyesy</persName>-szemináriumokon Babits éles kritikát
+                        fogalmazott meg. <persName>Bresztovszky</persName> írása szinte hemzseg a
+                        súlyos vádaktól: szerinte Babits „mintapéldánya az emberi puhányoknak”,
+                        költészete pedig az epigonokéhoz illő, hiszen „[i]rodalmi munkássága csupa
+                        nagy író benyomásainak újrateremtése.” (<bibl><hi rend="smallcaps"
+                                >Bresztovszky</hi> 1911, 2.</bibl>) Babits egyértelműen tagadja a
+                        vádakat: egyfelől a <title><hi rend="italic">Nyugat</hi></title>ban
+                        megjelent <title><hi rend="italic">Művészet és szabadság</hi></title> című
+                        írásában (<bibl><hi rend="smallcaps">Babits</hi> 1911c, 782.</bibl>),
+                        másfelől pedig a <title><hi rend="italic">Világ</hi></title> szeptember 22-i
+                        számában – igaz, nyilatkozatát a szerkesztőség szkeptikus kommentárja
+                        kíséri: „Babits Mihály a következő nyilatkozat közzétételére kért föl
+                        bennünket: »A Fogarastól Újpestig cimü cikküknek áthelyezésem történetére
+                        vonatkozó adatai téves és sértő föltevések. Azért, hogy pályámon előbbre
+                        jussak, soha semmi irányban meg nem kötöttem meggyőződésemet.« – Mi e
+                        nyilatkozatot készséggel közreadjuk, csak annyit jegyezünk meg hozzá, hogy
+                        mi e hirt föltétlenül hitelt érdemlő forrásból kaptuk és olyan embertől,
+                        akiről joggal föltettük, hogy Babits Mihályt illetőleg jól van informálva.”
+                            (<bibl>[n. n.] 1911c, 17.</bibl>) (Babits újpestre kerüléséről
+                        részletesen lásd <bibl><hi rend="smallcaps">Éder</hi> 1966, 79–87</bibl>;
+                                <bibl><hi rend="smallcaps">Éder</hi> 2002, 52–56</bibl>; <bibl><hi
+                                rend="smallcaps">Kardos</hi> 1972, 82–87</bibl>; <bibl><hi
+                                rend="smallcaps">Sipos</hi> 1987.</bibl>)</p>
+                    <p xml:id="crit.1.p.9">A költő tehát ebben az új, feszült élethelyzetben fog
+                        hozzá a <title><hi rend="italic">Ligeti részlet</hi></title> megírásához.
+                        Bár <persName>Szilasi</persName> bejegyzése az 1911-es évet jelöli meg,
+                        Babits visszaemlékezése és egyben a vers címe is a lakhelyváltoztatással
+                        összefüggésben szűkebb időintervallumot tesz valószínűvé. A rendelkezésre
+                        álló adatok alapján a vers keletkezése 1911 augusztus vége és szeptember
+                        közepe közé tehető, vagyis arra az időszakra, amikor Babits még
+                        nagybátyjánál lakik az Aréna úton. Pontos dátummal nem rendelkezünk arra
+                        nézve, mikor költözik át <placeName>Rákospalotá</placeName>ra. A
+                            <placeName>Szekszárd</placeName>ról elszállítandó bútorok ügyében húga,
+                            <persName>Angyal</persName> utolsó levele szeptember 12-i keltezésű
+                                (<bibl><hi rend="smallcaps">Babits</hi> 2003b, 27.</bibl>), az első,
+                        már <placeName>Rákospalotá</placeName>ra címzett,
+                            <placeName>Szekszárd</placeName>ról küldött levél <persName>Kovács
+                            László</persName>tól pedig szeptember 27-én kelt. (<bibl><hi
+                                rend="smallcaps">Babits</hi> 2003b, 36–37.</bibl>) <persName>Róna
+                            Judit</persName> kronológiája e két adat alapján a vers keletkezésének
+                            <hi rend="italic">terminus ante quem</hi>jét szeptember 12-ben határozza
+                        meg (<bibl><hi rend="smallcaps">Róna</hi> 2013, 368.</bibl>), s ezt az
+                        időhatárt fogadja el a kritikai kiadás is.</p>
+                    <p xml:id="crit.1.p.10">A <title><hi rend="italic">Ligeti részlet</hi></title>
+                        elsőként az <title><hi rend="italic">Illusztrációk mindenféle
+                                könyvekhez</hi></title> ciklus 6. darabjaként jelenik meg a
+                                <title><hi rend="italic">Nyugat</hi></title> 1913. május 1-jei
+                        számában. Motívumhasználata alapján összefüggésbe hozható a <title><hi
+                                rend="italic">Vigasztalás</hi></title> című verssel, mivel a
+                        társadalmi peremhelyzet mindkét műben a költő rossz közérzetének és lelki
+                        válságának kivetüléseként jelenik meg, továbbá a címhasználat is mindkét
+                        esetben ironikus, ugyanis a <title><hi rend="italic">Ligeti
+                            részlet</hi></title> látszólag idilli térmegjelölése és a <title><hi
+                                rend="italic">Vigasztalás</hi></title> megnyugvást ígérő címe
+                        egyaránt ellentmondásba kerül a versekben leírt benyomásokkal.</p>
+                    <p xml:id="crit.1.p.11"><persName>Babits</persName> a <title><hi rend="italic"
+                                >Recitativ</hi></title> kötetben a <title><hi rend="italic">Képek és
+                                jelenések</hi></title> című ciklusba illeszti a verset.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness xml:id="I">Nyugat (Ny)</witness>
+                    <witness xml:id="II">Recitativ 1916 (R1)</witness>
+                    <witness xml:id="III">Recitativ 1920 (R2)</witness>
+                    <witness xml:id="IV">Versek (V)</witness>
+                    <witness xml:id="V">Összes versek (ÖV)</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1911-08-31" to="1911-09-15">1911. augusztus vége és szeptember közepe
+                    között</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title">Ligeti részlet</head>
+                <p xml:id="p.1"><hi rend="italic">[Illusztrációk mindenféle könyvekhez, 6.]</hi></p>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Csavargók csavarogva ketten</l>
+                    <l xml:id="l.2"><app xml:id="app.1">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.1">a</lem>
+                            <rdg wit="#I" xml:id="rdg.1">A</rdg>
+                        </app> fákat nézik a ligetben.</l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.3">S búsan az egyik mondja: <app xml:id="app.2">
+                            <lem wit="#KK" xml:id="lem.2">„Pajtás</lem>
+                            <rdg wit="#I #II #III #IV #V" xml:id="rdg.2">„Pajtás,</rdg>
+                        </app></l>
+                    <l xml:id="l.4">az én életem sárga hajtás.”</l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.5">S a másik szól: „Hordtam a zsákot</l>
+                    <l xml:id="l.6"><app xml:id="app.3">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.3">és</lem>
+                            <rdg wit="#I" xml:id="rdg.3">És</rdg>
+                        </app> minden zsák nyakamra hágott.”</l>
+                </lg>
+                <lg xml:id="lg.4">
+                    <l xml:id="l.7">Csavargók csavarogva ketten</l>
+                    <l xml:id="l.8"><app xml:id="app.4">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.4">hintókat</lem>
+                            <rdg wit="#I" xml:id="rdg.4">Hintókat</rdg>
+                        </app> látnak a ligetben.</l>
+                </lg>
+                <lg xml:id="lg.5">
+                    <l xml:id="l.9">S búsan az egyik mondja: „Pajtás</l>
+                    <l xml:id="l.10">az én életem <app xml:id="app.5">
+                            <lem wit="#KK #III #IV #V" xml:id="lem.5">lassu</lem>
+                            <rdg wit="#I #II" xml:id="rdg.5">lassú</rdg>
+                        </app> hajtás.”</l>
+                </lg>
+                <lg xml:id="lg.6">
+                    <l xml:id="l.11">S a másik szól: „Hordtam a zsákot</l>
+                    <l xml:id="l.12">ki <app xml:id="app.6">
+                            <lem wit="#KK #III #IV #V" xml:id="lem.6">könnyü</lem>
+                            <rdg wit="#I #II" xml:id="rdg.6">könnyű</rdg>
+                        </app>
+                        <app xml:id="app.7">
+                            <lem wit="#KK #III #IV #V" xml:id="lem.7">volt, előmbe</lem>
+                            <rdg wit="#I #II" xml:id="rdg.7">volt előmbe</rdg>
+                        </app> vágott.”</l>
+                </lg>
+                <lg xml:id="lg.7">
+                    <l xml:id="l.13">Csavargók csavarogva ketten</l>
+                    <l xml:id="l.14"><app xml:id="app.8">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.8">lányokat</lem>
+                            <rdg wit="#I" xml:id="rdg.8">Lányokat</rdg>
+                        </app> lesnek a ligetben.</l>
+                </lg>
+                <lg xml:id="lg.8">
+                    <l xml:id="l.15">S búsan az egyik mondja: „Pajtás</l>
+                    <l xml:id="l.16">az én életem rossz <app xml:id="app.9">
+                            <lem wit="#KK #III #IV #V" xml:id="lem.9">ohajtás.”</lem>
+                            <rdg wit="#I #II" xml:id="rdg.9">óhajtás.”</rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.9">
+                    <l xml:id="l.17">S a másik szól: „Hordtam a zsákot</l>
+                    <l xml:id="l.18">mért is szeretem e <app xml:id="app.10">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.10">világot?”</lem>
+                            <rdg wit="#I" xml:id="rdg.10">világot?<note type="critic"
+                                    xml:id="note.1">sh</note></rdg>
+                        </app></l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

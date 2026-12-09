@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">430.</title>
+                <title key="body" n="4302" type="main">Ernst Lissauernek</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.430-k</idno>
+                <ref target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.430-k.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat, megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Kézirat: <hi rend="bold">k</hi>
+                        <bibl>OSZK Fond III/1683/13.</bibl> 1 f., rektó, ceruzaírású
+                        fogalmazványtöredék aláírás nélkül, együtt a <title><hi rend="italic">[mint
+                                a ketrecben az állat...]</hi></title> és a <title><hi rend="italic"
+                                >[fonnyadt gyerek vagyok...]</hi></title> kezdetű verstöredékekkel,
+                        illetve egyéb feljegyzésekkel.</p>
+                    <p xml:id="crit.1.p.3">Első megjelenés posztumusz: <bibl><hi rend="italic">Új
+                                Tükör</hi> 14, 24. sz. (1977): 21.</bibl> (<persName>Gál
+                            István</persName> közlése, hibákkal.)</p>
+                    <p xml:id="crit.1.p.4"><title>Szövegkritika</title></p>
+                    <p xml:id="crit.1.p.5">A <hi rend="bold">k</hi> szövegét betűhíven közöljük. A
+                        kéziraton látható javítások főként kisebb lexikai módosításokból,
+                        törlésekből és utólagos beszúrásokból állnak: Babits rövidíti vagy
+                        átfogalmazza a sorokat (például <hi rend="italic">Te megzengted</hi> → <hi
+                            rend="italic">Megzengted</hi>). A 7. sorban a <hi rend="italic">lé</hi>
+                        törlése azt jelzi, hogy a <hi rend="italic">léha</hi> szó írását e sor végén
+                        kezdi el, de végül a következő sorba elejére helyezi át.</p>
+                    <p xml:id="crit.1.p.6"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.7">A kézirat datálását a fizikai hordozó segíti, mivel a
+                        fogalmazványtöredék az egybetartozó, 1911 és 1915 között használt
+                        kéziratcsomó egyik fólióján szerepel. A szöveg tartalma továbbá megerősíti,
+                        hogy a keletkezés biztosan 1914 utáni. A vers megszólítottja <persName>Ernst
+                            Lissauer</persName> (1882–1937) német költő, író és publicista, aki
+                        elsősorban <title><hi rend="italic">Hassgesang gegen England</hi></title>
+                        [Gyűlölet-ének Anglia ellen] című verse miatt vált ismertté
+                            <placeName>Németország</placeName>ban és szerte Európában. A lelkes
+                        hazafi <persName>Lissauer</persName> 1914 augusztusában írt verse
+                        voltaképpen egy német nézőpontú, angolok ellen intézett fanatikus
+                        gyűlöletdal. A vers nagy népszerűségnek örvend a világháború alatti
+                            <placeName>Németország</placeName>ban, olyannyira, hogy iskolákban is
+                        tanítják és szavalják, a hadseregben röpcédulákon terítik a katonáknak,
+                            <persName>Lissauer</persName>t pedig kitüntetik érte. Később, a háború
+                        után már sokan az elvakult nacionalizmus verseként tekintenek rá, s maga
+                            <persName>Lissauer</persName> is megbánja, hogy megírta a verset. A sors
+                        fintora, hogy a nacionalista költő zsidó származása miatt élete végén
+                        menekülni kényszerül hazájából. (<bibl><hi rend="smallcaps"
+                                >Millington</hi>–<hi rend="smallcaps">Smith</hi> 2017.</bibl>)</p>
+                    <p xml:id="crit.1.p.8"><persName>Lissauer</persName> versét
+                            <persName>Kosztolányi Dezső</persName> már 1914-ben lefordítja, mely
+                                <title><hi rend="italic">A gyűlölet éneke</hi></title> címmel a
+                                <title><hi rend="italic">Világháború képes krónikája</hi></title>
+                        1914. december 13-i számában jelenik meg (<bibl><hi rend="smallcaps"
+                                >Lissauer</hi> 1914, 320.</bibl>) Babits fél évvel később, 1915.
+                        június 16-án a <title><hi rend="italic">Nyugat</hi></title>ban közöl <hi
+                            rend="italic"><title>Itália</title></hi> címmel esszét, melyben röviden
+                            <persName>Lissauer</persName> versére is utal: „Milyen más, igaz-e,
+                        például a magyar hazafiság! Milyen szerény, milyen tisztességes, és mennyire
+                        nem nacionalista! Nyugodt konzervativizmussal szereti ezeréves földjét a
+                        magyar, nem kapkod újdon, ingó szerzeményen, senkitől nem akar elvenni
+                        semmit, ezen a háborún ő talán az egyetlen nép, mely nem akar nyerni. Nem
+                        barátja a háborúnak, de bizton bátorsággal engedelmeskedik a nagy
+                        kényszereknek, és ó milyen más bátorság ez, mint a futurista hetyke
+                        kockáztatás! És merem mondani, a magyar volt az egyetlen nép, mely a
+                        háborúban mindvégig megőrizte méltóságát. Mily nemes higgadtság, mily
+                        méltóságos józanság jellemzi a magyar érzelmek nyilvánulásait a dühös
+                        angollal, a kétségbeesett franciával, az izgága taliánnal szemben! Sőt a
+                        német <persName>Ernst Lissauer</persName> gyűlölet-éneke is képtelenség
+                        lenne minálunk.” (<bibl><hi rend="smallcaps">Babits</hi> 1915, 645.</bibl>)
+                        A <hi rend="italic"><title>Nyugat</title></hi>-beli közlés ideje miatt
+                        feltételezhetjük, hogy Babits <persName>Lissauer</persName>nek címzett
+                        fogalmazványa is ebben az időszakban, azaz 1915 nyarán keletkezett, mivel
+                        azonban ezt közvetlen bizonyíték nem támasztja alá, a vers keletkezését
+                        tágabb időhatárok között, 1914 augusztusa és 1915 vége közé helyezzük.</p>
+                    <p xml:id="crit.1.p.9">A versbeszélő számonkérő pozícióból szólítja meg
+                            <persName>Lissauer</persName>t, a „szégyen” többszöri ismétlése pedig
+                        voltaképpen a német vers gyűlölködő sorainak ismétléseire adott válasz.
+                        Ennek ellenére nem a morális fölény működteti a verset, hiszen a versbeszélő
+                        az első három, <persName>Lissauer</persName>nek címzett sor utáni szakaszban
+                        saját közössége felé fordul, ugyanis a cselekvés és az normák által
+                        meghatáozott belátás elválik egymástól, mivel az ember folytatja azt, amit
+                        önmaga is vállalhatatlannak tart, és önigazolásokkal próbálja elfedni ezt az
+                        ellentmondást. A záró megszólítást az egyes szám második személy használata
+                        miatt úgy is értelmezhetjük, hogy közvetlenül a címzettnek,
+                            <persName>Lissauer</persName>nek szól, ugyanakkor a megszólalás hatóköre
+                        tágabb is lehet, hiszen a versben elhangzottak ismeretében önvizsgálatra,
+                        sőt, bűnbánatra szólíthatja fel a beszélő közösségének tagjait, egyúttal
+                        saját magát is.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness rend="lead-pencil" style="draft" xml:id="I">k OSZK Fond
+                        III/1683/13.</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1914-08" to="1915-12">1914 augusztusa és 1915 vége között</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <pb/>
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK" xml:id="lem.1">Ernst Lissauernek</lem>
+                        <rdg wit="#I" xml:id="rdg.1"><hi rend="underline">Ernst
+                            Lissauernek</hi></rdg>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1"><app xml:id="app.2">
+                            <lem wit="#KK" xml:id="lem.2">Megzengted</lem>
+                            <rdg wit="#I" xml:id="rdg.2"><del>Te</del>
+                                <del>m</del><add type="corr">M</add>egzengted</rdg>
+                        </app> a gyülölet énekét</l>
+                    <l xml:id="l.2"><app xml:id="app.3">
+                            <lem wit="#KK" xml:id="lem.3">megzengem</lem>
+                            <rdg wit="#I" xml:id="rdg.3"><del>én</del> megzengem</rdg>
+                        </app>
+                        <app xml:id="app.4">
+                            <lem wit="#KK" xml:id="lem.4">én most, halljad, a szégyenét</lem>
+                            <rdg wit="#I" xml:id="rdg.4"><del><unclear>a szégyen
+                                    énekét,</unclear></del><add type="corr">én most, halljad, a
+                                    szégyenét</add></rdg>
+                        </app></l>
+                    <l xml:id="l.3">Szégyen, szégyen, szégyen, szégyen</l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.4">Nem fordítjuk vissza a vasat</l>
+                    <l xml:id="l.5">mert gyávák vagyunk</l>
+                    <l xml:id="l.6">és tesszük amit szégyenlünk</l>
+                    <l xml:id="l.7"><app xml:id="app.5">
+                            <lem wit="#KK" xml:id="lem.5">s</lem>
+                            <rdg wit="#I" xml:id="rdg.5"><add type="insert">s</add></rdg>
+                        </app> önmagunk előtt <app xml:id="app.6">
+                            <lem wit="#KK" xml:id="lem.6">indokoljuk</lem>
+                            <rdg wit="#I" xml:id="rdg.6">indokoljuk <del>lé</del></rdg>
+                        </app></l>
+                    <l xml:id="l.8">léha okokkal</l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l rend="level_2" xml:id="l.9">ám arcodról nem ég le a bőr</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

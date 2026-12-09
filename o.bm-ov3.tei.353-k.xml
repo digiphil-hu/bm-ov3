@@ -1,0 +1,432 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">353.</title>
+                <title key="body" n="3532" type="main">Egy tintafoltról</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.353-k</idno>
+                <ref target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.353-k.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat, megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Kézirat: <hi rend="bold">k</hi>
+                        <bibl>OSZK Fond III/1728/6.</bibl> 1 f., rektó–verzó, tintaírású tisztázat
+                        tépett szélű, hajtogatott, sárgult, foltos papíron, aláírás nélkül.</p>
+                    <p xml:id="crit.1.p.3">Első megjelenés posztumusz: <bibl><hi rend="smallcaps"
+                                >Babits</hi> 1985, 28–30.</bibl> (Eltérésekkel.)</p>
+                    <p xml:id="crit.1.p.4"><title>Szövegkritika</title></p>
+                    <p xml:id="crit.1.p.5">A szöveget betűhíven közöljük. A 28. sorban a <hi
+                            rend="italic">színmezét</hi> összetett szó két szónak is olvasható, de a
+                            <hi rend="italic">fény-</hi> és az <hi rend="italic">árny-</hi> szavak
+                        miatt egy szóként értelmeztük, amit az íráskép ugyancsak megenged. A 32.
+                        sorban a <hi rend="italic">mester</hi> szó kezdőbetűje nagybetűnek is
+                        olvasható, de helyesebbnek véltük azt a 36. sor <hi rend="italic">bölcs
+                            Keverő</hi> formulájához hasonló jelzős szerkezetnek tekinteni. A 39.
+                        sor „:<hi rend="italic">mit irtál?</hi>” alakját változatlanul hagytuk,
+                        mivel tudatos, stiláris megoldásnak tűnik.</p>
+                    <p xml:id="crit.1.p.6">A kéziraton kisebb javítások figyelhető meg: Babits a 7.
+                        sorban a „mert” <hi rend="italic">e</hi> betűjét javítja, a 29. sorban a
+                        „vallom” a korábban áthúzott „tartom” fölé kerül, a 30. sorban az „ílyen”
+                            <hi rend="italic">í</hi> betűjét <hi rend="italic">i</hi>-ből, a 31.
+                        sorban a „selyemre” szóban az <hi rend="italic">se</hi> és az <hi
+                            rend="italic">m</hi> betűket javítja. A 32. sorban a „mester” szót egy
+                        „V” kezdőbetűs szó (valószínűleg a későbbi „Véletlen”) helyett írja, majd
+                        ugyanitt a „Véletlen” <hi rend="italic">le</hi> betűit javítja, a 36. sorban
+                        pedig a „Keverő?” végén egy korábbi, olvashatatlan írásjelből alakítja ki a
+                        kérdőjelet.</p>
+                    <p xml:id="crit.1.p.7"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.8">Az <title><hi rend="italic">Egy tintafoltról</hi></title>
+                        című vers keletkezését a kéziratkatalógus bizonytalanul 1905 körülre teszi,
+                        ezt azonban a szövegben szereplő utalások pontosítása módosíthatja. A
+                        költeményben említett <title><hi rend="italic">Hölgyek Titka</hi></title>
+                        valószínűleg azonos azzal a ténylegesen létező, kozmetikai és higiéniai
+                        profilú szaklappal, mely 1909 novemberétől jelent meg
+                            <placeName>Budapest</placeName>en, havonta egy alkalommal,
+                            <persName>Kromek Vilma</persName> szerkesztésében és kiadásában. A lap
+                        adatait <persName>Voit Krisztina</persName>
+                        <title><hi rend="italic">A budapesti sajtó adattára 1873–1950</hi></title>
+                        című munkájában is megerősíti. (<bibl><hi rend="smallcaps">Voit</hi> 2000,
+                            226.</bibl>) További támpontot ad, hogy a <title><hi rend="italic"
+                                >Hölgyek Titka</hi></title> a <title><hi rend="italic">Budapesti
+                                Cím- és Lakásjegyzék</hi></title>ben 1910-től szerepel önálló
+                        bejegyzéssel, ez tehát a sajtótermék stabil működésére utal. (<bibl><hi
+                                rend="smallcaps">Budapesti Czim- és Lakásjegyzék</hi> 1910,
+                            740.</bibl>) A lap díszkötésű példányainak megjelenése feltehetően csak
+                        az első évfolyam lezárulta után, 1911-től vált lehetségessé.</p>
+                    <p xml:id="crit.1.p.9">A <title><hi rend="italic">Hölgyek Titka</hi></title>
+                        azonosítását ugyanakkor több körülmény is problematikussá teszi. Egy ilyen
+                        profilú sajtótermék díszkötésű kiadása kevéssé valószínű, ráadásul ennek sem
+                        a könyvtári nyilvántartásokban, sem a szakirodalomban nincs nyoma,
+                            <persName>Lakatos Éva</persName> sajtótörténeti összefoglalása
+                                (<bibl><hi rend="smallcaps">Lakatos</hi> 2010</bibl>) nem említi a
+                        lapot, nem maradt fenn példány sem az Országos Széchényi Könyvtárban, sem
+                        magyarországi vagy határon túli könyvtárakban (<bibl><hi rend="smallcaps"
+                                >Dallos</hi>–<hi rend="smallcaps">Lakatos</hi> 2018</bibl>), és a
+                        főszerkesztőként megnevezett <persName>Kromek Vilma</persName> neve sem
+                        szerepel <persName>Szinnyei József</persName> vagy <persName>Gulyás
+                            Pál</persName> lexikonjaiban, holott ilyen minőségben feltétlenül fel
+                        kellene tűnnie. A <title><hi rend="italic">Hölgyek Titká</hi></title>val
+                        kapcsolatos adatok hiánya tehát inkább egy szűk körben terjesztett, kis
+                        példányszámú kiadvány lehetőségét veti fel. A díszkötés említése azonban más
+                        irányba tereli a figyelmet, létezett ugyanis <title><hi rend="italic"
+                                >Hölgyek titkára</hi></title> címen egy díszes kiadású
+                        levelezőkönyv, melyet az 1880-as évektől kezdve (hirdetések alapján) egészen
+                        az 1930-as évekig adtak ki. Ezek a kötetek kifejezetten levélmintákat adtak
+                        közre, hivatalos és magánlevelek megfogalmazásához nyújtottak segítséget.
+                        Tekintve, hogy a vers központi témája maga a levélírás aktusa, nem zárható
+                        ki, hogy az asztalon említett könyv valójában egy ilyen levelezőkönyv volt.
+                        Ez azonban feltételezi, hogy Babits (szándékosan vagy véletlenül)
+                        pontatlanul idézte fel vagy nevezte meg a kötet címét.</p>
+                    <p xml:id="crit.1.p.10">Ha elfogadjuk azt, hogy a szövegben említett kötet a
+                                <title><hi rend="italic">Hölgyek titkára</hi></title> című
+                        levelezőkönyv volt, valójában elveszítjük a vers datálásához szükséges
+                        kapaszkodónkat, mivel ez a kiadvány több évtizeden át forgalomban volt,
+                        tehát az időbeli szűkítés nem lehetséges. Amennyiben viszont a <title><hi
+                                rend="italic">Hölgyek Titka</hi></title> című sajtóterméket fogadjuk
+                        el a versben szereplő hivatkozásként, úgy, minden bizonytalansága ellenére,
+                        mégiscsak felkínálkozik egy időbeli keret a datáláshoz. A lap 1909 végén
+                        induló megjelenése, illetve az első évfolyam feltételezhető bekötése alapján
+                        reálisnak tűnik az 1910 utáni, nagy valószínűséggel 1911 körüli keletkezés.
+                        Ez az értelmezés kevésbé problematikus a datálás szempontjából, még ha
+                        magának a (díszkötésű) sajtóterméknek a létezése és jellege kérdéses is
+                        marad.</p>
+                    <p xml:id="crit.1.p.11">A keletkezési körülmények, illetve a szöveg hangulati
+                        sajátosságai olyan személyes élményhez is kapcsolhatják a verset, mely a
+                            <persName>Kiss Böské</persName>hez fűződő érzelmi viszony kontextusában
+                        értelmezhető. Babits 1911 nyarán <placeName>Szekszárd</placeName>on
+                        találkozott <persName>Kiss Böské</persName>vel, távoli rokonával, akibe
+                        beleszeretett, ám ez az érzés viszonzatlan maradt. A kapcsolat kezdetben
+                        nagy reményeket ígért számára, amit az is jelez, hogy még
+                            <placeName>Fogaras</placeName>ról verssorokat küldött a lány
+                        emlékkönyvébe, és a családi levelezésben is gyakran esett szó róla. A
+                        közeledés azonban kudarcba fulladt, ugyanis érettségük és érdeklődésük
+                        eltérése ellehetetlenítette az egymásra hangolódást, Babits magányos,
+                        egzisztenciálisan terhelt lelkiállapotában inkább megértésre és
+                        meghallgatásra vágyott, s a fiatal lány zavarodott reakciói tovább még
+                        inkább elmélyítették köztük a távolságot. A csalódás nyomai több későbbi
+                        versben (például <hi rend="italic"><title>Július</title>,</hi>
+                        <hi rend="italic"><title>Augusztus</title>,</hi>
+                        <title><hi rend="italic">[Pargoletta]</hi></title>) is feltűnnek, és
+                            <persName>Kiss Böske</persName> alakja a szakirodalom szerint több
+                        költemény ihletőjeként, gyakran felbukkanó múzsaként is tovább él Babits
+                        lírájában. (<bibl><hi rend="smallcaps">Buda</hi> 2023, 99–100</bibl>; a
+                            <persName>Kiss Böske</persName>-szerelemről részletesen lásd a <hi
+                            rend="italic"><title>Bözsikének</title></hi> keletkezéstörténeti
+                        jegyzetét.)</p>
+                    <p xml:id="crit.1.p.12">Az <title><hi rend="italic">Egy
+                            tintafoltról</hi></title> több ponton illeszkedik ahhoz az érzelmi
+                        helyzethez, mely Babits 1911-es <persName>Kiss Böske</persName>-élményét
+                        jellemzi, ugyanis a fiatal nő vonzó, ugyanakkor elérhetetlen, a versbeszélő
+                        intellektuálisan túlfűtött figyelme pedig olyan apró, hétköznapi mozzanatra
+                        tapad rá (egy tintafoltra, a levélírásra), mely mögött erős, kiteljesületlen
+                        érzelmi feszültség húzódik meg. A nő nem „írónő”, nem „kékharisnya”, a költő
+                        mégis az írás, a levél, illetve az értelmezés terébe vonja be, ez pedig
+                        megfeleltethető annak, hogy Babits gondolati-eszményi közelséget keresett
+                        ott, ahol a másik fél inkább zavarban volt és távol maradt. Hogy valóban
+                            <persName>Kiss Böske</persName> állhat a vers hátterében, azt konkrétabb
+                        utalás is bizonyíthatja. <persName>Rába György</persName> a <title><hi
+                                rend="italic">[Pargoletta]</hi></title> című, kéziratban fennmaradt,
+                        szintén <persName>Kiss Böske</persName> ihletésére született vers
+                        közreadásakor írt kísérőtanulmányában amellett érvel, hogy egy
+                            <persName>Böské</persName>ről készült korabeli fénykép egyértelművé
+                        teszi: Babits <title><hi rend="italic">A gólyakalifa</hi></title>
+                        Etelkájának külső jegyeit <persName>Kiss Böské</persName>ről mintázza,
+                        hiszen Etelkának „olajszín arca, bársonyszeme és gyönyörű barna haja volt.”
+                                (<bibl><hi rend="smallcaps">Rába</hi> 1982, 665.</bibl>) Az
+                                <title><hi rend="italic">Egy tintafoltról</hi></title> nőalakja a
+                        „barna báj”, „e bűvös, barna, bársony változás”, illetve a „vándor s barna”
+                        ismétlődő és hangsúlyos jelölésekkel hasonló karaktert mutat be. Mindezek
+                        alapján, a <hi rend="italic"><title>Hölgyek Titka</title></hi> utalása, de
+                        még inkább a <persName>Kiss Böske</persName>-élmény érzelmi háttere miatt a
+                        vers keletkezése valószínűleg az 1911-es évre tehető.</p>
+                    <p xml:id="crit.1.p.13">Babits a vers keletkezésének időszakában
+                            (<persName>Ady</persName>hoz hasonlóan) több versében is nagy
+                        kezdőbetűvel írja az elvont vagy megszemélyesített főneveket, itt a
+                        „Véletlen”, a „Keverő” alakjában, a <title><hi rend="italic">Babona,
+                                varázs</hi></title>ban az „Este” és a „nagy Érlelő”, a <title><hi
+                                rend="italic">Vakok a hídon</hi></title> esetében a „Csönd” a
+                                <title><hi rend="italic">Május huszonhárom Rákospalotán</hi></title>
+                        című versben az „Eszme” és a „Jövő”, de később, az <title><hi rend="italic"
+                                >Egy filozófus halálára</hi></title> című versben is a „Lét”,
+                        „Anyag”, „Ész” stb. kiemelésével.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness rend="ink" style="draft" xml:id="I">k OSZK Fond III/1728/6.</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1911-06" to="1911-08">1911; 1911. nyár(?)</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK" xml:id="lem.1">Egy tintafoltról</lem>
+                        <rdg wit="#I" xml:id="rdg.1"><hi rend="underline">Egy
+                            tintafoltról.</hi></rdg>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Mi eddig rajtad kedves volt nekem,</l>
+                    <l xml:id="l.2">a barna báj, a nemes különösség,</l>
+                    <l xml:id="l.3">maguk méltók, hogy borzongásba kössék</l>
+                    <l xml:id="l.4">nyugalomra úgysem hajló idegem.</l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.5">Törésig, roppanékony íveken</l>
+                    <l xml:id="l.6">már érintésre zeng az, néha lő is,</l>
+                    <l xml:id="l.7"><app xml:id="app.2">
+                            <lem wit="#KK" xml:id="lem.2">mert</lem>
+                            <rdg wit="#I" xml:id="rdg.2">m<del><gap unit="unknown"/></del><add
+                                    type="corr">e</add>rt</rdg>
+                        </app> húr is, bizony, nyíl is, bizony, ő is. –</l>
+                    <l xml:id="l.8">Pattanj le róla, újabb énekem:</l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.9"><app xml:id="app.3">
+                            <lem wit="#KK" xml:id="lem.3"><hi rend="italic">egy
+                                tintafoltról.</hi></lem>
+                            <rdg wit="#I" xml:id="rdg.3"><hi rend="underline">egy
+                                tintafoltról.</hi></rdg>
+                        </app> Ének illeti</l>
+                    <l xml:id="l.10">e tintafoltot. Áldott ez, s a nő is,</l>
+                    <l xml:id="l.11">ki magában bármíly izgató erő is,</l>
+                    <l xml:id="l.12">egy folt az arcát uj csábbal lepi.</l>
+                </lg>
+                <lg xml:id="lg.4">
+                    <l xml:id="l.13">Bár minden mozdulatod ünnepi,</l>
+                    <l xml:id="l.14">és bár vonásid váltásához értesz:</l>
+                    <l xml:id="l.15">uj vonás mellé uj <app xml:id="app.4">
+                            <lem wit="#KK" xml:id="lem.4"><hi rend="italic">szín</hi></lem>
+                            <rdg wit="#I" xml:id="rdg.4"><hi rend="underline">szín</hi></rdg>
+                        </app> is kell, édes:</l>
+                    <l xml:id="l.16"><app xml:id="app.5">
+                            <lem wit="#KK" xml:id="lem.5"><hi rend="italic">az maga</hi></lem>
+                            <rdg wit="#I" xml:id="rdg.5"><hi rend="underline">az maga</hi></rdg>
+                        </app> szemem’ már meg sem lepi.</l>
+                </lg>
+                <lg xml:id="lg.5">
+                    <l xml:id="l.17">De most: egyszerre tündérváltozás!</l>
+                    <l xml:id="l.18">Simúlva állad bársony lejtejéhez</l>
+                    <l xml:id="l.19">minő fekete felhőtörmelék ez?</l>
+                    <l xml:id="l.20">Csöpp felhő – s az ég egész boltja más,</l>
+                </lg>
+                <lg xml:id="lg.6">
+                    <l xml:id="l.21">e bűvös, barna, bársony változás:</l>
+                    <l xml:id="l.22">minden ivének voltam ismerője –</l>
+                    <l xml:id="l.23">s most csöpp felhő – s uj fénnyel ragyog tőle</l>
+                    <l xml:id="l.24">még kettős napja is! – csodás! – csodás! –</l>
+                </lg>
+                <lg xml:id="lg.7">
+                    <l xml:id="l.25">Áldom a Véletlen könnyű <app xml:id="app.6">
+                            <lem wit="#KK" xml:id="lem.6">kezét!</lem>
+                            <rdg wit="#I" xml:id="rdg.6">kezét<del>,</del><add type="corr"
+                                >!</add></rdg>
+                        </app></l>
+                    <l xml:id="l.26">Mire müvészet soha rá nem jőne,</l>
+                    <l xml:id="l.27">ő festé ilyen újra ’s ingerlőre</l>
+                    <l xml:id="l.28">uj arcod fény- és árny- és színmezét.</l>
+                </lg>
+                <lg xml:id="lg.8">
+                    <l xml:id="l.29">Legjobb festőnek <app xml:id="app.7">
+                            <lem wit="#KK" xml:id="lem.7">vallom</lem>
+                            <rdg wit="#I" xml:id="rdg.7"><del>tartom</del>
+                                <add place="above" type="insert">vallom</add></rdg>
+                        </app> őt ezért,</l>
+                    <l xml:id="l.30">ki <app xml:id="app.8">
+                            <lem wit="#KK" xml:id="lem.8">ílyen</lem>
+                            <rdg wit="#I" xml:id="rdg.8"><del>i</del><add type="corr"
+                                >í</add>lyen</rdg>
+                        </app> csodás pettyet s íly merészet</l>
+                    <l xml:id="l.31"><app xml:id="app.9">
+                            <lem wit="#KK" xml:id="lem.9">(selyemre)</lem>
+                            <rdg wit="#I" xml:id="rdg.9">(<del><gap unit="unknown"/></del><add
+                                    type="corr">se</add>lye<gap unit="unknown"/><add type="corr"
+                                    >m</add>re)</rdg>
+                        </app> gyors ecsettel hevenyészett –</l>
+                    <l xml:id="l.32">áldom a <app xml:id="app.10">
+                            <lem wit="#KK" xml:id="lem.10">mester</lem>
+                            <rdg wit="#I" xml:id="rdg.10"><del>V</del><add type="corr"
+                                >m</add>ester</rdg>
+                        </app>
+                        <app xml:id="app.11">
+                            <lem wit="#KK" xml:id="lem.11">Véletlen</lem>
+                            <rdg wit="#I" xml:id="rdg.11">Vélet<add type="corr">le</add>n</rdg>
+                        </app> kezét!</l>
+                </lg>
+                <lg xml:id="lg.9">
+                    <l xml:id="l.33">E körén ködlő, végén véknyelő,</l>
+                    <l xml:id="l.34">koromkarikából folyamos igézet</l>
+                    <l xml:id="l.35">teremtéséhez (hogy ily mű-egész lett)</l>
+                    <l xml:id="l.36">mi eszközt használt a bölcs <app xml:id="app.12">
+                            <lem wit="#KK" xml:id="lem.12">Keverő?</lem>
+                            <rdg wit="#I" xml:id="rdg.12">Keverő<del><gap unit="unknown"/></del><add
+                                    type="corr">?</add></rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.10">
+                    <l xml:id="l.37">Azaz (hogy szavam légyen egyszerő</l>
+                    <l xml:id="l.38">– nem is értékeny tán e nyelvi-cifra –):</l>
+                    <l xml:id="l.39"><app xml:id="app.13">
+                            <lem wit="#KK" xml:id="lem.13">:<hi rend="italic">mit irtál</hi>?</lem>
+                            <rdg wit="#I" xml:id="rdg.13">:<hi rend="underline">mit
+                                irtál</hi>?</rdg>
+                        </app> Téged ritkán látni irva –</l>
+                    <l xml:id="l.40">mit irhattál? Nem vagy te irónő –</l>
+                </lg>
+                <lg xml:id="lg.11">
+                    <l xml:id="l.41">Mint bárki, bár intelligens leány,</l>
+                    <l xml:id="l.42">nem vagy, <app xml:id="app.14">
+                            <lem wit="#KK" xml:id="lem.14"><hi rend="italic">mint más
+                                valaki</hi>,</lem>
+                            <rdg wit="#I" xml:id="rdg.14"><hi rend="underline">mint más
+                                valaki</hi>,</rdg>
+                        </app> kék harisnya</l>
+                    <l xml:id="l.43">(asztalodon disz-kötött Hölgyek-Titka,</l>
+                    <l xml:id="l.44">s az Uj-Időkből uj szám, egynehány.)</l>
+                </lg>
+                <lg xml:id="lg.12">
+                    <l xml:id="l.45">Te – vándor s barna –: rózsák közt cigány!</l>
+                    <l xml:id="l.46">mig szemeim mézaratásra mennek,</l>
+                    <l xml:id="l.47">bokrodnál agyam szépen megpihenhet. –</l>
+                    <l xml:id="l.48">Mit irhattál? Egy levelet talán.</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,512 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">386.</title>
+                <title key="body" n="3861" type="main">A „Fiamhoz”</title>
+                <title type="sub">1913.</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.386-ny</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.386-ny.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat, gépirat, megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Kézirat: <hi rend="bold">k</hi>
+                        <persName>Komjáthy Aladár</persName> fia, <persName>Komjáthy Géza</persName>
+                            (<placeName>Marl</placeName>, <placeName>Németország</placeName>)
+                        tulajdonában, 1 f., rektó–verzó, tintaírású fogalmazvány, ceruzaírású
+                        javításokkal és kiegészítéssel, a vers második része. A cím, a verzón az
+                        utolsó hét sor, valamint az aláírás ceruzával. Fotómásolata: <bibl>PIM V.
+                            5456/7/1.</bibl></p>
+                    <p xml:id="crit.1.p.3">Gépirat: <hi rend="bold">g</hi>
+                        <bibl>OSZK Fond III/2383/13.</bibl> 2 f., rektó, gépírású fogalmazvány
+                        aláírás nélkül, a vers első 28 sora; <hi rend="bold">g+k</hi>
+                        <bibl>OSZK Fond III/1572.</bibl> 2 f., rektó, a <hi rend="bold">g</hi>
+                        másodpéldánya, ceruzajavításokkal és kiegészítésekkel, aláírás nélkül, a
+                        vers első 36 sora.</p>
+                    <p xml:id="crit.1.p.4">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 8,
+                            22. sz. (1915. nov. 16.): 1246–1248.</bibl> (<title><hi rend="italic"
+                                >Versek, előszavakkal</hi></title> gyűjtőcím alatt; együtt az <hi
+                            rend="italic"><title>Ady Endrének</title>,</hi> a <hi rend="italic"
+                                ><title>Prológus</title>,</hi> a <hi rend="italic"
+                                ><title>Miatyánk</title></hi> és a <title><hi rend="italic">Pro
+                                Domo</hi></title> [ekkor még <title><hi rend="italic">Vers,
+                                támadásokra</hi></title>] című versekkel, másodikként.) – További
+                        megjelenések: <bibl>R1 97–99</bibl>; <bibl>R2 99–101</bibl>; <bibl>V
+                            238–240</bibl>; <bibl>ÖV 214–215.</bibl></p>
+                    <p xml:id="crit.1.p.5"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.6">Alapszövegünk az ÖV, mellyel azonos a V szövege. Bár a
+                        vers nyomtatott források szerinti keletkezése 1913, a
+                            <persName>Szilasi</persName>-kötetben az első rész végén
+                            „<placeName>Rákospalota</placeName> 1912” áll. A II. rész kéziratának
+                        ajánlása szerint <persName>Komjáthy Aladár</persName> érettségije alkalmából
+                        írta – vagy ajándékozta neki a kéziratot – Babits. Az „előszó” 1915-ben, a
+                        megjelentetés alkalmából készült hozzá. Az R1 62. sorának sajtóhibáját
+                        („megsokszorozza,”) Babits javítja az anyjának dedikált példányban, azonban
+                        a <persName>Szilasi</persName>-féle kötetben nincs javítás.</p>
+                    <p xml:id="crit.1.p.7"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.8">A <persName>Szilasi Vilmos</persName> saját <title><hi
+                                rend="italic">Recitativ</hi></title>-példányába írt keltezések
+                        alapján a vers végleges formáját alkotó két rész nem egyszerre keletkezik.
+                        Babits az első rész mellé mindössze a „<placeName>Budapest</placeName>”
+                        helymegjelölést jegyzi fel, a második részt pedig
+                            „<placeName>Rákospalota</placeName> 1912” datálással látja el.
+                                (<bibl><hi rend="smallcaps">Kelevéz</hi> 1994, 757.</bibl>) Mivel
+                        Babits 1911 október közepétől lakik folyamatosan
+                            <placeName>Rákospalotá</placeName>n, majd a következő tanévben, 1912
+                        november közepétől a <placeName>Tisztviselőtelep</placeName>en, a keltezések
+                        arra utalnak, hogy a kompozíció második része készül el korábban, s csak ezt
+                        követően születik meg a később elé kerülő első rész. Ugyanakkor jelentősen
+                        megnehezíti a keletkezés belső menetének feltárását, hogy a vers valamennyi
+                        szövegváltozata és munkafázisa nem maradt fenn, nem tudjuk, hogy egy rövid
+                        gondolatkezdemény vagy egy hosszabb, összefüggő szövegegység volt-e az első
+                        megfogalmazás, a keletkezéstörténet rekonstruálásakor ezért elsősorban külső
+                        életrajzi és kapcsolattörténeti adatokra támaszkodhatunk, melyeket
+                            <persName>Buda Attila</persName> tárt fel a vers kéziratait nagy
+                        alapossággal elemző tanulmányában. (<bibl><hi rend="smallcaps">Buda</hi>
+                            2023.</bibl>)</p>
+                    <p xml:id="crit.1.p.9">Az 1910–1911-es év fordulóján Babits igencsak zaklatott
+                        lelkiállapotban van: a fogarasi tanárkodást száműzetésként éli meg, hiszen
+                        távol kerül <placeName>Szekszárd</placeName>tól, a családjától,
+                            <placeName>Budapest</placeName>től és az irodalmi élet szellemi
+                        közegétől, a magány, az érzelmi és intellektuális elszigeteltség, valamint a
+                        baráti és szerelmi kapcsolatok sorozatos kudarcai pedig felerősítik benne az
+                        idegenség érzését. A költő ekkor a húszas évei végén jár, stabil
+                        egzisztenciát ígérő életpálya még lehetőségként sem körvonalazódik előtte.
+                        Az 1911-ben és 1912-ben őt ért támadások (főként a <title><hi rend="italic"
+                                >Huszadik, huszadik század</hi></title> című novella kapcsán)
+                        személyeskedő hangot ütnek meg, s ezek az élmények tovább fokozzák
+                        elszigeteltségét. Az 1911–1912-es újpesti tanév ugyanakkor fordulatot hoz,
+                        mivel a fővároshoz közeli állás megszerzésével régi vágya teljesül, és a
+                        tanítás, valamint az önképzőköri munka új szellemi és emberi kapcsolatok
+                        lehetőségét is felkínálja, s ebben a közegben kerül közelebb az 1894-ben
+                        született <persName>Komjáthy Aladár</persName>hoz, az önképzőkör aktív,
+                        irodalom iránt fogékony tagjához. Babits kezdetben tanárként figyel fel rá,
+                        majd a kapcsolat fokozatosan személyesebb jelleget ölt,
+                            <persName>Komjáthy</persName>t meghívja rákospalotai lakására, kulcsot
+                        ad neki, dedikációiban pedig „fiam”- ként és „barátom”-ként szólítja meg. A
+                        második verseskötetét is ilyen ajánlással látja el, és egy fényképet is
+                        ajándékoz neki „Mihály bátyád” felirattal. Ebben az összefüggésben válik
+                        elképzelhetővé, hogy a vers második részének első fogalmazványa már 1911
+                        vége vagy 1912 eleje táján megszületik. Ez a szöveg 1912 folyamán
+                        letisztulhat, azonban Babits ekkor még nem közli, s ez összefügghet azzal,
+                        hogy figyelme ekkor a <persName>Dante</persName>-fordításra összpontosul. A
+                        vershez ugyanakkor alkalmi funkció is társul, ugyanis
+                            <persName>Komjáthy</persName> érettségijének közeledtével egyfajta
+                        emléklappá, ajándékká válik, melyet Babits személyes gesztusként ad át. E
+                        kézirat ugyan lezárt kompozíciót jelez, ekkor még nem alakul ki a nyomdai
+                        közlésre szánt forma.</p>
+                    <p xml:id="crit.1.p.10">Az első rész legkorábbi ismert szövegállapota egy
+                        gépirat. A szakirodalom szerint Babits 1914 körül szerzi be első saját
+                        írógépét (<bibl><hi rend="smallcaps">Sára</hi> 1983, 402–403</bibl>), ez
+                        tehát azt valószínűsíti, hogy a gépelt szöveg megírása (amennyiben autográf)
+                        nem történhetett meg ennél korábban. (Babits írógéphasználatáról lásd
+                                <bibl><hi rend="smallcaps">Szénási</hi> 2022a, 178–180.</bibl>)
+                        Ugyanakkor nem zárható ki teljesen az sem, hogy a szöveg egy kölcsönzött
+                        írógépen készült, mely némileg bizonytalanná teszi a keltezést. A tanítványi
+                        visszaemlékezések mindenesetre megerősítik, hogy Babits a tisztviselőtelepi
+                        évektől használ írógépet, tehát a keletkezés e periódushoz köthető a
+                        legnagyobb valószínűséggel.</p>
+                    <p xml:id="crit.1.p.11">A két rész végleges összeillesztésekor alakul ki a ma
+                        ismert szerkezet, melyben a később keletkező első rész kerül előre, a
+                        korábban írt második rész pedig folytatásként kapcsolódik hozzá. A címadás
+                        is erre a publikációs fázisra esik, és általánosabb, 18–19. századi
+                        hangoltságú formába emeli a személyes megszólítást. Miként <persName>Rába
+                            György</persName> megjegyzi, a cím tudatosan idézi meg <persName>Arany
+                            János</persName>
+                        <title><hi rend="italic">Fiamnak</hi></title> című költeményét, s ezzel a
+                        vers beszédhelyzetéhez kapcsolja az atyai megszólítás hagyományát, melyet a
+                        címzett, <persName>Komjáthy</persName> személye a tanár–tanítvány viszony
+                        keretében tovább konkretizál. (<bibl><hi rend="smallcaps">Rába</hi> 1981,
+                            482.</bibl>) Az azonos cím ugyanakkor nem kizárólag
+                            <persName>Arany</persName> hatását jelezheti, ugyanis egy tágabb, már
+                        korábban is létező és később is folytatódó hagyományba illeszkedik, melyben
+                        több szerző, például <persName>Zsigmond Konrád</persName>,
+                            <persName>Ambrozovics Dezső</persName>, <persName>Pataj
+                            Sándor</persName>, <persName>Tompa Mihály</persName>
+                        <title><hi rend="italic">(Fiam születésekor)</hi></title> és
+                            <persName>Ábrányi Emil</persName> szintén <title><hi rend="italic"
+                                >Fiamnak</hi></title> címmel írt verset. <persName>Csehy
+                            Zoltán</persName> az antikvitáshoz kapcsolja a versből kirajzolódó
+                        mester–tanítvány kapcsolatot. Elgondolása szerint <title><hi rend="italic">A
+                                „Fiamhoz”</hi></title> „nárcisztikus testként fogja fel a fiútestet:
+                        olyan tükörként, melyben az én szerelme éled meg újra önmaga iránt, s ez az
+                        önmagaság az erotika bűvkörébe kerül[.] [...] Ez a nárcisztikus séma azonban
+                        a »makulátlan szeretet« minőségében oldódik fel, s átlép a mester–tanítvány
+                        klasszikus viszonyába. A mester, tanítvány, az apa, a fiú világa egyetlen
+                        hatalmas lélekben egyesül, melyet a szeretet tüze forraszt össze.”
+                                (<bibl><hi rend="smallcaps">Csehy</hi> 2014, 357.</bibl>)</p>
+                    <p xml:id="crit.1.p.12">Az 1915-ös <title><hi rend="italic"
+                        >Nyugat</hi></title>-közlés idején a vershez írt ajánlás szövege jelentősen
+                        módosul, az eredetileg az érettségi alkalomhoz kötődő személyes megszólítást
+                        (Aladár fiamnak, aki most tesz érettségit) védekező, önigazoló hangnem
+                        váltja fel, mely a költőt érő nyilvános támadások kontextusában értelmezi
+                        újra a verset. A publikációhoz fűzött hosszú kísérőszöveg („Bocsáss meg,
+                        kedves fiam és barátom, hogy közreadom ezt a verset is, amely terólad szól.
+                        Ma, mikor rossz tanárnak mondtak, aki megrontja az ifjuságot, meg nem
+                        állhatom, hogy ki ne mondjam a világ előtt azt az érzésemet, mely rajtad és
+                        minden tanítványomon keresztül a jövendő nemzedékhez köti lelkem. Ma már ez
+                        a vers sem aktuális: te, ki fiam voltál, azóta barátom vagy: uj három év
+                        telik: de most is a régi szeretettel küldöm neked ezt a régi verset.”)
+                        egyértelművé teszi, hogy a Babitsot sújtó sajtóhadjárat, illetve pedagógusi
+                        működésének megkérdőjelezése sürgeti a nyilvánosság elé tárást, méghozzá a
+                        Dunántúli néven fellépő <persName>Rákosi Jenő</persName> bírálata nyomán
+                        kibontakozó polémia idején. A <title><hi rend="italic"
+                            >Recitativ</hi></title> kötetben <title><hi rend="italic">Οἰκεῖα καὶ
+                                καίρια</hi></title> című ciklusában az ajánlás már lerövidül és
+                        zárójeles formára redukálódik, a vers tehát ekkorra már elszakad eredeti
+                        alkalmi funkciójától, és önálló, költői szövegként lép az életműbe.</p>
+                    <p xml:id="crit.1.p.13">A fennmaradt kéz-, illetve gépiratokon látható javítások
+                        összképe alapján több rétegben követhető a szövegalakulás, és számos ponton
+                        hangsúlyeltolódást mutat. Az első 28 sort tartalmazó gépiratos alaprétegen
+                        ceruzás beavatkozások figyelhetők meg a g másodpéldányán, a <hi rend="bold"
+                            >g+k</hi>-n, melyek a stiláris finomítások mellett érzelmi és retorikai
+                        hangsúlyváltásokat is jeleznek: a meghurcoltatás és a gúny a későbbi
+                        betoldásokban lesz erőteljesebb. A 20–25. sor környéki átrendezés igencsak
+                        beszédes, ugyanis itt több sor utólagos beszúrása, valamint a „barátok”
+                        reakcióit rögzítő változatok egymásra rétegződése, az elidegenedés többszöri
+                        újrafogalmazásának jelzése látható, a mérsékeltebb tónust jelző végleges
+                        megoldás pedig a retorikai feszültség szabályozására utal. A személyes
+                        válságra utaló, azt megerősítő javítások figyelhetőek meg a 28–33. sorban,
+                        ugyanis az „ínségem” „szükségem”-ből való javítása, valamint a „csak”
+                        beszúrása egyértelműen a hiány érzetét erősíti.</p>
+                    <p xml:id="crit.1.p.14">A rendelkezésre álló adatok alapján azt mondhatjuk el,
+                        hogy a vers kialakulása egy hosszas, elhúzódó alkotási folyamat eredménye. A
+                        szöveg keletkezése 1911 vége és 1914 közé tehető, ezen belül a nagy része
+                        feltehetően 1912-ben jön létre, s majd csak 1914–1915 táján nyeri el
+                        végleges formáját. Ennek megfelelően 1911 vége, illetve 1915 közé tesszük a
+                        keletkezést, s az első megjelenés időpontját, 1915. november 16-át jelöljük
+                        meg <hi rend="italic">terminus ante quem</hi>ként.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness xml:id="I">Nyugat (Ny)</witness>
+                    <witness xml:id="II">Recitativ 1916 (R1)</witness>
+                    <witness xml:id="III">Recitativ 1920 (R2)</witness>
+                    <witness xml:id="IV">Versek (V)</witness>
+                    <witness xml:id="V">Összes versek (ÖV)</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1911-12" to="1915-11-16">1911 vége és 1915. november 16. között</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title"> A „Fiamhoz”</head>
+                <head type="subtitle">1913.</head>
+                <head type="subtitle"><app xml:id="app.1">
+                        <lem wit="#KK #III #IV #V" xml:id="lem.1"><hi rend="italic">(Aladár fiamnak
+                                és barátomnak, most is a régi szeretettel, ajánlom.)</hi></lem>
+                        <rdg wit="#I" xml:id="rdg.1"/>
+                        <rdg wit="#II" xml:id="rdg.2">(Aladár fiamnak és barátomnak, most is a régi
+                            szeretettel, ajánlom.)</rdg>
+                    </app></head>
+                <head type="subtitle"><app xml:id="app.2">
+                        <lem wit="#KK #II #III #IV #V" xml:id="lem.2"/>
+                        <rdg wit="#I" xml:id="rdg.3">Bocsáss meg, kedves fiam és barátom, hogy
+                            közreadom ezt a verset is, amely terólad szól. Ma, mikor rossz tanárnak
+                            mondtak, aki megrontja az ifjuságot, meg nem állhatom, hogy ki ne
+                            mondjam a világ előtt azt az érzésemet, mely rajtad és minden
+                            tanítványomon keresztül a jövendő nemzedékhez köti lelkem. Ma már ez a
+                            vers sem aktuális: te, ki fiam voltál, azóta barátom vagy: uj három év
+                            telik: de most is a régi szeretettel küldöm neked ezt a régi
+                            verset.</rdg>
+                    </app></head>
+                <p xml:id="p.1">I.</p>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Daloljak mindenről, csak róla nem?</l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.2">Szerényen, későn, mégis megjelen,</l>
+                    <l xml:id="l.3">egy drága gyermek, a <hi rend="italic">fiam</hi> valóban,</l>
+                    <l xml:id="l.4"><hi rend="italic">lélek szerint,</hi> mert mint apát a
+                        gyermek,</l>
+                    <l xml:id="l.5">rég <app xml:id="app.3">
+                            <lem wit="#KK #IV #V" xml:id="lem.3">úgy</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.4">ugy</rdg>
+                        </app> tekint: s én friss lelkébe róttam,</l>
+                    <l xml:id="l.6">mi <app xml:id="app.4">
+                            <lem wit="#KK #IV #V" xml:id="lem.4">bús</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.5">bus</rdg>
+                        </app> lelkemben friss jövőre termett.</l>
+                    <l xml:id="l.7">Legszebb virágaimnak ifju kertje,</l>
+                    <l xml:id="l.8"><app xml:id="app.5">
+                            <lem wit="#KK #IV #V" xml:id="lem.5">új</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.6">uj</rdg>
+                        </app> tükröm, melynek tisztít tisztasága,</l>
+                    <l xml:id="l.9">legárvább három éveim neveltje,</l>
+                    <l xml:id="l.10">fonnyadó törzsem ültetvényes ága.</l>
+                    <l xml:id="l.11"><app xml:id="app.6">
+                            <lem wit="#KK #IV #V" xml:id="lem.6">Ó, három</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.7">Ó három</rdg>
+                        </app> év! és <app xml:id="app.7">
+                            <lem wit="#KK #I #II #IV #V" xml:id="lem.7">férfi</lem>
+                            <rdg wit="#III" xml:id="rdg.8">férfí<note type="critic" xml:id="note.1"
+                                    >sh</note></rdg>
+                        </app> lett a gyermek!</l>
+                    <l xml:id="l.12">Láttam homlokán az első szerelmet.</l>
+                    <l xml:id="l.13">Mohó szemekkel falta a világot,</l>
+                    <l xml:id="l.14">s láttam szemében, amit szeme látott.</l>
+                    <l xml:id="l.15">Szeme <app xml:id="app.8">
+                            <lem wit="#KK #IV #V" xml:id="lem.8">szűrőjén szűrtem</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.9">szürőjén szürtem</rdg>
+                        </app> a világot</l>
+                    <l xml:id="l.16">s <app xml:id="app.9">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.9">így</lem>
+                            <rdg wit="#I" xml:id="rdg.10">igy</rdg>
+                        </app> elkerültem, ami csunya benne:</l>
+                    <l xml:id="l.17"><app xml:id="app.10">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.10">úgy</lem>
+                            <rdg wit="#I" xml:id="rdg.11">ugy</rdg>
+                        </app> néztem mindig e gyermeki szemre,</l>
+                    <l xml:id="l.18">mint nyugtatóra,</l>
+                    <l xml:id="l.19">melytől szeliddé enyhült sok vad óra</l>
+                    <l xml:id="l.20">s könnyebben forgott lázas mutatója,</l>
+                    <l xml:id="l.21">mint selymes olajtól a zökkenő gép.</l>
+                    <l xml:id="l.22">Amikor éltem vihara szövődék,</l>
+                    <l xml:id="l.23">mikor vád árnyalt, <app xml:id="app.11">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.11">gúny</lem>
+                            <rdg wit="#I" xml:id="rdg.12">guny</rdg>
+                        </app> lövellt felettem,</l>
+                    <l xml:id="l.24">mikor kinevetett, akit szerettem,</l>
+                    <l xml:id="l.25">csodálva néztek csalódott barátok,</l>
+                    <l xml:id="l.26">s éhező lelkem önmagába rágott</l>
+                    <l xml:id="l.27">és elmém daltalan volt, téli kert,</l>
+                    <l xml:id="l.28">melyben csak <app xml:id="app.12">
+                            <lem wit="#KK #IV #V" xml:id="lem.12">szívem</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.13">szivem</rdg>
+                        </app> rossz harkálya vert</l>
+                    <l xml:id="l.29"><app xml:id="app.13">
+                            <lem wit="#KK #IV #V" xml:id="lem.13">únt</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.14">unt</rdg>
+                        </app> zajjal fáit kinra tépegetve,</l>
+                    <l xml:id="l.30">és inségem volt biztos szeretetre,</l>
+                    <l xml:id="l.31">mint nyugtatóra,</l>
+                    <l xml:id="l.32">fiam lett fáradt éltem biztatója,</l>
+                    <l xml:id="l.33">a biztató, a biztos szeretet.</l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.34">S én most éneklem ezt a gyereket:</l>
+                    <l xml:id="l.35"><app xml:id="app.14">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.14">úgy</lem>
+                            <rdg wit="#I" xml:id="rdg.15">ugy</rdg>
+                        </app> jelenik meg ritkuló dalomban,</l>
+                    <l xml:id="l.36">mint piros levél ritka őszi lombban.</l>
+                </lg>
+                <p xml:id="p.2">II.</p>
+                <lg xml:id="lg.4">
+                    <l xml:id="l.37">Csupa önzés vagy lelkem és <app xml:id="app.15">
+                            <lem wit="#KK #I #IV #V" xml:id="lem.15">irigység,</lem>
+                            <rdg wit="#II #III" xml:id="rdg.16">írigység,</rdg>
+                        </app></l>
+                    <l xml:id="l.38">mert magadat szereted e fiúban,</l>
+                    <l xml:id="l.39">gyémántlélektől villogó szemében</l>
+                    <l xml:id="l.40"><app xml:id="app.16">
+                            <lem wit="#KK #IV #V" xml:id="lem.16">új</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.17">uj</rdg>
+                        </app> életre szüzen születve, mint <app xml:id="app.17">
+                            <lem wit="#KK #IV #V" xml:id="lem.17">új</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.18">uj</rdg>
+                        </app></l>
+                    <l xml:id="l.41">tükörben régi magadat csodálod,</l>
+                    <l xml:id="l.42">s <app xml:id="app.18">
+                            <lem wit="#KK #IV #V" xml:id="lem.18">új</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.19">uj</rdg>
+                        </app> lelkét régi magadért irigyled.</l>
+                    <l xml:id="l.43">Ha ott kezdhetnéd, ahol ő ma kezdi,</l>
+                    <l xml:id="l.44">oly szűzen, <app xml:id="app.19">
+                            <lem wit="#KK #IV #V" xml:id="lem.19">újra!</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.20">ujra!</rdg>
+                        </app> Ó fiam, de boldog,</l>
+                    <l xml:id="l.45">de boldog is vagy, egy gyermek szivével</l>
+                    <l xml:id="l.46">és egy tudós eszével. Ily tükörben,</l>
+                    <l xml:id="l.47">ilyen lélek tükrében még az élet</l>
+                    <l xml:id="l.48">ragyog mint egy szegényes gyertya fénye</l>
+                    <l xml:id="l.49">egy gyémánt gyönyörében <app xml:id="app.20">
+                            <lem wit="#KK #I #II #IV #V" xml:id="lem.20">visszaverve.</lem>
+                            <rdg wit="#III" xml:id="rdg.21">visszaverve,<note type="critic"
+                                    xml:id="note.2">sh</note></rdg>
+                        </app></l>
+                    <l xml:id="l.50">Az én lelkem is volt valaha gyémánt,</l>
+                    <l xml:id="l.51">de szénné égett annyi lassu <app xml:id="app.21">
+                            <lem wit="#KK #II #III #IV #V" xml:id="lem.21">tűzben:</lem>
+                            <rdg wit="#I" xml:id="rdg.22">tüzben:</rdg>
+                        </app></l>
+                    <l xml:id="l.52">sötét most s nem ver vissza semmi fényt!</l>
+                    <l xml:id="l.53">Számodra meggyujtottam ezt a szént</l>
+                    <l xml:id="l.54">a makulátlan szeretet tüzével,</l>
+                    <l xml:id="l.55">mely minden nemzedéket összekötve</l>
+                    <l xml:id="l.56">amit az idő milliókra bontott,</l>
+                    <l xml:id="l.57"><hi rend="italic">egy</hi> nagy lélekké forrasztja hevével,</l>
+                    <l xml:id="l.58">s egyetlen küzdő gondolattá olvaszt</l>
+                    <l xml:id="l.59">apát s fiút, és mestert és tanítványt.</l>
+                    <l xml:id="l.60">Számodra meggyujtottam e tüzet,</l>
+                    <l xml:id="l.61">hogy friss gyémántod frissen verje vissza,</l>
+                    <l xml:id="l.62"><app xml:id="app.22">
+                            <lem wit="#KK #I #III #IV #V" xml:id="lem.22">megsokszorozva,</lem>
+                            <rdg wit="#II" xml:id="rdg.23">megsokszorozza,<note type="critic"
+                                    xml:id="note.3">sh</note></rdg>
+                        </app>
+                        <app xml:id="app.23">
+                            <lem wit="#KK #I #II #IV #V" xml:id="lem.23">ifiak</lem>
+                            <rdg wit="#III" xml:id="rdg.24">ifjak<note type="critic" xml:id="note.4"
+                                    >sh</note></rdg>
+                        </app> szemébe.</l>
+                    <l xml:id="l.63">Ó bár <app xml:id="app.24">
+                            <lem wit="#KK #IV #V" xml:id="lem.24">úgy</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.25">ugy</rdg>
+                        </app> mint a hűvös, tiszta gyémánt,</l>
+                    <l xml:id="l.64">fénylene lelked s soha el nem égne!</l>
+                    <l xml:id="l.65">Nehéz <app xml:id="app.25">
+                            <lem wit="#KK #IV #V" xml:id="lem.25">kívánság!</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.26">kivánság!</rdg>
+                        </app> Minden szeretet</l>
+                    <l xml:id="l.66">bilincs, és minden örökség teher.</l>
+                    <l xml:id="l.67">S én mit hagyok rád, milyen kincseket?</l>
+                    <l xml:id="l.68">Sok súlyos munka hitvány kezdetét,</l>
+                    <l xml:id="l.69">félig kigondolt gondolatjaim,</l>
+                    <l xml:id="l.70">el nem mondott, el nem ért vágyaimmal,</l>
+                    <l xml:id="l.71">a meg nem tett kötelességeket,</l>
+                    <l xml:id="l.72">kétségeimnek vívódó hadát,</l>
+                    <l xml:id="l.73">életlen éltem, és álmatlan álmom.</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

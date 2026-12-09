@@ -1,0 +1,428 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">373.</title>
+                <title key="body" n="3731" type="main">Anyám nagybátyja, régi pap…</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.373-ny</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.373-ny.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Első megjelenés: (<title><hi rend="italic"
+                            >Örökségem</hi></title> címmel) <bibl><hi rend="italic">Vasárnapi
+                                Újság</hi> 59, 3. sz. (1912. jan. 21.): 45.</bibl> – További
+                        megjelenések: (<title><hi rend="italic">Örökségem</hi></title> címmel)
+                                <bibl><hi rend="italic">Fogaras és Vidéke</hi> 10, 6. sz. (1912.
+                            febr. 11.): 5</bibl>; (<title><hi rend="italic">Anyám nagybátyja, régi
+                                pap...</hi></title> címmel) <bibl>R1 45</bibl>; <bibl>R2 47</bibl>;
+                                (<title><hi rend="italic">Anyám nagybátyja régi pap</hi></title>
+                        címmel) <bibl>V 192–193</bibl>; <bibl>ÖV 174.</bibl></p>
+                    <p xml:id="crit.1.p.3"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.4">Alapszövegünk a V, mely a 2. sorban az ÖV-vel
+                        ellentétben, valószínűleg a helyes <hi rend="italic">kananok</hi> alakot
+                        közli. A <title><hi rend="italic">Fogaras és Vidéke</hi></title> – amint azt
+                        a cím alatti megjegyzés is jelzi – a <title><hi rend="italic">Vasárnapi
+                                Újság</hi></title> szövegét veszi át. Mindkét forrás nagy
+                        kezdőbetűvel közli a sorokat; ezt az apparátusban külön nem jelöljük. A
+                                <title><hi rend="italic">Fogaras és Vidéké</hi></title>ben az <hi
+                            rend="italic">í,</hi>
+                        <hi rend="italic">ú</hi> és <hi rend="italic">ű</hi> betűk rövidek.</p>
+                    <p xml:id="crit.1.p.5">Az R1 tartalomjegyzékében a vers címét hibásan,
+                                <title><hi rend="italic">Anyám nagybátyja a régi pap</hi></title>
+                        alakban szedték. Babits ezt a <persName>Szilasi</persName>-féle kötetben és
+                        az anyjának dedikált példányban egyaránt kézzel javította: beírta a kimaradt
+                        vesszőt, illetve törölte a felesleges névelőt.</p>
+                    <p xml:id="crit.1.p.6">Javításunk:</p>
+                    <p xml:id="crit.1.p.7">A címet az első sor, valamint az előzmények alapján
+                        vesszővel egészítettük ki, a végére pedig hármaspontot illesztettünk.</p>
+                    <p xml:id="crit.1.p.8"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.9">A versnek nem maradt fenn kézirata. <persName>Szilasi
+                            Vilmos</persName> saját <title><hi rend="italic"
+                        >Recitativ</hi></title>-példányának bejegyzése szerint az <hi rend="italic"
+                                ><title>Anyám nagybátyja, régi pap…</title>,</hi> eredetileg
+                                <title><hi rend="italic">Örökségem</hi></title> címmel megjelent
+                        költemény 1911 karácsonyán, <placeName>Szekszárd</placeName>on keletkezik.
+                                (<bibl><hi rend="smallcaps">Kelevéz</hi> 1994,
+                                756.</bibl>)<bibl><idno type="ITIdata">Q329528</idno></bibl> Ennek
+                        megfelelően Babits a <title><hi rend="italic">Recitativ</hi></title>ban az
+                                <title><hi rend="italic">Intermezzo (Szekszárd)</hi></title> című
+                        ciklusba illeszti a verset. Az <hi rend="italic"><title>Örökségem [Oly
+                                szomorú, hogy oly nehéz megélni]</title></hi>
+                        <persName>Szabó Lőrinc</persName>nek elmondott ihlettörténeti vallomásában
+                            <persName>Babits</persName> megjegyzi, hogy egy azonos című verset is
+                        számon tart, ám erről nem akar részletesen beszélni: „Kettő van; nem akarom
+                        elmondani.” (<bibl><hi rend="smallcaps">Gál</hi> 1975,
+                                448.</bibl>)<bibl><idno type="ITIdata">Q329493</idno></bibl>
+                        Valószínű azonban, hogy Babits itt a másik <hi rend="italic"
+                                ><title>Örökségem</title></hi> című versére utal. Az <title><hi
+                                rend="italic">Anyám nagybátyja, régi pap…</hi></title> közvetlen
+                        ihletője <persName>Kelemen József</persName> nagyprépost <persName>Boros
+                            Ferenc</persName> által festett portréja. <persName>Kelemen (II)
+                            József</persName> (1790–1868) pécsi kanonok, későbbi nagyprépost a
+                        reformkorban a nemzeti kultúra és fejlődés ügyét szolgálta,
+                            <persName>Szepesy Ignác</persName> püspök segítőjeként részt vett egy
+                        pécsi nyomda alapításában, 1863-ban pedig alapítványt hozott létre.
+                                (<bibl><hi rend="smallcaps">Buda</hi> 2025, 63–64.</bibl>)</p>
+                    <p xml:id="crit.1.p.10">A festmény eleinte Babits édesanyjának szobájában függ,
+                        majd néhány más családi arcképpel együtt a költő otthonába kerül, ahol
+                        identitásképző, illetve emlékezeti térként veszik körül mindennapjait. Egy
+                        1914. február 18-án <placeName>Budapest</placeName>ről édesanyjának küldött
+                        képeslap tanúsítja, hogy pontosan mikor kerülnek a képek Babits tulajdonába:
+                        „Az ősöket megkaptam, köszönöm. Mindanyiotokat ölel
+                            <persName>Misi</persName>”. (<bibl><hi rend="smallcaps">Babits</hi>
+                            2007, 183–184.</bibl>)</p>
+                    <p xml:id="crit.1.p.11">A családi portrék tehát a dekoratív funkción túl az
+                        önazonosság, illetve a múlt folytonosságának vizuális hordozóiként vannak
+                        jelen Babits életében. <persName>Hoffmann Edith</persName> (1888–1945)
+                        művészettörténész, muzeológus, a Szépművészeti Múzeum munkatársa és Babits
+                        verseinek egyetemi kora óta lelkes olvasója 1915 júniusában <persName>Horvát
+                            Henrik</persName>től értesül arról, hogy állítólag a költő birtokában
+                        vannak a portéiról és és biedermeier stílusú életképeiről ismert
+                            <persName>Borsos József</persName> (1821–1888) festőművész és fényképész
+                        festményei, melyeket készséggel meg is mutatna. A hír nyomán
+                            <persName>Hoffmann</persName> az ismeretlennek vélt
+                            <persName>Borsos</persName>-képek reményében egyfajta művészettörténeti
+                        felfedezőútra indul, s <persName>Mária</persName> nevű nővérével,
+                            <persName>Horvát Henrik</persName>kel és <persName>Reichard
+                            Piroská</persName>val együtt felkeresi Babitsot. Babits a családi
+                        hagyományra támaszkodva <persName>Borsos József</persName>nek tulajdonítja a
+                        festményeket, amikor <persName>Hoffmann Edith</persName> a képek alkotójának
+                        kilétéről érdeklődik, <persName>Hoffmann Mária</persName> azonban
+                        észreveszi, hogy a művek szignója nem <persName>Borsos</persName>, hanem
+                            <persName>Boros</persName>. A felismerés láthatóan kellemetlenül érinti
+                        Babitsot, és igencsak zavarba hozza az a körülmény, hogy vendégei egy téves
+                        attribúció miatt vállalkoztak a látogatásra. „Babits akkor a
+                            <placeName>Tisztviselőtelep</placeName>en lakott, gyönyörű kertben. […]
+                        Egy nagy verandán fogadott minket. Beléptünk a szobába, rögtön a képeket
+                        kerestem. Én ugyan még csak kis gyakornok voltam s nem valami nagy tudós, de
+                        azt első pillantásra láttam, hogy ezek a képek egy kedves, vidéki piktor
+                        munkái a XIX. század elejéről, és nem <persName>Borsos</persName>tól valók.”
+                        Visszaemlékezése szerint ezek a portrék „nagyon hozzá is tartoztak Babits
+                        egyéniségéhez. A sárganadrágos fiúcska az ostorral, a vörös sálas
+                        empire-ruhás néni, a gyűrűs kanonok (<title>Anyám nagybátyja, régi
+                            pap</title>) és a többi három erős szálakkal fonták őt körül, s
+                        szobájában azt az emlékektől ittas úri levegőt árasztották, mely annyira
+                        eleme volt. Mindig úgy éreztem, hogy ezek nélkül a képek nélkül nem is volna
+                        az az ő szobája”. (<bibl><hi rend="smallcaps">Hoffmann</hi> 1941,
+                            211–212</bibl>; <bibl><hi rend="smallcaps">Fráter</hi> 2009,
+                            938–939.</bibl>) A feltehetően <placeName>Bécs</placeName>ben
+                        tanulmányokat folytató <persName>Boros Ferenc</persName>, aki 1846-ban
+                        megfesti a szászvári tempom szentélyét, a 19. század elején
+                            <placeName>Szekszárd</placeName>on dolgozik, a Babits-család több ősét
+                        is megfesti, köztük a Tolna vármegyei főfizikus dédapa arcképét 1814-ben.
+                                (<bibl><hi rend="smallcap">Róna</hi> 2013, 663–664.</bibl>) A
+                        nagyprépost és az ifjú portréja jelenleg a szekszárdi Babits Mihály
+                        Emlékházban található meg.</p>
+                    <p xml:id="crit.1.p.12">A vers lényegében ekphrasztikus költeményként
+                        értelmezhető, amennyiben egy konkrét portré részletező leírása a
+                        kiindulópontja. A festmény nyelvi újraalkotása ez esetben ábrázoló gesztus,
+                        de egyúttal arról is tanúskodik, hogy Babitsot a keletkezés idején is
+                        élénken foglalkoztatja a médiumok közötti átjárás kérdése. Korábbi
+                        költészetében az intertextuális kapcsolatok mellett tudatosan alkalmazza az
+                        ekphraszisz és az intermediális utalások különféle formáit is, a <title><hi
+                                rend="italic">Pictor Ignotus</hi></title> művészi programja például
+                        a költészet és a képzőművészet hierarchiájának vizsgálata helyett a művészi
+                        kifejezés közösségét hangsúlyozza, ez pedig összhangban van Babits korai és
+                        elmélyült képzőművészeti műveltségével. Költészetében már a kezdetektől
+                        fontos szerepet kapnak a festészet műfajai, főként a tájkép és a csendélet,
+                        melyet a <hi rend="italic"><title>Paysages intimes</title>,</hi> a <hi
+                            rend="italic"><title>Tájképek</title>,</hi> valamint a <title><hi
+                                rend="italic">Csendéletek</hi></title> ciklusai is jeleznek. A
+                        látvány és a szó kapcsolatának kísérletező formáihoz tartozik továbbá a
+                        tudományos rendszerezésre és irodalmi-képzőműveszeti hagyományokra
+                        támaszkodó felhőversek terve <hi rend="italic">(<title>Cirrus</title>,
+                                <title>Stratus</title>, <title>Cumulus</title>),</hi> az ekphraszisz
+                        kiemelt példái pedig a <hi rend="italic"><title>Hegeso sírja</title>,</hi> a
+                                <title><hi rend="italic">Klasszikus álmok</hi></title> (Pheidiasz
+                        Athéna-szobrának költői átköltése), illetve a <title><hi rend="italic"
+                                >Csipkerózsa</hi></title> (<persName>Beardsley</persName>-hatás).
+                            (<persName>Babits</persName> és az intermedialitás kapcsolatáról lásd
+                                <bibl><hi rend="smallcaps">Babits</hi> 2022,
+                                25–27.</bibl>)<bibl><idno type="ITIdata">Q480283</idno></bibl></p>
+                    <p xml:id="crit.1.p.13"><persName>Rába György</persName> szerint az <title><hi
+                                rend="italic">Anyám nagybátyja, régi pap…</hi></title> a
+                        médiumváltás, illetve a bergsoni értelemben vett teremtő fejlődés
+                        szemléletének kiforrott megjelenése. A vers egyik művészi megoldása, hogy
+                        időbelivé alakítja a térben bemutatott képet („Ma már csak itt él e falon /
+                        de hajdan <placeName>Rómá</placeName>ban tanult”), és a változás-fejlődés
+                        mozgását érzékelteti a festői elemekben. Mindez a bergsoni
+                        intuícióelmélethez kapcsolódik, és egy olyan költői formát, a térhatású
+                        lelki kép verstípusát eredményezi, melyben a belső élmény egy külső
+                        jelenségben artikulálódik. (<bibl><hi rend="smallcaps">Rába</hi> 1981,
+                            333–334.</bibl>)<bibl><idno type="ITIdata">Q329563</idno></bibl>
+                        <persName>Gál István</persName> azt hangsúlyozza, hogy az <title><hi
+                                rend="italic">Anyám nagybátyja, régi pap…</hi></title> (többek
+                        között az <hi rend="italic"><title>Esti kérdés</title>,</hi> a <hi
+                            rend="italic"><title>Pictor Ignotus</title></hi> vagy a <title><hi
+                                rend="italic">Recitativ</hi></title> című versekkel együtt)
+                        „velejében <persName>Swinburne</persName>-i poéma”. (<bibl><hi
+                                rend="smallcaps">Gál</hi> 2003, 67.</bibl>)</p>
+                    <p xml:id="crit.1.p.14">Az önrímes, tükörképszerű elrendezésű vers 3. sorának
+                        „sárgatag” szava – amint arra <persName>J. Soltész Katalin</persName>
+                        rámutat – a „balgatag” mintájára, deverbális <hi rend="italic">-tag</hi>
+                        képzővel, névszói alapról alkotott forma. (<bibl><hi rend="smallcaps">J.
+                                Soltész</hi> 1965, 158.</bibl>)<bibl><idno type="ITIdata"
+                                >Q329514</idno></bibl></p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness xml:id="I">Vasárnapi Újság (VÚ)</witness>
+                    <witness xml:id="II">Fogaras és Vidéke (FogVid)</witness>
+                    <witness xml:id="III">Recitativ 1916 (R1)</witness>
+                    <witness xml:id="IV">Recitativ 1920 (R2)</witness>
+                    <witness xml:id="V">Versek (V)</witness>
+                    <witness xml:id="VI">Összes versek (ÖV)</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date when="1911-12-25">1911. karácsony</date>
+                <placeName> Szekszárd</placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title">
+                    <app xml:id="app.1">
+                        <lem wit="#KK #III #IV" xml:id="lem.1">Anyám nagybátyja, régi pap…</lem>
+                        <rdg wit="#I #II" xml:id="rdg.1">Örökségem</rdg>
+                        <rdg wit="#V #VI" xml:id="rdg.2">Anyám nagybátyja régi pap</rdg>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l rend="level_4" xml:id="l.1">Anyám nagybátyja, régi <app xml:id="app.2">
+                            <lem wit="#KK #III #IV #V #VI" xml:id="lem.2">pap,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.3">pap</rdg>
+                        </app></l>
+                    <l rend="level_4" xml:id="l.2">lilaszin övvel, <app xml:id="app.3">
+                            <lem wit="#KK #III #V" xml:id="lem.3">kananok,<note type="critic"
+                                    xml:id="note.1">kananok: a római katolikus egyházban a székes-
+                                    vagy társaskáptalanhoz tartozó pap; a <hi rend="italic"
+                                        >kanonok</hi> régies alakja.</note></lem>
+                            <rdg wit="#I #II" xml:id="rdg.4">kanonok</rdg>
+                            <rdg wit="#IV #VI" xml:id="rdg.5">kanonok,</rdg>
+                        </app></l>
+                    <l rend="level_4" xml:id="l.3"><app xml:id="app.4">
+                            <lem wit="#KK #III #IV #V #VI" xml:id="lem.4">sárgatag</lem>
+                            <rdg wit="#I #II" xml:id="rdg.6">(Sárgatag</rdg>
+                        </app> ujján nagy <app xml:id="app.5">
+                            <lem wit="#KK #IV #V #VI" xml:id="lem.5">gyürű,</lem>
+                            <rdg wit="#I #III" xml:id="rdg.7">gyűrű,</rdg>
+                            <rdg wit="#II" xml:id="rdg.8">gyürü,</rdg>
+                        </app></l>
+                    <l rend="level_4" xml:id="l.4"><app xml:id="app.6">
+                            <lem wit="#KK #III #IV #V #VI" xml:id="lem.6">az</lem>
+                            <rdg wit="#I #II" xml:id="rdg.9">Bölcs</rdg>
+                        </app>
+                        <app xml:id="app.7">
+                            <lem wit="#KK #II #III #IV #V #VI" xml:id="lem.7">arca</lem>
+                            <rdg wit="#I" xml:id="rdg.10">arcza</rdg>
+                        </app>
+                        <app xml:id="app.8">
+                            <lem wit="#KK #II #III #IV #V #VI" xml:id="lem.8">sápadt</lem>
+                            <rdg wit="#I" xml:id="rdg.11">sáppadt</rdg>
+                        </app> és <app xml:id="app.9">
+                            <lem wit="#KK #III #IV #V #VI" xml:id="lem.9">sovány,</lem>
+                            <rdg wit="#I #II" xml:id="rdg.12">sovány)</rdg>
+                        </app></l>
+                    <l rend="level_4" xml:id="l.5">arany keretből feketén</l>
+                    <l rend="level_4" xml:id="l.6">apró szemével kivigyáz</l>
+                    <l rend="level_4" xml:id="l.7"><app xml:id="app.10">
+                            <lem wit="#KK #I #III #IV #V #VI" xml:id="lem.10">a szép világos</lem>
+                            <rdg wit="#II" xml:id="rdg.13">A szép, világos</rdg>
+                        </app> nagy falon.</l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.8">(Nem mer csengetni <app xml:id="app.11">
+                            <lem wit="#KK #I #III #IV #V #VI" xml:id="lem.11">rímmel,</lem>
+                            <rdg wit="#II" xml:id="rdg.14">rimmel,</rdg>
+                        </app> mert tudja jól dalom,</l>
+                    <l xml:id="l.9">hogy minden régi kép kisértet a falon.)</l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l rend="level_4" xml:id="l.10">Ma már csak itt él <app xml:id="app.12">
+                            <lem wit="#KK #I #III #IV #V #VI" xml:id="lem.12">e falon,</lem>
+                            <rdg wit="#II" xml:id="rdg.15">e falon.<note type="critic"
+                                    xml:id="note.2">sh</note></rdg>
+                        </app></l>
+                    <l rend="level_4" xml:id="l.11">de hajdan Rómában tanult,</l>
+                    <l rend="level_4" xml:id="l.12">volt kispap ott, <app xml:id="app.13">
+                            <lem wit="#KK #III #IV #V #VI" xml:id="lem.13">pirosruhás;</lem>
+                            <rdg wit="#I" xml:id="rdg.16">piros ruhás;</rdg>
+                            <rdg wit="#II" xml:id="rdg.17">piros ruhás:</rdg>
+                        </app></l>
+                    <l rend="level_4" xml:id="l.13">ma már mellén aranykereszt,</l>
+                    <l rend="level_4" xml:id="l.14">ma már lilával <app xml:id="app.14">
+                            <lem wit="#KK #I #III #IV #V #VI" xml:id="lem.14">díszruhás,</lem>
+                            <rdg wit="#II" xml:id="rdg.18">diszruhás,</rdg>
+                        </app></l>
+                    <l rend="level_4" xml:id="l.15">bölcsen vigyázni megtanult:</l>
+                    <l rend="level_4" xml:id="l.16">ma már csak itt él e falon.</l>
+                </lg>
+                <lg xml:id="lg.4">
+                    <l xml:id="l.17">(Nem mer csengetni <app xml:id="app.15">
+                            <lem wit="#KK #I #III #IV #V #VI" xml:id="lem.15">rímmel,</lem>
+                            <rdg wit="#II" xml:id="rdg.19">rimmel,</rdg>
+                        </app> mert tudja jól dalom,</l>
+                    <l xml:id="l.18">hogy minden régi kép kisértet a falon.)</l>
+                </lg>
+                <lg xml:id="lg.5">
+                    <l rend="level_4" xml:id="l.19"><app xml:id="app.16">
+                            <lem wit="#KK #III #IV #V #VI" xml:id="lem.16">Kisértet, nemcsak</lem>
+                            <rdg wit="#I #II" xml:id="rdg.20">Kisértet nemcsak</rdg>
+                        </app> a falon,</l>
+                    <l rend="level_4" xml:id="l.20">mert lelkemből is kivigyáz</l>
+                    <l rend="level_4" xml:id="l.21">villogó szeme feketén</l>
+                    <l rend="level_4" xml:id="l.22">(bölcs <app xml:id="app.17">
+                            <lem wit="#KK #II #III #IV #V #VI" xml:id="lem.17">arca</lem>
+                            <rdg wit="#I" xml:id="rdg.21">arcza</rdg>
+                        </app> sápadt és sovány,</l>
+                    <l rend="level_4" xml:id="l.23">sárgatag ujján nagy <app xml:id="app.18">
+                            <lem wit="#KK #IV #V #VI" xml:id="lem.18">gyürű)</lem>
+                            <rdg wit="#I #III" xml:id="rdg.22">gyűrű)</rdg>
+                            <rdg wit="#II" xml:id="rdg.23">gyürü)</rdg>
+                        </app></l>
+                    <l rend="level_4" xml:id="l.24">lelkem mélyén egy <app xml:id="app.19">
+                            <lem wit="#KK #III #V #VI" xml:id="lem.19">kananok</lem>
+                            <rdg wit="#I #II #IV" xml:id="rdg.24">kanonok</rdg>
+                        </app></l>
+                    <l rend="level_4" xml:id="l.25">fülel, valami régi pap.</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

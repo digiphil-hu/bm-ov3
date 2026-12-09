@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">385.</title>
+                <title key="body" n="3852" type="main">[Ugy szimatolták a zenét is…]</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.385-k</idno>
+                <ref target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.385-k.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat</title></p>
+                    <p xml:id="crit.1.p.2"><hi rend="bold">k</hi>
+                        <bibl>OSZK Fond III/1683/16.</bibl> 1 f., verzó, ceruzaírású
+                        fogalmazványtöredék aláírás nélkül, áthúzva, a rektón az <title><hi
+                                rend="italic">Ady Endrének</hi></title> című vers fogalmazványának
+                        részlete.</p>
+                    <p xml:id="crit.1.p.3"><title>Szövegkritika</title></p>
+                    <p xml:id="crit.1.p.4">A kézirat szövegét betűhíven közöljük. A
+                        fogalmazványtöredék 3., 5. és 6. sorában betűjavítás figyelhető meg. Babits
+                        a szöveget satírozó mozdulattal, ceruzával áthúzta, ezt az előszöveg
+                        közlésekor hosszú törléssel jeleztük.</p>
+                    <p xml:id="crit.1.p.5"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.6">A kéziratkatalógus 1915-re datálja a töredéket, a szöveg
+                        azonban azok között a négyzetrácsos papírlapok között maradt fenn, melyeket
+                        Babits 1911 és 1915 között, éveken át, megszakításokkal használt különbözű
+                        műfajú szövegek feljegyzésére. A szöveget vastag, satírozó ceruzavonás húzza
+                        át, mely ebben az esetben a teljes feljegyzés elvetésére utal. A fólió
+                        rektóján az <title><hi rend="italic">Ady Endrének</hi></title> című vers
+                        fogalmazványának részlete olvasható.</p>
+                    <p xml:id="crit.1.p.7">Az <title><hi rend="italic">Ady Endrének</hi></title>
+                        fogalmazványa feltehetően 1911-ben keletkezik, azonban a vers
+                        véglegesítését, illetve közlésre előkészítését Babits későbbi, más típusú
+                        hordozón fennmaradt tisztázatokon végzi el, ezért a négyzetrácsos lapok
+                        elsősorban a korai műhelymunka dokumentumainak tekinthetők. (Lásd ehhez az
+                                <title><hi rend="italic">Ady Endrének</hi></title>
+                        keletkezéstörténeti jegyzetét.) Az <title><hi rend="italic">[Ugy szimatolták
+                                a zenét is…]</hi></title> keletkezése feltételezhetően az <title><hi
+                                rend="italic">Ady Endrének</hi></title> e műhelyszakaszához köthető,
+                        azonban a négyzetrácsos lapokhoz való későbbi visszatérés lehetősége miatt
+                        1911 és 1915 közé tesszük a keletkezést. A szöveg nem mutat továbbvezethető,
+                        genetikus kapcsolatot Babits későbbi költői vagy prózai műveivel.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness rend="lead-pencil" style="draft" xml:id="I">k OSZK Fond
+                        III/1683/16.</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1911" to="1915">1911 és 1915 között</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK" xml:id="lem.1">[Ugy szimatolták a zenét is…]</lem>
+                        <rdg wit="#I" xml:id="rdg.1"/>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1"><app xml:id="app.2">
+                            <lem wit="#KK" xml:id="lem.2">Ugy szimatolták a zenét is a hang</lem>
+                            <rdg wit="#I" xml:id="rdg.2"><delSpan source="#I" spanTo="#del_end_1"
+                                />Ugy szimatolták a zenét is a hang</rdg>
+                        </app></l>
+                    <l xml:id="l.2"><app xml:id="app.3">
+                            <lem wit="#KK" xml:id="lem.3">ugy vonta őket mint tehént a bőgés</lem>
+                            <rdg wit="#I" xml:id="rdg.3">ugy vonta őket mint tehént a bőgés</rdg>
+                        </app></l>
+                    <l xml:id="l.3"><app xml:id="app.4">
+                            <lem wit="#KK" xml:id="lem.4">Bogáncson indán tüskön bokron át</lem>
+                            <rdg wit="#I" xml:id="rdg.4">Bogá<del><gap unit="unknown"/></del><add
+                                    type="corr"><gap unit="unknown"/>n</add>cson indán tüskön bokron
+                                át</rdg>
+                        </app></l>
+                    <l xml:id="l.4"><app xml:id="app.5">
+                            <lem wit="#KK" xml:id="lem.5">mely tépte gyarló bőrüket; de végre</lem>
+                            <rdg wit="#I" xml:id="rdg.5">mely tépte gyarló bőrüket; de végre</rdg>
+                        </app></l>
+                    <l xml:id="l.5"><app xml:id="app.6">
+                            <lem wit="#KK" xml:id="lem.6">tanyád mögött hagytam a ronda lápban</lem>
+                            <rdg wit="#I" xml:id="rdg.6">tanyá<del>k</del><add type="corr">d</add>
+                                mögött hagytam a ronda lápban</rdg>
+                        </app></l>
+                    <l xml:id="l.6"><app xml:id="app.7">
+                            <lem wit="#KK" xml:id="lem.7">hol állukig láncolva lábukat</lem>
+                            <rdg wit="#I" xml:id="rdg.7"><del><gap unit="unknown"/></del><add
+                                    type="corr"><gap unit="unknown"/>h</add>ol állukig láncolva
+                                lábukat</rdg>
+                        </app></l>
+                    <l xml:id="l.7"><app xml:id="app.8">
+                            <lem wit="#KK" xml:id="lem.8">rángatják a büdösbül</lem>
+                            <rdg wit="#I" xml:id="rdg.8">rángatják a büdösbül</rdg>
+                        </app></l>
+                    <l rend="level_5" xml:id="l.8"><app xml:id="app.9">
+                            <lem wit="#KK" xml:id="lem.9">Ugy madarkám</lem>
+                            <rdg wit="#I" xml:id="rdg.9">Ugy madarkám<anchor xml:id="del_end_1"
+                                /></rdg>
+                        </app></l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

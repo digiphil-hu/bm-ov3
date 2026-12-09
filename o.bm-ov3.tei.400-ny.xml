@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">400.</title>
+                <title key="body" n="4001" type="main">Reggeli ének</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.400-ny</idno>
+                <ref
+                    target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.400-ny.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Megjelenés</title></p>
+                    <p xml:id="crit.1.p.2">Első megjelenés: <bibl><hi rend="italic">Nyugat</hi> 5,
+                            24. sz. (1912. dec. 16.): 910.</bibl> (Az <title><hi rend="italic"
+                                >Októberi ájtatosság</hi></title> című verssel együtt, másodikként
+                        közli.) – További megjelenések: <bibl>R1 72</bibl>; <bibl>R2 74</bibl>;
+                            <bibl>V 207–208</bibl>; <bibl>ÖV 189</bibl>; <bibl>VV 42–43</bibl>.</p>
+                    <p xml:id="crit.1.p.3"><title>Szövegkritika, szövegváltozatok</title></p>
+                    <p xml:id="crit.1.p.4">Alapszövegünk a V, mivel a VV (és az ÖV) 25. sora
+                        sajtóhibás. A vers expresszív hangulatát szolgálja a sajátos központozás,
+                        kis- és nagybetűhasználat is. A vers szövege a <hi rend="italic"
+                                ><title>Nyugat</title></hi>-közlés óta mindössze a helyesírás
+                        szempontjából módosult. A 11. sor <hi rend="italic">széllyel</hi> szavának
+                        helyesírása ejtési sajátosságot őriz. Nem emendáltunk.</p>
+                    <p xml:id="crit.1.p.5"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.6"><persName>Szilasi Vilmos</persName> kötetének bejegyzése
+                        1912 tavaszára teszi a <hi rend="italic"><title>Reggeli ének</title></hi>
+                        keletkezését: „1912 tavasz <placeName>Rákospalota</placeName>? Bpest”.
+                                (<bibl><hi rend="smallcaps">Kelevéz</hi> 1994,
+                                757.</bibl>)<bibl><idno type="ITIdata">Q329528</idno></bibl> A vers
+                        első szakasza, valamint a negyedik szakasz utolsó két sora mellett a
+                            „<placeName>Szekszárd</placeName>” helynév szerepel. <persName>Dienes
+                            Valéria</persName> úgy véli, az első három versszak
+                            <placeName>Szekszárd</placeName>on keletkezett, feltehetően egy tavaszi
+                        ott-tartózkodás idején, noha Babits ebben az évben nem
+                            <placeName>Szekszárd</placeName>on töltötte a húsvétot. A keletkezés
+                        menetével kapcsolatban <persName>Dienes</persName> szerint a vers ötödik
+                        sora született meg elsőként, a végső kidolgozásra
+                            <placeName>Rákospalotá</placeName>n került sor. (<bibl><hi
+                                rend="smallcaps">Rába</hi>–<hi rend="smallcaps">Vezér</hi> 1967,
+                            45.</bibl>) Babits később, a tisztviselőtelepi délutáni beszélgetések
+                        egyik alkalmával tréfásan kérdezte <persName>Dienes Valériá</persName>t,
+                        szerinte melyik verssor fogalmazódott meg benne először.
+                            <persName>Dienes</persName> elmondása szerint „[Babits] mindig mindennel
+                        harcban állt. Soha semmivel nem tudott békén lenni. Úgyhogy azért ritka
+                        dolog egy olyan vers, mint amilyent egyszer írt, hogy: »Ó, reggeleim! / jó
+                        reggeleim! / Testem mint egy eleven béke ébred«. Mikor azt írta, akkor jött
+                        egyszer hozzánk, és elolvasta ezt a verset – ezt is abban az időben írta –,
+                        és azt kérte tőlem, hogy mondjam meg neki, melyik verssor volt ebből az
+                        első, ami neki eszébe jutott. Mondtam neki: »Talán ’Testem mint egy eleven
+                        béke ébred.’« Azt mondja: »Nem, ’Tejjel és mézzel folynak ereim.’« Nagyon
+                        sokat részletezte azt abban az időben, hogy hogyan szokta ő a verseit így
+                        magában hordozni. […] Nekem egyszer egészen elrészletezte, hogyha ő valami
+                        verset elkezd írni, hát szó sincs arról, hogy ahhoz ceruza vagy toll
+                        kelljen. A vers az énekel, a vers az hangzik. Az belül van és hosszú ideig
+                        hordozza. És amíg nem tetszik neki, addig nem írja le. Néha egy-egy strófát
+                        – így szokta mondani nekem –, különösen a tercinákra mondta ezt, de más
+                        verseire is mondta, hogy: »Annyi ideig hordom magamban, ameddig nem tetszik
+                        nekem, és amikor már megtetszik, akkor leírom.«” (<bibl><hi rend="smallcaps"
+                                >Rába</hi>–<hi rend="smallcaps">Vezér</hi> 2004, 40–41.</bibl>) Hogy
+                        valóban a szóban forgó „Tejjel és mézzel folynak ereim” sor keletkezett a
+                        legkorábban, az is bizonyítja, hogy a verssor már az 1911-es <title><hi
+                                rend="italic">[Miként szélcsöndben a hajó...]</hi></title> kezdetű
+                        versben is megjelenik: „Nincs a világon semmi vér / tejjel és mézzel foly az
+                        ér.” </p>
+                    <p xml:id="crit.1.p.7"><persName>Rába György</persName> a vers keletkezésének
+                        lehetséges inspirációforrásai kapcsán arra mutat rá, hogy a <title><hi
+                                rend="italic">Reggeli ének</hi></title> markáns képalkotási
+                        megoldásai mögött <persName>Nietzsche</persName>
+                        <title><hi rend="italic">Zarathustrá</hi></title>jának hatása ismerhető fel.
+                        A vers egészében az álom és az ébrenlét határán zajló tudati folyamatok
+                        olyan új szemléletben és önálló nyelvi formában öltenek testet, mely a
+                        korszak lírájában kifejezetten újszerűnek tekinthető. (<bibl><hi
+                                rend="smallcaps">Rába</hi> 1981, 401.</bibl>), a versnyelvet továbbá
+                        filmszerű látásmód határozza meg, ugyanis változó nézőpontokból mutatja be
+                        az egymásra következő képeket, mintha egy mozgó kamera rögzítené a belső
+                        történéseket, ezért összefüggésbe hozható a szintén 1912-es <hi
+                            rend="italic"><title>Atlantisz</title></hi> filmszerű leírásaival.
+                                (<bibl><hi rend="smallcaps">Rába</hi> 1981, 441.</bibl>)<bibl><idno
+                                type="ITIdata">Q329563</idno></bibl></p>
+                    <p xml:id="crit.1.p.8">Babits a <title><hi rend="italic">Recitativ</hi></title>
+                        kötetben a <title><hi rend="italic">Képek és jelenések</hi></title> című
+                        ciklusban közli a verset.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness xml:id="I">Nyugat (Ny)</witness>
+                    <witness xml:id="II">Recitativ 1916 (R1)</witness>
+                    <witness xml:id="III">Recitativ 1920 (R2)</witness>
+                    <witness xml:id="IV">Versek (V)</witness>
+                    <witness xml:id="V">Összes versek (ÖV)</witness>
+                    <witness xml:id="VI">Válogatott versek (VV)</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1912-03" to="1912-05">1912. tavasz</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <head type="title"> Reggeli ének</head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">A reggelt éneklem, az enyhe szépet</l>
+                    <l xml:id="l.2"><app xml:id="app.1">
+                            <lem wit="#KK #IV #V #VI" xml:id="lem.1">Ó, reggeleim!</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.1">Ó reggeleim!</rdg>
+                        </app></l>
+                    <l xml:id="l.3">jó reggeleim!</l>
+                    <l xml:id="l.4">Testem mint egy eleven béke ébred</l>
+                    <l xml:id="l.5">Tejjel és mézzel folynak ereim.</l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.6">Lelkem kilép az álom fürdejéből</l>
+                    <l xml:id="l.7">Megint üde már</l>
+                    <l xml:id="l.8">oszlik köde már.</l>
+                    <l xml:id="l.9">Kilép az álmok sötét erdejéből</l>
+                    <l xml:id="l.10">s egy dombra száll, egy kedves dombra száll.</l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.11">És így néz széllyel hajnala hegyérül</l>
+                    <l xml:id="l.12">mély multja fölé,</l>
+                    <l xml:id="l.13">mult mélye fölé</l>
+                    <l xml:id="l.14">s a tegnap és a tavaly köde gyérül</l>
+                    <l xml:id="l.15">lába alatt, amint néz lefelé.</l>
+                </lg>
+                <lg xml:id="lg.4">
+                    <l xml:id="l.16">Nézi, mint <app xml:id="app.2">
+                            <lem wit="#KK #IV #V #VI" xml:id="lem.2">új</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.2">uj</rdg>
+                        </app> ruhán foszolni fércet</l>
+                    <l xml:id="l.17">a táj köd-egét</l>
+                    <l xml:id="l.18">homályüvegét</l>
+                    <l xml:id="l.19">s a kukoricaszál, a lenge, délceg</l>
+                    <l xml:id="l.20">hogy hajlogatja tollas süvegét!</l>
+                </lg>
+                <lg xml:id="lg.5">
+                    <l xml:id="l.21">S a völgy fölött lassan mélyülve kékell</l>
+                    <l xml:id="l.22">a szerte határ,</l>
+                    <l xml:id="l.23">mit a <app xml:id="app.3">
+                            <lem wit="#KK #IV #V #VI" xml:id="lem.3">menny</lem>
+                            <rdg wit="#I #II #III" xml:id="rdg.3">meny</rdg>
+                        </app> kitár</l>
+                    <l xml:id="l.24">s egy messze vers ébredő ütemével</l>
+                    <l xml:id="l.25">kóvályg benne, mint hajnali <app xml:id="app.4">
+                            <lem wit="#KK #I #II #III #IV" xml:id="lem.4">madár.</lem>
+                            <rdg wit="#V #VI" xml:id="rdg.4"><note type="critic" xml:id="note.1"
+                                    >madár</note>
+                                <note type="critic" xml:id="note.2">sh</note></rdg>
+                        </app></l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

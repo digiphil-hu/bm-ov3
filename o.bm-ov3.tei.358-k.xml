@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="num">358.</title>
+                <title key="body" n="3582" type="main">[Nem akartál meghallgatni…]</title>
+                <author>
+                    <persName>
+                        <surname>Babits</surname>
+                        <forename>Mihály</forename><idno type="ITIdata">Q156</idno>
+                    </persName>
+                </author>
+            </titleStmt>
+            <editionStmt>
+                <edition><objectName xml:lang="hu">Digitális kritikai kiadás</objectName><objectName
+                        xml:lang="en">Digital critical edition</objectName></edition>
+                <respStmt>
+                    <resp xml:lang="hu">Főszerkesztő: </resp>
+                    <resp xml:lang="en">Editor-in-chief: </resp>
+                    <persName>
+                        <surname>Palkó</surname>
+                        <forename>Gábor</forename>
+                        <idno type="ITIdata">Q245084</idno><idno type="ORCID"
+                            >0000-0002-4394-8577</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                    <resp xml:lang="en">Editor: </resp>
+                    <persName>
+                        <surname>Major</surname>
+                        <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        <idno type="ORCID">0000-0003-0586-0969</idno>
+                    </persName>
+                </respStmt>
+                <respStmt>
+                    <resp xml:lang="hu">TEI-specifikáció: </resp>
+                    <resp xml:lang="en">TEI-specification: </resp>
+                    <persName>
+                        <surname>Fellegi</surname>
+                        <forename>Zsófia</forename><idno type="ITIdata">Q349971</idno><idno
+                            type="ORCID">0000-0001-9199-1759</idno></persName>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher><orgName>DigiPhil <ref type="url"
+                        >http://digiphil.hu</ref></orgName><orgName>Irodalomtudományi
+                            Kutatóintézet<idno type="ITIdata">Q2256</idno><ref type="url"
+                            >https://iti.abtk.hu</ref></orgName></publisher>
+                <pubPlace>Budapest <idno type="ITIdata">Q93</idno></pubPlace>
+                <date when="2026">2026</date>
+                <availability>
+                    <p>CC BY-NC-ND 4.0 DEED: Attribution-NonCommercial-NoDerivs 4.0
+                            International<ref type="url"
+                            >https://creativecommons.org/licenses/by-nc-nd/4.0/</ref></p>
+                </availability>
+                <idno type="PID">o.bm-ov3.tei.358-k</idno>
+                <ref target="https://github.com/digiphil-hu/bm-ov3/blob/main/o.bm-ov3.tei.358-k.xml"
+                    type="url">A vers TEI XML átirata a DigiPhil GitHub repozitóriumában</ref>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critIntro" xml:id="crit.1">
+                    <p xml:id="crit.1.p.1"><title>Kézirat</title></p>
+                    <p xml:id="crit.1.p.2"><hi rend="bold">k</hi>
+                        <bibl>OSZK Fond III/1969/33.</bibl> 1 f. rektó, tintaírású fogalmazvány
+                        aláírás nélkül.</p>
+                    <p xml:id="crit.1.p.3"><title>Szövegkritika</title></p>
+                    <p xml:id="crit.1.p.4">A tintaírású fogalmazvány utolsó sorában ráírásos javítás
+                        figyelhető meg: Babits a hasonlító szerkezetet bevezető <hi rend="italic"
+                            >mint a</hi> alakot a <hi rend="italic">csupa</hi> határozószóra
+                        javítja. Kézírására jellemző, hogy gyakran a kisbetűhöz hasonlóan írja a
+                        mondatkezdő betűket, csupán a méretük különbözik, emiatt sok esetben nem
+                        dönthető el egyértelműen, hogy az adott szót kis vagy nagy kezdőbetűvel
+                        szánta-e. Az átírás során, bár a ponthasználat nem teljesen következetes,
+                        minden strófakezdő szót nagybetűvel írtunk, az egységesítés érdekében pedig
+                        pótoltuk a 12. sorban a hiányzó pontot. A kézirat szövegét betűhíven
+                        közöljük.</p>
+                    <p xml:id="crit.1.p.5">Javításunk:</p>
+                    <p xml:id="crit.1.p.6">12. A sor végén – a 4., a 8. és a 16. sor analógiájára –
+                        pótoltuk a hiányzó pontot. </p>
+                    <p xml:id="crit.1.p.7"><title>Keletkezéstörténet</title></p>
+                    <p xml:id="crit.1.p.8">A kéziratot a katalógus 1920-ra datálja, feltehetően
+                        azért, mert a <persName>Csinszka</persName>-kapcsolathoz köti a keletkezést,
+                        ez azonban több szempontból is problematikus. Egyrészt a vers tintaírású,
+                        ugyanakkor az 1920-as évben Babits kéziratai többnyire ceruzával készülnek,
+                        illetve gépiratosak. Másrészt a tematikus összefüggés sem meggyőző, ugyanis
+                        bár Babits és <persName>Csinszka</persName> kapcsolata érzelmileg változó
+                        volt, a távolságtartás sokkal inkább Babits részéről volt jellemző.
+                        Harmadrészt a hagyaték azon egysége (Fond III/1969.), melyben a kézirat
+                        található, több hasonló tintaírású fogalmazványt is tartalmaz, viszont ezek
+                        jellemzően a század első évtizedében keletkeztek.</p>
+                    <p xml:id="crit.1.p.9">Mindezek alapján elképzelhetőbbnek tűnik, hogy a vers a
+                            <persName>Kiss Böske</persName>-szerelem versei közé tartozik. Babits
+                        1911 nyarán kerül érzelmi kapcsolatba harmadfokú unokatestvérével, azonban a
+                        kapcsolat gyorsan kudarcélménnyel zárul. A költő a kezdeti és reményteljes
+                        időszakot, illetve a csalódást is megörökíti verseiben (például a <title><hi
+                                rend="italic">Július</hi></title>ban, az <title><hi rend="italic"
+                                >Augusztus</hi></title>ban, a <title><hi rend="italic"
+                                >[Pargolettá]</hi></title>-ban, később, a lány halála után pedig az
+                                <title><hi rend="italic">Emlékezés</hi></title>ben; a kapcsolatról
+                        lásd a <title><hi rend="italic">Bözsikének</hi></title> című vers
+                        keletkezéstörténeti jegyzetét). A <title><hi rend="italic"
+                            >Július</hi></title> keletkezéstörténetével kapcsolatban Babits azt is
+                        megemlíti <persName>Szabó Lőrinc</persName>nek, hogy az 1911 nyári
+                        időszakban több szerelmes verset is írt <persName>Böské</persName>ről:
+                        „Ugyanakkor íródott. Ugyanaz a nő. Nem mondhatom el. Ua. helyzet, csak
+                        később íródott. Ugyanazon hónapban még egy csomó verset írtam, ugyanazon
+                        kézről..., de nagyon rosszak. Jelentéktelen szerelmes versek.” (<bibl><hi
+                                rend="smallcaps">Gál</hi> 1975, 449.</bibl>)<bibl><idno
+                                type="ITIdata">Q329493</idno></bibl> A fogalmazvány írásképe szintén
+                        ennek az időszaknak a verseihez kapcsolja a költeményt.</p>
+                    <p xml:id="crit.1.p.10">A <title><hi rend="italic">[Nem akartál
+                                meghallgatni…]</hi></title> már egyértelműen a csalódás verse, mely
+                        ismétlődő és ellentétező szerkezetekben bontja ki a visszautasítás élményét,
+                        illetve az érzelmi elhidegülés folyamatát, keletkezése a kapcsolattörténeti
+                        adatok alapján 1911 nyarára, illetve az azt követő időszakra tehető. A
+                        versben megfogalmazódó elutasítás emléke összecseng <title><hi rend="italic"
+                                >A „Fiamhoz”</hi></title> című vers 24. sorával, melyben Babits egy
+                        korábbi szerelmi csalódására utal: „mikor kinevetett, akit szerettem”.</p>
+                </note>
+            </notesStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="KK">A kritikai kiadás szövege</witness>
+                    <witness rend="ink" style="draft" xml:id="I">k OSZK Fond III/1969/33.</witness>
+                </listWit>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>ITIdata</repository>
+                    </msIdentifier>
+                </msDesc>
+                <bibl>
+                    <title level="m">Babits Mihály összes versei 1911–1915</title>
+                    <idno type="ISBN">978-963-672-046-9</idno>
+                    <idno type="url">https://www.reciti.hu/2026/9078</idno>
+                    <publisher>
+                        <orgName>reciti</orgName>
+                        <ref type="url">https://www.reciti.hu/</ref>
+                    </publisher>
+                    <pubPlace>Budapest<idno type="ITIdata">Q93</idno></pubPlace>
+                    <respStmt>
+                        <resp xml:lang="hu">Sajtó alá rendező: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Major</surname>
+                            <forename>Ágnes</forename><idno type="ITIdata">Q470033</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Szerkesztő: </resp>
+                        <resp xml:lang="en">Editor: </resp>
+                        <persName>
+                            <surname>Szénási</surname>
+                            <forename>Zoltán</forename>
+                            <idno type="ITIdata">Q330772</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Lektor: </resp>
+                        <resp xml:lang="en">Lector: </resp>
+                        <persName>
+                            <surname>Buda</surname>
+                            <forename>Attila</forename><idno type="ITIdata">Q241995</idno>
+                        </persName>
+                    </respStmt>
+                    <respStmt>
+                        <resp xml:lang="hu">Tördelés: </resp>
+                        <resp xml:lang="en">Typesetting: </resp>
+                        <persName>
+                            <surname>Hegedüs</surname>
+                            <forename>Béla</forename>
+                            <idno type="ITIdata">Q469952</idno>
+                        </persName>
+                        <persName>
+                            <surname>Hernády</surname>
+                            <forename>Judit</forename>
+                            <idno type="ITIdata">Q349962</idno>
+                        </persName>
+                        <persName>
+                            <surname>Szilágyi N.</surname>
+                            <forename>Zsuzsa</forename>
+                            <idno type="ITIdata">Q293250</idno>
+                        </persName>
+                    </respStmt>
+                    <date when="2026">2026</date>
+                    <ref target="https://github.com/digiphil-hu/bm-ov3" type="url">A digitális
+                        kritikai kiadás TEI XML átirata a GitHub repozitóriumban</ref>
+                    <idno type="DOI">https://doi.org/10.5281/zenodo.25019202</idno>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <variantEncoding location="internal" method="parallel-segmentation"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="hu"/>
+            </langUsage>
+            <textClass>
+                <keywords corresp="poem" scheme="GETTY_AAT">
+                    <term>Vers<idno type="GETTY_AAT">GETTY_AAT:300026451</idno></term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date from="1911-06">1911. nyár; 1911. nyár után</date>
+                <placeName> </placeName>
+            </creation>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d.1">
+                <pb/>
+                <head type="title"><app xml:id="app.1">
+                        <lem wit="#KK" xml:id="lem.1">[Nem akartál meghallgatni…]</lem>
+                        <rdg wit="#I" xml:id="rdg.1"/>
+                    </app></head>
+                <lg xml:id="lg.1">
+                    <l xml:id="l.1">Nem akartál meghallgatni</l>
+                    <l xml:id="l.2">míg a fényes nap sütött</l>
+                    <l xml:id="l.3">most már látod meghallgathatsz</l>
+                    <l xml:id="l.4">mert leszállt a sűrü köd.</l>
+                </lg>
+                <lg xml:id="lg.2">
+                    <l xml:id="l.5">Nem akartál meghallgatni</l>
+                    <l xml:id="l.6">míg az ablak ragyogott</l>
+                    <l xml:id="l.7">most már látod meghallgathatsz</l>
+                    <l xml:id="l.8">befedték az ablakot.</l>
+                </lg>
+                <lg xml:id="lg.3">
+                    <l xml:id="l.9">Nem akartál meghallgatni</l>
+                    <l xml:id="l.10">pedig vággyal hítt a kéj</l>
+                    <l xml:id="l.11">most már látod meghallgathatsz</l>
+                    <l xml:id="l.12">itt a hüvös, itt az <app xml:id="app.2">
+                            <lem wit="#KK" xml:id="lem.2">éj.</lem>
+                            <rdg wit="#I" xml:id="rdg.2">éj</rdg>
+                        </app></l>
+                </lg>
+                <lg xml:id="lg.4">
+                    <l xml:id="l.13">Nem akartál meghallgatni</l>
+                    <l xml:id="l.14">láttad hogy a vérem ég</l>
+                    <l xml:id="l.15">most már látod meghallgathatsz</l>
+                    <l xml:id="l.16">mert a szívem <app xml:id="app.3">
+                            <lem wit="#KK" xml:id="lem.3">csupa</lem>
+                            <rdg wit="#I" xml:id="rdg.3"><del>mint a</del><add type="corr"
+                                    >csupa</add></rdg>
+                        </app> jég.</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>
